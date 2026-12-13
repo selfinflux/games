@@ -1,6 +1,6 @@
-# Boss PvE Builds — Inevitable Excess
+# Boss PvE builds — Inevitable Excess
 
-The earlier Boss-oriented builds are retained here as PvE references. They are separate from the solo 1v1 builds and may depend on allied support. The selections below have been corrected against installed game blueprints; this is not a PvP ranking or a completed boss-combat benchmark.
+Three party-supported builds for boss fights. They are separate from the solo duel builds: they do not follow the duel rules and are not part of the duel comparison. Class, feat and mythic selections were checked against the game's blueprints; the boss damage itself has not been measured in combat logs.
 
 | Build | Finished class and path | PvE role |
 |---|---|---|
@@ -67,6 +67,8 @@ Seeker has revelation slots only at Oracle **1, 7 and 11** within these sixteen 
 Before Hellknight 1, explicitly satisfy **BAB 5, Persuasion 5, Knowledge (Arcana) 2, heavy-armor proficiency and lawful alignment**. Paladin 1 provides the armor proficiency; the skills must be allocated. Proficiency does not require wearing heavy armor: this route normally uses the unarmored Monk AC option. The Greataxe line supports occasional weapon attacks; Angel bolts remain the main boss offense.
 
 ### Mythic and Angel progression
+
+First Ascension: **Close to the Heavens**, a ray (50 feet, ranged touch) that heals an ally or damages an enemy for 4d6 + 2d6 per MR, 3 times per day plus once more per MR after the first.
 
 Odd ranks below spend mythic ability slots. Even ranks spend mythic feat slots; **Extra Mythic Ability** is written explicitly when it converts that slot to an ability.
 
@@ -154,6 +156,8 @@ Improved Critical is delayed until BAB 8 is available at level 11. Improved Prec
 
 ### Generic mythic progression
 
+First Ascension: **Bit of Fun** (3 mirror-image copies, 3 times per day; +3 on all skill checks from MR2). Choose Trickster at MR3.
+
 | MR | Slot and generic choice |
 |---:|---|
 | 1 | Ability: Ascendant Element (Fire) |
@@ -234,6 +238,8 @@ Raging Song shares the Inciter's relevant sneak-attack dice and selected rage po
 
 ### Mythic and Trickster sequence
 
+First Ascension: **Bit of Fun**; its +3 on skill checks from MR2 also helps Persuasion. Choose Trickster at MR3.
+
 | MR | Slot and generic choice |
 |---:|---|
 | 1 | Ability: Last Stand |
@@ -259,7 +265,7 @@ Before level 20, manage **Accept Rage** so the song's ability-use restrictions d
 
 ## Verification basis and primary data
 
-Checked on **2026-10-29** against the installed Steam **build 20212986** (`appmanifest_1184370.acf`) and the game's [blueprints.zip](<C:/Program Files (x86)/Steam/steamapps/common/Pathfinder Second Adventure/blueprints.zip>), with English names/descriptions from the installed `Wrath_Data/StreamingAssets/Localization/enGB.json`. Public links below point directly to extracted game-blueprint JSON for the named features. The installed archive controls where a public export is from a different version.
+Checked against Steam build 20212986, most recently on 2026-12-13, using `blueprints.zip` and `Wrath_Data/StreamingAssets/Localization/enGB.json` in the game folder (see [verification](duel-rules-and-mechanics.md#sources-and-verification)). The links below open the named blueprints on bubbleprints, a public export that can lag behind the installed version; the installed data wins where they differ.
 
 | Correction | Primary blueprint reference |
 |---|---|
