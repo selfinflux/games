@@ -29,12 +29,12 @@ The scores come from the [duel score sheet](pathfinder-wrath/duel-score-sheet.md
 
 | Build | Score | Main strength | Main limit |
 |---|---:|---|---|
-| **INT Sword Saint / Swarm** | **7.6-8.0** | Highest initiative (76); six bodies with about 50 feet of touch-attack reach; mind, fear and death-descriptor immunities | Needs a real Size 15, five equipped clones and the supplied-equipment rule; no critical immunity; weak dispels against the Lich; area damage, force damage and the Swarmbane Clasp hurt it |
+| **INT Sword Saint / Swarm** | **7.6-8.0** | Highest initiative (76); six bodies with about 50 feet of touch-attack reach; mind, fear and death-descriptor immunities | Needs five equipped clones and, for its default gear, the supplied-equipment rule (Inevitable Excess starts it at Size 15); no critical immunity; weak dispels against the Lich; area damage, force damage and the Swarmbane Clasp hurt it |
 | **Divination Wizard / Lich** | **7.0-7.6** | Corrupt Magic at d20 + 45; Absolute Death, which no opponent here is immune to; two critical-immunity sources, Last Stand and the phylactery | Initiative 62 is behind the Swarm and the Aeon; its targeted spells meet the enemy's Spell Turning |
 | **Divination Wizard / Aeon** | **6.8-7.6** | Zero State at d20 + 45; a Bane move-action spell each round; Edict of Invulnerability | Zero State needs a 5-foot step; no immunity to mind-affecting or death effects |
 | **INT Sword Saint / Trickster** | **5.8-6.2** | Trick Fate (automatic saves and hits); swift Hop into a full attack | Last on initiative; one full-level body; its dispels cannot beat the Lich's buffs; critical immunity and Edict cut its damage |
 
-The Swarm scores highest, but its range touches the Lich's, and the Lich and the Aeon cannot be separated. Without initiative and unit count the Lich leads. Other candidates (Demon, Angel Oracle, Azata with Aivu, Mutation Warrior Legend and others) have no complete build and are not scored; the [score sheet](pathfinder-wrath/duel-score-sheet.md#not-scored) lists them.
+The Swarm scores highest, but its range touches the Lich's, and the Lich and the Aeon cannot be separated. Without initiative and unit count the Lich leads. Under strict Inevitable Excess rules, where a new character has only what the DLC sells, the scores become Swarm 7.6, Aeon 7.0-7.2, Lich 7.0 and Trickster 5.6 ([details](pathfinder-wrath/duel-score-sheet.md#inevitable-excess-rules)). Other candidates (Demon, Angel Oracle, Azata with Aivu, Mutation Warrior Legend and others) have no complete build and are not scored; the [score sheet](pathfinder-wrath/duel-score-sheet.md#not-scored) lists them.
 
 ## Verification
 

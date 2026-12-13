@@ -24,6 +24,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 
 - Declare the loadout before initiative. An alternative item replaces the default in its slot; no free swaps during combat.
 - Campaign rewards count only if the character actually earned and kept them. A fresh Inevitable Excess character does not own Razmir's Mask, a phylactery or other campaign rewards just because the DLC is installed.
+- **Inevitable Excess.** The DLC either imports a main-campaign save from before Threshold, with its inventory, gold, companions and pets, or creates a new level-20, MR10 character who has only what the DLC sells or contains. See [what that changes](duel-score-sheet.md#inevitable-excess-rules).
 - **Swarm exception.** The [Swarm build](swarm-sword-saint.md) is a fresh Inevitable Excess character and may be supplied with original-game items without playing their quests. Slots, bonuses and the one-copy limit on unique items still apply, and nothing else (scores, feats, path features, Swarm Size, resources or actions) is granted. Give its opponent the same allowance when comparing.
 
 ## Action economy

@@ -11,14 +11,14 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Class | Sword Saint 20 (Magus archetype), chosen weapon Heavy Pick |
 | Mythic | First Ascension: Bit of Fun; Swarm-that-Walks chosen in the Inevitable Excess creator |
 | Race and alignment | Human; Neutral Evil, no deity |
-| Swarm | Size 15 target, up to five clones at MR10 |
+| Swarm | Size 15 from the Inevitable Excess start, up to five clones at MR10 |
 | Key numbers | Main: INT 53, initiative 76. Each equipped clone: INT 49, initiative 69. Unequipped clone: initiative 63. |
 | Opening plan | Swarm Feast on; every body full attacks from about 50 feet |
 
 ## Ground rules for this build
 
-- **Supplied equipment.** As a fresh Inevitable Excess character it did not play the quests for Razmir's Mask and Draven's Hat; the default loadout assumes original-game items are supplied anyway. Their slots, bonuses and the one-copy limit on unique items still apply, and the opponent gets the same allowance ([equipment access](duel-rules-and-mechanics.md#equipment-access)). Attributes, feats, path features, Swarm Size, resources and actions are never edited.
-- **Size 15 must be earned.** MR10 does not grant it. Grow from the size shown after creation by legal Devour use: each step needs 100 × the next size in devoured challenge ratings, 12,000 CR in total up to Size 15. No size editing, no eating the same corpse twice, no recreation loops. At a lower size, use the smaller clone count, and stop at Size 15 for comparisons.
+- **Supplied equipment.** As a fresh Inevitable Excess character it did not play the quests for Razmir's Mask and Draven's Hat; the default loadout assumes original-game items are supplied anyway. Their slots, bonuses and the one-copy limit on unique items still apply, and the opponent gets the same allowance ([equipment access](duel-rules-and-mechanics.md#equipment-access)). Attributes, feats, path features, Swarm Size, resources and actions are never edited. The DLC itself sells most of the clone kits (+6 headbands and belts, +5 heavy picks, bracers up to +7) but not the main's unique items; for scores under strict Inevitable Excess rules see the [score sheet](duel-score-sheet.md#inevitable-excess-rules).
+- **Size 15 comes with the Inevitable Excess start.** Growth needs 100 × the next size in Swarm strength, 12,000 in total for Size 15. When the DLC begins, a player on the Swarm-that-Walks path, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 strength, so the character begins at Size 15. MR10 alone does not grant it: outside Inevitable Excess, grow by legal Devour use. No size editing, no eating the same corpse twice, no recreation loops. Check the size after the opening scene; at a lower size use the smaller clone count, and stop at Size 15 for comparisons.
 - **Clones are separate units** with their own gear, preparation, resources and turns. Clones start on your side of the gap like any summon.
 
 ## Character creation
@@ -243,7 +243,7 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 ## Limits and open questions
 
-- The Inevitable Excess creation flow for this exact build has not been replayed in game.
+- The Inevitable Excess creation flow for this exact build has not been replayed in game, and the Size 15 start effect was read from the game data, not watched in game.
 - Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic; overlapping clone effects; long-reach flanking and provocations; and how every clone's resources start all need a combat-log check.
 - The [score sheet](duel-score-sheet.md) assumes an actual Size 15 and five equipped and prepared clones; score lower sizes, fewer clones or different gear again from its items.
 
@@ -266,3 +266,4 @@ Checked against Steam build 20212986 (see [verification](duel-rules-and-mechanic
 | [Clone code](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/Parts/UnitPartLocustClonePets.cs), [unit properties](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/Mechanics/Properties/UnitPropertyExtension.cs) | No copied items; buffs detached; size read from the main character |
 | [Weapon damage protection](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/FactLogic/SwarmDamageResistance.cs), [area vulnerability](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/FactLogic/SwarmAoeVulnerability.cs) | Weapon-damage gate and the 1.5× area multiplier |
 | [Growth code](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/Parts/UnitPartLocustSwarm.cs), [spell immunity](https://github.com/xADDBx/WrathDecompiled/blob/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker/UnitLogic/Parts/UnitPartSpellResistance.cs) | Size thresholds; all-spell versus ordinary immunity |
+| [Inevitable Excess Swarm start](https://wrath.bubbleprints.dev/bp/get/b1cbd85ed89e4b85899fc41c2487e5b7?strings=true), [start etude](https://wrath.bubbleprints.dev/bp/get/14077582c0ea4fea8f16aaedff6a7b65?strings=true) | 12,100 Swarm strength for a Swarm player before Chapter 6 |
