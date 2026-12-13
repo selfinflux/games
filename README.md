@@ -4,14 +4,14 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 ## Solo duel builds
 
-| Build | Core | Initiative with listed gear | Theory band | Guide |
+| Build | Core | Initiative with listed gear | Score | Guide |
 |---|---|---:|---:|---|
-| Lich | Divination Wizard 20 / Lich MR10 | 62 | 8.5-9.5 | [lich-divination-wizard.md](pathfinder-wrath/lich-divination-wizard.md) |
-| Aeon | Divination Wizard 20 / Aeon MR10 | 65 (62 without Perfect Form) | 8.5-9.5 | [aeon-divination-wizard.md](pathfinder-wrath/aeon-divination-wizard.md) |
-| Trickster Sword Saint | INT Sword Saint 20 / Trickster MR10, Death's Consonant heavy pick | 57 | 8.0-9.5 | [trickster-sword-saint.md](pathfinder-wrath/trickster-sword-saint.md) |
-| Swarm Sword Saint | INT Sword Saint 20 / Swarm MR10, Size 15, up to five clones; fresh Inevitable Excess character with supplied equipment | 76 (clones 69) | 8.5-9.5 | [swarm-sword-saint.md](pathfinder-wrath/swarm-sword-saint.md) |
+| Lich | Divination Wizard 20 / Lich MR10 | 62 | 7.0-7.6 | [lich-divination-wizard.md](pathfinder-wrath/lich-divination-wizard.md) |
+| Aeon | Divination Wizard 20 / Aeon MR10 | 65 (62 without Perfect Form) | 6.8-7.6 | [aeon-divination-wizard.md](pathfinder-wrath/aeon-divination-wizard.md) |
+| Trickster Sword Saint | INT Sword Saint 20 / Trickster MR10, Death's Consonant heavy pick | 57 | 5.8-6.2 | [trickster-sword-saint.md](pathfinder-wrath/trickster-sword-saint.md) |
+| Swarm Sword Saint | INT Sword Saint 20 / Swarm MR10, Size 15, up to five clones; fresh Inevitable Excess character with supplied equipment | 76 (clones 69) | 7.6-8.0 | [swarm-sword-saint.md](pathfinder-wrath/swarm-sword-saint.md) |
 
-All four follow the same rules (all DLC, level 20 / MR10, turn-based, about 10 metres apart, owned summons allowed, finite resources). The rules and the mechanics the builds share (action economy, Razmir's Mask, dispel checks, Trick Fate, critical immunity, stacking, initiative) are in [Duel rules and shared mechanics](pathfinder-wrath/duel-rules-and-mechanics.md).
+All four follow the same rules (all DLC, level 20 / MR10, turn-based, about 10 metres apart, owned summons allowed, finite resources). The rules and the mechanics the builds share (action economy, Razmir's Mask, dispel checks, Trick Fate, critical immunity, stacking, initiative) are in [Duel rules and shared mechanics](pathfinder-wrath/duel-rules-and-mechanics.md); the item-by-item scores are in the [duel score sheet](pathfinder-wrath/duel-score-sheet.md).
 
 ## Boss PvE builds
 
@@ -25,20 +25,16 @@ Party-supported builds for boss fights, outside the duel comparison: [pve-boss-b
 
 ## How the duel builds compare
 
-The bands are qualitative ten-point judgments, not win rates. They weigh five things equally: initiative; usable actions and owned units; pressure on removable buffs; offense left after immunity and Spell Turning checks; and survival and recovery. Overlapping bands mean no proven order. No live duel or round robin has been played.
+The scores come from the [duel score sheet](pathfinder-wrath/duel-score-sheet.md): five equally weighted factors (initiative; actions and owned units; pressure on removable buffs; offense after immunities and Spell Turning; survival and recovery), each scored 0-10 from checklist items that can be checked against the guides. The low end of each range counts every untested interaction against the build, the high end for it. They rank these four builds against each other; they are not win rates. No live duel or round robin has been played.
 
-| Candidate | Band | Main strength | Main limit |
+| Build | Score | Main strength | Main limit |
 |---|---:|---|---|
-| **Divination Wizard / Lich** | **8.5-9.5** | Fixed-20 initiative plus Divination and familiar bonuses; caster level 41 Corrupt Magic; critical immunity; skeleton and summons | An enemy mask may turn its targeted dispels and death spell; Absolute Death is not shown to beat Last Stand |
-| **Divination Wizard / Aeon** | **8.5-9.5** | Fixed-20 initiative; Zero State's +10 dispels; Bane casts a standard spell as a move action; swift Edicts | Zero State's 30-foot burst is shorter than the opening gap; Edict of Invulnerability does not stop force damage |
-| **INT Sword Saint / Trickster** | **8.0-9.5** | Fixed-20 initiative, Trick Fate, Wizard-book defenses, swift teleport into a full attack | Critical immunity blocks its burst; safe dispelling into a mask and recovery after enemy dispels decide the fight |
-| **INT Sword Saint / Swarm** | **8.5-9.5** | At Size 15, +19 to five ability scores, six bodies, about 50 feet of touch-attack reach, highest initiative | Size 15 must be earned; every clone needs real gear; area damage, force damage and the Swarmbane Clasp hurt it |
-| Divination Wizard / Demon | 8.0-9.5 | Wizard initiative core and extra actions during demonic rage | No complete guide; needs a real aspect and resource schedule |
-| Dual-Cursed Oracle / Angel | 8.0-9.0 | Self-protection, healing, merged spells, summons | No complete guide; initiative and enemy dispels matter more than its PvE strengths |
-| Magic Deceiver / Azata with Aivu | 7.5-9.5 | Fusion spells plus a legal extra companion | No complete guide; fusion targets, immunities and Aivu's spellbook unchecked |
-| Sword Saint / Mutation Warrior, Trickster to Legend | 7.5-9.0 | Strong martial progression and initiative | No complete guide; loses Trick Fate and the Trickster spellbook |
+| **INT Sword Saint / Swarm** | **7.6-8.0** | Highest initiative (76); six bodies with about 50 feet of touch-attack reach; mind, fear and death-descriptor immunities | Needs a real Size 15, five equipped clones and the supplied-equipment rule; no critical immunity; weak dispels against the Lich; area damage, force damage and the Swarmbane Clasp hurt it |
+| **Divination Wizard / Lich** | **7.0-7.6** | Corrupt Magic at d20 + 45; Absolute Death, which no opponent here is immune to; two critical-immunity sources, Last Stand and the phylactery | Initiative 62 is behind the Swarm and the Aeon; its targeted spells meet the enemy's Spell Turning |
+| **Divination Wizard / Aeon** | **6.8-7.6** | Zero State at d20 + 45; a Bane move-action spell each round; Edict of Invulnerability | Zero State needs a 5-foot step; no immunity to mind-affecting or death effects |
+| **INT Sword Saint / Trickster** | **5.8-6.2** | Trick Fate (automatic saves and hits); swift Hop into a full attack | Last on initiative; one full-level body; its dispels cannot beat the Lich's buffs; critical immunity and Edict cut its damage |
 
-There is no demonstrated universal winner. The Lich remains a strong prepared-caster recommendation and the Trickster Sword Saint a strong melee recommendation for a character with a natural campaign inventory; the bounded Swarm is a serious contender under the supplied-equipment rule.
+The Swarm scores highest, but its range touches the Lich's, and the Lich and the Aeon cannot be separated. Without initiative and unit count the Lich leads. Other candidates (Demon, Angel Oracle, Azata with Aivu, Mutation Warrior Legend and others) have no complete build and are not scored; the [score sheet](pathfinder-wrath/duel-score-sheet.md#not-scored) lists them.
 
 ## Verification
 

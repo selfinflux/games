@@ -7,6 +7,8 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [INT Sword Saint / Trickster](trickster-sword-saint.md)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md)
 
+The item-by-item comparison of these four is the [duel score sheet](duel-score-sheet.md).
+
 ## Duel rules
 
 - All DLC. Character level 20 and MR10 (a Legend uses its level-40 progression).

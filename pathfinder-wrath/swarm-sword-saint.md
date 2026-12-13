@@ -245,7 +245,7 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 - The Inevitable Excess creation flow for this exact build has not been replayed in game.
 - Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic; overlapping clone effects; long-reach flanking and provocations; and how every clone's resources start all need a combat-log check.
-- The theory band (see the [README](../README.md)) assumes an actual Size 15, five equipped and prepared clones and favorable results on these checks; re-rate lower sizes, fewer clones or different gear separately.
+- The [score sheet](duel-score-sheet.md) assumes an actual Size 15 and five equipped and prepared clones; score lower sizes, fewer clones or different gear again from its items.
 
 ## Sources
 
