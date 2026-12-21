@@ -134,7 +134,24 @@ Loaded state: the "Size15 5Clones" save (Threshold, five clones in the party, no
 - **Swarm Feast tooltip:** "every round, all enemies in the area take (4 plus your swarm size)d6 physical damage", 50-foot radius, and 50% miss chance for ranged attacks against you; it cancels Swarm Form and Swarm Infest. Swarm Infest: 8d8 + 2d8 per point of size (38d8 at Size 15), Will DC 15 + 2 × MR.
 - **Feast on several bodies at once:** turned on for the main and two clones in turn; none switched another off, and the swarm effect covered all three.
 - **Stacking, from the game files:** the Feast aura (`SwarmFeastArea`, enemies only, 50 feet, no spell resistance) gives each enemy inside it `SwarmFeastEnemyBuff`, which has Stacking "Stack" and its UniqueBuff component disabled. Its round action deals the d6 damage (Physical, bludgeoning, piercing and slashing). So an enemy inside six auras carries six buffs and takes six separate rolls.
-- **Not done:** no hostile unit was in reach. The only enemy-looking unit near the opening, a Balor by the gate, offers only a "Touch" interaction that did nothing, so there is no combat log of the auras. Camp could not be placed anywhere near the save point, so whether a rest raises a clone's arcane pool from 17 to 29 is still open.
+- **Not done:** no hostile unit was in reach. The only enemy-looking unit near the opening, a Balor by the gate, offers only a "Touch" interaction that did nothing, so this check has no combat log of the auras (the [Feast combat log](#feast-combat-log-2026-12-22) below has one). Camp could not be placed anywhere near the save point, so whether a rest raises a clone's arcane pool from 17 to 29 is still open.
+
+### Feast combat log (2026-12-22)
+
+Fight: Calamitous Keketar, the first fight of Inevitable Excess. It is in the Threshold outdoor area (`DLC1_ThresholdOutdoor`), south of the camp, past the fenced stakes and up the slope. Reaching it needs the Valmallos dialog first (answers 2, 4, 5), which starts "A Threat to This World". A manual save just before the trigger, **"Fan Swarm FeastTest Before Keketar"**, allows the test to be repeated. Swarm Feast was switched on for the main and all five clones before the fight; the clones were still unequipped.
+
+| Feast pulse | Five clones ("Knight Commander") | Main ("Fan") | Total after DR |
+|---|---|---|---:|
+| First logged | 61, 53, 44, 53, 46 | 43 | 300 |
+| Second logged | 49, 47, 47, 66, 53 | 69 | 331 |
+| Last | 49 (the others scrolled past) | 45 | the Keketar dies |
+
+- Every entry's tooltip reads "19d6 - 15 … Bludgeoning, Piercing, Slashing; Source: Swarm Feast; -15: Damage Reduction 15 / Lawful". For example, roll 76 gave 61, and roll 58 gave 43.
+- **Result:** each body's aura rolls its own 19d6 against the same enemy in the same pulse, and damage reduction is subtracted from each roll separately. This confirms the stacking read from the game files.
+- The line just before "Calamitous Keketar dies!" is the main's Feast entry, so a Feast pulse killed it.
+- The Keketar's Claw, Bite and Tail hits on the main each dealt 0 damage.
+- The clones attacked with unarmed strikes, dealing 12-15 after DR when they hit; its touch AC was 42. Every heavy-pick attack by the main that the log showed missed.
+- **Not checked:** the Keketar's HP, and how many pulses the fight took. The game window lost focus several times, so elapsed time does not count rounds.
 
 ### Final Magus spellbook (as shown in game)
 
