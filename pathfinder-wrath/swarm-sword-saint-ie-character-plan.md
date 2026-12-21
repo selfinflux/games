@@ -134,7 +134,7 @@ Loaded state: the "Size15 5Clones" save (Threshold, five clones in the party, no
 - **Swarm Feast tooltip:** "every round, all enemies in the area take (4 plus your swarm size)d6 physical damage", 50-foot radius, and 50% miss chance for ranged attacks against you; it cancels Swarm Form and Swarm Infest. Swarm Infest: 8d8 + 2d8 per point of size (38d8 at Size 15), Will DC 15 + 2 × MR.
 - **Feast on several bodies at once:** turned on for the main and two clones in turn; none switched another off, and the swarm effect covered all three.
 - **Stacking, from the game files:** the Feast aura (`SwarmFeastArea`, enemies only, 50 feet, no spell resistance) gives each enemy inside it `SwarmFeastEnemyBuff`, which has Stacking "Stack" and its UniqueBuff component disabled. Its round action deals the d6 damage (Physical, bludgeoning, piercing and slashing). So an enemy inside six auras carries six buffs and takes six separate rolls.
-- **Not done:** no hostile unit was in reach. The only enemy-looking unit near the opening, a Balor by the gate, offers only a "Touch" interaction that did nothing, so this check has no combat log of the auras (the [Feast combat log](#feast-combat-log-2026-12-22) below has one). Camp could not be placed anywhere near the save point, so whether a rest raises a clone's arcane pool from 17 to 29 is still open.
+- **Not done:** no hostile unit was in reach. The only enemy-looking unit near the opening, a Balor by the gate, offers only a "Touch" interaction that did nothing, so this check has no combat log of the auras (the [Feast combat log](#feast-combat-log-2026-12-22) below has one). Camp could not be placed anywhere near the save point; the [rest check](#rest-check-2026-12-22) below settles the arcane pool question.
 
 ### Feast combat log (2026-12-22)
 
@@ -149,9 +149,27 @@ Fight: Calamitous Keketar, the first fight of Inevitable Excess. It is in the Th
 - Every entry's tooltip reads "19d6 - 15 … Bludgeoning, Piercing, Slashing; Source: Swarm Feast; -15: Damage Reduction 15 / Lawful". For example, roll 76 gave 61, and roll 58 gave 43.
 - **Result:** each body's aura rolls its own 19d6 against the same enemy in the same pulse, and damage reduction is subtracted from each roll separately. This confirms the stacking read from the game files.
 - The line just before "Calamitous Keketar dies!" is the main's Feast entry, so a Feast pulse killed it.
-- The Keketar's Claw, Bite and Tail hits on the main each dealt 0 damage.
+- The Keketar's Claw, Bite and Tail hits on the main each dealt 0 damage. The tooltip of a Tail critical hit reads "4d8 + 31 (×2) = 0 Bludgeoning … (Immune): Eye of the Swarm". This is the swarm weapon protection that Eye of the Swarm grants (`SwarmDamageResistance`, Diminutive or smaller): it stops weapon damage, natural attacks and critical hits included.
 - The clones attacked with unarmed strikes, dealing 12-15 after DR when they hit; its touch AC was 42. Every heavy-pick attack by the main that the log showed missed.
 - **Not checked:** the Keketar's HP, and how many pulses the fight took. The game window lost focus several times, so elapsed time does not count rounds.
+
+### Rest check (2026-12-22)
+
+Done right after the Keketar fight, in the same area; nothing was saved afterwards. Camp can be placed on the open ground south-west of the camp tents (the camp outline turns green there).
+
+| Moment | Main | Each clone |
+|---|---|---|
+| Before resting | 29 | 17 |
+| After the first rest | 29 | 17 |
+| Clone 1 spends 1 point (Arcane Accuracy) | 29 | 16 for clone 1, 17 for the others |
+| After the second rest | **37** | **37** |
+
+- Arcane Weapon Enhancement's counter followed the same pattern, rising from 14 (main) and 8 (clones) to 18 on every body.
+- **Result:** a rest fills a clone's arcane pool to the same cap as the main's. The cap is half the Sword Saint level (10), plus the INT modifier (+17 at INT 45), plus Abundant Arcane Pool (MR 10): 37. The 17 a clone starts with is only its starting amount.
+- The first rest changed nothing on any body, the main included. During it a scripted Deskari dream appeared (answers chosen: 4, then 1), and it returned to the map without the usual summary screen. The second rest was an ordinary one: its summary read "The rest took 0d 9h". After a first rest in Inevitable Excess, check the counters and rest again if they did not move.
+- At this point every body (the main and clone 5 checked on the character sheet) showed STR 34, DEX 35, CON 18, INT 45, WIS 29, CHA 28 and HP 348. That is 2 more on every score and 20 more HP than at the clone check. The main gained the same HP when the Valmallos dialog granted the Accord of Balance, so the Accord probably applies to the clones as well.
+- After the rests, clone 5's effect list showed Swarm Form, not Swarm Feast; the other bodies were not checked. Turn Feast back on for every body after resting.
+- The camp screen offered roles to the main only; the clones do not take camp roles.
 
 ### Final Magus spellbook (as shown in game)
 
