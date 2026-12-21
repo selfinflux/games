@@ -17,7 +17,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before initiative with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts on its own initiative with its own actions. A summon does not automatically interrupt a cast, hit or block a teleport.
 - Not allowed: outside teammates, an imported army of captured enemies (Repurpose), unlimited rest or preparation loops, repeated combat resets, more copies of an item than one playthrough gives ([equipment access](#equipment-access)). Each side has one rest's prepared and daily resources plus a declared, finite consumable inventory.
-- Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, no Toybox, no mods.
+- Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, and no ToyBox or other mod for the progression.
 - A Swarm must declare a fixed Swarm Size, a legal clone count and real gear for every clone.
 
 ## Equipment access
@@ -26,6 +26,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - **Any item may be used, up to the number of copies one normal playthrough gives:** the main campaign with the DLC content inside it, continued into Inevitable Excess by import. How the character was made does not matter. The counts, either-or rewards and what is not counted are in [item availability](item-availability.md). One build's main character and everything it fields (clones, pets, summons) share one count. Gear worn by a named enemy at a fixed place counts as a copy, because a dead unit's equipped items are lootable; random content and separate DLC campaigns do not. Both sides get the same allowance.
 - Path-bound items stay with their path: only a Lich has a phylactery, and taking the wrist phylactery uses up the Engraved Lucky Bracers.
 - **Inevitable Excess.** The DLC either imports a main-campaign save from before Threshold, with its inventory, gold, companions and pets, or creates a new character who has only what the DLC sells or contains. In game (checked 2026-12-21) the new character is made at level 1 and raised to level 20 / MR10 in a level-up dialog; Swarm-that-Walks is offered there only from MR8 ([creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character)). See [what that changes](duel-score-sheet.md#inevitable-excess-rules).
+- In the test game, items are added with ToyBox instead of being bought or looted, never above these counts ([requirements](requirements-and-settings.md#items)).
 - The item rule supplies items only. Scores, feats, path features, Swarm Size, resources and actions still come from the character's own progression.
 
 ## Action economy

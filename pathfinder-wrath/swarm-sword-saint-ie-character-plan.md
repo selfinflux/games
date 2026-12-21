@@ -171,6 +171,46 @@ Done right after the Keketar fight, in the same area; nothing was saved afterwar
 - After the rests, clone 5's effect list showed Swarm Form, not Swarm Feast; the other bodies were not checked. Turn Feast back on for every body after resting.
 - The camp screen offered roles to the main only; the clones do not take camp roles.
 
+### Coloxus Dominator fight (2026-12-22)
+
+A lost fight in the Threshold outdoor area, up the slope from the camp: two Coloxus Dominators, one Kalavakus Marauder and one Vavakia. Read from the game's own text log ([where it is](requirements-and-settings.md#combat-log-on-disk)) and the Inspect window. Two attempts, both real time with pause, both with a naked party: the main had two plain heavy picks and nothing else, the clones had nothing, and nobody had a prepared buff. Attempt 1 was reloaded after the losses below. Attempt 2 was stopped on purpose with three clones down or nearly down and the main at 128/348, because it was already lost. The quicksave "Quicksave3 1" is just before the fight.
+
+| Enemy | HP | AC / touch | SR | Saves (Fort / Ref / Will) | DR |
+|---|---:|---|---:|---|---|
+| Coloxus Dominator ×2 (`CR27_ColoxusCaster_DLC1`) | 1,037 each | 76 / 52 | 38 | +32 / +43 / +39 | 10/good |
+| Kalavakus Marauder (`CR17_Prebuff_KalavakusAdvanced_DLC1`) | 816 | 91 / 62 | 28 | +36 / +32 / +29 | 10/good |
+| Vavakia (`CR28_VavakiaMythic_DLC1`) | 2,071 | 76 / 39 (47 to 53 once its combat buffs are up) | 39 | +44 / +41 / +40 | 15/good and cold iron |
+
+What killed the party:
+
+| Attempt | Source | Damage per body (348 HP) |
+|---|---|---|
+| 1 | Anomaly Spell-Chain Lightning, one cast on all six bodies | 196 to five bodies, 96 to the one that saved |
+| 1 | Vavakia's Breath Weapon | 156 to three bodies, 80 to the two that saved. 196 + 156 = 352, so a body that takes both is dead |
+| 2 | Anomaly Spell-Tsunami | 408, 388 and 320 to three clones: two dead from full HP, one nearly dead |
+| 2 | Anomaly Spell-Chain Lightning | 220 to the main |
+
+- **Anomaly Spell.** Dominators are Anomaly casters. Per the ability text, whenever one uses a spell or spell-like ability, the Anomaly Spell also imitates a random spell: energy drain, tsunami, weird, polar ray, insanity, chain lightning or elemental assessor, or summons 1d4+1 Keketars. It only hits enemies.
+- **How 408 comes about:** 24d6 rolled 91, ×1.5 swarm vulnerability = 136, plus 68 divine damage, ×2 for Unfair's damage to party. Tsunami and the breath get the ×1.5; Chain Lightning did not: (73 + 37) × 2 = 220.
+- **Saves cannot help without gear.** The Anomaly Spell DC is 43 and the breath DC 48, against Will +19, Reflex +16 and Fortitude +14. Only a natural 20 passes.
+- **SR 40 does nothing.** The Dominator's check is two d20, keeping the higher, + 50.
+- **Eye of the Swarm did its job:** every Kalavakus bite, claw and gore dealt 0, and the party was immune to Enslave Soul and Mass Hold Monster.
+
+Why the party could not win the race:
+
+- **Half the auras were off.** Clones 3, 4 and 5 were in Swarm Form, left over from resting, so only three bodies dealt Feast damage in attempt 1. All six were switched on for attempt 2. Swarm Form is not useless: with Eye of the Swarm it dealt 144 and 72 back to the Kalavakus when that hit a clone in melee, but the Dominators and the Vavakia hurt the party with spells and the breath.
+- **Feast alone is too slow.** About 56 per body per round after DR 10, so roughly 340 a round from six bodies against 1,037 HP: more than three rounds for one Dominator, and 4,961 HP in all.
+- **Weapon attacks do not land.** The clones attacked at +21 unarmed and the main at +19 (two-weapon fighting -6, Power Attack -4, shaken -2) against touch AC 47. All 17 attacks in the two logs missed.
+
+What to change, in this order:
+
+1. Turn **Swarm Feast on for all six bodies** after every rest.
+2. Turn **Magic Nullification on for all six bodies**. Its buff is immunity to all spells (`AddSpellImmunity`, `AllSpells`), and the Anomaly Spell is a spell-like ability. **Not tested yet:** whether it stops spell-like abilities and the Tsunami wave. It does not stop the Vavakia's breath, which is supernatural, and it strips the body's own spell buffs.
+3. **Equip all six bodies** within the [item caps](item-availability.md).
+4. Use **one heavy pick, not two**: the second pick costs the main 6 on every attack.
+5. Spend Arcane Accuracy (+17 from INT) on full attacks; at touch AC 47 to 53 it is the difference between missing and hitting.
+6. Do not bunch up near the Vavakia: the breath hit five of the six bodies.
+
 ### Final Magus spellbook (as shown in game)
 
 | Spell level | Known spells |
@@ -190,7 +230,7 @@ Done right after the Keketar fight, in the same area; nothing was saved afterwar
 - This is the plain Unfair preset. The older Quicksave3 used Unfair with custom tweaks (stats adjustment StrongImprovement, enemy difficulty Normal, auto level-up off, respec off); those tweaks were not copied.
 - Saved as **"Fan Swarm SwordSaint L20 MR10 Unfair"** (Threshold, 16 Arodus (VIII) 4715) in the "Fan - Inevitable Excess" group, before the opening dialog (Swarm Size 0); the game log showed "Game saved".
 - After the opening dialog, saved again as **"Fan Swarm SwordSaint L20 MR10 Unfair Size15"** (file `Manual_15_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15.zks`, 2026-12-21 21:56). The save file holds Swarm strength 12,100 and scale 15.
-- After making the clones, saved again as **"Fan Swarm SwordSaint L20 MR10 Unfair Size15 5Clones"** (file `Manual_16_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15_5Clones.zks`, 2026-12-21 22:15), with the five clones in the party. Continue from this one.
+- After making the clones, saved again as **"Fan Swarm SwordSaint L20 MR10 Unfair Size15 5Clones"** (file `Manual_16_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15_5Clones.zks`, 2026-12-21 22:15), with the five clones in the party. The save used for the fights after that is "Quicksave3 1" (2026-12-22 02:01), just before the [Coloxus Dominator fight](#coloxus-dominator-fight-2026-12-22).
 
 ## Differences from the guide
 
@@ -205,7 +245,8 @@ Done right after the Keketar fight, in the same area; nothing was saved afterwar
 ## What is left to do in play
 
 1. **Swarm Size 15: done** (2026-12-21). Next story step: go to the fortress entrance (objective "Final Barrier").
-2. **Buy gear from the DLC vendors** (gold permitting): Heavy Pick +5, Headband of Vast Intelligence +6, Belt of Physical Perfection +6, Bracers of Armor +7, Cloak of Resistance +6, Ring of Protection +6, Amulet of Natural Armor +6, Goggles of Pure Sight, Gloves of Enduring Wizard, Greater Dispel Magic scrolls. The guide's campaign items (Razmir's Mask, Death's Consonant and others) are not in the DLC.
-3. **Clones: made** (five, 2026-12-21). Equip and buff each clone from real inventory; clones copy no items or buffs.
+2. **Add gear with ToyBox**, not from the vendors, up to the number of copies one playthrough of the whole game gives ([requirements](requirements-and-settings.md#items), [counts](item-availability.md)). The kits for the main and the five clones are in the [guide](swarm-sword-saint.md#one-gear-allocation). Not done yet: on 2026-12-22 every body was still without gear.
+3. **Clones: made** (five, 2026-12-21). Equip and buff each clone separately; clones copy no items or buffs.
 4. **Prepare spells** per unit (base list in the guide), rest once.
-5. **Default combat state**: Swarm Feast on, Magic Nullification off, Spell Combat off.
+5. **Default combat state**: Swarm Feast on, Spell Combat off. Magic Nullification off by default, but on against Anomaly casters (to be tested in the [Coloxus Dominator fight](#coloxus-dominator-fight-2026-12-22)).
+6. **Replay the Coloxus Dominator fight** with gear and Magic Nullification, from a new save made just before it.
