@@ -1,0 +1,83 @@
+# Item availability in one normal playthrough
+
+How many copies of each item the four duel builds use can be obtained in one normal run of the whole game. The [equipment rule](duel-rules-and-mechanics.md#equipment-access) caps every loadout at these numbers.
+
+Counted from the blueprints of Steam build 20212986 on 2026-12-21: every vendor table, container, dialog reward, crusade reward and unit that holds each item was found by its blueprint ID, and each source was placed by its area or vendor.
+
+## What one playthrough means
+
+- **Main campaign** with the DLC content that plays inside it: the Midnight Isles in integrated mode, the Shifter DLC and A Dance of Masks.
+- **Then Inevitable Excess**, by importing that save. The DLC's campaign blueprint imports the main character, companions, pets, inventory and gold, so items from both campaigns end up in one inventory.
+- **Not counted:** the separate campaigns (Through the Ashes, the standalone Midnight Isles and the fifth DLC's campaign), Midnight Isles island chests, mimics and mini-bosses (the islands are generated, and where these appear was not checked), save-upgrade compensation, the Inevitable Excess bonus loot that appears in old main-campaign areas after killing Inevitable Darkness on Hard or Unfair, test and pregenerated units, and vendor tables that nothing in the game uses.
+- **Either-or rewards** count once, on the side you pick.
+- **Enemy drops.** A dead unit's equipped items are lootable unless the item was made unlootable, and the only code that does that is for the Razmiry mask and the kineticist blade. Items worn by named enemies at fixed places therefore count, in the "with drops" column. Whether every listed enemy is actually fought and looted in a normal run was not checked in game.
+
+## Unique and rare items
+
+| Item | Main campaign | + Inevitable Excess | Where |
+|---|---:|---:|---|
+| Draven's Hat | 1 | 1 | Hidden container in Heaven's Doorstep (Daeran's quest) |
+| Razmir's Mask | 1 | 1 | A Dance of Masks, Razmir's palace. **Either** the mask **or** Razmir's Ring: "I'll take the mask" or "I won't touch the mask" |
+| Sin Mage's Staff | 1 | 1 | A Dance of Masks, Razmir's dungeon (two container entries list it; only one is counted) |
+| Wind Breath | 1 | 1 | Drop: Villodus, Greybor's Act 4 quest |
+| Heartstone of the Night Hag Queen | 1 | 1 | A Dance of Masks, arena trophy |
+| Bane of Spirit | 1 | 1 | Broken Phylactery relic, Act 2 crusade event. **Either** the ring **or** the scythe |
+| Death's Consonant | 1 | 1 | Ancient Map relic, Act 3 crusade event. **Either** the heavy pick **or** the bardiche |
+| Engraved Lucky Bracers | 1 | 1 | Starting item. A Lich gives them up in the Darkest Ritual for the wrist phylactery |
+| Gloves of Enduring Wizard | 1 | 2 | Alushinyrra chest (Act 4); Inevitable Excess Arcane Weaver |
+| Goggles of Pure Sight | 1 | 2 | Drezen jeweler (Act 3, same stock in Act 5); Inevitable Excess Jewelry Trader |
+| Ring of Evasion | 2 | 2 | Assassins' Guild, Alushinyrra (Act 4); Act 5 crusade map reward. More from enemy drops |
+| Boots of Perfect Grounding | 0 | 1 | Inevitable Excess only: chest in Iz |
+| Flawless Cloak of Resistance +7 | 0 | 1 (3 with drops) | Storyteller's Tower; drops: Axiomite caster mini-boss, Inevitable Darkness |
+| Flawless Belt of Physical Perfection +8 | 0 | 1 (3 with drops) | Threshold final dungeon; drops: Axiomite melee mini-boss, Inevitable Darkness |
+| Flawless Headband of Mental Perfection +8 | 0 | 1 (3 with drops) | Iz chest; drops: Axiomite caster mini-boss, Inevitable Darkness |
+| **Robe of the Seven Sins** | **0** | **0** | Not counted. Sold only in the standalone Midnight Isles; otherwise worn by a Midnight Isles mini-boss of the integrated mode and by the Runelord of Wrath arena opponent in A Dance of Masks |
+| **Ring of Triumphant Advance** | **0** | **0** | Not counted. Same pattern: standalone Midnight Isles vendor, an integrated-mode Midnight Isles mini-boss, the Trickster arena opponent in A Dance of Masks |
+
+Replacements the builds now use:
+
+| Item | Main campaign | + Inevitable Excess | Where |
+|---|---:|---:|---|
+| Cloth of Heavy Fortification (body slot, 75% fortification) | 0 | 1 | Inevitable Excess Arcane Weaver. Also held by a Legend mythic-revert action and worn by some Midnight Isles units (not counted) |
+| Ring of Protection +6 | 5 | 7 | Sarkorian Elders crusade project; Daeran's third quest (Liotr's verdict); integrated Midnight Isles vendors 3; Inevitable Excess Jewelry Trader 2 |
+
+Not checked in game: whether the A Dance of Masks arena opponents can be looted, and whether those Midnight Isles mini-bosses always appear. If either holds, the Robe of the Seven Sins and the Ring of Triumphant Advance become at least 1 each; the arena Trickster also carries a Flawless Cloak of Resistance +7.
+
+## Metamagic rods
+
+| Rod | Main campaign | + Inevitable Excess | Where |
+|---|---:|---:|---|
+| Greater Quicken | 3 | 4 | Krebus in the Flesh Market (Act 4); Return to Drezen chest and the Demonic Assault Squad lair (Act 5); Azata Island (Inevitable Excess) |
+| Grandmaster's Rod | 1 | 2 | Finnean's lab (Act 5); Threshold final dungeon |
+| Extend | 1 | 1 | Storyteller's stock |
+| **Greater Extend** | **0** | **0** | Only in an unused vendor table and the standalone Midnight Isles dragon vendor |
+| **Greater Persistent** | **0** | **0** | No source anywhere in the game data |
+
+## Generic items for the Swarm clones
+
+Five clones need five of each; Bracers of Armor +8 need six with the main character.
+
+| Item | Main campaign | + Inevitable Excess | With named drops | Where |
+|---|---:|---:|---:|---|
+| Headband of Vast Intelligence +6 | 7 | 20 | 21+ | Act 5 jeweler and scroll vendor; A Dance of Masks jeweler and sorcerer; integrated Midnight Isles port vendor 3; Inevitable Excess Jewelry Trader 12 and Azata Island; drop: Xantir |
+| Belt of Physical Perfection +6 | 1 | 3 | about 6 | Sarkorian Elders crusade project; Inevitable Excess Arcane Weaver 2; drops: the Shifter DLC demon boss, Marhevok, Ssilameshnik |
+| Bracers of Armor +8 | 4 | 4 | about 8 | Act 5 crusade map reward, Act 5 magic vendor (random-encounter traders and Drezen share one stock), Areshkagal, integrated Midnight Isles ship vendor; drops: Alderpash, Valmallos, Ssilameshnik, Mephistopheles |
+| Cloak of Resistance +5 | 17 | 29 | more | Act 5 vendors, Act 4 chests, A Dance of Masks, integrated Midnight Isles port vendor 10, Inevitable Excess Arcane Weaver 12 |
+| Amulet of Natural Armor +5 | 15 | 21 | more | Act 5 jeweler 2, A Dance of Masks jeweler 2, integrated Midnight Isles port vendor 10, a Legend-path dialog, Inevitable Excess Jewelry Trader 6 |
+| Ring of Protection +5 | 16 | 28 | more | Act 5 jeweler 2, an Act 4 chest, A Dance of Masks jeweler 2, integrated Midnight Isles vendors 11, Inevitable Excess Jewelry Trader 12 |
+| Heavy pick | many | many | many | Ordinary weapon |
+
+The Inevitable Excess Jewelry Trader and Arcane Weaver are filed with the Drezen traders, but their level-20 stock (twelve +6 headbands, twelve +5 cloaks) matches the DLC's level-20 start, so they are counted with Inevitable Excess.
+
+## What this changed in the builds (2026-12-22)
+
+| Item with no counted copy | Was used by | Now |
+|---|---|---|
+| Robe of the Seven Sins | Lich, Aeon, Trickster, Swarm main | Cloth of Heavy Fortification. Every main loses 3 caster levels and 1 spell DC |
+| Ring of Triumphant Advance | Lich, Aeon, Trickster | Ring of Protection +6 (the Lich adds Ring of Evasion as its second ring) |
+| Greater Persistent rod | Lich, Aeon | Dropped |
+| Greater Extend rod | Aeon, Trickster (for Trick Fate), Swarm main | Ordinary Extend rod, spell level 6 or lower: no loss for the Swarm's Magus spells; Edict of Invulnerability and Trick Fate can no longer be extended |
+
+The Swarm clones' Belts of Physical Perfection +6 (five) and Bracers of Armor +8 (six with the main) fit only with named enemy drops; from fixed sources there are 3 belts and 4 bracers.
+
+Everything else the four loadouts use fits: each build is a separate character, so one copy of each unique item per build is enough, and the Flawless items and the boots come from the Inevitable Excess part of the run. The [score sheet](duel-score-sheet.md) was redone with these loadouts: only the Trickster's total moved, from 5.8-6.2 to 5.6-6.0.

@@ -9,13 +9,14 @@ Item-by-item scores for the four complete duel builds. Each of the five factors 
 | [Swarm Sword Saint](swarm-sword-saint.md) | 10 | 9 | 6-8 | 7 | 6 | **7.6-8.0** |
 | [Lich](lich-divination-wizard.md) | 6 | 7 | 8-10 | 7-8 | 7 | **7.0-7.6** |
 | [Aeon](aeon-divination-wizard.md) | 8 | 6-7 | 7-9 | 7-8 | 6 | **6.8-7.6** |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 4 | 6 | 6-8 | 7 | 6 | **5.8-6.2** |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 4 | 6 | 6-8 | 6 | 6 | **5.6-6.0** |
 
 - **Ranges:** the low score counts every untested interaction as going against the scored build, the high score as going for it. Only two interactions move any item: Spell Turning when both sides wear Razmir's Mask or the spell is an area centred on the caster (items B4 and C2), and Greater Aeon's Bane converting a spontaneous Selective Zero State (item A5). Everything else uses data read from the game files.
 - **What it shows:** the Swarm scores highest, but its range touches the Lich's. The Lich and the Aeon cannot be separated. The Trickster Sword Saint is last on every reading.
-- **Why the Swarm leads:** initiative and its five equipped clones (items A2, A3, A4 and C3). Without the first two factors the order is Lich (22-25 of 30), Aeon (20-23), then the Swarm and the Trickster (19-21 each).
-- **Conditions:** the Swarm's scores need Size 15, five equipped clones and, for its default loadout, the [supplied-equipment rule](duel-rules-and-mechanics.md#equipment-access). Inevitable Excess brings a Swarm to Size 15 when its opening dialog ends, if the character is already on the Swarm path then; at MR10 one Swarm Clone cast then makes five clones (both confirmed in game on 2026-12-21). Score a smaller Swarm again from the items.
-- **Inevitable Excess:** under the DLC's own rules a new character has none of the campaign rewards, and the order becomes Swarm 7.6, Aeon 7.0-7.2, Lich 7.0, Trickster 5.6; see [Inevitable Excess rules](#inevitable-excess-rules).
+- **Why the Swarm leads:** initiative and its five equipped clones (items A2, A3, A4 and C3). Without the first two factors the order is Lich (22-25 of 30), Aeon (20-23), the Swarm (19-21), then the Trickster (18-20).
+- **Item counts (rescored 2026-12-22):** every loadout keeps to the copies one playthrough gives ([item availability](item-availability.md)). The Robe of the Seven Sins, Ring of Triumphant Advance and Greater Extend and Greater Persistent rods have no counted copy, so every main lost 3 caster levels and 1 spell DC; each wears a Cloth of Heavy Fortification and a Ring of Protection +6 instead, and keeps an ordinary Extend rod (spell level 6 or lower). The dispel percentages do not move, because all four lost the same 3 levels. The only score that changed is the Trickster's offense (item C1): the Swarm main's cloth negates 75% of critical hits.
+- **Conditions:** the Swarm's scores need Size 15 and five equipped clones. Inevitable Excess brings a Swarm to Size 15 when its opening dialog ends, if the character is already on the Swarm path then; at MR10 one Swarm Clone cast then makes five clones (both confirmed in game on 2026-12-21). Two of the five clone belts and two of the six Bracers of Armor +8 come from named enemy drops; with fewer, the clones wear weaker belts and bracers, which no scored item depends on. Score a smaller Swarm again from the items.
+- **Inevitable Excess:** an older DLC-only view (a new character with only what the DLC sells or contains) is kept below; it was scored with an incomplete item list and is no longer used.
 - No live duel has been played. A combat log that settles an untested interaction changes the item it names; recompute the total from the tables below.
 
 ## Numbers used
@@ -24,20 +25,20 @@ Every main character wears Razmir's Mask, so every dispel or targeted spell aime
 
 | Build | Buff caster level (dispel DC) | Best dispel and check |
 |---|---|---|
-| Lich | 38 (DC 49): merged 30 + Dark Rites 2 + robe 3 + staff 3 | Corrupt Magic, d20 + 45 |
-| Aeon | 30 (DC 41): book 20 + robe 3 + staff 3 + Caster Level gaze 4 | Zero State, d20 + 45; Greater Dispel Magic d20 + 37 |
-| Trickster Sword Saint | 23 (DC 34): Magus 20, or the UMD III Wizard book at character level 20, + robe 3 | Greater Dispel Magic, d20 + 27 (caster level 23 + 4 from the Dispel Focus feats); under Trick Fate the die is 20, so 47 |
-| Swarm Sword Saint | Main 23 (DC 34); clones 20 (DC 31) | Greater Dispel Magic: main d20 + 29, clones d20 + 26 |
+| Lich | 35 (DC 46): merged 30 + Dark Rites 2 + staff 3 | Corrupt Magic, d20 + 42 |
+| Aeon | 27 (DC 38): book 20 + staff 3 + Caster Level gaze 4 | Zero State, d20 + 42; Greater Dispel Magic d20 + 34 |
+| Trickster Sword Saint | 20 (DC 31): Magus 20, or the UMD III Wizard book at character level 20 | Greater Dispel Magic, d20 + 24 (caster level 20 + 4 from the Dispel Focus feats); under Trick Fate the die is 20, so 44 |
+| Swarm Sword Saint | 20 (DC 31), main and clones | Greater Dispel Magic, d20 + 26 (caster level 22 with Spell Specialization), main and clones |
 
 Chance that one roll removes one buff of each other main, before Spell Turning. No automatic result on a natural 1 or 20.
 
-| Dispeller | vs Lich (DC 49) | vs Aeon (DC 41) | vs Trickster (DC 34) | vs Swarm main (DC 34) | Average |
+| Dispeller | vs Lich (DC 46) | vs Aeon (DC 38) | vs Trickster (DC 31) | vs Swarm main (DC 31) | Average |
 |---|---:|---:|---:|---:|---:|
-| Lich, d20 + 45 | — | 100% | 100% | 100% | 100% |
-| Aeon, d20 + 45 | 85% | — | 100% | 100% | 95% |
-| Trickster, d20 + 27 | 0% | 35% | — | 70% | 35% |
-| Trickster under Trick Fate, 47 | 0% | 100% | — | 100% | 67% |
-| Swarm main, d20 + 29 | 5% | 45% | 80% | — | 43% |
+| Lich, d20 + 42 | — | 100% | 100% | 100% | 100% |
+| Aeon, d20 + 42 | 85% | — | 100% | 100% | 95% |
+| Trickster, d20 + 24 | 0% | 35% | — | 70% | 35% |
+| Trickster under Trick Fate, 44 | 0% | 100% | — | 100% | 67% |
+| Swarm main, d20 + 26 | 5% | 45% | 80% | — | 43% |
 
 ## Factor 1: Initiative
 
@@ -96,9 +97,9 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 
 | Attacker | vs Lich | vs Aeon | vs Trickster Sword Saint | vs Swarm Sword Saint | C1 |
 |---|---|---|---|---|---:|
-| Lich | — | 2: Absolute Death has no death descriptor; on a save it still deals 390 unholy damage, which Death Ward does not stop | 1: Trick Fate makes the save succeed, cutting death to 390 damage; Death Ward stops Negative Eruption | 2: Absolute Death has no death descriptor, so the death-descriptor immunity does not stop it; area spells deal 1.5× | 5 |
+| Lich | — | 2: Absolute Death has no death descriptor; on a save it still deals 360 unholy damage, which Death Ward does not stop | 1: Trick Fate makes the save succeed, cutting death to 360 damage; Death Ward stops Negative Eruption | 2: Absolute Death has no death descriptor, so the death-descriptor immunity does not stop it; area spells deal 1.5× | 5 |
 | Aeon | 2: Disintegrate deals divine damage, and the Lich has no spell resistance by default | — | 1: Trick Fate's saves cut save spells; Fiery Body stops fire | 2: Supernova (no spell resistance) and other areas deal 1.5× | 5 |
-| Trickster Sword Saint | 1: Bone Shield and Fiery Body leave only ordinary damage | 1: Edict needs Bane of Spirit's force every round; Fiery Body stops criticals; 50% miss from Relativity of Space | — | 2: Bane of Spirit's force gets past the weapon protection, and the Swarm is not critical-immune | 4 |
+| Trickster Sword Saint | 1: Bone Shield and Fiery Body leave only ordinary damage | 1: Edict needs Bane of Spirit's force every round; Fiery Body stops criticals; 50% miss from Relativity of Space | — | 1: Bane of Spirit's force gets past the weapon protection, but the main's Cloth of Heavy Fortification negates 75% of critical hits | 3 |
 | Swarm Sword Saint | 1: critical immunity; ordinary damage only | 1: Edict stops weapon damage; only the main's Bane of Spirit and the clones' Bane Blade force dice get through | 1: Fiery Body; ordinary damage only | — | 3 |
 
 | Item | 2 points | 1 point | 0 points |
@@ -108,10 +109,10 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 
 | Item | Lich | Aeon | Trickster Sword Saint | Swarm Sword Saint |
 |---|---|---|---|---|
-| C1 | 5 | 5 | 4 | 3 |
+| C1 | 5 | 5 | 3 | 3 |
 | C2 | 1-2: Absolute Death is targeted, the areas are not; 2 if two masks do not turn it | 1-2: Disintegrate and Hellfire Ray are targeted, Supernova is not | 2: weapon | 2: weapons |
 | C3 | 1: two casts and the skeleton | 1: three casts | 1: one full attack and a free spell | 2: six full attacks |
-| **Score** | **7-8** | **7-8** | **7** | **7** |
+| **Score** | **7-8** | **7-8** | **6** | **7** |
 
 ## Factor 5: Survival and recovery
 
@@ -125,10 +126,10 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 
 | Item | Lich | Aeon | Trickster Sword Saint | Swarm Sword Saint |
 |---|---|---|---|---|
-| D1 | 2: Bone Shield and Fiery Body | 1: Fiery Body | 1: Fiery Body | 0: the Magus book has neither |
+| D1 | 2: Bone Shield and Fiery Body | 1: Fiery Body | 1: Fiery Body | 0: the Magus book has neither (the cloth's 75% fortification is not immunity) |
 | D2 | 2: Last Stand and the phylactery | 1: Last Stand | 1: Last Stand | 2: Last Stand and fast healing 20 |
 | D3 | 1: Stoneskin, Mirror Image | 2: Edict of Invulnerability | 1: mirror images, Displacement | 1: weapon protection, but 1.5× area damage |
-| D4 | 1: undead mind-affecting immunity (death-effect immunity of the player Lich not checked) | 0: Mind Blank (+8) and Death Ward (+4) give bonuses, not immunity | 2: Trick Fate, 3 rounds (6 extended) | 2: mind-affecting, fear, sleep and death-descriptor immunity |
+| D4 | 1: undead mind-affecting immunity (death-effect immunity of the player Lich not checked) | 0: Mind Blank (+8) and Death Ward (+4) give bonuses, not immunity | 2: Trick Fate, 3 rounds (no counted rod extends a level-7 spell) | 2: mind-affecting, fear, sleep and death-descriptor immunity |
 | D5 | 1: mask | 2: mask and Bane | 1: mask | 1: mask (main only) |
 | **Score** | **7** | **6** | **6** | **6** |
 
@@ -136,7 +137,7 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 
 The scores above use each guide's loadout. Under the rules of the Inevitable Excess DLC itself there are two ways to start, and they give different results.
 
-- **Imported character:** the DLC imports a main-campaign save from before Threshold together with its inventory, gold, companions and pets, and the mythic path cannot be changed. The guides' loadouts are campaign items, so an imported character can carry them and the scores above stand. An imported Swarm uses its own campaign items and needs no supplied-equipment exception. Whether the import raises the character to level 20 and MR10 has not been checked.
+- **Imported character:** the DLC imports a main-campaign save from before Threshold together with its inventory, gold, companions and pets, and the mythic path cannot be changed. This is the route the item counts assume: the guides' loadouts are items from that run, so an imported character can carry them and the scores above stand. Whether the import raises the character to level 20 and MR10 has not been checked.
 - **New character:** is created at level 1, raised to level 20 and MR10 in a level-up dialog (checked in game 2026-12-21), and has only what the DLC sells or contains. The rest of this section scores that case.
 - **Swarm Size:** at the start of the DLC a player whose path is Swarm-that-Walks, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 Swarm strength. Size 15 needs 12,000, so the Swarm begins at Size 15 with five clones in either case. The effect is applied once, when the opening dialog ends; a new character must take Swarm at MR8 in the level-up dialog before that (Size 15 confirmed in game on 2026-12-21).
 
@@ -145,9 +146,10 @@ The scores above use each guide's loadout. Under the rules of the Inevitable Exc
 | | Items |
 |---|---|
 | Sold in the DLC | Headbands +6 (Vast Intelligence, Mental Perfection), belts +6 (including Physical Perfection), Cloak of Resistance +6, Ring of Protection +6, Bracers of Armor +7, Amulet of Natural Armor +6, Goggles of Pure Sight, Gloves of Enduring Wizard, +5 weapons including a Heavy Pick +5, scrolls including Death Ward and Greater Dispel Magic |
-| Not found in the DLC's vendors or loot data | Razmir's Mask, Draven's Hat, Robe of the Seven Sins, Sin Mage's Staff, Wind Breath, metamagic rods, Boots of Perfect Grounding, Ring of Triumphant Advance, Flawless items, Ring of Evasion, Bane of Spirit, Death's Consonant, Engraved Lucky Bracers, Heartstone, Swarmbane Clasp, the Lich's phylactery |
+| In the DLC's chests (recount 2026-12-21) | Boots of Perfect Grounding, Flawless Cloak of Resistance +7, Flawless Belt of Physical Perfection +8, Flawless Headband of Mental Perfection +8, Grandmaster's Rod, a Greater Quicken rod, Belt of Physical Perfection +8, Cloak of Resistance +7, Headband of Mental Perfection +8 |
+| Not in the DLC | Razmir's Mask, Draven's Hat, Robe of the Seven Sins, Sin Mage's Staff, Wind Breath, Greater Extend and Greater Persistent rods, Ring of Triumphant Advance, Ring of Evasion, Bane of Spirit, Death's Consonant, Engraved Lucky Bracers, Heartstone, Swarmbane Clasp, the Lich's phylactery |
 
-Chests placed in the DLC's scenes are not in the blueprint data, so a few more items may exist, but nothing found replaces the missing ones. How much gold a new character can spend has not been checked.
+The first version of this list missed the chests in the DLC's own areas; the table below was scored with that list and has not been redone. How much gold a new character can spend has not been checked. The duel rules no longer use this DLC-only view: items are capped by what one playthrough of the whole game gives ([item availability](item-availability.md)).
 
 ### Numbers with Inevitable Excess gear
 

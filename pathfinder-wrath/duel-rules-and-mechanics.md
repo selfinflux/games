@@ -16,16 +16,17 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
 - Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before initiative with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts on its own initiative with its own actions. A summon does not automatically interrupt a cast, hit or block a teleport.
-- Not allowed: outside teammates, an imported army of captured enemies (Repurpose), unlimited rest or preparation loops, repeated combat resets, duplicated unique items, unearned campaign rewards. Each side has one rest's prepared and daily resources plus a declared, finite consumable inventory.
+- Not allowed: outside teammates, an imported army of captured enemies (Repurpose), unlimited rest or preparation loops, repeated combat resets, more copies of an item than one playthrough gives ([equipment access](#equipment-access)). Each side has one rest's prepared and daily resources plus a declared, finite consumable inventory.
 - Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, no Toybox, no mods.
 - A Swarm must declare a fixed Swarm Size, a legal clone count and real gear for every clone.
 
 ## Equipment access
 
 - Declare the loadout before initiative. An alternative item replaces the default in its slot; no free swaps during combat.
-- Campaign rewards count only if the character actually earned and kept them. A fresh Inevitable Excess character does not own Razmir's Mask, a phylactery or other campaign rewards just because the DLC is installed.
+- **Any item may be used, up to the number of copies one normal playthrough gives:** the main campaign with the DLC content inside it, continued into Inevitable Excess by import. How the character was made does not matter. The counts, either-or rewards and what is not counted are in [item availability](item-availability.md). One build's main character and everything it fields (clones, pets, summons) share one count. Gear worn by a named enemy at a fixed place counts as a copy, because a dead unit's equipped items are lootable; random content and separate DLC campaigns do not. Both sides get the same allowance.
+- Path-bound items stay with their path: only a Lich has a phylactery, and taking the wrist phylactery uses up the Engraved Lucky Bracers.
 - **Inevitable Excess.** The DLC either imports a main-campaign save from before Threshold, with its inventory, gold, companions and pets, or creates a new character who has only what the DLC sells or contains. In game (checked 2026-12-21) the new character is made at level 1 and raised to level 20 / MR10 in a level-up dialog; Swarm-that-Walks is offered there only from MR8 ([creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character)). See [what that changes](duel-score-sheet.md#inevitable-excess-rules).
-- **Swarm exception.** The [Swarm build](swarm-sword-saint.md) is a fresh Inevitable Excess character and may be supplied with original-game items without playing their quests. Slots, bonuses and the one-copy limit on unique items still apply, and nothing else (scores, feats, path features, Swarm Size, resources or actions) is granted. Give its opponent the same allowance when comparing.
+- The item rule supplies items only. Scores, feats, path features, Swarm Size, resources and actions still come from the character's own progression.
 
 ## Action economy
 
@@ -46,7 +47,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 ## Dispel checks
 
 - **Check:** d20 + caster level + dispel bonuses against 11 + the buff's caster level. A natural 20 is not an automatic success.
-- **Bonuses that help:** Dispel Focus and Greater Dispel Focus (+2 each, they stack), Spell Specialization (+2 caster level for its spell), School Mastery (+1 caster level for its school), caster level items (Robe of the Seven Sins, Sin Mage's Staff), the Aeon's Caster Level gaze, and the Divination school's Foretell (+2 luck on caster level checks).
+- **Bonuses that help:** Dispel Focus and Greater Dispel Focus (+2 each, they stack), Spell Specialization (+2 caster level for its spell), School Mastery (+1 caster level for its school), caster level items (Sin Mage's Staff; the Robe of the Seven Sins would add 3 more but has no counted copy), the Aeon's Caster Level gaze, and the Divination school's Foretell (+2 luck on caster level checks).
 - **Bonuses that do not:** spell DC bonuses from Spell Focus, the Save DC gaze or the Heartstone.
 - **Targeted Greater Dispel Magic:** one roll for all effects; removes one effect per four caster levels, highest caster level first. You cannot choose which.
 - **Corrupt Magic (Lich, level 9):** no caster level cap and a separate roll per effect; removes every spell effect it beats, from the highest spell level down, and gives −1 to attack, damage, saves and AC per removed effect. Spell effects only: no items, feats or class features.
@@ -55,7 +56,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 
 ## Trick Fate
 
-A Trickster level-7 spell: standard action, touch, 3 rounds (6 with an Extend rod). The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
+A Trickster level-7 spell: standard action, touch, 3 rounds. Only a Greater Extend rod could make it 6, and that rod has no counted copy; the ordinary Extend rod stops at spell level 6. The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
 
 - It affects only its owner's rolls. It does not set an enemy's dispel die, and it does not protect against effects without a roll, such as Corrupt Magic.
 - It does not get through critical immunity, concealment, spell resistance or fortification.
@@ -65,6 +66,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (6 with an Extend ro
 
 - Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count.
 - Natural 20s, automatic confirmation (Sword Saint Weapon Mastery), Dimension Strike and critical feats do not override it. Ordinary weapon damage still lands.
+- **Cloth of Heavy Fortification** (body slot, the default for all four builds once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity.
 
 ## Last Stand and death effects
 
@@ -78,7 +80,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (6 with an Extend ro
 - **Stacking:** untyped (Sin Mage's Staff +6 INT, the Swarm's +19, Unrelenting Assault), dodge, and racial bonuses with each other (the game's default stacking list includes Racial). Different types add together: the mask's +8 enhancement, the staff's +6 untyped and Draven's Hat's +2 profane give INT +16.
 - **Damage reduction** does not add: Indestructible Bones' DR 10/— with Stoneskin's DR 10 is still DR 10.
 - Temporary HP from different sources do not add.
-- **Ring of Triumphant Advance** doubles morale bonuses only on the stats it lists (saves, attack, AC, damage, skills, ability scores, temporary HP, BAB). Initiative is not listed, so Wind Breath stays +4. Untyped bonuses are not doubled.
+- **Ring of Triumphant Advance** doubles morale bonuses only on the stats it lists (saves, attack, AC, damage, skills, ability scores, temporary HP, BAB). Initiative is not listed, so Wind Breath stays +4. Untyped bonuses are not doubled. The ring has no counted copy, so no build uses it now.
 - Two "initiative roll is a natural 20" features give one 20, not 40.
 - Fiery Body and Frightful Aspect are alternative body changes, not a pair.
 

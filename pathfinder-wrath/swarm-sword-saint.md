@@ -17,7 +17,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 
 ## Ground rules for this build
 
-- **Supplied equipment.** As a fresh Inevitable Excess character it did not play the quests for Razmir's Mask and Draven's Hat; the default loadout assumes original-game items are supplied anyway. Their slots, bonuses and the one-copy limit on unique items still apply, and the opponent gets the same allowance ([equipment access](duel-rules-and-mechanics.md#equipment-access)). Attributes, feats, path features, Swarm Size, resources and actions are never edited. The DLC itself sells most of the clone kits (+6 headbands and belts, +5 heavy picks, bracers up to +7) but not the main's unique items; for scores under strict Inevitable Excess rules see the [score sheet](duel-score-sheet.md#inevitable-excess-rules).
+- **Item counts.** Any item may be used up to the copies one playthrough of the whole game gives, the same for every build ([equipment access](duel-rules-and-mechanics.md#equipment-access), [item availability](item-availability.md)). The main and its five clones share one count. Attributes, feats, path features, Swarm Size, resources and actions are never edited.
 - **Size 15 comes with the Inevitable Excess start.** Growth needs 100 × the next size in Swarm strength, 12,000 in total for Size 15. In Inevitable Excess, a player on the Swarm-that-Walks path, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 strength, so the character reaches Size 15. The game checks this **once, when the opening dialog in the Threshold dungeon ends** ("Excess detected. Verbal exchange initiated."), so a new character must take Swarm at MR8 in the level-up dialog before walking into that dialog. Confirmed in game on 2026-12-21: Size 0 after the level-ups, Size 15 (12,100 strength) once the dialog ended ([creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character)). MR10 alone does not grant it: outside Inevitable Excess, grow by legal Devour use. No size editing, no eating the same corpse twice, no recreation loops. At a lower size use the smaller clone count, and stop at Size 15 for comparisons.
 - **Clones are separate units** with their own gear, preparation, resources and turns. Clones start on your side of the gap like any summon.
 
@@ -134,7 +134,7 @@ Create the clones **before** final preparation. The clone ability is a supernatu
 | Head | **Draven's Hat**: +2 profane INT | Headband of Vast Intelligence +6 |
 | Glasses | **Razmir's Mask**: +8 enhancement INT, WIS, CHA | Empty |
 | Belt | **Flawless Belt of Physical Perfection +8** | Belt of Physical Perfection +6 |
-| Body | **Robe of the Seven Sins**: +3 caster level | Empty or an ordinary robe |
+| Body | **Cloth of Heavy Fortification**: 75% chance to negate critical hits and sneak attacks | Empty or an ordinary robe |
 | Wrists | Bracers of Armor +8 | Bracers of Armor +8 |
 | Shoulders | Flawless Cloak of Resistance +7 | Cloak of Resistance +5 |
 | Neck | **Wind Breath**: +4 morale initiative | Amulet of Natural Armor +5 |
@@ -142,9 +142,9 @@ Create the clones **before** final preparation. The clone ability is a supernatu
 | Ring 2 | **Bane of Spirit** | Empty |
 | Gloves | Gloves of Enduring Wizard | Empty |
 | Boots | Boots of Perfect Grounding | Empty |
-| Rods and scrolls | One Greater Extend and one Greater Quicken rod, up to three uses each; a declared scroll stock | Nothing unless separately assigned |
+| Rods and scrolls | One ordinary Extend and one Greater Quicken rod, up to three uses each; a declared scroll stock | Nothing unless separately assigned |
 
-The five clone kits are five real sets of items. No unique item is duplicated. Ring of Evasion replaces Ring of Triumphant Advance because this build carries no morale bonuses to double, while Evasion helps against Reflex-half area damage. Goggles of Pure Sight would replace the mask; another enhancement headband would not add INT.
+The five clone kits are five real sets of items, and every slot stays within the copies one playthrough gives ([item availability](item-availability.md)). The Robe of the Seven Sins and the Greater Extend rod have no counted copy; the ordinary Extend rod covers every Magus spell (level 6 or lower). Headbands, cloaks, amulets and rings come from vendors. Of the five Belts of Physical Perfection +6 and six Bracers of Armor +8, three belts and four bracers come from fixed sources and the rest from named enemy drops; if those drops are missing, give the last clones Bracers of Armor +7 or +6 and a weaker belt (lower clone AC and initiative, no scored item changes). Ring of Evasion is used because this build carries no morale bonuses to double, while Evasion helps against Reflex-half area damage. Goggles of Pure Sight would replace the mask; another enhancement headband would not add INT.
 
 ### Endpoint numbers
 
@@ -237,9 +237,9 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 ### Matchups
 
-- **Lich.** You have the initiative and six attack sources, but Bone Shield and Fiery Body block criticals until removed, and Last Stand prevents a first-round kill. Your Greater Dispel Magic is weak against a merged caster level: the main casts it at CL 25 (Magus 20 + robe 3 + specialization 2), checking d20 + 29; a specialized clone without the robe is CL 22, d20 + 26. A CL 38 buff (DC 49) needs a natural 20 from the main and is out of a clone's reach; a CL 41 buff (DC 52) is out of reach for everyone. Read each buff's caster level and do not waste six swift actions on impossible dispels; use ordinary damage instead. Spread out against area spells. Magic Nullification is worth testing against the Lich's spells; Deadly Magic's interaction with it is unknown.
+- **Lich.** You have the initiative and six attack sources, but Bone Shield and Fiery Body block criticals until removed, and Last Stand prevents a first-round kill. Your Greater Dispel Magic is weak against a merged caster level: the main and every clone cast it at CL 22 (Magus 20 + specialization 2), checking d20 + 26. The Lich's CL 35 buffs (DC 46) need a natural 20; anything at CL 36 or higher is out of reach. Read each buff's caster level and do not waste six swift actions on impossible dispels; use ordinary damage instead. Spread out against area spells. Magic Nullification is worth testing against the Lich's spells; Deadly Magic's interaction with it is unknown.
 - **Aeon.** Do not cluster inside one Zero State burst. It strips spell buffs but not class features, Swarm size or items. While Edict of Invulnerability is up, weapon damage is not a kill plan: only the main has Bane of Spirit; clones have Bane Blade's force dice. A unit cannot cast a swift dispel and activate the ring in the same turn.
-- **Trickster Sword Saint.** Trick Fate improves its rolls, not yours, and does not get it past your weapon protection, though its Bane of Spirit or a Swarmbane Clasp would. Outflank and Ever Ready need real positions and provocations. Your ordinary Improved Critical only matters against a critical-vulnerable target. The initiative order, not the unit count, decides who acts first.
+- **Trickster Sword Saint.** Trick Fate improves its rolls, not yours, and does not get it past your weapon protection, though its Bane of Spirit or a Swarmbane Clasp would. Outflank and Ever Ready need real positions and provocations. Your ordinary Improved Critical only matters against a critical-vulnerable target. The initiative order, not the unit count, decides who acts first. The main's Cloth of Heavy Fortification negates 75% of its critical hits; the clones have no such cloth.
 
 ## Limits and open questions
 

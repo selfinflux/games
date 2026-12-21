@@ -129,22 +129,22 @@ The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dime
 | Off-hand | Empty | Lets you two-hand the pick for Power Attack, or keep a hand free for Spell Combat |
 | Head | **Flawless Headband of Mental Perfection +8** | Immunity to mind-affecting spells and conditions; its +8 does not stack with the mask |
 | Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; first spell each round is free; Spell Turning |
-| Body | **Robe of the Seven Sins** | +3 caster level, +1 spell DC, +5 on caster level checks against spell resistance |
+| Body | **Cloth of Heavy Fortification** | 75% chance to negate critical hits and sneak attacks, which keeps working if Fiery Body is dispelled. The Robe of the Seven Sins has no counted copy ([item availability](item-availability.md)). |
 | Wrists | Bracers of Armor until Archmage Armor, then **Engraved Lucky Bracers** (the starting bracers) | The armor bonus does not stack with Mage Armor; the lucky bracers give +1 luck to AC and saves |
 | Shoulders | **Flawless Cloak of Resistance +7** | Saves |
 | Belt | **Flawless Belt of Physical Perfection +8** | DEX and CON |
 | Neck | **Wind Breath** | +4 morale initiative |
 | Gloves | **Gloves of Enduring Wizard** | 20 temporary HP for 1 minute after casting a spell of level 7 or higher (Trick Fate, Fiery Body) |
 | Boots | **Boots of Perfect Grounding** | Immunity to electricity, stun and stagger |
-| Ring 1 | **Ring of Triumphant Advance** | +2 deflection; doubles listed morale bonuses, not initiative and not Unrelenting Assault |
+| Ring 1 | **Ring of Protection +6** | +6 deflection. The Ring of Triumphant Advance has no counted copy, so morale bonuses are not doubled. |
 | Ring 2 | **Bane of Spirit** | +4 on saves against mind-affecting, fear, death and compulsion effects, −2 against poison, paralysis and movement effects. Swift action: lose HP equal to half your level for +2 attack and a force-damage weapon for 1 round ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It shares the swift action with Hop and Dimension Strike. |
-| Rods | Greater Quicken, Extend rods | Finite charges |
+| Rods | Greater Quicken, ordinary Extend | Finite charges; the Extend rod stops at spell level 6, so it cannot extend Trick Fate (level 7) |
 
 - INT 32 = 24 + 8 from the mask; the headband's +8 does not add to it.
 - **Goggles of Pure Sight** can replace the mask (glasses slot); then the headband supplies the +8.
 - **Heartstone of the Night Hag Queen** can replace Wind Breath: +7 natural armor enhancement, SR 38 and +3 spell DC, for 4 less initiative. DC does not help dispel checks.
 - Carry a Ghost Touch option for incorporeal targets. Brilliant Energy fails against undead and constructs; elemental damage meets immunities. Do not add Keen: Improved Critical already covers the threat range.
-- Razmir's Mask comes from a quest choice in the A Dance of Masks DLC; owning the DLC does not put it in a fresh Inevitable Excess inventory.
+- Razmir's Mask comes from a quest choice in the A Dance of Masks DLC (Razmir's Ring is the alternative). Every item here is within the copies one playthrough gives ([item availability](item-availability.md)).
 
 ## Spells
 
@@ -182,7 +182,7 @@ Freedom of Movement and Death Ward come from scrolls or potions. Trick Fate is i
 ### Preparation order
 
 1. Long protections first, then the summons late enough to last, then their buffs.
-2. Short defenses, the weapon enhancement, and **Trick Fate last**. It lasts 3 rounds; a Greater Extend rod makes it 6.
+2. Short defenses, the weapon enhancement, and **Trick Fate last**. It lasts 3 rounds; the Greater Extend rod that could make it 6 has no counted copy.
 3. Switch back to Death's Consonant before the duel if you held something else while casting.
 
 Do not use Transformation: it blocks the casting and spell items this plan needs. Record every remaining duration; nothing pauses.

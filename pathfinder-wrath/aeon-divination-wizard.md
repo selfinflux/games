@@ -12,7 +12,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Opposition schools | Enchantment and Illusion |
 | Mythic | First Ascension: Force Reality; Aeon at MR3, **not** merged with the Wizard book |
 | Race and alignment | Elf; Lawful Neutral, Irori |
-| Key numbers with the listed gear | Initiative 65 with Perfect Form active (62 without); INT 40; Zero State at CL 31 with a dispel check of d20 + 45 |
+| Key numbers with the listed gear | Initiative 65 with Perfect Form active (62 without); INT 40; Zero State at CL 28 with a dispel check of d20 + 42; buffs at CL 27 (dispel DC 38) |
 | Opening plan | Activate Bane, step into range, Selective Zero State as a move action, then a standard-action Wizard spell |
 
 ## Character creation
@@ -122,18 +122,17 @@ A level-5 Aeon Abjuration spell: standard action, personal, 30-foot burst, no sa
 | Component | Zero State |
 |---|---:|
 | Aeon book at MR10 | CL 20 |
-| Robe of the Seven Sins | +3 |
 | Sin Mage's Staff | +3 |
 | School Mastery: Abjuration | +1 |
 | Caster Level gaze (active) | +4 |
-| **Caster level** | **31** |
+| **Caster level** | **28** |
 | Built-in check bonus | +10 |
 | Dispel Focus + Greater Dispel Focus | +4 |
-| **Dispel check** | **d20 + 45** |
+| **Dispel check** | **d20 + 42** |
 
-Against a buff cast at CL 41 (DC 52) this needs a 7 or better. Without the gaze: CL 27, d20 + 41. Greater Dispel Magic in the same setup is CL 33 (with Spell Specialization) and checks at d20 + 37; it does not get Zero State's +10.
+The Robe of the Seven Sins (+3) has no counted copy ([item availability](item-availability.md)). Against the Lich's buffs at CL 35 (DC 46) this needs a 4 or better. Without the gaze: CL 24, d20 + 38. Greater Dispel Magic in the same setup is CL 30 (with Spell Specialization) and checks at d20 + 34; it does not get Zero State's +10.
 
-**Foretell (aid)**, the Divination school's level-8 power, is a standard action using rounds from a pool equal to the Wizard level (20). Its ally buff includes +2 on dispel checks, so if it is still running the checks become d20 + 47 and d20 + 39. It does not change caster level.
+**Foretell (aid)**, the Divination school's level-8 power, is a standard action using rounds from a pool equal to the Wizard level (20). Its ally buff includes +2 on dispel checks, so if it is still running the checks become d20 + 44 and d20 + 36. It does not change caster level.
 
 ### Greater Aeon's Bane
 
@@ -145,7 +144,7 @@ Bane's on-hit dispels trigger on successful attack rolls, so rays and weapon att
 
 ### Edict of Invulnerability and late immunities
 
-A level-7 Aeon spell cast as a **swift action**: allies within 30 feet become immune to the three physical damage types (bludgeoning, piercing, slashing) and suppress listed negative conditions, for 1 round per 5 caster levels: 6 rounds at CL 31, 5 at CL 27. It does not stop force, divine, fire or other damage, so Bane of Spirit's force conversion still hurts ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It uses the same swift action as Bane activation and quickened spells.
+A level-7 Aeon spell cast as a **swift action**: allies within 30 feet become immune to the three physical damage types (bludgeoning, piercing, slashing) and suppress listed negative conditions, for 1 round per 5 caster levels: 5 rounds at CL 28, 4 at CL 24 without the gaze. It does not stop force, divine, fire or other damage, so Bane of Spirit's force conversion still hurts ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It uses the same swift action as Bane activation and quickened spells.
 
 The MR10 immunity feature gives a fixed 20 on initiative (the same die as Forewarned, not a second +20), a fixed 20 on saves against chaotic sources and on SR checks against chaotic targets, and DR bypass. It does not remove critical immunity, Last Stand, spell immunity or a mask. Mythic Suppression works only on its specific mythic-demon targets, not on a player Demon, Lich, Trickster or Swarm.
 
@@ -252,7 +251,7 @@ At MR10 the Aeon casts **5 / 5 / 5 / 5 / 5 / 4 / 3** spells per day at levels 1-
 | 6 (4) | Heal ×2, Greater Dispel Magic ×1, one flexible (Edict of Impenetrable Fortress if needed) |
 | 7 (3) | **Perfect Form ×1 before initiative, Edict of Invulnerability ×2 in combat**. Walk through Space, Black Hole or Greater Restoration replace one of these. |
 
-Extend Edict of Invulnerability would need a level-8 Aeon slot that does not exist; use an Extend rod instead. A quickened Zero State fits the rod's level-9 limit but spends the swift action and a charge.
+Extend Edict of Invulnerability would need a level-8 Aeon slot that does not exist, and no counted rod can extend it: the Greater Extend rod has no copy, and the ordinary Extend rod stops at level 6. A quickened Zero State fits the rod's level-9 limit but spends the swift action and a charge.
 
 ## Equipment
 
@@ -260,20 +259,20 @@ Extend Edict of Invulnerability would need a level-8 Aeon slot that does not exi
 |---|---|---|
 | Head | **Draven's Hat** | +2 profane INT; Haste and Slow cast quickened; once per day quickens any spell up to level 9. Lawful Neutral meets its non-good requirement. |
 | Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; first spell each round is free; Spell Turning |
-| Body | **Robe of the Seven Sins** | +3 caster level, +1 spell DC, +5 on caster level checks against spell resistance |
+| Body | **Cloth of Heavy Fortification** | 75% chance to negate critical hits and sneak attacks, which keeps working if Fiery Body is dispelled. The Robe of the Seven Sins has no counted copy. |
 | Main hand | **Sin Mage's Staff** | +3 caster level, +1 spell DC, +6 untyped INT |
 | Neck | **Wind Breath** | +4 morale initiative |
 | Shoulders | **Flawless Cloak of Resistance +7** | Resistance bonus on saves |
 | Belt | **Flawless Belt of Physical Perfection +8** | +8 DEX and other physical scores |
 | Gloves | **Gloves of Enduring Wizard** | 20 temporary HP for 1 minute whenever you cast a spell of level 7 or higher |
 | Boots | **Boots of Perfect Grounding** | Immunity to electricity, stun and stagger |
-| Ring 1 | **Ring of Triumphant Advance** | +2 deflection; doubles listed morale bonuses, not initiative |
+| Ring 1 | **Ring of Protection +6** | +6 deflection. The Ring of Triumphant Advance has no counted copy. |
 | Ring 2 | **Ring of Evasion** | Evasion on a successful Reflex save |
 | Wrists | **Engraved Lucky Bracers** | +1 luck to AC and saves (Foretell's +2 luck on saves overrides it while active) |
 
-Consumables: one Greater Quicken, one Greater Extend and one Greater Persistent Metamagic Rod with at most three uses each, plus Draven's Hat's daily charge. Declare any other consumable by name and quantity. One cast cannot be counted as the mask's free spell, a quickened spell and a Bane-converted spell at once.
+Consumables: one Greater Quicken Metamagic Rod and one ordinary Extend Metamagic Rod (spell level 6 or lower) with at most three uses each (no Greater Extend or Greater Persistent rod has a counted copy), plus Draven's Hat's daily charge. Declare any other consumable by name and quantity. One cast cannot be counted as the mask's free spell, a quickened spell and a Bane-converted spell at once.
 
-Goggles of Pure Sight would replace the mask; then a +8 mental headband replaces Draven's Hat, and INT, slots and initiative must be recomputed. Razmir's Mask and Razmir's Ring are alternative rewards of the same quest. The True Aeon ending can change what the campaign gives you: use an inventory that really holds these items.
+Goggles of Pure Sight would replace the mask; then a +8 mental headband replaces Draven's Hat, and INT, slots and initiative must be recomputed. Razmir's Mask and Razmir's Ring are alternative rewards of the same quest. Every item here is within the copies one playthrough gives ([item availability](item-availability.md)).
 
 ## Perfect Form and initiative
 

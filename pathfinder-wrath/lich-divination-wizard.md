@@ -12,7 +12,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Opposition schools | Enchantment and Evocation |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Wizard spellbook |
 | Race | Dhampir, Vetala-Born (Ajibachana) heritage |
-| Key numbers with the listed gear | Initiative 62; INT 40; Corrupt Magic at CL 41 with a dispel check of d20 + 45 |
+| Key numbers with the listed gear | Initiative 62; INT 40; Corrupt Magic at CL 38 with a dispel check of d20 + 42; buffs at CL 35 (dispel DC 46) |
 | Opening plan | Free-action Corrupt Magic through Razmir's Mask, then a standard-action spell |
 
 ## Character creation
@@ -216,17 +216,17 @@ Declare the loadout before initiative; an alternative replaces the default in it
 |---|---|---|
 | Head | **Draven's Hat** | +2 profane INT; Haste and Slow are cast quickened; once per day it quickens any spell up to level 9. Non-good wearers only. |
 | Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; the first spell each round is a free action; Spell Turning; immunity to Divination information spells. |
-| Body | **Robe of the Seven Sins** | +3 caster level, +1 spell DC, +5 on caster level checks against spell resistance |
+| Body | **Cloth of Heavy Fortification** | 75% chance to negate critical hits and sneak attacks; a backup if Bone Shield and Fiery Body are dispelled. The Robe of the Seven Sins has no counted copy ([item availability](item-availability.md)). |
 | Main hand | **Sin Mage's Staff** | +3 caster level, +1 spell DC, +6 untyped INT |
 | Off-hand | Empty | — |
 | Neck | **Wind Breath** | +4 morale initiative |
 | Wrists | **Your Phylactery** (wrist form) | Lich only. +2 uses of Deadly Magic, and once per day, when your HP falls below 0, it is restored to full. The wrist form comes from giving up the inscribed bracers in the Darkest Ritual (Act 5); the other forms are an amulet, a dagger and a longsword. |
-| Cloak | Best owned resistance cloak | — |
+| Cloak | Flawless Cloak of Resistance +7 | Resistance bonus on saves |
 | Gloves | **Gloves of Enduring Wizard** | 20 temporary HP for 1 minute whenever you cast a spell of level 7 or higher |
 | Belt | **Flawless Belt of Physical Perfection +8** | +8 DEX for initiative (CON does nothing for an undead Lich) |
 | Boots | **Boots of Perfect Grounding** | Immunity to electricity, stun and stagger |
-| Rings | **Ring of Triumphant Advance** + an owned caster or defensive ring | +2 deflection; doubles the morale bonuses on its list, which does not include initiative, so Wind Breath stays +4 |
-| Rods | Greater Quicken, Greater Persistent, Extend, Grandmaster's Rod | Finite charges; Greater Quicken works up to spell level 9 |
+| Rings | **Ring of Protection +6** + **Ring of Evasion** | +6 deflection; Evasion on a successful Reflex save. The Ring of Triumphant Advance has no counted copy. |
+| Rods | Greater Quicken, Extend, Grandmaster's Rod | Finite charges; Greater Quicken works up to spell level 9, the ordinary Extend rod up to level 6; Grandmaster's Rod empowers and maximizes three spells a day. No Greater Persistent rod exists in the game data. |
 
 Alternatives, each replacing its slot:
 
@@ -234,7 +234,7 @@ Alternatives, each replacing its slot:
 - **Heartstone of the Night Hag Queen** (neck) replaces Wind Breath: +7 natural armor enhancement, SR 38 and +3 spell DC, at the cost of 4 initiative. Spell DC does not help dispel checks.
 - A Flawless Headband's Mind-Affecting immunity is redundant on an undead Lich, and its +8 does not stack with the mask.
 
-Razmir's Mask and Razmir's Ring are alternative quest rewards. Campaign rewards such as Nocticula's Profane Ascension or Storyteller boons count only if actually earned, and a direct-entry Inevitable Excess character does not start with them.
+Razmir's Mask and Razmir's Ring are alternative quest rewards. Items are capped at the copies one playthrough gives ([item availability](item-availability.md)); campaign boons that are not items, such as Nocticula's Profane Ascension or Storyteller boons, are not supplied by that rule.
 
 ## Casting numbers
 
@@ -242,8 +242,8 @@ Merged caster level: Wizard 20 + MR10 = **CL 30**.
 
 | Spell | Caster level with the listed gear | Check or effect |
 |---|---|---|
-| Corrupt Magic | 30 + 2 Dark Rites + 3 robe + 3 staff + 1 School Mastery + 2 Spell Specialization = **41** | Dispel check d20 + 41 + 4 (Dispel Focus chain) = **d20 + 45** against 11 + each buff's caster level |
-| Absolute Death | 30 + 2 + 3 + 3 + 1 School Mastery = **39** | Will save or die; on a successful save, 10 damage per caster level (390) |
+| Corrupt Magic | 30 + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization = **38** | Dispel check d20 + 38 + 4 (Dispel Focus chain) = **d20 + 42** against 11 + each buff's caster level |
+| Absolute Death | 30 + 2 + 3 + 1 School Mastery = **36** | Will save or die; on a successful save, 10 damage per caster level (360) |
 
 Check the combat log for every bonus: if Dark Rites is off or an item bonus is missing, the numbers drop. Spell DC bonuses never raise a dispel check.
 
