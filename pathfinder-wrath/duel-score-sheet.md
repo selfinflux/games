@@ -6,14 +6,15 @@ Item-by-item scores for the four complete duel builds. Each of the five factors 
 
 | Build | Initiative | Actions and units | Buff pressure | Offense | Survival | **Total** |
 |---|---:|---:|---:|---:|---:|---:|
-| [Swarm Sword Saint](swarm-sword-saint.md) | 10 | 9 | 6-8 | 7 | 6 | **7.6-8.0** |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 10 | 9 | 6-8 | 9 | 6 | **8.0-8.4** |
 | [Lich](lich-divination-wizard.md) | 6 | 7 | 8-10 | 7-8 | 7 | **7.0-7.6** |
 | [Aeon](aeon-divination-wizard.md) | 8 | 6-7 | 7-9 | 7-8 | 6 | **6.8-7.6** |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 4 | 6 | 6-8 | 6 | 6 | **5.6-6.0** |
 
 - **Ranges:** the low score counts every untested interaction as going against the scored build, the high score as going for it. Only two interactions move any item: Spell Turning when both sides wear Razmir's Mask or the spell is an area centred on the caster (items B4 and C2), and Greater Aeon's Bane converting a spontaneous Selective Zero State (item A5). Everything else uses data read from the game files.
-- **What it shows:** the Swarm scores highest, but its range touches the Lich's. The Lich and the Aeon cannot be separated. The Trickster Sword Saint is last on every reading.
-- **Why the Swarm leads:** initiative and its five equipped clones (items A2, A3, A4 and C3). Without the first two factors the order is Lich (22-25 of 30), Aeon (20-23), the Swarm (19-21), then the Trickster (18-20).
+- **What it shows:** the Swarm scores highest on every reading; its low end (8.0) is above the Lich's high end (7.6). The Lich and the Aeon cannot be separated. The Trickster Sword Saint is last on every reading.
+- **Why the Swarm leads:** initiative, its five equipped clones (items A2, A3, A4 and C3) and Swarm Feast's aura damage (item C1). Without the first two factors the order is Lich (22-25 of 30), the Swarm (21-23), Aeon (20-23), then the Trickster (18-20).
+- **Swarm Feast (added 2026-12-22):** the Swarm's offense was scored on its weapons alone. Swarm Feast is also an aura: every round it deals (4 + Swarm size)d6 physical damage, 19d6 at Size 15, to every enemy within 50 feet, with no attack roll, no save and no spell resistance check. The damage buff it puts on an enemy stacks and is not unique, so each body with Feast on adds its own 19d6 (about 400 a round from six bodies, before damage reduction). Read from the game files and seen in game (all bodies can keep Feast on together, and the clones have the ability); no combat log yet. This moved the Swarm's C1 from 3 to 5 and its total from 7.6-8.0 to 8.0-8.4.
 - **Item counts (rescored 2026-12-22):** every loadout keeps to the copies one playthrough gives ([item availability](item-availability.md)). The Robe of the Seven Sins, Ring of Triumphant Advance and Greater Extend and Greater Persistent rods have no counted copy, so every main lost 3 caster levels and 1 spell DC; each wears a Cloth of Heavy Fortification and a Ring of Protection +6 instead, and keeps an ordinary Extend rod (spell level 6 or lower). The dispel percentages do not move, because all four lost the same 3 levels. The only score that changed is the Trickster's offense (item C1): the Swarm main's cloth negates 75% of critical hits.
 - **Conditions:** the Swarm's scores need Size 15 and five equipped clones. Inevitable Excess brings a Swarm to Size 15 when its opening dialog ends, if the character is already on the Swarm path then; at MR10 one Swarm Clone cast then makes five clones (both confirmed in game on 2026-12-21). Two of the five clone belts and two of the six Bracers of Armor +8 come from named enemy drops; with fewer, the clones wear weaker belts and bracers, which no scored item depends on. Score a smaller Swarm again from the items.
 - **Inevitable Excess:** an older DLC-only view (a new character with only what the DLC sells or contains) is kept below; it was scored with an incomplete item list and is no longer used.
@@ -100,7 +101,7 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 | Lich | — | 2: Absolute Death has no death descriptor; on a save it still deals 360 unholy damage, which Death Ward does not stop | 1: Trick Fate makes the save succeed, cutting death to 360 damage; Death Ward stops Negative Eruption | 2: Absolute Death has no death descriptor, so the death-descriptor immunity does not stop it; area spells deal 1.5× | 5 |
 | Aeon | 2: Disintegrate deals divine damage, and the Lich has no spell resistance by default | — | 1: Trick Fate's saves cut save spells; Fiery Body stops fire | 2: Supernova (no spell resistance) and other areas deal 1.5× | 5 |
 | Trickster Sword Saint | 1: Bone Shield and Fiery Body leave only ordinary damage | 1: Edict needs Bane of Spirit's force every round; Fiery Body stops criticals; 50% miss from Relativity of Space | — | 1: Bane of Spirit's force gets past the weapon protection, but the main's Cloth of Heavy Fortification negates 75% of critical hits | 3 |
-| Swarm Sword Saint | 1: critical immunity; ordinary damage only | 1: Edict stops weapon damage; only the main's Bane of Spirit and the clones' Bane Blade force dice get through | 1: Fiery Body; ordinary damage only | — | 3 |
+| Swarm Sword Saint | 2: critical immunity cuts the weapons, but Swarm Feast's aura (19d6 physical per body each round, no roll) is not stopped; only damage reduction trims each instance | 1: Edict stops weapon damage and Feast's physical damage alike; only the main's Bane of Spirit and the clones' Bane Blade force dice get through | 2: Fiery Body stops criticals, but mirror images and Displacement do not stop Feast's aura | — | 5 |
 
 | Item | 2 points | 1 point | 0 points |
 |---|---|---|---|
@@ -109,10 +110,10 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 
 | Item | Lich | Aeon | Trickster Sword Saint | Swarm Sword Saint |
 |---|---|---|---|---|
-| C1 | 5 | 5 | 3 | 3 |
-| C2 | 1-2: Absolute Death is targeted, the areas are not; 2 if two masks do not turn it | 1-2: Disintegrate and Hellfire Ray are targeted, Supernova is not | 2: weapon | 2: weapons |
+| C1 | 5 | 5 | 3 | 5 |
+| C2 | 1-2: Absolute Death is targeted, the areas are not; 2 if two masks do not turn it | 1-2: Disintegrate and Hellfire Ray are targeted, Supernova is not | 2: weapon | 2: weapons and Swarm Feast's aura |
 | C3 | 1: two casts and the skeleton | 1: three casts | 1: one full attack and a free spell | 2: six full attacks |
-| **Score** | **7-8** | **7-8** | **6** | **7** |
+| **Score** | **7-8** | **7-8** | **6** | **9** |
 
 ## Factor 5: Survival and recovery
 

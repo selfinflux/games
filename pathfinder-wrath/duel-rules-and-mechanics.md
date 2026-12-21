@@ -117,7 +117,7 @@ These need an in-game turn-based combat log. Until then, every page plans as if 
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane converting full-round casts to move actions.
 6. Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic.
-7. Swarm clones: overlapping effects, flanking at long reach and starting resources.
+7. Swarm clones: whether six Swarm Feast auras each deal their 19d6 in a real fight (the game files say the damage buff stacks; checked 2026-12-22, no combat log yet), flanking at long reach, and whether a rest fills a clone's arcane pool (17 at creation against the main's 29).
 8. Selective lingering areas sparing your own summons.
 
 No live duel or round robin has been played, so there are no win rates.

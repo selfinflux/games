@@ -13,7 +13,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Race and alignment | Human; Neutral Evil, no deity |
 | Swarm | Size 15 from the Inevitable Excess start, up to five clones at MR10 |
 | Key numbers | Main: INT 53, initiative 76. Each equipped clone: INT 49, initiative 69. Unequipped clone: initiative 63. |
-| Opening plan | Swarm Feast on; every body full attacks from about 50 feet |
+| Opening plan | Swarm Feast on (each body's aura deals 19d6 to every enemy within 50 feet each round); every body full attacks from about 50 feet |
 
 ## Ground rules for this build
 
@@ -103,6 +103,7 @@ Inevitable Excess creates the character at level 1; a level-up dialog then raise
 | The Swarm (MR10) | **+19 INT, WIS and CHA**, untyped; **SR 40** (25 + size) | No-SR spells ignore the SR; a high caster level can beat it |
 | Clones | min(floor(size / 3), rank cap): 1 at MR8, 2 at MR9, 5 at MR10 | Five clones plus the original: six bodies |
 | Host | +95 HP and fast healing 20 | Track the real HP; no resets to refill |
+| Swarm Feast | An aura: every round, **19d6 physical damage** (4 + size) to every enemy within 50 feet, with no attack roll, no save and no spell resistance; ranged attacks against you get 50% miss | The damage buff on the enemy stacks, so each body with Feast on adds its own 19d6 (game files, checked 2026-12-22). Physical damage: damage reduction trims each instance, and Edict of Invulnerability stops it |
 | Swarm Feast with Eye | +45 feet of reach; melee attacks become touch attacks | A heavy pick reaches about **50 feet**, more than the 10-metre gap; line of effect still applies |
 | Swarm Form | Natural armor and DR; Eye adds damage and retaliation | Ends Swarm Feast |
 | Swarm Infest | Standard action; 38d8 physical per round at Size 15, Will DC 35 against its fear rider | Ends Feast and Form; blindness and fear meet immunities |
@@ -237,14 +238,14 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 ### Matchups
 
-- **Lich.** You have the initiative and six attack sources, but Bone Shield and Fiery Body block criticals until removed, and Last Stand prevents a first-round kill. Your Greater Dispel Magic is weak against a merged caster level: the main and every clone cast it at CL 22 (Magus 20 + specialization 2), checking d20 + 26. The Lich's CL 35 buffs (DC 46) need a natural 20; anything at CL 36 or higher is out of reach. Read each buff's caster level and do not waste six swift actions on impossible dispels; use ordinary damage instead. Spread out against area spells. Magic Nullification is worth testing against the Lich's spells; Deadly Magic's interaction with it is unknown.
+- **Lich.** You have the initiative and six attack sources, but Bone Shield and Fiery Body block criticals until removed, and Last Stand prevents a first-round kill. Swarm Feast's auras need no critical and no roll: six of them deal about 400 a round before its DR 10 trims each one. Your Greater Dispel Magic is weak against a merged caster level: the main and every clone cast it at CL 22 (Magus 20 + specialization 2), checking d20 + 26. The Lich's CL 35 buffs (DC 46) need a natural 20; anything at CL 36 or higher is out of reach. Read each buff's caster level and do not waste six swift actions on impossible dispels; use ordinary damage instead. Spread out against area spells. Magic Nullification is worth testing against the Lich's spells; Deadly Magic's interaction with it is unknown.
 - **Aeon.** Do not cluster inside one Zero State burst. It strips spell buffs but not class features, Swarm size or items. While Edict of Invulnerability is up, weapon damage is not a kill plan: only the main has Bane of Spirit; clones have Bane Blade's force dice. A unit cannot cast a swift dispel and activate the ring in the same turn.
 - **Trickster Sword Saint.** Trick Fate improves its rolls, not yours, and does not get it past your weapon protection, though its Bane of Spirit or a Swarmbane Clasp would. Outflank and Ever Ready need real positions and provocations. Your ordinary Improved Critical only matters against a critical-vulnerable target. The initiative order, not the unit count, decides who acts first. The main's Cloth of Heavy Fortification negates 75% of its critical hits; the clones have no such cloth.
 
 ## Limits and open questions
 
 - The Inevitable Excess creation flow was replayed in game on 2026-12-21 ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)). Right after the level-ups the Swarm was at **Size 0** (+4 bonuses, SR 25); when the opening dialog ended it reached **Size 15** (12,100 strength; STR 32, DEX 33, INT 43, WIS 27, CHA 26 and SR 40 without items, matching the "clone without items" row above). One Swarm Clone cast then made **five clones**, each a level-20 / MR10 copy with the same scores and no items, and with no spells prepared. Without the heavy pick a clone loses Canny Defense (AC 21 instead of the main's 41), so arm every clone before a fight.
-- Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic; overlapping clone effects; long-reach flanking and provocations; and how every clone's resources start all need a combat-log check.
+- Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic; whether six Feast auras each deal their 19d6 in a real fight (the game files say yes); long-reach flanking and provocations; and whether a rest fills a clone's arcane pool all need a combat-log check. Checked in game on 2026-12-22: every clone has Swarm Feast, Swarm Form, Swarm Infest, Devour and Magic Nullification but not Swarm Clone; several bodies kept Feast on at once; a fresh clone has 17 arcane pool points against the main's 29, Quickened Magic 3/3 and Bit of Fun 3/3 ([check log](swarm-sword-saint-ie-character-plan.md#clone-check-2026-12-22)).
 - The [score sheet](duel-score-sheet.md) assumes an actual Size 15 and five equipped and prepared clones; score lower sizes, fewer clones or different gear again from its items.
 
 ## Sources

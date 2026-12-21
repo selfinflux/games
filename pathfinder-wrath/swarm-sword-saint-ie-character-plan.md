@@ -118,6 +118,24 @@ The Mythic Path page after the switch (read on a clone, which copies the main ch
 - Each clone has the full Magus spellbook but nothing prepared (seven empty level-6 slots, as the guide's unequipped-clone row says). They need items, a rest and their own preparation.
 - Each clone portrait shows a yellow "M" mark; what it means was not checked.
 
+### Clone check (2026-12-22)
+
+Loaded state: the "Size15 5Clones" save (Threshold, five clones in the party, nothing equipped). Nothing was saved afterwards.
+
+| Check | Main | Each clone |
+|---|---|---|
+| Swarm abilities | Swarm Clone, Swarm Feast, Swarm Form, Swarm Infest, Devour, Magic Nullification | The same without Swarm Clone |
+| Arcane pool (Arcane Accuracy counter) | 29 | **17** |
+| Arcane Weapon Enhancement counter | 14 | 8 |
+| Quickened Magic | 3 | 3 |
+| Bit of Fun | 3 | 3 |
+| HP | 328/328 | 328/328 |
+
+- **Swarm Feast tooltip:** "every round, all enemies in the area take (4 plus your swarm size)d6 physical damage", 50-foot radius, and 50% miss chance for ranged attacks against you; it cancels Swarm Form and Swarm Infest. Swarm Infest: 8d8 + 2d8 per point of size (38d8 at Size 15), Will DC 15 + 2 × MR.
+- **Feast on several bodies at once:** turned on for the main and two clones in turn; none switched another off, and the swarm effect covered all three.
+- **Stacking, from the game files:** the Feast aura (`SwarmFeastArea`, enemies only, 50 feet, no spell resistance) gives each enemy inside it `SwarmFeastEnemyBuff`, which has Stacking "Stack" and its UniqueBuff component disabled. Its round action deals the d6 damage (Physical, bludgeoning, piercing and slashing). So an enemy inside six auras carries six buffs and takes six separate rolls.
+- **Not done:** no hostile unit was in reach. The only enemy-looking unit near the opening, a Balor by the gate, offers only a "Touch" interaction that did nothing, so there is no combat log of the auras. Camp could not be placed anywhere near the save point, so whether a rest raises a clone's arcane pool from 17 to 29 is still open.
+
 ### Final Magus spellbook (as shown in game)
 
 | Spell level | Known spells |
