@@ -1,6 +1,6 @@
 # INT Sword Saint 20 / Swarm MR10 (Size 15, five clones) — solo duel build
 
-A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining and no Trickster history.
+A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm.
 
@@ -9,7 +9,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | | |
 |---|---|
 | Class | Sword Saint 20 (Magus archetype), chosen weapon Heavy Pick |
-| Mythic | First Ascension: Bit of Fun; Swarm-that-Walks chosen in the Inevitable Excess creator |
+| Mythic | First Ascension: Bit of Fun; any base path at MR3, Swarm-that-Walks from MR8 (the Inevitable Excess level-up dialog offers it no earlier) |
 | Race and alignment | Human; Neutral Evil, no deity |
 | Swarm | Size 15 from the Inevitable Excess start, up to five clones at MR10 |
 | Key numbers | Main: INT 53, initiative 76. Each equipped clone: INT 49, initiative 69. Unequipped clone: initiative 63. |
@@ -18,7 +18,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 ## Ground rules for this build
 
 - **Supplied equipment.** As a fresh Inevitable Excess character it did not play the quests for Razmir's Mask and Draven's Hat; the default loadout assumes original-game items are supplied anyway. Their slots, bonuses and the one-copy limit on unique items still apply, and the opponent gets the same allowance ([equipment access](duel-rules-and-mechanics.md#equipment-access)). Attributes, feats, path features, Swarm Size, resources and actions are never edited. The DLC itself sells most of the clone kits (+6 headbands and belts, +5 heavy picks, bracers up to +7) but not the main's unique items; for scores under strict Inevitable Excess rules see the [score sheet](duel-score-sheet.md#inevitable-excess-rules).
-- **Size 15 comes with the Inevitable Excess start.** Growth needs 100 × the next size in Swarm strength, 12,000 in total for Size 15. When the DLC begins, a player on the Swarm-that-Walks path, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 strength, so the character begins at Size 15. MR10 alone does not grant it: outside Inevitable Excess, grow by legal Devour use. No size editing, no eating the same corpse twice, no recreation loops. Check the size after the opening scene; at a lower size use the smaller clone count, and stop at Size 15 for comparisons.
+- **Size 15 comes with the Inevitable Excess start.** Growth needs 100 × the next size in Swarm strength, 12,000 in total for Size 15. In Inevitable Excess, a player on the Swarm-that-Walks path, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 strength, so the character reaches Size 15. The game checks this **once, when the opening dialog in the Threshold dungeon ends** ("Excess detected. Verbal exchange initiated."), so a new character must take Swarm at MR8 in the level-up dialog before walking into that dialog. Confirmed in game on 2026-12-21: Size 0 after the level-ups, Size 15 (12,100 strength) once the dialog ended ([creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character)). MR10 alone does not grant it: outside Inevitable Excess, grow by legal Devour use. No size editing, no eating the same corpse twice, no recreation loops. At a lower size use the smaller clone count, and stop at Size 15 for comparisons.
 - **Clones are separate units** with their own gear, preparation, resources and turns. Clones start on your side of the gap like any summon.
 
 ## Character creation
@@ -74,22 +74,22 @@ Sword Saint trades the level-9 arcana for Critical Perfection, so there are exac
 
 ## Mythic progression
 
-Choose **Swarm-that-Walks** when the Inevitable Excess creator asks for the path.
+Inevitable Excess creates the character at level 1; a level-up dialog then raises class levels to 20 and mythic ranks to 10, one at a time. Swarm-that-Walks is **not** offered at creation or at MR3: MR1-2 are Mythic Hero only, MR3 must take a base path (Swarm, Devil and Gold Dragon are greyed out), and **Swarm-that-Walks becomes selectable at MR8**. Switching then turns the earlier path's ranks into Mythic Hero ranks: the mythic abilities and feats below are kept, but that path's own features (for Trickster: tricks, sneak attack and the Trickster spellbook) are lost. Any base path works for MR3-7; the in-game run used Trickster. Details: [creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character).
 
 | MR | Mythic ability or feat | Path progression |
 |---:|---|---|
 | 1 | Last Stand | First Ascension: Bit of Fun (3 mirror-image copies, 3 times per day) |
 | 2 | **Improved Initiative (Mythic)** | — |
-| 3 | Ever Ready | Swarm path routing in the creator |
+| 3 | Ever Ready | Base path (Swarm not yet offered); its own features are replaced at MR8 |
 | 4 | Improved Critical (Mythic): Heavy Pick | — |
 | 5 | Unrelenting Assault | — |
 | 6 | Weapon Focus (Mythic): Heavy Pick | — |
 | 7 | **Abundant Arcane Pool** | — |
-| 8 | Power Attack (Mythic) | Host, Swarm Devour, Feast, Form and Infest; one clone |
+| 8 | Power Attack (Mythic) | **Switch to Swarm-that-Walks here.** Host, Swarm Devour, Feast, Form and Infest; one clone |
 | 9 | **Magic Nullification** | Eye of the Swarm; two clones |
 | 10 | Weapon Specialization (Mythic): Heavy Pick | The Swarm; five clones |
 
-- Improved Critical (Mythic) needs ordinary Improved Critical (level 11); a level-20 creation already has it.
+- Improved Critical (Mythic) needs ordinary Improved Critical (level 11); take all 20 class levels in the level-up dialog before the mythic ranks.
 - **Abundant Arcane Pool** adds MR (10) points. Pool = half Sword Saint level + INT modifier + 10: **41** for the main (INT 53), **39** for each equipped clone (INT 49). It raises the cap; it does not refill.
 - **Unrelenting Assault:** +2 untyped melee damage per attacking round, up to +10, until combat ends.
 - **Not counted:** Trick Fate, Trickster sneak attack, Perception II, Knowledge (World) III, the Religion domains, UMD III and the Trickster spellbook.
@@ -117,7 +117,7 @@ Off by default. Turning it on is a free action on that unit's turn: it removes t
 
 ## Clones and equipment
 
-Create the clones **before** final preparation. The clone ability is a supernatural full-round action that creates as many clones as the current size and rank allow; check how many appear. The code copies the character without items, detaches all copied buffs and removes the clone's own clone-making and growth parts. So:
+Create the clones **before** final preparation. The clone ability is a supernatural full-round action that creates as many clones as the current size and rank allow: one cast at Size 15 / MR10 made five (checked in game on 2026-12-21). The code copies the character without items, detaches all copied buffs and removes the clone's own clone-making and growth parts. So:
 
 - **No items are copied.** Every heavy pick, belt, headband, cloak, ring and consumable must come from real inventory.
 - **No buffs are copied.** Create the clones first, then equip and buff each one.
@@ -177,7 +177,7 @@ Swarm gives no Wizard book: casting is the Sword Saint's Magus book, up to spell
 | 3 | Burning Hands, Magic Missile |
 | 4 | Mirror Image, Blur |
 | 5 | Cat's Grace, Frigid Touch |
-| 6 | Resist Energy, Invisibility |
+| 6 | Glitterdust, Invisibility |
 | 7 | Haste, Greater Magic Weapon |
 | 8 | Displacement, Vampiric Touch |
 | 9 | Blink, Greater Animal Aspect |
@@ -193,7 +193,7 @@ Swarm gives no Wizard book: casting is the Sword Saint's Magus book, up to spell
 | 19 | Mass Bull's Strength, Mass Cat's Grace |
 | 20 | Mass Bear's Endurance, Elemental Body III |
 
-New spell levels open at class levels 4, 7, 10, 13 and 16. Extra Magus-list spells can be copied from scrolls.
+New spell levels open at class levels 4, 7, 10, 13 and 16. Extra Magus-list spells can be copied from scrolls. Resist Energy, listed here before, is not on the in-game Magus list (checked 2026-12-21), so level 6 takes Glitterdust. After Spell Specialization at 17, each later level-up asks for the specialized spell again; keep Greater Dispel Magic. The full spellbook as it stands in game is in the [creation log](swarm-sword-saint-ie-character-plan.md#final-magus-spellbook-as-shown-in-game).
 
 At class level 20 the Sword Saint table gives four slots at each level 1-6. With INT bonuses:
 
@@ -243,7 +243,7 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 ## Limits and open questions
 
-- The Inevitable Excess creation flow for this exact build has not been replayed in game, and the Size 15 start effect was read from the game data, not watched in game.
+- The Inevitable Excess creation flow was replayed in game on 2026-12-21 ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)). Right after the level-ups the Swarm was at **Size 0** (+4 bonuses, SR 25); when the opening dialog ended it reached **Size 15** (12,100 strength; STR 32, DEX 33, INT 43, WIS 27, CHA 26 and SR 40 without items, matching the "clone without items" row above). One Swarm Clone cast then made **five clones**, each a level-20 / MR10 copy with the same scores and no items, and with no spells prepared. Without the heavy pick a clone loses Canny Defense (AC 21 instead of the main's 41), so arm every clone before a fight.
 - Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic; overlapping clone effects; long-reach flanking and provocations; and how every clone's resources start all need a combat-log check.
 - The [score sheet](duel-score-sheet.md) assumes an actual Size 15 and five equipped and prepared clones; score lower sizes, fewer clones or different gear again from its items.
 

@@ -14,7 +14,7 @@ Item-by-item scores for the four complete duel builds. Each of the five factors 
 - **Ranges:** the low score counts every untested interaction as going against the scored build, the high score as going for it. Only two interactions move any item: Spell Turning when both sides wear Razmir's Mask or the spell is an area centred on the caster (items B4 and C2), and Greater Aeon's Bane converting a spontaneous Selective Zero State (item A5). Everything else uses data read from the game files.
 - **What it shows:** the Swarm scores highest, but its range touches the Lich's. The Lich and the Aeon cannot be separated. The Trickster Sword Saint is last on every reading.
 - **Why the Swarm leads:** initiative and its five equipped clones (items A2, A3, A4 and C3). Without the first two factors the order is Lich (22-25 of 30), Aeon (20-23), then the Swarm and the Trickster (19-21 each).
-- **Conditions:** the Swarm's scores need Size 15, five equipped clones and, for its default loadout, the [supplied-equipment rule](duel-rules-and-mechanics.md#equipment-access). Inevitable Excess starts a Swarm at Size 15; score a smaller Swarm again from the items.
+- **Conditions:** the Swarm's scores need Size 15, five equipped clones and, for its default loadout, the [supplied-equipment rule](duel-rules-and-mechanics.md#equipment-access). Inevitable Excess brings a Swarm to Size 15 when its opening dialog ends, if the character is already on the Swarm path then; at MR10 one Swarm Clone cast then makes five clones (both confirmed in game on 2026-12-21). Score a smaller Swarm again from the items.
 - **Inevitable Excess:** under the DLC's own rules a new character has none of the campaign rewards, and the order becomes Swarm 7.6, Aeon 7.0-7.2, Lich 7.0, Trickster 5.6; see [Inevitable Excess rules](#inevitable-excess-rules).
 - No live duel has been played. A combat log that settles an untested interaction changes the item it names; recompute the total from the tables below.
 
@@ -137,8 +137,8 @@ Without Perfect Form the Aeon has 62 and ties the Lich: both would score 7.
 The scores above use each guide's loadout. Under the rules of the Inevitable Excess DLC itself there are two ways to start, and they give different results.
 
 - **Imported character:** the DLC imports a main-campaign save from before Threshold together with its inventory, gold, companions and pets, and the mythic path cannot be changed. The guides' loadouts are campaign items, so an imported character can carry them and the scores above stand. An imported Swarm uses its own campaign items and needs no supplied-equipment exception. Whether the import raises the character to level 20 and MR10 has not been checked.
-- **New character:** starts at level 20 and MR10 and has only what the DLC sells or contains. The rest of this section scores that case.
-- **Swarm Size:** at the start of the DLC a player whose path is Swarm-that-Walks, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 Swarm strength. Size 15 needs 12,000, so the Swarm begins at Size 15 with five clones in either case.
+- **New character:** is created at level 1, raised to level 20 and MR10 in a level-up dialog (checked in game 2026-12-21), and has only what the DLC sells or contains. The rest of this section scores that case.
+- **Swarm Size:** at the start of the DLC a player whose path is Swarm-that-Walks, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 Swarm strength. Size 15 needs 12,000, so the Swarm begins at Size 15 with five clones in either case. The effect is applied once, when the opening dialog ends; a new character must take Swarm at MR8 in the level-up dialog before that (Size 15 confirmed in game on 2026-12-21).
 
 ### What a new character can get
 
