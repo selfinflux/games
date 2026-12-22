@@ -55,12 +55,12 @@ Read from the game's `Mods` folder and compared with the authors' newest release
 |---|---|---|---|
 | ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
 | Buff It 2 The Limit | **1.22.3, the newest** (updated from 1.21.1) | Enabled | The two buff buttons before a fight |
-| Wrath Tactics | **1.40.0, the newest** (updated from 1.32.1; 1.37.1 fixed a stutter every second) | Enabled | Nothing, and not needed: no rules are set for this character, and its saved rules belong to two other campaigns that have no save left. It plays companions by rules; here all six bodies get one target by hand. By its manual, an attack ordered by hand holds back its swift rules, so it would not add Arcane Accuracy either |
+| ~~Wrath Tactics~~ | 1.40.0 | **Removed** to the Recycle Bin | It plays companions by rules. Here all six bodies get one target by hand, and by its manual an attack ordered by hand holds back its swift rules, so it would not add Arcane Accuracy either. Its saved rules belonged to two campaigns that have no save left |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
 
-After the two updates the files were compared with the downloaded releases and the settings with their state before: all equal. **Not yet checked:** a start of the game with the new versions.
+After the update of Buff It 2 The Limit its files were compared with the downloaded release and its settings with their state before: all equal. **Not yet checked:** a start of the game with the new version. The game was running during the removals, so one `.cache` file each of Wrath Tactics and Hansen Equipment Manager could not be removed; without their `Info.json` the two folders are not mods any more and can be deleted once the game is closed.
 
 **Other mods:** none is needed. Two are useful but optional: **ModFinder**, a separate program that shows and installs updates for mods, and **Quick Cast**, a movable panel for casting spells from all bodies. Do not add Tabletop Tweaks or other rule and bug-fix mods to this character: they change feats, stacking and items, so the numbers here would no longer hold, and some can no longer be removed from a save.
 
