@@ -4,6 +4,8 @@ A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finis
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm.
 
+**To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
+
 ## At a glance
 
 | | |
@@ -114,7 +116,7 @@ The weapon protection is narrower than "immune to physical damage": in the code 
 
 ### Magic Nullification
 
-Off by default. Turning it on is a free action on that unit's turn: it removes the unit's spell effects and keeps removing them every round, and it gives immunity to all spells, not just those that allow spell resistance. So "SR: no" does not get a spell through it, but you also lose Haste, Mirror Image, Greater Invisibility, Walk through Space and the rest of your own spell buffs. Each unit can choose for itself; it does not interrupt an enemy cast. How it interacts with Deadly Magic, Absolute Death, Corrupt Magic and Aeon abilities is untested.
+Off by default. Turning it on is a free action on that unit's turn: it removes the unit's spell effects and keeps removing them every round, and it gives immunity to spells and spell-like abilities **that allow spell resistance**. An "SR: no" ability gets through (corrected on 2026-12-22 from the game code: `UnitPartSpellResistance.CanApply` returns false for it); the only exceptions are the areas of Stinking Cloud and Acid Fog, which the buff names. So it stops Chain Lightning but not Tsunami or a breath weapon. You also lose Haste, Mirror Image, Greater Invisibility, Walk through Space and the rest of your own spell buffs, **Greater Heroism's fear immunity included**, so never use it next to a fear aura. Each unit can choose for itself; it does not interrupt an enemy cast. How it interacts with Deadly Magic, Absolute Death, Corrupt Magic and Aeon abilities is untested.
 
 ## Clones and equipment
 
@@ -141,11 +143,14 @@ Create the clones **before** final preparation. The clone ability is a supernatu
 | Neck | **Wind Breath**: +4 morale initiative | Amulet of Natural Armor +5 |
 | Ring 1 | **Ring of Evasion** | Ring of Protection +5 |
 | Ring 2 | **Bane of Spirit** | Empty |
-| Gloves | Gloves of Enduring Wizard | Empty |
-| Boots | Boots of Perfect Grounding | Empty |
+| Gloves | Empty (Gloves of Enduring Wizard only work on spells of level 7 or higher, which a Magus does not have) | Empty |
+| Boots | Boots of Perfect Grounding | One clone: **Boots of the Battle Herald** (permanent Greater Heroism). Others empty |
+| Before a fight with a fear aura | Potion of Heroism, Greater | Potion of Heroism, Greater on every clone without the boots |
 | Rods and scrolls | One ordinary Extend and one Greater Quicken rod, up to three uses each; a declared scroll stock | Nothing unless separately assigned |
 
 The five clone kits are five real sets of items, and every slot stays within the copies one playthrough gives ([item availability](item-availability.md)). The Robe of the Seven Sins and the Greater Extend rod have no counted copy; the ordinary Extend rod covers every Magus spell (level 6 or lower). Headbands, cloaks, amulets and rings come from vendors. Of the five Belts of Physical Perfection +6 and six Bracers of Armor +8, three belts and four bracers come from fixed sources and the rest from named enemy drops; if those drops are missing, give the last clones Bracers of Armor +7 or +6 and a weaker belt (lower clone AC and initiative, no scored item changes). Ring of Evasion is used because this build carries no morale bonuses to double, while Evasion helps against Reflex-half area damage. Goggles of Pure Sight would replace the mask; another enhancement headband would not add INT.
+
+**Better kit, used in the won fight.** With the copies from named enemy drops, clones 1 to 3 wear a Flawless Headband of Mental Perfection +8, clones 1 and 2 also a Flawless Belt of Physical Perfection +8, a Flawless Cloak of Resistance +7 and Goggles of Pure Sight, and every clone has a Heavy Pick +5 and a Ring of Protection +6. Body by body: [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22). The duel scores still use the smaller kit in the table above.
 
 ### Endpoint numbers
 
@@ -166,6 +171,8 @@ Main INT: 24 + 19 Swarm + 8 mask + 2 hat = 53. Canny Defense is capped by Sword 
 | Pickpocket | +2 | +2 | +2 |
 | Wind Breath | +4 | — | — |
 | **Total** | **76** | **69** | **63** |
+
+Measured in game on 2026-12-22 with the better kit: main 78, clones 73, 73, 72, 71 and 71. The scores there are 2 higher because of the Accord of Balance.
 
 ## Magus spells
 
@@ -215,13 +222,15 @@ Base preparation for every unit (fits the unequipped clone):
 | 5 | Vampiric Shadow Shield ×3, Cloudkill ×2, Baleful Polymorph ×2 | 7 |
 | 6 | True Seeing, Walk through Space, Greater Dispel Magic ×5 | 7 |
 
-The main adds True Strike ×2 (level 1), Mirror Image (2), Haste (3), Stoneskin (4), Vampiric Shadow Shield ×2 (5) and Greater Dispel Magic (6). Each equipped clone adds True Strike (1), Mirror Image (2), Haste (3), Vampiric Shadow Shield (5) and Greater Dispel Magic (6). These fill each unit's slots exactly.
+The main adds True Strike ×2 (level 1), Mirror Image (2), Haste (3), Stoneskin (4), Vampiric Shadow Shield ×2 (5) and Greater Dispel Magic (6). Each equipped clone adds True Strike (1), Mirror Image (2), Haste (3), Vampiric Shadow Shield (5) and Greater Dispel Magic (6). These fill each unit's slots exactly. The test character uses a slightly different list (Glitterdust instead of Cat's Grace, and no Greater Magic Weapon on the clones, whose picks are already +5): [prepared spells](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
 Every unit casts its own personal buffs; one Haste can cover several nearby units, but it is still one prepared copy. Pay Stoneskin's material cost. Apply Arcane Weapon, Bane and Enduring Blade before initiative only if the duration covers the opening. Do not use Transformation (it blocks casting). Greater Invisibility, Blur, Displacement and Blink do not add their miss chances together. Arcane Accuracy and True Strike are both insight bonuses and do not stack.
 
 A Fiery Body scroll can add critical immunity, but each recipient needs its own scroll and a successful Use Magic Device check.
 
 ## Combat plan
+
+The short version for real play is [how to play](swarm-sword-saint-how-to-play.md); this section is about the duel.
 
 Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, preparation applied. With about 50 feet of reach, every unit in range and with line of effect can full attack without moving.
 
@@ -233,7 +242,8 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 | Target out of reach or blocked | A swift quickened recovery spell if needed | **Move**, then one standard attack if possible; no full attack after moving. Dimension Door is transport, not a full attack. |
 | Walk through Space active, need to reposition | Quickened Magic and a spell | The teleport uses the move action; then at most a standard action. Staying in reach is usually better. |
 | Main facing physical weapon immunity | **Swift Bane of Spirit** (half-level HP cost, 1 round) | Full attack with force damage; clones do not have the ring |
-| Enemy spells are too dangerous | Magic Nullification on this unit (free) | Attack without spell buffs |
+| Enemy spells that allow spell resistance are too dangerous, and there is no fear aura | Magic Nullification on this unit (free) | Attack without spell buffs |
+| An enemy has a fear aura | Greater Heroism on every body **before** the fight, Magic Nullification off | Kill that enemy first |
 | A clone died | — | Recreating clones takes a full round and they arrive without gear or buffs |
 
 ### Matchups
@@ -244,7 +254,7 @@ Default state: **Swarm Feast on**, Magic Nullification off, Spell Combat off, pr
 
 ## Limits and open questions
 
-- **Without gear this build loses to area casters.** On 2026-12-22 a naked party lost to two Coloxus Dominators and a Vavakia on Unfair: one Tsunami dealt up to 408 to clones with 348 HP, and SR 40 and Will +19 stopped nothing ([fight log](swarm-sword-saint-ie-character-plan.md#coloxus-dominator-fight-2026-12-22)). Magic Nullification is the likely answer and is not tested yet.
+- **Fear is the real weak point, not damage.** On 2026-12-22 the party first lost to two Coloxus Dominators, a Kalavakus and a Vavakia on Unfair: without gear to area damage (one Tsunami dealt up to 408), and with full gear because the Vavakia's fear aura made five of the six bodies flee. Mythic monsters ignore "immune to mind-affecting"; only a condition immunity such as Greater Heroism works. With it on all six bodies, the same fight was **won without losing a body** in about three rounds ([why it was lost](swarm-sword-saint-ie-character-plan.md#why-the-party-lost-before), [won fight](swarm-sword-saint-ie-character-plan.md#won-fight-2026-12-22)). Fear effects from mythic opponents in a duel should be judged the same way.
 - The Inevitable Excess creation flow was replayed in game on 2026-12-21 ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)). Right after the level-ups the Swarm was at **Size 0** (+4 bonuses, SR 25); when the opening dialog ended it reached **Size 15** (12,100 strength; STR 32, DEX 33, INT 43, WIS 27, CHA 26 and SR 40 without items, matching the "clone without items" row above). One Swarm Clone cast then made **five clones**, each a level-20 / MR10 copy with the same scores and no items, and with no spells prepared. Without the heavy pick a clone loses Canny Defense (AC 21 instead of the main's 41), so arm every clone before a fight.
 - Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic, and long-reach flanking and provocations, need a combat-log check. Checked in game on 2026-12-22: every clone has Swarm Feast, Swarm Form, Swarm Infest, Devour and Magic Nullification but not Swarm Clone; several bodies kept Feast on at once; a fresh clone has 17 arcane pool points against the main's 29, Quickened Magic 3/3 and Bit of Fun 3/3 ([check log](swarm-sword-saint-ie-character-plan.md#clone-check-2026-12-22)). In a real fight the same day, the six Feast auras each rolled their own 19d6, with damage reduction subtracted from each, and the main took 0 from the monster's natural attacks because of Eye of the Swarm ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)). An ordinary rest then filled every body's arcane pool to the same cap, 37 at INT 45, so the clone's 17 is only a starting amount. The first rest in Inevitable Excess, which showed a Deskari dream, changed nothing ([rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 - The [score sheet](duel-score-sheet.md) assumes an actual Size 15 and five equipped and prepared clones; score lower sizes, fewer clones or different gear again from its items.

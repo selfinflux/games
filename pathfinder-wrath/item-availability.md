@@ -69,6 +69,22 @@ Five clones need five of each; Bracers of Armor +8 need six with the main charac
 
 The Inevitable Excess Jewelry Trader and Arcane Weaver are filed with the Drezen traders, but their level-20 stock (twelve +6 headbands, twelve +5 cloaks) matches the DLC's level-20 start, so they are counted with Inevitable Excess.
 
+## Fear immunity and other items added on 2026-12-22
+
+Counted when the test character was equipped. "At least" means that only the clear sources were counted.
+
+| Item | Main campaign | + Inevitable Excess | Where | Added to the test game |
+|---|---:|---:|---|---:|
+| Boots of the Battle Herald (permanent Greater Heroism, `039c98d84eba4ab58a95cf7ee1d2964a`) | 1 | 1 | A Dance of Masks bonus item, sold by the Chapter 3 Quartermaster | 1 |
+| Potion of Heroism, Greater (`eff1646c54b34dc498c536f7daa38c5a`, caster level 11, about 11 minutes) | at least 10 | at least 13 | Containers late in the campaign (1, 2, 2, 2 and 3 potions); 3 in the Threshold final dungeon. It can also be crafted, which is not counted | 6 |
+| Cloak of Resistance +6 | at least 2 | at least 4 | Act 5 tailor, A Dance of Masks jeweler; Inevitable Excess tailor 2. Also Sarkorian Elders crusade project | 2 |
+| Amulet of Natural Armor +6 | at least 1 | at least 3 | Act 5 crusade army reward; Inevitable Excess jeweler 2. Also Sarkorian Elders crusade project | 2 |
+| Heavy Pick +5 | — | at least 10 | Inevitable Excess weapon vendor 10 | 5 |
+
+Other real fear immunity (a condition immunity, not "immune to mind-affecting"): Scroll and Potion of Remove Fear, Scroll of Heroism, Greater and Scroll of Heroic Invocation. Ring of Law works only for lawful characters and the Greater Ring of Balance only for true neutral ones, so Fan cannot use them. Their copies were not counted; count them before adding any.
+
+Everything else in the [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) stays inside the tables above: Flawless Headband, Belt and Cloak 3 each (with drops), Belt of Physical Perfection +6 3, Bracers of Armor +8 6 (with drops), Headband of Vast Intelligence +6 2, Goggles of Pure Sight 2, Ring of Protection +6 5, Ring of Evasion 2, Cloak +5 1, Amulet +5 3, and one of each unique item. Two Gloves of Enduring Wizard were also added and are not used.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

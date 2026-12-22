@@ -6,6 +6,8 @@ Game: Pathfinder: Wrath of the Righteous – Enhanced Edition, Steam build 20212
 
 The character "Fan" was created and levelled in game on 2026-12-21. This page records what the game actually did, every pick that was made (including the mythic-path picks and spells that were later replaced) and where the game differed from the guide.
 
+Most useful parts: [current setup](#current-setup-2026-12-22) (gear, numbers, prepared spells), [won fight](#won-fight-2026-12-22), [saves](#difficulty-and-save). How to play the character is on its own page: [how to play](swarm-sword-saint-how-to-play.md).
+
 ## How Inevitable Excess actually starts a new character
 
 Checked in game on 2026-12-21. The guide assumed a creator that starts at level 20 / MR10 and lets you pick Swarm-that-Walks there; that is not what happens.
@@ -112,11 +114,11 @@ The Mythic Path page after the switch (read on a clone, which copies the main ch
 
 - **Swarm Clone** sits in the ability column on the left of the screen. Tooltip: full-round action, target Personal; one clone per three points of Swarm size, but no more than one at MR8, two at MR9 and five at MR10.
 - **One cast made five clones**: the party bar went from one portrait to six, and the log showed "Fan uses ability: Swarm Clone" once. The save file lists five spawned clones (`UnitPartLocustClonePets`, 5 references).
-- Each clone is named "Knight Commander" and is a level-20 Magus (Sword Saint) / MR10 Swarm That Walks with the same mythic page as the main.
+- Each new clone is called "Knight Commander" until it is [given a name](#clone-names-and-mythic-rank), and is a level-20 Magus (Sword Saint) / MR10 Swarm That Walks with the same mythic page as the main.
 - Each clone without items: STR 32, DEX 33, CON 16, INT 43, WIS 27, CHA 26; HP 328; initiative +43; SR 40; unarmed attacks +26/+21/+16 for 1d3+11.
 - Differences from the main: AC 21, touch 21, flat-footed 10 and CMD 47 (the main has AC 41 and CMD 63; Canny Defense needs the heavy pick in hand), and no DR (the main shows DR 5).
 - Each clone has the full Magus spellbook but nothing prepared (seven empty level-6 slots, as the guide's unequipped-clone row says). They need items, a rest and their own preparation.
-- Each clone portrait shows a yellow "M" mark; what it means was not checked.
+- Each clone portrait shows a yellow "M" mark. It only asks for a name; the clones already are Mythic rank 10 ([details](#clone-names-and-mythic-rank)).
 
 ### Clone check (2026-12-22)
 
@@ -138,7 +140,7 @@ Loaded state: the "Size15 5Clones" save (Threshold, five clones in the party, no
 
 ### Feast combat log (2026-12-22)
 
-Fight: Calamitous Keketar, the first fight of Inevitable Excess. It is in the Threshold outdoor area (`DLC1_ThresholdOutdoor`), south of the camp, past the fenced stakes and up the slope. Reaching it needs the Valmallos dialog first (answers 2, 4, 5), which starts "A Threat to This World". A manual save just before the trigger, **"Fan Swarm FeastTest Before Keketar"**, allows the test to be repeated. Swarm Feast was switched on for the main and all five clones before the fight; the clones were still unequipped.
+Fight: Calamitous Keketar, the first fight of Inevitable Excess. It is in the Threshold outdoor area (`DLC1_ThresholdOutdoor`), south of the camp, past the fenced stakes and up the slope. Reaching it needs the Valmallos dialog first (answers 2, 4, 5), which starts "A Threat to This World". The save made just before it was removed later, in the [clean-up of 2026-12-22](#difficulty-and-save). Swarm Feast was switched on for the main and all five clones before the fight; the clones were still unequipped.
 
 | Feast pulse | Five clones ("Knight Commander") | Main ("Fan") | Total after DR |
 |---|---|---|---:|
@@ -173,7 +175,9 @@ Done right after the Keketar fight, in the same area; nothing was saved afterwar
 
 ### Coloxus Dominator fight (2026-12-22)
 
-A lost fight in the Threshold outdoor area, up the slope from the camp: two Coloxus Dominators, one Kalavakus Marauder and one Vavakia. Read from the game's own text log ([where it is](requirements-and-settings.md#combat-log-on-disk)) and the Inspect window. Two attempts, both real time with pause, both with a naked party: the main had two plain heavy picks and nothing else, the clones had nothing, and nobody had a prepared buff. Attempt 1 was reloaded after the losses below. Attempt 2 was stopped on purpose with three clones down or nearly down and the main at 128/348, because it was already lost. The quicksave "Quicksave3 1" is just before the fight.
+**Won later the same day**: see [won fight](#won-fight-2026-12-22). This section is the record of the first two attempts.
+
+A lost fight in the Threshold outdoor area, up the slope from the camp: two Coloxus Dominators, one Kalavakus Marauder and one Vavakia. Read from the game's own text log ([where it is](requirements-and-settings.md#combat-log-on-disk)) and the Inspect window. Two attempts, both real time with pause, both with a naked party: the main had two plain heavy picks and nothing else, the clones had nothing, and nobody had a prepared buff. Attempt 1 was reloaded after the losses below. Attempt 2 was stopped on purpose with three clones down or nearly down and the main at 128/348, because it was already lost.
 
 | Enemy | HP | AC / touch | SR | Saves (Fort / Ref / Will) | DR |
 |---|---:|---|---:|---|---|
@@ -202,14 +206,94 @@ Why the party could not win the race:
 - **Feast alone is too slow.** About 56 per body per round after DR 10, so roughly 340 a round from six bodies against 1,037 HP: more than three rounds for one Dominator, and 4,961 HP in all.
 - **Weapon attacks do not land.** The clones attacked at +21 unarmed and the main at +19 (two-weapon fighting -6, Power Attack -4, shaken -2) against touch AC 47. All 17 attacks in the two logs missed.
 
-What to change, in this order:
+Every point above was fixed before the next attempts: gear on all six bodies, prepared spells, Feast on, one heavy pick per body, Arcane Accuracy. That still was not enough, for the reason in the next section.
 
-1. Turn **Swarm Feast on for all six bodies** after every rest.
-2. Turn **Magic Nullification on for all six bodies**. Its buff is immunity to all spells (`AddSpellImmunity`, `AllSpells`), and the Anomaly Spell is a spell-like ability. **Not tested yet:** whether it stops spell-like abilities and the Tsunami wave. It does not stop the Vavakia's breath, which is supernatural, and it strips the body's own spell buffs.
-3. **Equip all six bodies** within the [item caps](item-availability.md).
-4. Use **one heavy pick, not two**: the second pick costs the main 6 on every attack.
-5. Spend Arcane Accuracy (+17 from INT) on full attacks; at touch AC 47 to 53 it is the difference between missing and hitting.
-6. Do not bunch up near the Vavakia: the breath hit five of the six bodies.
+### Why the party lost before
+
+With full gear a third attempt (a test, not saved) went well for the bodies that stayed: clone 5 hit the Kalavakus four times with Arcane Accuracy (+61 against touch 57), and an attack of opportunity by the main dealt 518. But **the main and clones 1 to 4 ran away in round 1**.
+
+1. **Vavakia's Frightful Presence.** A 60-foot aura that acts every round: Will DC 55, then DC 50. The first failure makes a body Shaken, the second Frightened, and a frightened body flees. One success protects for 24 hours. The aura reaches farther than the party's 50 feet, so there is no safe place to attack from.
+2. **"Immune to mind-affecting" does not help against mythic monsters.** They carry the hidden buff `MonsterMythicFeature3Buff` with `MythicReduceResistances`; with it, the game's `BuffDescriptorImmunity` check returns "not immune". So the +8 headbands and similar items do not stop this fear. **Condition immunity** (`AddConditionImmunity`: Greater Heroism, Remove Fear and the like) is a separate check and does work.
+3. **Magic Nullification removed the cure.** It dispels its owner's own buffs every round, Greater Heroism included, so the two cannot be on together. It also stops less than its text says: in the game code an ability that ignores spell resistance is never blocked (`UnitPartSpellResistance.CanApply` returns false for it). Chain Lightning is blocked, **Tsunami is not**.
+
+### Won fight (2026-12-22)
+
+The same four enemies on Unfair, played in real time with pause from the save "Fan Swarm READY". **All four died, no body was lost, and nobody ran away.** It took about 15 seconds of unpaused time after the first attack order, roughly three rounds.
+
+What was different: Magic Nullification **off**, Greater Heroism on all six bodies (five potions, and the Boots of the Battle Herald on clone 4), and all six bodies always on one target.
+
+| Order | Enemy | Touch AC in the fight | Damage dealt | What killed it |
+|---:|---|---:|---:|---|
+| 1 | Vavakia | 47 to 53 | 2,267 | Plain full attacks at about +43 (every one of them hit), criticals for 467 and 537, attacks of opportunity |
+| 2 | Kalavakus Marauder | 62 | 916 | One critical for 499, Feast auras |
+| 3 | Coloxus Dominator | 60 | 2,241 for the two | Arcane Accuracy on all six bodies; critical for 464 |
+| 4 | Coloxus Dominator | 60 | (in the line above) | Critical for 481, then Feast and normal hits of 69 to 88 |
+
+- **Initiative:** main 78, clones 73, 73, 72, 71, 71; the enemies 34, 30, 28 and 19. All six bodies act before every enemy.
+- **Fear:** five of the six bodies failed the Will save against the aura (DC 50 to 55) and nothing happened to them. That is the whole difference from the lost attempts.
+- **Damage taken:** 1,082 over the whole fight. The breath did 118 to four bodies and 58 to the two that saved, before the first order was given. Clone 1 took the most: breath 118, Devour 164.
+- **Mirror images** ate 22 attacks. Each attack removes one, and six bodies clear them in one to two rounds.
+- **One critical, from the log:** 7d6 maximized (42) + 60, ×7 = 462, plus 5 force after resistances = 467. The ×7 is the pick's 4 + Weapon Mastery + Improved Critical (Mythic) + Perfect Critical.
+- **Not needed:** Magic Nullification, any prepared spell, Dimension Door, turn-based mode.
+- **Left over:** 29 to 33 arcane pool points on every body, all spells, 1 potion. Clone 1 left the fight with Body Desynchronization (blind, -4 to attacks) and clone 3 with 2 points of Wisdom drain.
+
+How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).
+
+### Clone names and mythic rank
+
+- **Every clone is Mythic rank 10**: Magus (Sword Saint) 20, Mythic Hero 7, Swarm That Walks 3, with the same picks as the main (seen on the Mythic Path page and read from the save file for all five).
+- **The yellow "M" on a clone's portrait only asks for a name.** The game shows it while a clone has no name of its own (`LevelUpController.CanLevelUpMythic` is true when `NeedToSetName`). It is not a missing mythic rank.
+- To remove it: click the M, type a name, Next, Next, Complete. Ability scores, HP, gear, spells and rank stay the same (checked on clone 1). Done for all five on 2026-12-22: **Fan Clone 1 to Fan Clone 5**.
+
+### Current setup (2026-12-22)
+
+The state of the save "Fan Swarm READY". All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
+
+**Gear**
+
+| Slot | Main | Clone 1 | Clone 2 | Clone 3 | Clone 4 | Clone 5 |
+|---|---|---|---|---|---|---|
+| Weapon | Death's Consonant (heavy pick) | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 |
+| Head | Draven's Hat | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Headband of Vast Intelligence +6 | Headband of Vast Intelligence +6 |
+| Glasses | Razmir's Mask | Goggles of Pure Sight | Goggles of Pure Sight | — | — | — |
+| Belt | Flawless Belt +8 | Flawless Belt +8 | Flawless Belt +8 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
+| Body | Cloth of Heavy Fortification | — | — | — | — | — |
+| Wrists | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 |
+| Shoulders | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Cloak of Resistance +6 | Cloak of Resistance +6 | Cloak of Resistance +5 |
+| Neck | Wind Breath | Amulet of Natural Armor +6 | Amulet of Natural Armor +6 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 |
+| Rings | Bane of Spirit, Ring of Evasion | Ring of Evasion, Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 |
+| Boots | Boots of Perfect Grounding | — | — | — | **Boots of the Battle Herald** | — |
+| Gloves, off-hand | — | — | — | — | — | — |
+
+Shared stash: 6 Potions of Heroism, Greater (1 left after the won fight).
+
+**Numbers on the character sheet** (Swarm Feast and Power Attack on, Arcane Weapon active; Greater Heroism only where noted)
+
+| | Main | Clones 1 and 2 | Clone 3 | Clone 4 (boots on) | Clone 5 |
+|---|---|---|---|---|---|
+| INT | 55 | 53 | 53 | 51 | 51 |
+| HP | 428 | 428 | 408 | 408 + 11 temporary | 408 |
+| AC / touch | 54 / 46 | 66 / 52 | 64 / 51 | 64 / 51 | 64 / 51 |
+| Attack | +44/+44/+39/+34 | +40/+40/+35/+30 | +39/+39/+34/+29 | +43/+43/+38/+33 | +39/+39/+34/+29 (+43 after the potion) |
+| Weapon damage | 36-46 | 40-50 | 38-48 | 38-48 | 38-48 |
+| Critical | 18-20 ×7 | 18-20 ×7 | 19-20 ×7 | 19-20 ×7 | 19-20 ×7 |
+| Fort / Ref / Will | +27 / +29 / +32 | +27 / +29 / +32 | +25 / +27 / +31 | +29 / +31 / +31 | +24 / +26 / +26 |
+| Arcane pool after a rest | 42 | 41 | 41 | 40 | 40 |
+
+The scores are 2 higher than in the guide because of the Accord of Balance.
+
+**Prepared spells** (read from the save file; every slot is filled)
+
+| Level | Main | Clones 1 to 3 | Clones 4 and 5 |
+|---:|---|---|---|
+| 1 | Shield, Expeditious Retreat, Grease, Reduce Person, True Strike ×6 | Shield ×2, Expeditious Retreat, Grease, Reduce Person, True Strike ×5 | The same with True Strike ×4 |
+| 2 | Mirror Image ×3, Blur ×3, Frigid Touch ×3, Glitterdust | Mirror Image ×4, Blur ×2, Frigid Touch ×2, Glitterdust | As clones 1 to 3 |
+| 3 | Greater Magic Weapon, Haste ×4, Displacement ×2, Vampiric Touch ×2 | Haste ×3, Displacement ×3, Vampiric Touch ×2, Blink (clone 1: Haste ×4, Displacement ×2) | Haste ×3, Displacement ×3, Vampiric Touch ×2, Blink |
+| 4 | Greater Invisibility ×3, Dimension Door ×5, Stoneskin | Greater Invisibility ×2, Dimension Door ×4, Stoneskin ×2, Shield of Dawn | As clones 1 to 3 |
+| 5 | Vampiric Shadow Shield ×5, Cloudkill ×2, Baleful Polymorph ×2 | The same | Vampiric Shadow Shield ×4, Cloudkill ×2, Baleful Polymorph ×2 |
+| 6 | True Seeing, Walk through Space, Greater Dispel Magic ×7 | True Seeing, Walk through Space, Greater Dispel Magic ×6 | As clones 1 to 3 |
+
+**Switched on for all six:** Swarm Feast, Power Attack, Spellstrike, Perfect Strike, Perfect Critical; Arcane Weapon choices Speed, Flaming Burst, Bane and Enduring Blade. **Off:** Magic Nullification, Spell Combat, Swarm Form, Swarm Infest.
 
 ### Final Magus spellbook (as shown in game)
 
@@ -229,8 +313,16 @@ What to change, in this order:
 - **Crusade automode is On** and Crusade management difficulty is Standard; both are greyed out (locked) in this game.
 - This is the plain Unfair preset. The older Quicksave3 used Unfair with custom tweaks (stats adjustment StrongImprovement, enemy difficulty Normal, auto level-up off, respec off); those tweaks were not copied.
 - Saved as **"Fan Swarm SwordSaint L20 MR10 Unfair"** (Threshold, 16 Arodus (VIII) 4715) in the "Fan - Inevitable Excess" group, before the opening dialog (Swarm Size 0); the game log showed "Game saved".
-- After the opening dialog, saved again as **"Fan Swarm SwordSaint L20 MR10 Unfair Size15"** (file `Manual_15_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15.zks`, 2026-12-21 21:56). The save file holds Swarm strength 12,100 and scale 15.
-- After making the clones, saved again as **"Fan Swarm SwordSaint L20 MR10 Unfair Size15 5Clones"** (file `Manual_16_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15_5Clones.zks`, 2026-12-21 22:15), with the five clones in the party. The save used for the fights after that is "Quicksave3 1" (2026-12-22 02:01), just before the [Coloxus Dominator fight](#coloxus-dominator-fight-2026-12-22).
+- After the opening dialog, saved again as "Fan Swarm SwordSaint L20 MR10 Unfair Size15" (file `Manual_15_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15.zks`, 2026-12-21 21:56). The save file holds Swarm strength 12,100 and scale 15.
+- After making the clones, saved again as "Fan Swarm SwordSaint L20 MR10 Unfair Size15 5Clones" (file `Manual_16_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15_5Clones.zks`, 2026-12-21 22:15), with the five clones in the party.
+- **Clean-up on 2026-12-22:** the owner asked for useless saves to be removed. The 13 older saves of this character, the three above included, went to the Windows Recycle Bin.
+- **Saves to use now:**
+
+| Save | File | State |
+|---|---|---|
+| **Fan Swarm READY** | `Manual_22_Fan_Swarm_READY.zks` | Fully set up, just before the Vavakia fight |
+| **Fan Swarm WON Vavakia Fight** | `Manual_23_Fan_Swarm_WON_Vavakia_Fight.zks` | Right after the win; continue the story from here |
+| Quicksave1 1 | `Quick_12.zks` | An almost ready state from shortly before the first one; not needed |
 
 ## Differences from the guide
 
@@ -245,8 +337,9 @@ What to change, in this order:
 ## What is left to do in play
 
 1. **Swarm Size 15: done** (2026-12-21). Next story step: go to the fortress entrance (objective "Final Barrier").
-2. **Add gear with ToyBox**, not from the vendors, up to the number of copies one playthrough of the whole game gives ([requirements](requirements-and-settings.md#items), [counts](item-availability.md)). The kits for the main and the five clones are in the [guide](swarm-sword-saint.md#one-gear-allocation). Not done yet: on 2026-12-22 every body was still without gear.
-3. **Clones: made** (five, 2026-12-21). Equip and buff each clone separately; clones copy no items or buffs.
-4. **Prepare spells** per unit (base list in the guide), rest once.
-5. **Default combat state**: Swarm Feast on, Spell Combat off. Magic Nullification off by default, but on against Anomaly casters (to be tested in the [Coloxus Dominator fight](#coloxus-dominator-fight-2026-12-22)).
-6. **Replay the Coloxus Dominator fight** with gear and Magic Nullification, from a new save made just before it.
+2. **Gear: done** (2026-12-22, with ToyBox, inside the [item caps](item-availability.md)); see [current setup](#current-setup-2026-12-22).
+3. **Clones: made, named, equipped** (five). If a clone dies, a new one comes without items, buffs, spells or a name.
+4. **Spells: prepared** on all six bodies.
+5. **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#after-every-rest).
+6. **Coloxus Dominator and Vavakia fight: won** (2026-12-22).
+7. **Next:** remove clone 1's Body Desynchronization, then go on from the save "Fan Swarm WON Vavakia Fight".
