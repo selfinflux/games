@@ -271,7 +271,7 @@ Pause (Space) as soon as somebody can act.
 | 6 | Galfrey | `1` | Inspire Courage |
 | 7 | Kestoglyr, Delamere, Arueshalae | Attack the enemy that Staunton dispelled | One target for all three |
 
-Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point.
+Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point. Why each rod goes with this spell, and which keys follow in the next rounds, is on the [character page](undead-sorcerer-fan-lich.md#why-these-three-casts).
 
 **Where to stand:** the main character behind Kestoglyr and Staunton, the archers away from the Coloxus, and nobody on the line between him and an enemy caster. Spells that his mask turns back fly along that line and hit friends.
 

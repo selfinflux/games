@@ -34,8 +34,56 @@ Together about 1,110 damage to every living enemy within 20 feet of the point. *
 
 - **Only one rod can be on.** Switching the second one on turns the first one off, so press the rod before every spell.
 - **Click the ground, not the enemy.** A click on an enemy who wears Razmir's Mask sends the whole area back ([test](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and a click on any enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
-- Repeat the free cast every 6 seconds.
+- **Every 6 seconds** all three casts are ready again ([which keys](#the-next-rounds)).
 - **Temporary HP are replaced, not added up.** Each hit of Feast of Blood sets them to its own damage, even if they were higher before. The strongest Feast should come last if he is about to be hit.
+
+### Why these three casts
+
+**He can cast three spells every 6 seconds, each in a different way.** The opening uses each way once:
+
+| Cast | What makes it possible | Time |
+|---|---|---|
+| Free | Razmir's Mask: the first spell every 6 seconds costs no action | At once |
+| Swift | A Greater Quicken rod turns a standard spell into a swift one | At once |
+| Standard | The normal way to cast | 2 seconds |
+
+**The two kinds of rods do different things, and only one can be on.**
+
+- **Grandmaster's Rod (`6`, `7`) adds damage.** It maximizes and empowers: every die counts as 6, and the total is multiplied by 1.5.
+- **Greater Quicken rod (`8`, `9`, `0`) adds speed only.** The damage stays the same.
+
+Damage of one Feast of Blood to each enemy, 38 dice:
+
+| Key | Version | Slot level | With no rod or a Greater Quicken rod | With the Grandmaster's Rod |
+|---|---|---:|---:|---:|
+| `1` | Plain | 7 | 133 | **342** (standard cast) |
+| `3` | Bolstered: +2 for each die | 7 | 209 | **456** (free cast) |
+| `2` | Bolstered and Empowered: +2 for each die, then × 1.5 | 8 | **313** (swift cast) | 456 |
+
+The numbers in bold are the three casts of the opening. They follow from the table:
+
+1. **Why `6` with `3`:** the rod already empowers, and Empower counts only once. So `3` and `2` both deal 456 with it, and `3` costs a level 7 slot instead of a level 8 slot.
+2. **Why `8` with `2`:** the Greater Quicken rod adds no damage, so the spell has to bring its own × 1.5. `2` deals 313, `3` only 209 and `1` only 133.
+3. **Why `6` with `1` at the end:** this is the standard cast. A Sorcerer needs 6 seconds instead of 2 for a standard cast with a metamagic feat, and `2` and `3` both have one. `1` has none, and a rod does not slow the cast. The free and the swift cast do not have this problem.
+
+**In short: Grandmaster's Rod on → `3` for the free cast, `1` for the standard cast. Grandmaster's Rod off → `2`.**
+
+### The next rounds
+
+A rod **stays on after the cast** until its 3 charges are gone, then it switches itself off. Its frame is bright while it is on, and pressing its key again switches it off. So look at the frame before pressing a rod key.
+
+| Round | Free | Swift | Standard | Damage to each |
+|---:|---|---|---|---:|
+| 1 | `6`, `3` | `8`, `2` | `6`, `1` | 1,111 |
+| 2 | `3` (rod `6` is still on; this is its last charge) | `8`, `2` | `7`, `1` | 1,111 |
+| 3 | `3` (rod `7` is still on) | `8`, `2` (last charge) | `7`, `1` (last charge) | 1,111 |
+| 4 and 5 | `2` | `9`, `2`, then `9` off | None, or `1` if nobody needs a heal | 627, with `1` 760 |
+
+- **From round 4 on switch the Greater Quicken rod off after the swift cast.** If it is still on, the next free cast wastes a charge on a spell that is instant anyway. In rounds 1 to 3 the Grandmaster's Rod switches it off.
+- **Keep one level 7 slot for Restore Undead.** After the buffs 7 slots of level 7 and 7 of level 8 are left. Rounds 1 to 3 use 6 and 3 of them, rounds 4 and 5 the last 4 of level 8.
+- **Deadly Magic lasts 5 rounds a day.** Switch it off before a heal or a buff.
+
+456, 313 and 342 were seen in game, and so were plain Feasts without a rod (118 to 155). The rest of the table and the rounds after the first are calculated from the game files.
 
 ### Healing
 
@@ -134,12 +182,12 @@ Both groups together leave 8 level-7, 7 level-8 and 6 level-9 slots, and all cha
 
 | Key | Slot | Key | Slot |
 |---|---|---|---|
-| `1` | Feast of Blood, plain (level 7) | `8` `9` `0` | Greater Quicken Metamagic Rods |
+| `1` | Feast of Blood, plain (level 7) | `8` `9` `0` | Greater Quicken Metamagic Rods (thin black rods) |
 | `2` | Feast of Blood, Bolstered and Empowered (level 8) | `-` | Draven's Hat |
 | `3` | Feast of Blood, Bolstered (level 7) | `=` | Eclipse Chill |
 | `4` | Restore Undead | slot 13 | Tsunami, Bolstered (level 9) |
-| `5` | Deadly Magic | slot 14 | Incorporeal Form |
-| `6` `7` | Grandmaster's Rods | | |
+| `5` | Deadly Magic (a glowing blade; it looks like a weapon but is not a rod) | slot 14 | Incorporeal Form |
+| `6` `7` | Grandmaster's Rods (golden, star-shaped head) | | |
 
 Metamagic versions written into the spellbook: Bolstered Feast of Blood (7), Bolstered and Empowered Feast of Blood (8), Bolstered Tsunami (9), Bolstered Explosive Runes (3), Bolstered and Empowered Explosive Runes (4).
 
