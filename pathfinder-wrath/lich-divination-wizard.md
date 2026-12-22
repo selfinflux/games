@@ -55,7 +55,7 @@ Preparing a spell from an opposition school uses two slots of that level. Abjura
 
 Total cost 25. After the five increases CHA is 24. **Charisma comes first** because an undead Lich gets his HP and Fortitude from it, and the damage of Feast of Blood depends on caster level, not on Intelligence. Intelligence only has to reach 10 + spell level: 16 plus any headband covers every spell level on time.
 
-The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It wins the same match-ups with less room: 82% instead of 92% of the runs against the Gold Dragon.
+The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It wins the same match-ups with less room: 79% instead of 89% of the runs against the Gold Dragon.
 
 Before the Lich transformation he is an ordinary fragile Wizard with CON 10. Stay behind the party and use summons.
 
@@ -270,7 +270,7 @@ Aim the area at a point so that it covers everybody; it hurts only enemies. Then
 | Angel Oracle | She has to be killed twice. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
 | Swarm-that-Walks | Center the area between the bodies. All of them reach Last Stand in the first seconds and lose it together 12 seconds later. Magic Nullification does not stop spells cast with the Grandmaster's Rod or under Deadly Magic |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
-| Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic also stops Dragon Might and his own spells, not the breath |
+| Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic also stops Dragon Might and his own spells, not the breath. Keep 50 to 60 feet away if you can: a Feast aimed at a point 40 feet off still reaches him there, but his breath is a 50-foot cone and his storm a 40-foot burst. The clock does not count that |
 | Another Lich | Feast of Blood does nothing. Silence him first with Undeath to Death under Deadly Magic: a silenced Lich cannot restore himself. Then Caustic Eruption, Tsunami, arrows and the summons |
 
 ## Match-ups
@@ -280,10 +280,10 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | — | — | Close; not in the clock. The Wizard acts first |
-| [Angel Oracle](angel-oracle.md) | 31 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 38 against 41 seconds, nearly even |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: he loses about 1 run in 12 |
+| [Angel Oracle](angel-oracle.md) | 31 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 38 against 42 seconds, nearly even |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: he loses about 1 run in 9 |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
-| [Undying Azata](azata-paladin.md) | 14 s | 44 s | Clear win with a lawful weapon, clear loss without one |
+| [Undying Azata](azata-paladin.md) | 14 s | 44 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 85 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 64 s | Clear win: no save, so Trick Fate does not help |
 
@@ -296,7 +296,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 - **Undead and constructs** in general: his best spell does nothing to them.
 - **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
-If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 89% of the runs against every living opponent except the Angel, who would then win two of three ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win two of three ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
 
 ## Solo bosses on Unfair
 
@@ -306,7 +306,7 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 **Test these three first.** All of them were read from the code and the data; nobody has seen them in game:
 
-1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (37% and 21%) and the one against the Azata gets closer (77%).
+1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (33% and 22%) and the one against the Azata gets closer (80%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
 3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the others do not.
 

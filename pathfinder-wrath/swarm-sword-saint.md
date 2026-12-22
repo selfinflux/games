@@ -2,7 +2,7 @@
 
 A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 5.0: it beats the Azata, the Aeon, the Trickster and usually the Gold Dragon, and loses to the two Lich builds and the Angel ([matchups](#matchups)).
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 5.4: it beats the Azata, the Aeon, the Trickster and usually the Gold Dragon, and loses to the two Lich builds and the Angel ([matchups](#matchups)).
 
 **To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
@@ -286,9 +286,9 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 42 s | 19 s | Clear loss |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 71 s | 19 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | 134 s | 17 s | Clear loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 25 s | Likely win; with the smaller kit it is ahead in 81% of the runs |
-| [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, clear loss without one |
-| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 29 s | Likely win |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 25 s | Likely win; with the smaller kit it is ahead in 82% of the runs |
+| [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
+| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 29 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 37 s | Clear win |
 
 - **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. All Last Stands start in the first seconds and end together. Spreading out gains seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.

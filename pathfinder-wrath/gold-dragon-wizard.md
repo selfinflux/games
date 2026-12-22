@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 17 seconds. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 18 seconds. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -93,7 +93,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 24 s | 18 s | Likely loss |
 | [Angel Oracle](angel-oracle.md) | 68 s | 28 s | Likely loss: her saves are too high for his areas, and she comes back twice |
 | [Swarm Sword Saint](swarm-sword-saint.md) | 25 s | 18 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand |
-| [Undying Azata](azata-paladin.md) | 24 s | 49 s | Clear win with the crossbow, clear loss without a lawful weapon |
+| [Undying Azata](azata-paladin.md) | 24 s | 49 s | Clear win with the crossbow, likely loss without a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 70 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 47 s | Clear win |
 

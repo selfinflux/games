@@ -53,7 +53,7 @@ Total cost 25. All five increases go to CHA: 25 at level 20, 33 with the mask.
 | 5 | **Rupture Restraints** | Halo: **Piercing Rays** |
 | 6 | School Mastery: Evocation | Sword of Heaven: Abolish Undeath |
 | 7 | Enduring Spells | Halo: **Solar Winds** |
-| 8 | **Emergency Potion** (a potion as a swift action) | Sword of Heaven: Speed of Light |
+| 8 | **Emergency Potion** (a potion as a swift action) | Sword of Heaven: **Speed of Light** (every spell of level 7 or lower is quickened) |
 | 9 | Abundant Casting | Halo: **Unfailing Beacon** |
 | 10 | Mythic Resolve | Sword of Heaven: Everlasting Flame |
 
@@ -65,7 +65,7 @@ Total cost 25. All five increases go to CHA: 25 at level 20, 33 with the mask.
 | 9 | 7 | Sun Form, Fortress of the Faithful; 5 Persistent Word spells |
 | 8 | 8 | **Storm of Justice** |
 | 7 | 8 | Holy Word and Blasphemy; Bestow Grace of the Champion |
-| 6 | 8 | Heal, quickened with a rod (160 HP) |
+| 6 | 8 | Heal (160 HP), quickened by Speed of Light |
 
 ### Equipment
 
@@ -97,15 +97,15 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | She needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 58 s | 31 s | Likely loss. If Deadly Magic did not silence her: 41 against 38 s |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 58 s | 31 s | Likely loss. If Deadly Magic did not silence her: 42 against 38 s |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 58 s | 32 s | Likely loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 29 against 37 s |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 30 against 38 s |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 134 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
 | [Undying Azata](azata-paladin.md) | 38 s | 258 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 139 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 77 s | Clear win: no save, so Trick Fate does not help him |
 
-Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 95% of the runs.
+Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 96% of the runs.
 
 ## Limits and open questions
 

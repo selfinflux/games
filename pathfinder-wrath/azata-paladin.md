@@ -1,6 +1,6 @@
 # Paladin 20 / Azata MR10 "Undying" — solo duel build
 
-A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If nobody brings a lawful weapon she is first with 9.3.** Such a weapon costs an opponent nothing but a second weapon set, so the [duel score sheet](duel-score-sheet.md) gives every kit one, and with it she is only sixth with 2.1 ([what beats it](#what-beats-it)).
+A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is only sixth with 2.1 ([what beats it](#what-beats-it)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **nothing here has been seen in game yet**, and one unseen rule decides the build ([what to test first](#limits-and-open-questions)).
 
@@ -224,17 +224,17 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 
 | Opponent | She needs | The opponent needs, with a lawful weapon | Verdict with it | Without it | What to watch |
 |---|---:|---:|---|---|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 44 s | 14 s | Clear loss | Clear win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 65 s | 14 s | Clear loss | Clear win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 44 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 65 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
 | [Angel Oracle](angel-oracle.md) | 258 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 49 s | 24 s | Clear loss | Clear win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
-| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Clear win | Main body first, then the clone with the lawful weapon |
-| [Aeon Wizard](aeon-divination-wizard.md) | 28 s | 43 s | Likely win | Clear win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 21 s | 20 s | Likely loss | Clear win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 49 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
+| [Aeon Wizard](aeon-divination-wizard.md) | 28 s | 43 s | Likely win | Likely win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 21 s | 20 s | Likely loss | Likely win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
 
 ## What beats it
 
-One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). That is the difference between 9.3 and 2.1 points.
+One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she has 2.1 points; without it she would have 7.1, or 9.3 once a test confirms the regeneration rule.
 
 - **Lawful weapon damage.** 1 point per round after damage reduction is enough, and she then dies at 44 below 0 HP. Sources a player can have:
   - an axiomatic weapon: Axiomatic Bleed Heavy Crossbow +5 (any caster; True Strike and 1 shot), Tidebringer, Deadeye or the Axiomatic Holy Glaive +5 ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22));
