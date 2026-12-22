@@ -2,38 +2,43 @@
 
 Scores for a **duel of one player against one player, in real time with pause**, under the [duel rules](duel-rules-and-mechanics.md). This is the measure that decides which build is the strongest; boss fights are only a side note on the build pages. The Swarm Sword Saint is scored with the same sheet for comparison.
 
-A score answers one question: of the 5 duels against the other builds, how many should this build win? It is calculated from the game's rules and the guides' numbers. It is not a win rate, and no such duel has been played.
+A score answers one question: of the 7 duels against the other builds, how many should this build win? 10 means all of them. It is calculated from the game's rules and the guides' numbers. It is not a win rate, and no such duel has been played.
 
 ## Results
 
-| Build | Points in 5 duels | **Score** | If every opponent carries a lawful weapon |
-|---|---:|---:|---:|
-| [Undying Azata](azata-paladin.md) (Paladin) | 4.0 | **8.0** | 4.5 |
-| [Swarm Sword Saint](swarm-sword-saint.md), for comparison | 4.0 | **8.0** | 9.5 |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) (outline) | 3.25 | **6.5** | 8.0 |
-| [Lich](lich-divination-wizard.md) | 2.0 | **4.0** | 4.0 |
-| [Aeon](aeon-divination-wizard.md) | 1.25 | **2.5** | 2.5 |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 0.5 | **1.0** | 1.5 |
+| Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon |
+|---:|---|---:|---:|---:|
+| 1 | [Divination Wizard / Lich](lich-divination-wizard.md) | 6.0 | **8.6** | 7.1 |
+| 1 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) (outline) | 6.0 | **8.6** | 7.1 |
+| 3 | [Angel Oracle](angel-oracle.md) (outline) | 4.75 | **6.8** | 6.8 |
+| 4 | [Gold Dragon Wizard](gold-dragon-wizard.md) (outline) | 4.0 | **5.7** | 4.3 |
+| 5 | [Swarm Sword Saint](swarm-sword-saint.md), for comparison | 3.5 | **5.0** | 3.6 |
+| 6 | [Undying Azata](azata-paladin.md) (Paladin) | 1.75 | **2.5** | 9.3 |
+| 7 | [Aeon Wizard](aeon-divination-wizard.md) | 1.25 | **1.8** | 1.4 |
+| 8 | [Trickster Sword Saint](trickster-sword-saint.md) | 0.75 | **1.1** | 0.4 |
 
-- **Strongest build without the Swarm path: the Undying Azata, on one condition.** She leads as long as no opponent brings a weapon that deals lawful damage. No guide kit has one today, but it costs most builds only a second weapon set. Against opponents who prepare for her the **Gold Dragon Wizard** is the strongest non-Swarm build ([prepared opponents](#prepared-opponents)).
-- **Azata and Swarm are level at 8.0.** In the direct duel the Azata is ahead, because nothing in the Swarm's kit can kill her. One lawful weapon on one clone turns that around completely.
-- **One unseen rule carries the Azata's lead:** regeneration plus Ferocity below 0 HP. It was read from the game code and the item data, not seen in game. If it fails, she scores about 3.5.
-- **The rest of the order is steadier:** Gold Dragon before Lich before Aeon before Trickster in every check below. Only the Gold Dragon's lead over the Lich depends on who acts first.
+- **The strongest build is the Lich**, with or without the Swarm in the field. Both Lich builds are ahead of every living opponent. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
+- **The two Lich builds are level. Take the Wizard:** he acts earlier, puts metamagic on every cast without losing time, and does a little better in the closest duel (92% against 88% of the runs against the Gold Dragon). The Sorcerer is harder to kill in a long fight. Their duel against each other was not calculated and counts half a point each.
+- **His two closest duels:** the Gold Dragon, 17 against 24 seconds, where the Wizard loses about 1 run in 12; and the Angel, 31 against 58 seconds, which gets much closer if Deadly Magic does not silence her (64%).
+- **The Swarm is not first any more.** Its six bodies take one and a half times the damage of every area, all at the same moment, and the four builds above it fight with areas.
+- **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she beats everyone except the Angel. One such weapon in the second weapon set ends that, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
 
-| | Azata | Swarm | Gold Dragon | Lich | Aeon | Trickster | Sum |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Azata | — | 0.75 | 0.75 | 1 | 0.75 | 0.75 | **4.0** |
-| Swarm | 0.25 | — | 0.75 | 1 | 1 | 1 | **4.0** |
-| Gold Dragon | 0.25 | 0.25 | — | 0.75 | 1 | 1 | **3.25** |
-| Lich | 0 | 0 | 0.25 | — | 0.75 | 1 | **2.0** |
-| Aeon | 0.25 | 0 | 0 | 0.25 | — | 0.75 | **1.25** |
-| Trickster | 0.25 | 0 | 0 | 0 | 0.25 | — | **0.5** |
+| | Wizard Lich | Sorcerer Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster | Sum |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Wizard Lich | — | 0.5 | 0.75 | 0.75 | 1 | 1 | 1 | 1 | **6.0** |
+| Sorcerer Lich | 0.5 | — | 0.75 | 0.75 | 1 | 1 | 1 | 1 | **6.0** |
+| Angel | 0.25 | 0.25 | — | 0.75 | 1 | 0.5 | 1 | 1 | **4.75** |
+| Gold Dragon | 0.25 | 0.25 | 0.25 | — | 0.25 | 1 | 1 | 1 | **4.0** |
+| Swarm | 0 | 0 | 0 | 0.75 | — | 1 | 0.75 | 1 | **3.5** |
+| Azata | 0 | 0 | 0.5 | 0 | 0 | — | 0.75 | 0.5 | **1.75** |
+| Aeon | 0 | 0 | 0 | 0 | 0.25 | 0.25 | — | 0.75 | **1.25** |
+| Trickster | 0 | 0 | 0 | 0 | 0 | 0.5 | 0.25 | — | **0.75** |
 
 ## How a score is made
 
-1. For each pair the [kill clock](#kill-clock) works out how many seconds each side needs to put the other one down, with every HP and damage input varied by 30% up and down.
+1. For each pair the [kill clock](#kill-clock) works out how many seconds each side needs to put the other one down, with every HP and damage input varied by 30% up and down, 4,000 runs a pair.
 2. Each pair gets one check run in which its weakest assumption goes against the side that is ahead.
 3. The verdict gives the points:
 
@@ -43,138 +48,161 @@ Points that each build in the first column takes from the build at the top:
 | **Likely** | Ahead in at least 75% of the runs, but one of the other conditions fails | 0.75 and 0.25 |
 | **Close** | Anything less | 0.5 each |
 
-4. Score = points × 2, so 10 means 5 clear wins.
+4. Score = points ÷ 7 × 10.
 
 ## Kill clock
 
-Seconds until the other side is down: main character and all clones, each with its own Last Stand. First number: half of the runs are faster. In brackets: the fastest and the slowest 10%.
+Seconds until the other side is down: main character, clones and pets, each with its own Last Stand if it has one. First number: half of the runs are faster. In brackets: the fastest and the slowest 10%.
 
 | Pair | First needs | Second needs | First is ahead | Check run | Result of the check | Verdict |
 |---|---:|---:|---:|---|---|---|
-| Azata – Swarm | 104 (80–140) | never | 100% | The regeneration rule fails | 0%; the Swarm needs 17 s | Likely |
-| Azata – Gold Dragon | 32 (28–40) | never | 100% | The regeneration rule fails | 0%; he needs 16 s | Likely |
-| Azata – Lich | 29 (24–37) | never | 100% | The regeneration rule fails | 100%, 29 against 261 s | Clear |
-| Azata – Aeon | 32 (29–37) | never | 100% | The regeneration rule fails | 75%, 32 against 38 s | Likely |
-| Azata – Trickster | 21 (20–25) | never | 100% | The regeneration rule fails | 24%, 21 against 20 s | Likely |
-| Swarm – Gold Dragon | 18 (17–18) | 25 (23–31) | 100% | The smaller kit of the guide | 99%, 18 against 24 s | Likely |
-| Swarm – Lich | 18 (18–21) | never | 100% | The smaller kit of the guide | 100%, 19 against 152 s | Clear |
-| Swarm – Aeon | 18 (16–19) | 52 (36–70) | 100% | The smaller kit of the guide | 100%, 18 against 35 s | Clear |
-| Swarm – Trickster | 16 (16–17) | 37 (30–44) | 100% | The smaller kit of the guide | 100%, 17 against 33 s | Clear |
-| Gold Dragon – Lich | 20 (16–24) | 30 (24–40) | 96% | The Lich acts first | 74%, 24 against 28 s | Likely |
-| Gold Dragon – Aeon | 17 (15–22) | 34 (29–39) | 100% | The Aeon acts first | 98%, 20 against 31 s | Clear |
-| Gold Dragon – Trickster | 14 (13–16) | 31 (28–37) | 100% | No Dragon Pride | 100%, 14 against 27 s | Clear |
-| Lich – Aeon | 24 (19–82) | 62 (40–104) | 100% | The Aeon spends 2 casts on Heal | 93%, 29 against 62 s | Likely |
-| Lich – Trickster | 16 (14–20) | 44 (34–61) | 100% | The phylactery does not restore him | 100%, 16 against 39 s | Clear |
-| Aeon – Trickster | 22 (19–25) | 40 (35–50) | 100% | Zero State does nothing | 96%, 20 against 27 s | Likely |
+| Wizard Lich – Angel | 31 (25–38) | 58 (49–68) | 98% | Deadly Magic does not silence her | 64%, 38 against 41 s | Likely |
+| Wizard Lich – Gold Dragon | 17 (16–24) | 24 (23–31) | 92% | The phylactery does not restore him | 58%, 18 against 18 s | Likely |
+| Wizard Lich – Swarm | 19 (16–23) | 42 (36–54) | 100% | Restore Undead does not work | 100%, 19 against 33 s | Clear |
+| Wizard Lich – Azata | 14 (13–17) | 44 (37–54) | 99% | The skeleton does nothing | 98%, 18 against 39 s | Clear |
+| Wizard Lich – Aeon | 16 (16–17) | 85 (68–103) | 100% | Restore Undead does not work | 100%, 16 against 66 s | Clear |
+| Wizard Lich – Trickster | 14 (13–14) | 64 (49–81) | 100% | Restore Undead does not work | 100%, 14 against 50 s | Clear |
+| Sorcerer Lich – Angel | 32 (26–39) | 58 (49–68) | 100% | Deadly Magic does not silence her | 67%, 39 against 42 s | Likely |
+| Sorcerer Lich – Gold Dragon | 17 (16–28) | 24 (23–31) | 89% | The phylactery does not restore him | 54%, 18 against 18 s | Likely |
+| Sorcerer Lich – Swarm | 19 (17–23) | 69 (43–89) | 100% | Restore Undead does not work | 100%, 19 against 36 s | Clear |
+| Sorcerer Lich – Azata | 14 (13–22) | 65 (43–87) | 100% | The skeleton does nothing | 100%, 18 against 62 s | Clear |
+| Sorcerer Lich – Aeon | 16 (16–17) | 103 (80–133) | 100% | Restore Undead does not work | 100%, 16 against 67 s | Clear |
+| Sorcerer Lich – Trickster | 16 (16–17) | 84 (51–103) | 100% | Restore Undead does not work | 100%, 17 against 50 s | Clear |
+| Angel – Gold Dragon | 27 (16–62) | 65 (50–92) | 88% | Phoenix Gift does not work | 66%, 29 against 37 s | Likely |
+| Angel – Swarm | 17 (16–23) | 134 (109–163) | 100% | Magic Nullification stops her rods too | 95%, 29 against 136 s | Clear |
+| Angel – Azata | 37 (27–never) | 256 (162–412) | 74% | Phoenix Gift does not work | 74%, 36 against 164 s | Close |
+| Angel – Aeon | 18 (16–26) | 114 (81–157) | 100% | Phoenix Gift does not work | 100%, 16 against 94 s | Clear |
+| Angel – Trickster | 16 (16–18) | 77 (51–109) | 100% | Phoenix Gift does not work | 100%, 16 against 43 s | Clear |
+| Swarm – Gold Dragon | 18 (18–19) | 25 (19–30) | 98% | The smaller kit of the Swarm guide | 81%, 18 against 22 s | Likely |
+| Gold Dragon – Azata | 24 (23–29) | 48 (33–62) | 99% | No Dragon Pride | 97%, 24 against 42 s | Clear |
+| Gold Dragon – Aeon | 18 (16–23) | 71 (59–82) | 100% | No Dragon Pride | 100%, 17 against 51 s | Clear |
+| Gold Dragon – Trickster | 15 (13–16) | 46 (36–57) | 100% | No Dragon Pride | 100%, 14 against 40 s | Clear |
+| Swarm – Azata | 17 (16–18) | 105 (81–141) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 51 s | Clear |
+| Swarm – Aeon | 18 (16–19) | 23 (22–29) | 99% | The smaller kit of the Swarm guide | 98%, 18 against 23 s | Likely |
+| Swarm – Trickster | 16 (16–17) | 37 (30–44) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 33 s | Clear |
+| Azata – Aeon | 30 (27–33) | 39 (31–55) | 88% | The regeneration rule fails | 40%, 30 against 27 s | Likely |
+| Trickster – Azata | 20 (16–22) | 21 (20–25) | 72% | The regeneration rule fails | 78%, 20 against 21 s | Close |
+| Aeon – Trickster | 20 (19–22) | 40 (36–50) | 100% | Zero State does nothing | 100%, 19 against 26 s | Likely |
 
-The percentages count runs of this calculation. They say how much the inputs may be wrong before the answer changes, nothing about how often a player wins.
+The percentages count runs of this calculation. They say how much the inputs may be wrong before the answer changes, nothing about how often a player wins. Many first numbers lie between 14 and 19 seconds for the same reason: a few seconds of waiting, one burst that triggers Last Stand, 12 seconds of Last Stand, and the next hit.
 
-The calculation is [kill-clock.js](kill-clock.js); `node kill-clock.js 1000` prints the table, and a check is added by name, for example `node kill-clock.js 1000 no-regeneration`. When a number is measured in game, change it there and run it again.
+The calculation is [kill-clock.js](kill-clock.js); `node kill-clock.js 4000` prints the table, and checks are added by name, for example `node kill-clock.js 4000 no-silence only=Lich`. When a number is measured in game, change it there and run it again.
 
 ### Inputs
 
 | Build | HP and recovery | Damage | Protection |
 |---|---|---|---|
-| Azata | 334; 45 a round, Lay On Hands 60 as the swift action | 6 attacks a round, +54/+54/+54/+49/+44/+39, about 90 + 3d10 force each; without smite (against the Gold Dragon) +43 and about 67 | Regeneration; area damage halved; damage reduction 5 to 15; Death Ward |
-| Swarm (measured in game, plus the Bracers of Slaughter on the main) | 428 and five clones of about 415; 20 a round each | 28 weapon attacks a round, about 45 + 2d6 force each; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; Scroll of Death Ward on every body |
-| Gold Dragon | 375 + 20 | Dragon Storm 780/390 twice, breath 375/187 a round with Dragon Might +50%, Meteor Swarm 408/204 | Dragon Pride: 10 hits halved; no critical hits |
-| Lich | 252 + 72; phylactery once | Feast of Blood 126 ×5 without a save, Negative Eruption 360/180 ×3 (also heals him), 4 quickened casts, summons 20-60 a round | No critical hits, fire or negative energy; damage reduction 10 |
-| Aeon | 352 + 20 (Perfect Form) | Supernova ×3 for 34 a round each, Tsunami 84/42, one Black Hole, summons 40-110 a round | Edict of Invulnerability twice for 30 s; Zero State twice; no critical hits |
+| Both Lich builds | 392 + 76; Restore Undead to full (Wizard 2, Sorcerer any open slot); temporary HP equal to the largest hit; phylactery once | Feast of Blood on every living enemy: 456 with the Grandmaster's Rod (6 a day), 313 Bolstered and Empowered, 133 plain; skeleton 7 arrows of about 15; summons 20-60 a round | Damage reduction 10; no critical hits, fire or negative energy; 8 images; Deadly Magic 5 rounds; the Sorcerer takes half damage from weapons |
+| Angel | 353; Phoenix Gift and 2 renewals; 6 quickened heals of 160, 6 Potions of Heal; comes back once after her death with full HP and without buffs (1 round dead, 1 round out of reach) | Storm of Justice ×8: 127 to 201 by target, 315 to 525 with the rod; Word spells ×13: a failed Will save against DC 39, with −3 on the save, kills | Incorporeal, 50% miss chance without True Seeing; saves 49/46/51; resistance 10 to unholy and holy |
+| Gold Dragon | 375 + 20; 6 Potions of Heal | Dragon Storm 900/450 twice, Meteor Swarm 480/240 ×4, breath 375/187 a round, half as much again with Dragon Might | Dragon Pride: 10 hits halved, renewed twice; no critical hits |
+| Swarm (measured in game, plus the Bracers of Slaughter on the main) | 428 and five clones of about 415; 20 a round each | 28 weapon attacks a round, about 45 + 2d6 force each; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; Scroll of Death Ward on every body; Magic Nullification against the Angel |
+| Azata | 314; 45 a round, Lay On Hands 60 as the swift action | 6 attacks a round, +54/+54/+54/+49/+44/+39, about 90 + 3d10 force each; without smite (Gold Dragon, Angel) +43 and about 67 | Regeneration until a lawful hit; area damage halved; damage reduction 5 to 15; Death Ward; saves rolled twice |
+| Aeon | 352 + 20 (Perfect Form); 6 Potions of Heal | Supernova ×3 for 34 a round each (57 with the rod), Tsunami 84/42 (216/108 with the rod), one Black Hole, summons 40-110 a round | Edict of Invulnerability twice for 30 s; Zero State twice; no critical hits |
 | Trickster | 293 + 20 | 4 attacks a round, about 55 + 2d6 + 3d10 force, critical hits ×6 | Trick Fate 18 s, three times; no critical hits |
 
-Every main character has Last Stand (12 s); the start delays follow the [start order](duel-rules-and-mechanics.md#start-of-the-fight). An attacker loses part of its swings to a caster who walks away: up to 35% for one unit, up to 12% for the Swarm.
+Every main character has Last Stand (12 s); the start delays follow the [start order](duel-rules-and-mechanics.md#start-of-the-fight). Every caster has 2 Grandmaster's Rods and 2 Greater Quicken rods. Damage during a 2-second cast can stop it ([concentration](duel-rules-and-mechanics.md#cooldowns-and-cast-times)). An attacker loses part of its swings to a caster who walks away: up to 35% for one unit, up to 12% for the Swarm.
 
-Left out: terrain and exact positions, renewed mirror images, refills of the Azata's song (she has 8), the Aeon's Heal (only in the check) and the silence from the Lich's Deadly Magic.
+Left out: terrain and exact positions, renewed mirror images, the Aeon's Heal, and two things that help everybody equally: the Tome of Ancient Perfection, and the Vile Ichor of Undying Mold, a random Midnight Isles potion that gives one more life with 50 HP.
 
 ### Other checks
 
 | Question | Answer |
 |---|---|
-| What if only the main body counted, not the clones? | The Azata needs 22 s against the Swarm. Swarm – Gold Dragon becomes 18 against 19 s. Swarm – Lich: 86% with Death Ward, 19% without |
-| What if the Swarm has no Scrolls of Death Ward? | It stays ahead of the Lich in 93% of the runs: only a likely win, and its score drops to 7.5 |
-| Does it matter by how much a build wins initiative? | No, only the order does. Being first is worth up to 5 seconds once |
+| What if only the main body counted, not the clones? | Both Lich builds and the Angel still beat the Swarm in every run. The Azata needs 22 s against it instead of 105, still behind its 17 |
+| What if the Swarm spreads out and only half of the bodies attack? | The Wizard Lich needs 23 instead of 19 s, the Swarm 63 instead of 42. Same verdict |
+| What if the Swarm uses Magic Nullification against every caster? | It gets worse: rods and Deadly Magic pass through it, and the Swarm loses its own spell buffs. Its lead over the Gold Dragon falls from 98% to 82%, over the Aeon from 99% to 83% |
+| What if a Lich has 1 rod of each kind instead of 2? | 89% against the Gold Dragon, 96% to 100% against the others |
+| What if the Wizard Lich follows his old guide, INT first with 252 HP? | 82% against the Gold Dragon, 97% to 100% against the others |
+| What if the Angel does not come back after her death? | Both Lich builds need 14 seconds for her instead of 31, and the Gold Dragon 52 instead of 65. If Phoenix Gift fails as well, her duel with him is even (48%) |
+| Does it matter by how much a build wins initiative? | No, only the order does. Being first is worth up to 5 seconds, once |
+| Which verdicts sit on the line? | Angel – Swarm (95% in the check run), Angel – Azata (74%) and Trickster – Azata (72%). If all three went the other way, the first five places would stay, the Azata and the Aeon would be level, and the Trickster a quarter point behind them |
 
-## Prepared opponents
+## Lawful weapons
 
-The [duel rules](duel-rules-and-mechanics.md#duel-rules) fix each kit before the opponent is known, and no guide kit has a lawful weapon. An opponent who expects the Azata adds one: 1 point of lawful damage a round switches her regeneration off, and she dies if she is more than 44 below 0 HP.
+The [duel rules](duel-rules-and-mechanics.md#duel-rules) fix each kit before the opponent is known. A second weapon set costs nothing, so every kit now holds a lawful weapon: 1 point of lawful damage a round switches the Azata's regeneration off, and she dies if she is more than 44 below 0 HP.
 
-| Build | Lawful weapon | Then the duel against the Azata is |
-|---|---|---|
-| Swarm | One clone with Light of Valor or another axiomatic weapon | Clear win for the Swarm: 17 against 104 s |
-| Gold Dragon | Light of Valor in the second weapon set; base attack bonus 25 at MR9 | Clear win for him: 16 s to bring her down plus one hit, against 32 s |
-| Trickster | An axiomatic weapon in the second set | Close: 20 against 21 s |
-| Lich, Aeon | None that works: they rarely hit AC 42, and their lawful summons do not get through her damage reduction | Unchanged |
+| Build | What it carries | Against the Azata with it | Without it |
+|---|---|---|---|
+| Both Lich builds | Deadeye for the skeleton; Axiomatic Bleed Heavy Crossbow +5 for True Strike and 1 shot | 14 against 44 s (Wizard), 65 s (Sorcerer) | Clear loss: more than 180 s against 47 and 80 s |
+| Angel | The same crossbow | 37 against 256 s: close, with the Angel ahead in 74% of the runs | Close: her Word spells kill through regeneration |
+| Gold Dragon | The same crossbow | 24 against 48 s | Clear loss |
+| Swarm | One clone with Tidebringer (+5 axiomatic trident) or the Axiomatic Holy Glaive +5 | 17 against 105 s | Clear loss |
+| Aeon | The same crossbow | 39 against 30 s: likely loss | Clear loss |
+| Trickster | Tidebringer in the second set, for the last hit | 20 against 21 s: close | Clear loss |
 
-That gives the last column of the [results](#results): the Swarm 9.5, the Gold Dragon 8.0, the Azata 4.5. The full list of counters is on [her page](azata-paladin.md#what-beats-it).
-
-**What this means for a player:** the Azata is the best surprise. Once opponents know the trick, play the Gold Dragon Wizard, or the Swarm with one lawful weapon on a clone.
+The last column of the [results](#results) shows the scores if nobody had thought of it: only the points against the Azata change. Copies and sources are in [item availability](item-availability.md); the full list of counters is on [her page](azata-paladin.md#what-beats-it).
 
 ## Attempts to refute the winner
 
-Checked against the code and the data on 2026-12-22, none of it in game.
+Checked against the code, the data and the clock on 2026-12-22, none of it in game.
 
 | Attempt | Result |
 |---|---|
-| +5 weapons count as every alignment | Only against damage reduction. Regeneration looks at the damage itself: holds |
-| Lawful spells or summons | No spell deals lawful damage. The axiomites of Summon Monster VI to VIII hit for 14 at most, her damage reduction is 15: holds, apart from a rare critical hit |
-| Kill spells, death effects | Turned back by the mask; otherwise Aura of Life, Last Stand and Fortitude 41 rolled twice: holds |
-| Dispelling her | The song is not a spell effect. Freedom of Movement, Joy of Life and True Seeing can go and return at one spell every 6 s: holds |
-| Paralysis, trips, ordinary pits, mind-affecting spells, level drain, ability damage, banishment | Freedom of Movement, Boots of Outbreak, Wings, headband, cloak; banishment only affects extraplanar creatures: holds |
-| Stun, daze or nausea | The first 3 a day are removed by themselves. A fourth while she is below 0 HP kills her: **real gap**, though no guide kit brings 4 |
-| Black Hole | Reflex 34 against DC 32, rolled twice, and she can walk out: **very small gap** |
-| Letting the song run out | It lasts 10 rounds, with 8 refills as free spells: holds unless the player forgets |
-| Lawful weapon, or the Inquisitor's Exploit Weakness | **Works**: see [prepared opponents](#prepared-opponents) |
+| Resist unholy damage | Only the Angel path does, by 10 a hit, and one Midnight Isles artifact in the glasses slot, by 20 a hit. One Feast deals 313 to 456: holds |
+| Save, spell resistance, spell immunity, Spell Turning | No save against the damage; spell resistance is not asked; the area is not aimed at a unit; rods and Deadly Magic pass Magic Nullification: holds |
+| Interrupt him | Only his standard cast can be stopped (d20 + 47). The free and the quickened one land at once: holds |
+| Dispel him with Zero State | It takes images, critical immunity and True Seeing, not the damage or the healing: holds |
+| The silence of Deadly Magic fails | The Angel becomes nearly an even match (64% for the Wizard, 67% for the Sorcerer), the others stay at 84% or more: **real dependence** |
+| Restore Undead fails | 91% to 100% for the Wizard, 87% to 100% for the Sorcerer: holds |
+| Silence, Restore Undead and temporary HP all fail | The Angel wins (33% for the Wizard, 21% for the Sorcerer without his incorporeal form and safe casts as well). Against the others at least 89% for the Wizard and 79% for the Sorcerer: holds except against the Angel |
+| The phylactery fails | The Gold Dragon becomes an even match (58%), the others stay at 94% or more: **real dependence** |
+| No Bolster Spell and no Empower Spell, and Restore Undead fails | 21% against the Angel, 34% against the Gold Dragon, 79% against the Azata: **the metamagic feats are needed** |
+| An opponent who is undead too | Feast of Blood does nothing: **real gap**, open only to another Lich |
 
-## Azata against the Swarm Sword Saint
+Not refuted, but not proven either: no part of this has been seen in a game log. The three facts to test first are on the [Lich page](lich-divination-wizard.md#limits-and-open-questions).
+
+## Lich against the Swarm Sword Saint
 
 For information only: the question behind this sheet was the strongest build without the Swarm path.
 
-- **For the Azata:** the Swarm's weapons, force dice and auras deal no lawful damage. Joy of Life turns her own damage holy, which the Swarm's weapon protection does not stop. She needs time, because each of the six bodies has its own Last Stand.
-- **For the Swarm:** it brings her below 0 HP within seconds, and in 104 seconds she has to refill the song twice. Three stuns or a forgotten refill end her.
-- **What decides it:** one lawful weapon. A clone that carries one costs the Swarm little and wins this duel. With it the Swarm is the strongest build of all.
+- **For the Lich:** one Feast hits most bodies at once, for 684 each with the rod. All six Last Stands start in the first seconds and end together 12 seconds later, and the next Feast finishes the bodies. That takes 19 seconds.
+- **For the Swarm:** it acts first and empties him within seconds, but he has Last Stand, a full heal, temporary HP from every Feast and the phylactery. That takes 42 seconds.
+- **What the Swarm can do:** keep the bodies apart and stay out of one area. It gains seconds, not the duel. No item or spell was found that takes much off unholy damage.
 
 ## What moved from the first version
 
-Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checklist. Its order was the Swarm, then the Lich and the Aeon together, then the Trickster. The order of these four is still the same; what moved:
+Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checklist. Its order was the Swarm, then the Lich and the Aeon together, then the Trickster.
 
-- **Swarm:** still ahead of the other three. A high initiative total is worth less now, because only the order counts. Six bodies that all attack and pulse at the same time are worth more.
-- **Lich and Aeon are now apart.** Both lost their best targeted spells: Corrupt Magic, Absolute Death and Greater Dispel Magic come back from every mask. The Lich keeps strong areas without a save; the Aeon has little damage left.
-- **Trickster:** Trick Fate lasts 18 seconds, and most opponents outlast it.
-- **New at the top:** the Azata and the Gold Dragon were not scored before.
-- Among the old four alone the points would be 10.0, 5.8, 3.3 and 0.8 out of 10.
+- **Lich: now first.** His old opening, Corrupt Magic, comes back from every mask. The first version had missed Feast of Blood and Restore Undead. In real time his free, quickened and standard cast land within 2 seconds.
+- **Swarm: from first to fifth, second among the old four.** Its lead came from a high initiative total and from the number of units. In real time only the order of initiative counts, and six bodies side by side are six targets for one area.
+- **Aeon: seventh.** The targeted spells that carried it come back from masks, and little damage is left.
+- **Trickster: still last.** Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll.
+- **New:** the second Lich, the Angel, the Gold Dragon and the Azata were not scored before.
+
+Among the old four alone the scores would be Lich 10.0, Swarm 5.8, Aeon 3.3 and Trickster 0.8.
 
 ## Inevitable Excess rules
 
 The scores use each guide's loadout. Under the rules of the Inevitable Excess DLC itself there are two ways to start.
 
 - **Imported character:** the DLC imports a main-campaign save from before Threshold together with its inventory, gold, companions and pets, and the mythic path cannot be changed. This is the route the item counts assume, so an imported character can carry the guides' loadouts and the scores above stand. Whether the import raises the character to level 20 and MR10 has not been checked.
-- **New character:** is created at level 1, raised to level 20 and MR10 in a level-up dialog (checked in game 2026-12-21), and has only what the DLC sells or contains. That case is not scored. The Azata does not work there: Indomitable Life is a main-campaign relic.
+- **New character:** is created at level 1, raised to level 20 and MR10 in a level-up dialog (checked in game 2026-12-21), and has only what the DLC sells or contains. That case is not scored. The Azata does not work there, because Indomitable Life is a main-campaign relic, and a Lich lacks his mask and his phylactery.
 - **Swarm Size:** at the start of the DLC a player whose path is Swarm-that-Walks, in a campaign that has not reached Chapter 6, gets a start effect worth 12,100 Swarm strength. Size 15 needs 12,000, so the Swarm begins at Size 15 with five clones in either case. The effect is applied once, when the opening dialog ends; a new character must take Swarm at MR8 in the level-up dialog before that (Size 15 confirmed in game on 2026-12-21).
 
 ### What a new character can get
 
 | | Items |
 |---|---|
-| Sold in the DLC | Headbands +6 (Vast Intelligence, Mental Perfection), belts +6 (including Physical Perfection), Cloak of Resistance +6, Ring of Protection +6, Bracers of Armor +7, Amulet of Natural Armor +6, Goggles of Pure Sight, Gloves of Enduring Wizard, +5 weapons including a Heavy Pick +5, scrolls including Death Ward and Greater Dispel Magic |
+| Sold in the DLC | Headbands +6 (Vast Intelligence, Mental Perfection), belts +6 (including Physical Perfection), Cloak of Resistance +6, Ring of Protection +6, Bracers of Armor +7, Amulet of Natural Armor +6, Goggles of Pure Sight, Gloves of Enduring Wizard, Cloth of Heavy Fortification, +5 weapons including a Heavy Pick +5, Deadeye, Tidebringer, scrolls including Death Ward and Greater Dispel Magic |
 | In the DLC's chests (recount 2026-12-21) | Boots of Perfect Grounding, Flawless Cloak of Resistance +7, Flawless Belt of Physical Perfection +8, Flawless Headband of Mental Perfection +8, Grandmaster's Rod, a Greater Quicken rod, Belt of Physical Perfection +8, Cloak of Resistance +7, Headband of Mental Perfection +8 |
-| Not in the DLC | Razmir's Mask, Draven's Hat, Robe of the Seven Sins, Sin Mage's Staff, Wind Breath, Greater Extend and Greater Persistent rods, Ring of Triumphant Advance, Ring of Evasion, Bane of Spirit, Death's Consonant, Engraved Lucky Bracers, Bracers of Slaughter, Heartstone, Swarmbane Clasp, Indomitable Life, the Lich's phylactery |
+| Not in the DLC | Razmir's Mask, Draven's Hat, Robe of the Seven Sins, Sin Mage's Staff, Wind Breath, Greater Extend and Greater Persistent rods, Ring of Triumphant Advance, Ring of Evasion, Bane of Spirit, Death's Consonant, Engraved Lucky Bracers, Bracers of Slaughter, Heartstone, Swarmbane Clasp, Indomitable Life, Embroidered Gloves, Axiomatic Bleed Heavy Crossbow +5, the Lich's phylactery |
 
 How much gold a new character can spend has not been checked. The duel rules do not use this DLC-only view: items are capped by what one playthrough of the whole game gives ([item availability](item-availability.md)).
 
 ## Not scored
 
-Looked at on 2026-12-22 and left out, because none can pass the Azata or the Gold Dragon:
+Looked at on 2026-12-22 and left out, because none can pass the Lich:
 
 | Candidate | Why it is behind |
 |---|---|
-| Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the Dragon's storm; targeted spells come back from masks; no second life |
-| Dual-Cursed Oracle / Angel | Strong areas at caster level 30, but weaker than the Dragon's; War Sight rolls three dice for initiative instead of a fixed 20; one revive (Phoenix Gift), no regeneration |
-| Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the same song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |
+| Other Lich merges: Arcanist, Witch, Exploiter Wizard, Overwhelming Mage | The same two spells decide, so they land close behind. None has the Divination school's fixed 20 together with metamagic at normal speed on every cast, and the Overwhelming Mage only adds spell penetration, which Feast of Blood does not need |
+| Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the areas of the first four; targeted spells come back from masks; no second life |
+| Dual-Cursed Oracle / Angel | Scored in the form of the [Angel Oracle](angel-oracle.md). War Sight rolls three dice for initiative and does not replace a fixed 20 |
+| Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the Azata's song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |
 | Sword Saint / Mutation Warrior through Trickster to Legend | Legend is offered only right after Mythic Hero 2 and removes the mythic levels; very high initiative, no second life |
-| Overwhelming Mage / Lich | The same Lich book without Divination's fixed 20; its extra damage is mostly in targeted spells |
-| Sword Saint / Gold Dragon | The same breath, but without the Wizard's 9th-level defenses |
+| Sword Saint / Gold Dragon | The same breath, but without the Wizard's 9th-level spells |
 | Kineticists | Blasts and the damage of a kinetic blade come back from masks |
 | Devil, taken at MR8 on top of Azata or Aeon | Keeps the Azata's song but loses Incredible Might and the last superpower; its own powers are targeted or mind-affecting |
-| Other classes with the same Azata song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
+| Other classes with the Azata's song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
 
 These verdicts come from reading path features, spell lists and item effects; none of these builds was put through the kill clock.

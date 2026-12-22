@@ -1,8 +1,8 @@
 # Divination Wizard 20 / Lich MR10 — solo duel build
 
-A prepared-caster duelist. Twenty levels of plain Wizard give Forewarned: the initiative die is fixed at 20 and half the Wizard level is added on top. The Lich path merges into the Wizard spellbook, so Corrupt Magic and Absolute Death are cast at caster level 30 or more. The Skeletal Champion and finite summons screen the caster and add pressure. The whole build is one natural level 1-20 progression: no class dips, no retraining, no mods.
+First place in the [duel score sheet](duel-score-sheet.md), ahead of the Swarm as well. He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Lich.
+Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). Abilities and numbers were read from the game files or calculated from them; nothing on this page has been played as a duel. The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 
 ## At a glance
 
@@ -11,22 +11,33 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Class | Wizard 20 (no archetype), Divination school, Hare familiar |
 | Opposition schools | Enchantment and Evocation |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Wizard spellbook |
-| Race | Dhampir, Vetala-Born (Ajibachana) heritage |
-| Key numbers with the listed gear | Initiative 62; INT 40; Corrupt Magic at CL 38 with a dispel check of d20 + 42; buffs at CL 35 (dispel DC 46) |
-| Opening plan | Free-action Corrupt Magic through Razmir's Mask, then a standard-action spell |
+| Race | Aasimar, Emberkin (Peri-Blooded) heritage |
+| Key numbers with the listed gear | HP 392; initiative 61; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; DR 10/— |
+| Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,225 damage in 2 seconds to every living enemy in the area |
+| Main weakness | The undead: Feast of Blood does nothing to another Lich. The closest living opponents are the Gold Dragon and, if the silence fails, the Angel |
+
+The [Undead-bloodline Sorcerer / Lich](undead-sorcerer-lich.md) runs the same plan and has the same score. He is harder to kill in a long fight; the Wizard acts earlier, puts metamagic on every cast without losing time and does a little better in the closest duel, the one against the Gold Dragon. Take the Wizard first.
+
+## Why he wins duels
+
+- **No defense stops the damage.** Feast of Blood deals 1d6 unholy damage per caster level in a 20-foot radius. The Fortitude save only avoids the Strength damage and the bleed. No path in the field resists unholy damage except the Angel, by 10 points a hit.
+- **He heals as fast as he hits.** Each Feast gives him temporary HP equal to the largest damage it dealt. Restore Undead brings him, his skeleton and his undead summons within 100 feet to full HP.
+- **He takes the enemy's spells away.** While Deadly Magic is on, a creature hit by his spells cannot cast for 1d3 rounds. There is no save against it.
+- **Three lives.** Last Stand (12 seconds at 1 HP or more), a full Restore Undead at its last moment, and Your Phylactery, which restores all HP once when they fall below 0. His [Skeletal Champion](#lich-choices) has to go down as well.
+- **He is undead.** Immune to stun, paralysis, poison, bleed, nausea, death effects, ability damage and mind-affecting effects; Charisma instead of Constitution for HP and Fortitude.
 
 ## Character creation
 
 | Field | Choice |
 |---|---|
-| Race | Dhampir, Vetala-Born (Ajibachana): +2 DEX, +2 INT, −2 WIS, +2 Stealth, +2 Use Magic Device |
+| Race | Aasimar, Emberkin (Peri-Blooded): +2 INT, +2 CHA |
 | Class | Wizard at every level, no archetype |
 | Arcane school | Divination |
 | Arcane bond | Hare familiar: +4 initiative |
 | Opposition schools | Enchantment and Evocation |
 | Background | Pickpocket: +2 initiative |
 | Alignment and deity | Neutral Evil, Urgathoa |
-| Ability increases | INT at levels 4, 8, 12, 16 and 20 |
+| Ability increases | CHA at levels 4, 8, 12, 16 and 20 |
 | Armor and hands | No armor; staff in the main hand, off-hand empty |
 
 Preparing a spell from an opposition school uses two slots of that level. Abjuration, Conjuration, Necromancy and Transmutation hold the core spells, so none of them is opposed.
@@ -36,15 +47,19 @@ Preparing a spell from an opposition school uses two slots of that level. Abjura
 | Ability | Bought | After race | Cost |
 |---|---:|---:|---:|
 | STR | 7 | 7 | −4 |
-| DEX | 16 | **18** | 10 |
+| DEX | 16 | 16 | 10 |
 | CON | 10 | 10 | 0 |
-| INT | 17 | **19** | 13 |
-| WIS | 11 | 9 | 1 |
-| CHA | 14 | 14 | 5 |
+| INT | 14 | **16** | 5 |
+| WIS | 11 | 11 | 1 |
+| CHA | 17 | **19** | 13 |
 
-Total cost 25. After the five level-up increases, INT is 24 before equipment. The spread favors initiative over early HP, so keep distance in the early campaign and lean on summons and defensive spells. Once the Lich transformation is complete, the character is undead: CHA matters for HP, and CON no longer does.
+Total cost 25. After the five increases CHA is 24. **Charisma comes first** because an undead Lich gets his HP and Fortitude from it, and the damage of Feast of Blood depends on caster level, not on Intelligence. Intelligence only has to reach 10 + spell level: 16 plus any headband covers every spell level on time.
 
-Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaining ranks in Knowledge (World), Lore (Religion) and campaign utility.
+The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It wins the same match-ups with less room: 82% instead of 92% of the runs against the Gold Dragon.
+
+Before the Lich transformation he is an ordinary fragile Wizard with CON 10. Stay behind the party and use summons.
+
+Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaining ranks in Knowledge (World) and Lore (Religion).
 
 ### Initiative
 
@@ -56,36 +71,34 @@ Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaini
 | Pickpocket | +2 |
 | Improved Initiative | +4 |
 | Improved Initiative (Mythic) at MR10 | +10 |
-| DEX 26 (18 + belt +8) | +8 |
+| DEX 24 (16 + belt 8) | +7 |
 | Wind Breath | +4 |
-| **Total** | **62** |
+| **Total** | **61** |
 
-Forewarned needs Wizard level 20; a dip or a split class does not get it, whatever the merged caster level. The Wizard adds DEX, not INT, to initiative. A fixed 20 does not guarantee acting first against another fixed-20 character: compare totals ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)).
-
-Foretell, the Divination school's level-8 power, is an extra tool: a 30-foot aura that gives you and allies a +2 luck bonus on ability checks, attack rolls, caster level checks, saving throws and skill checks (or the matching penalty to enemies). It costs its activation action and uses. The luck bonus helps caster level checks; it does not raise real caster level, so it does not lengthen buffs or make them harder to dispel.
+Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts before the Angel, the Azata, the Trickster and the Sorcerer, and after the Swarm, the Gold Dragon and the Aeon.
 
 ## Feats
 
 | Level | Feat | Wizard bonus feat |
 |---:|---|---|
-| 1 | Spell Focus: Conjuration | Spell Focus: Necromancy |
-| 3 | **Improved Initiative** | — |
-| 5 | Selective Spell | Greater Spell Focus: Necromancy |
-| 7 | **Augment Summoning** | — |
-| 9 | **Superior Summoning** | — |
-| 10 | — | Heighten Spell |
-| 11 | Persistent Spell | — |
-| 13 | **Dispel Focus** | — |
-| 15 | **Greater Dispel Focus** | Extend Spell |
-| 17 | **Spell Focus: Abjuration** | — |
-| 19 | **Spell Specialization: Corrupt Magic** | — |
-| 20 | — | Bolster Spell |
+| 1 | **Improved Initiative** | Spell Focus: Conjuration |
+| 3 | Augment Summoning | — |
+| 5 | Superior Summoning | **Spell Focus: Necromancy** |
+| 7 | **Toughness** | — |
+| 9 | **Bolster Spell** | — |
+| 10 | — | **Empower Spell** |
+| 11 | **Spell Specialization** | — |
+| 13 | Extend Spell | — |
+| 15 | **Lightning Reflexes** | **Maximize Spell** |
+| 17 | **Iron Will** | — |
+| 19 | Great Fortitude | — |
+| 20 | — | Greater Spell Focus: Necromancy |
 
-- **Summoning chain.** Spell Focus: Conjuration unlocks Augment Summoning, which unlocks Superior Summoning. Superior Summoning adds a creature only to Summon Monster variants that already summon several creatures; it does not duplicate a single top-tier summon or the Skeletal Champion.
-- **Dispel chain.** Dispel Focus and Greater Dispel Focus each add +2 to dispel checks and stack, for +4.
-- **Corrupt Magic chain.** Corrupt Magic is an Abjuration spell. Spell Focus: Abjuration is the prerequisite for Spell Specialization, which adds +2 caster level to Corrupt Magic. Pick the specialization only once Corrupt Magic is in the merged book.
-- **No Quicken Spell feat.** It would push a 9th-level spell into a 13th-level slot this character does not have. Quickening comes from the Greater Quicken Metamagic Rod and Draven's Hat instead, and both stop at spell level 9, so neither can quicken the 10th-level Absolute Death.
-- **No Spell Penetration.** Corrupt Magic, Absolute Death, Domain of the Hungry Flesh and Negative Eruption ignore spell resistance. Deadly Magic covers the rest for a few rounds a day. The feats go to the summoning package instead.
+- **Spell Specialization** adds 2 caster levels to one spell. The spell can be changed at every level-up: use a summoning spell first and switch to **Feast of Blood** once it is in the merged book.
+- **Bolster Spell** adds 2 damage per die and costs 1 spell level by the code, 0 with Favorite Metamagic. **Empower Spell** costs 2, or 1 with its favorite.
+- The summoning feats carry the campaign. In a duel they are worth little; Dodge, Combat Casting and Blind Fight are fair replacements in Inevitable Excess.
+- **No Quicken Spell.** The rods and Draven's Hat give 7 quickened spells a day, enough for 6 rounds.
+- **No Spell Penetration.** Feast of Blood ignores spell resistance, and Deadly Magic covers the rest.
 
 ## Mythic progression
 
@@ -95,25 +108,16 @@ First Ascension: **Danse Macabre**. At MR3 choose **Lich** and merge the Wizard 
 |---:|---|
 | 1 | **Last Stand** |
 | 2 | **Improved Initiative (Mythic)** |
-| 3 | **Archmage Armor** |
-| 4 | Spell Focus (Mythic): Necromancy |
-| 5 | **Favorite Metamagic: Persistent** |
-| 6 | **Expanded Arsenal: Conjuration** |
-| 7 | **Ascendant Summons** |
-| 8 | **School Mastery: Abjuration** |
-| 9 | **Favorite Metamagic: Selective** |
-| 10 | **School Mastery: Necromancy** |
+| 3 | **Favorite Metamagic: Bolstered** |
+| 4 | **Toughness (Mythic)** |
+| 5 | **Favorite Metamagic: Empower** |
+| 6 | **School Mastery: Necromancy** (+1 caster level) |
+| 7 | Archmage Armor |
+| 8 | Lightning Reflexes (Mythic): every Reflex save rolled twice |
+| 9 | Ascendant Summons |
+| 10 | Iron Will (Mythic): every Will save rolled twice |
 
-Odd ranks are mythic abilities and even ranks are mythic feats. Each mythic version needs its ordinary feat first: Persistent Spell comes at level 11, so if MR5 arrives earlier, postpone that pick.
-
-- **Archmage Armor:** self-cast Mage Armor gains an extra armor bonus equal to your MR. It is still an armor bonus, so it does not add to Bracers of Armor.
-- **Favorite Metamagic: Persistent** makes save-based control cheaper. It does nothing for Corrupt Magic, which has no save.
-- **Favorite Metamagic: Selective** removes Selective's level increase, so Selective Domain of the Hungry Flesh fits a level-8 slot.
-- **Expanded Arsenal: Conjuration** moves your best focus and mastery package to Conjuration. Bonuses from several schools do not add up; the strongest eligible package applies. Read the final DC in the spellbook.
-- **Ascendant Summons:** summoned creatures gain half your MR + 1 (+6 at MR10) to STR, DEX, CON, WIS and CHA, and their attacks ignore all damage reduction except DR N/—. There is no INT bonus.
-- **School Mastery** adds +1 caster level to every spell of its school: Abjuration for Corrupt Magic, Necromancy for Absolute Death.
-
-Skipped on purpose: the Abundant Casting chain (more daily slots, not more actions; the slot ledger below already fits a duel), Rupture Restraints (largely covered by undead immunities and the boots), and the Enduring pair (durations already suffice for one duel).
+Odd ranks are mythic abilities and even ranks are mythic feats. Each version needs its ordinary feat first: in the campaign MR3 can come before level 9; then take Archmage Armor at MR3 and the metamagic at MR7.
 
 ### Lich choices
 
@@ -121,30 +125,28 @@ Skipped on purpose: the Abundant Casting chain (more daily slots, not more actio
 |---|---|
 | MR3 Lich power | **Deadly Magic** |
 | MR6 Lich power | **Indestructible Bones** |
-| MR9 Lich power | **Eclipse Chill** |
-| Skeletal Champion | Skeletal Marksman |
-| MR4 upgrade | Skeletal Fighter I |
+| MR9 Lich power | Eclipse Chill |
+| Skeletal Champion | **Skeletal Marksman** |
+| MR4 upgrade | **Skeletal Fighter I** |
 | MR8 upgrade | Skeletal Cleric I |
 | MR10 upgrade | Skeletal Bard I |
 
-The path also grants Lord Beyond the Grave at MR4 and the Dark Rites aura (+2 caster level) at MR5.
+The path also grants Lord Beyond the Grave at MR4, the Dark Rites aura (+2 caster level) at MR5 and a summon that grows with the rank: a Ravener Dragon for 1 minute at MR9.
 
-- **Deadly Magic:** 3 rounds per day (5 with the phylactery). While active, your spells ignore spell resistance and spell immunity, and a creature they affect cannot cast spells for 1d3+1 rounds. It does not bypass Spell Turning ([see the mask notes](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)).
-- **Indestructible Bones:** DR 10/— plus a −2 attack curse. DR does not stack: with Stoneskin's DR 10 you still have DR 10, not 20.
-- **Eclipse Chill:** 3 rounds per day of an extra rider on your spells. It still needs a valid target and its own trigger.
-- **Not taken:** Withering Life (undead and prepared enemies are often immune to ability damage) and Magic Devourer (it needs the enemy to fail an SR check; its SR 25 + MR, 35 at MR10, loses to a strong penetration bonus, and no-SR spells never trigger it).
-
-The skeleton's Cleric and Bard books use the skeleton's own caster level and slots, not the Lich's. It needs WIS 15 to cast 5th-level Cleric spells, so give it an owned +8 mental headband (base WIS 8). Bard spells use its CHA; keep it out of armor that adds spell failure.
+- **Deadly Magic:** a toggle with 3 rounds a day, 5 with the phylactery. A round is used up when it starts. While it is on, his spells ignore spell resistance and spell immunity, Magic Nullification included, and every creature they affect cannot cast for 1d3 rounds. The game text says 1d3+1; the files say 1d3. It stops spells, scrolls and spell-like abilities, not potions, breath weapons or attacks. It does not get past Spell Turning ([mask notes](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)).
+- **Indestructible Bones:** DR 10/— and a −2 attack curse on whoever hits him.
+- **Eclipse Chill:** 3 rounds a day; a failed Fortitude save against his spells blinds the target. An extra, not part of the numbers.
+- **Skeletal Marksman:** level 22 at MR10 with a full base attack bonus, about 7 arrows in 6 seconds. In this build his bow is the lawful weapon that ends an [Azata's song](azata-paladin.md). The Cleric upgrade needs WIS 15, so give him a spare mental headband.
 
 ## Spells
 
 ### Learning route
 
-Two spells per Wizard level (seven at level 1: three plus the INT modifier of +4). Lich spells come automatically with the merged path. Copy more Wizard spells from scrolls when you find them.
+Two spells per Wizard level (six at level 1: three plus the INT modifier of +3). Lich spells, Feast of Blood and Restore Undead among them, come automatically with the merged path. Copy more Wizard spells from scrolls when you find them.
 
 | Wizard level | Spells learned |
 |---:|---|
-| 1 | Mage Armor, Shield, Grease, Reduce Person, Vanish, Expeditious Retreat, True Strike |
+| 1 | Mage Armor, Shield, Grease, True Strike, Vanish, Expeditious Retreat |
 | 2 | Ray of Enfeeblement, Protection from Evil |
 | 3 | Mirror Image, False Life |
 | 4 | Blur, Resist Energy |
@@ -155,152 +157,179 @@ Two spells per Wizard level (seven at level 1: three plus the INT modifier of +4
 | 9 | Echolocation, Break Enchantment |
 | 10 | Summon Monster V, Animal Growth |
 | 11 | Greater Dispel Magic, True Seeing |
-| 12 | Greater Heroism, Circle of Death |
-| 13 | Summon Monster VII, Waves of Exhaustion |
-| 14 | Legendary Proportions, Create Undead |
-| 15 | Mind Blank, Seamantle |
+| 12 | Greater Heroism, Undeath to Death |
+| 13 | Summon Monster VII, **Caustic Eruption** |
+| 14 | Waves of Exhaustion, Create Undead |
+| 15 | **Seamantle**, Mind Blank |
 | 16 | Frightful Aspect, Protection from Spells |
 | 17 | **Foresight, Fiery Body** |
-| 18 | **Summon Monster VIII, Summon Monster IX** |
-| 19 | Mind Blank, Communal; Wail of the Banshee |
+| 18 | Tsunami, Summon Monster IX |
+| 19 | Summon Monster VIII, Wail of the Banshee |
 | 20 | Clashing Rocks, Greater Shadow Conjuration |
-
-The route learns no Evocation spells, and from Enchantment only Heroism and Greater Heroism, which are worth their double slot cost on the main character. Legendary Proportions is for living summons; it does not work on the undead Lich or the skeleton. Freedom of Movement and Death Ward are not on the Wizard list: use scrolls or potions.
 
 ### Duel preparation
 
-The Divination specialist slot at each level accepts only Divination spells, so it cannot hold Corrupt Magic or a summon.
+INT 32 at rest: 16 base + 8 mask (enhancement) + 6 staff (untyped) + 2 Draven's Hat (profane). At caster level 30 the Wizard table gives four slots at levels 1 to 9 and two at level 10; with the bonus slots that is 7 at levels 1 to 3, 6 at levels 4 to 7, 5 at levels 8 and 9 and 3 at level 10, plus one Divination slot at each level from 1 to 9.
 
-| Level | Prepare |
-|---:|---|
-| 1 | Mage Armor, Shield, Grease, a movement spell |
-| 2 | Mirror Image (several), Resist Energy |
-| 3 | Haste; Resist Energy, Communal; Dispel Magic |
-| 4 | Greater Invisibility, Dimension Door, Stoneskin |
-| 5 | Echolocation, Break Enchantment, summons |
-| 6 | Greater Dispel Magic, True Seeing, Greater Heroism (two slots), Bone Shield |
-| 7 | Summon Monster VII, Waves of Exhaustion, Feast of Blood |
-| 8 | Mind Blank, Seamantle, Protection from Spells, Selective Domain of the Hungry Flesh, Summon Monster VIII |
-| 9 | **Corrupt Magic ×3**, Foresight, Fiery Body, Negative Eruption, Summon Monster IX |
-| 10 | **Absolute Death**, as many as the merged book allows |
-
-The Lich spells sit at these merged-book levels: Bone Shield 6, Feast of Blood 7, Domain of the Hungry Flesh 8, Corrupt Magic 9, Negative Eruption 9, Absolute Death 10.
-
-### Slot ledger at levels 8 and 9
-
-Count permanent INT at rest. Base INT 24 + Razmir's Mask +8 (enhancement) + Sin Mage's Staff +6 (untyped) + Draven's Hat +2 (profane) = **INT 40**. A second +8 enhancement item would not stack with the mask.
-
-At caster level 30 the Wizard table gives four base slots at levels 8 and 9; INT 40 adds two more at each, for **six open slots per level plus one Divination slot**.
-
-| Level | Six open slots | Divination slot |
+| Level | Open slots | Divination slot |
 |---:|---|---|
-| 8 | Mind Blank, Seamantle, Protection from Spells, Selective Domain of the Hungry Flesh, Summon Monster VIII ×2 | A Divination spell, or a heightened one |
-| 9 | Fiery Body, Corrupt Magic ×3, Negative Eruption, Summon Monster IX | **Foresight** |
-| 10 | Absolute Death, as the merged-book screen shows | — |
+| 10 | **Feast of Blood**, Bolstered and Maximized ×3 | — |
+| 9 | Fiery Body; Negative Eruption; **Feast of Blood**, Bolstered, Empowered and Extended ×3 | **Foresight** |
+| 8 | **Feast of Blood**, Bolstered and Empowered ×4; Seamantle | Any |
+| 7 | **Feast of Blood**, Bolstered ×4; **Restore Undead** ×2 | Any |
+| 6 | Bone Shield ×2, True Seeing for the skeleton, Undeath to Death ×2 (against another Lich), Greater Dispel Magic | **True Seeing** |
+| 5 | Break Enchantment, Echolocation, Summon Monster V, free picks | Any |
+| 4 | Stoneskin for the skeleton, Dimension Door ×2, Greater Invisibility, free picks | Any |
+| 3 | Haste ×2; Resist Energy, Communal; Dispel Magic, free picks | Any |
+| 2 | Mirror Image ×4, Resist Energy, False Life, Blur | Any |
+| 1 | Mage Armor, Shield, True Strike ×3, Protection from Evil, Grease | Any |
 
-Without the staff and hat (INT 32) there are five open slots per level: drop one Summon Monster VIII and the Summon Monster IX. Spells cast during preparation are spent; they do not come back before initiative.
-
-### Metamagic
-
-- **Extend:** timed defenses and summons.
-- **Persistent:** save-based control only; Corrupt Magic has no save.
-- **Selective:** only on eligible area spells; test whether a lingering area really spares your summons.
-- **Bolster:** compatible damage spells.
-- Absolute Death is already level 10: no metamagic version fits a higher slot.
+- With both favorites, Bolstered costs nothing and Empower one level: a Bolstered and Empowered Feast fits a level-8 slot, which a Greater Quicken rod can still quicken. Extend and Maximize only fill the higher slots.
+- **Restore Undead** is a level-7 spell. Even 1 copy keeps every verdict of the [kill clock](duel-score-sheet.md#kill-clock), and 2 leave room for a mistake.
+- **Corrupt Magic** and **Absolute Death** (levels 9 and 10) are targeted. An opponent with Razmir's Mask sends them back. Prepare them for the campaign, not for a duel.
 
 ## Equipment
 
-Declare the loadout before initiative; an alternative replaces the default in its slot ([equipment rules](duel-rules-and-mechanics.md#equipment-access)).
+Every item is within the copies one playthrough gives ([item availability](item-availability.md)).
 
 | Slot | Item | What it gives this build |
 |---|---|---|
-| Head | **Draven's Hat** | +2 profane INT; Haste and Slow are cast quickened; once per day it quickens any spell up to level 9. Non-good wearers only. |
-| Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; the first spell each round is a free action; Spell Turning; immunity to Divination information spells. |
-| Body | **Cloth of Heavy Fortification** | 75% chance to negate critical hits and sneak attacks; a backup if Bone Shield and Fiery Body are dispelled. The Robe of the Seven Sins has no counted copy ([item availability](item-availability.md)). |
+| Head | **Draven's Hat** | +2 profane INT; Haste and Slow are cast quickened; once a day it quickens any spell up to level 9. Non-good wearers only |
+| Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; the first spell every 6 seconds is free; Spell Turning |
+| Body | Cloth of Heavy Fortification | 75% chance to negate critical hits, if Bone Shield and Fiery Body are dispelled |
 | Main hand | **Sin Mage's Staff** | +3 caster level, +1 spell DC, +6 untyped INT |
-| Off-hand | Empty | — |
-| Neck | **Wind Breath** | +4 morale initiative |
-| Wrists | **Your Phylactery** (wrist form) | Lich only. +2 uses of Deadly Magic, and once per day, when your HP falls below 0, it is restored to full. The wrist form comes from giving up the inscribed bracers in the Darkest Ritual (Act 5); the other forms are an amulet, a dagger and a longsword. |
-| Cloak | Flawless Cloak of Resistance +7 | Resistance bonus on saves |
-| Gloves | **Gloves of Enduring Wizard** | 20 temporary HP for 1 minute whenever you cast a spell of level 7 or higher |
-| Belt | **Flawless Belt of Physical Perfection +8** | +8 DEX for initiative (CON does nothing for an undead Lich) |
-| Boots | **Boots of Perfect Grounding** | Immunity to electricity, stun and stagger |
-| Rings | **Ring of Protection +6** + **Ring of Evasion** | +6 deflection; Evasion on a successful Reflex save. The Ring of Triumphant Advance has no counted copy. |
-| Rods | Greater Quicken, Extend, Grandmaster's Rod | Finite charges; Greater Quicken works up to spell level 9, the ordinary Extend rod up to level 6; Grandmaster's Rod empowers and maximizes three spells a day. No Greater Persistent rod exists in the game data. |
+| Second weapon set | Axiomatic Bleed Heavy Crossbow +5 | A lawful weapon every Wizard can use: True Strike and 1 shot, if the skeleton is down |
+| Neck | Wind Breath | +4 morale initiative |
+| Wrists | **Your Phylactery** (wrist form) | Lich only. +2 rounds of Deadly Magic; once a day, when HP fall below 0, they are restored to full. The wrist form comes from giving up the inscribed bracers in the Darkest Ritual (Act 5) |
+| Cloak | Flawless Cloak of Resistance +7 | +7 on saves |
+| Gloves | Embroidered Gloves | +3 luck on AC and saves |
+| Belt | Flawless Belt of Physical Perfection +8 | +8 DEX |
+| Boots | Boots of Perfect Grounding | Immunity to electricity, stun and stagger |
+| Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection |
+| Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 1 free | 6 spells empowered and maximized; 6 quickened spells of level 9 or lower |
+| Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
 
-Alternatives, each replacing its slot:
+A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported. The clock hardly notices: every verdict stays the same with 1 rod of each kind.
 
-- **Goggles of Pure Sight** (glasses) replace Razmir's Mask. Then wear a +8 mental headband instead of Draven's Hat and recompute INT and slots.
-- **Heartstone of the Night Hag Queen** (neck) replaces Wind Breath: +7 natural armor enhancement, SR 38 and +3 spell DC, at the cost of 4 initiative. Spell DC does not help dispel checks.
-- A Flawless Headband's Mind-Affecting immunity is redundant on an undead Lich, and its +8 does not stack with the mask.
+## Numbers
 
-Razmir's Mask and Razmir's Ring are alternative quest rewards. Items are capped at the copies one playthrough gives ([item availability](item-availability.md)); campaign boons that are not items, such as Nocticula's Profane Ascension or Storyteller boons, are not supplied by that rule.
+| Value | Sum |
+|---|---|
+| HP 392 | 82 (d6) + 220 (CHA 32, +11 a level) + 50 mythic + 20 Toughness + 20 Toughness (Mythic) |
+| CHA 32 | 17 + 2 race + 5 levels + 8 mask |
+| Caster level of Feast of Blood 38 | 30 merged + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization |
+| Fortitude / Reflex / Will | about 29 / 27 / 28; Reflex and Will rolled twice; Evasion |
+| AC | about 48; 8 more from Seamantle against foes without Freedom of Movement |
+| Concentration | d20 + 47 against 10 + spell level + half the damage |
 
-## Casting numbers
+| Feast of Blood | Slot | Damage to each living enemy in 20 feet |
+|---|---:|---:|
+| Bolstered, with the Grandmaster's Rod | 7 | **456** |
+| Bolstered and Empowered | 8 | 313 on average |
+| Bolstered and Maximized | 10 | 304 |
+| Bolstered | 7 | 209 on average |
 
-Merged caster level: Wizard 20 + MR10 = **CL 30**.
-
-| Spell | Caster level with the listed gear | Check or effect |
-|---|---|---|
-| Corrupt Magic | 30 + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization = **38** | Dispel check d20 + 38 + 4 (Dispel Focus chain) = **d20 + 42** against 11 + each buff's caster level |
-| Absolute Death | 30 + 2 + 3 + 1 School Mastery = **36** | Will save or die; on a successful save, 10 damage per caster level (360) |
-
-Check the combat log for every bonus: if Dark Rites is off or an item bonus is missing, the numbers drop. Spell DC bonuses never raise a dispel check.
-
-Corrupt Magic works like a targeted dispel with no caster level cap. It keeps removing spell buffs from the highest spell level down, with a separate roll for each, and gives the target −1 on attack and damage rolls, saving throws and AC for every effect removed. It removes only spell effects: not class features, feats or items. Absolute Death has long range and no spell resistance check. See [dispel checks](duel-rules-and-mechanics.md#dispel-checks) for the full rule.
+A Swarm-that-Walks body takes half as much again from every area. An Azata with her area defense takes half. Dragon Pride halves the next 10 hits.
 
 ## Combat plan
 
-### Before initiative
+### Before contact
 
-1. Rest and prepare.
-2. Cast the long defenses: Mage Armor, Mind Blank, Foresight, Seamantle, sensory and energy protection.
-3. Summon the finite group late enough that it lasts the fight, then buff it once it exists.
-4. Cast the shortest buffs last: Shield or Bone Shield (both give a shield bonus, so only the higher counts), Fiery Body (critical and stun immunity; it is a polymorph, so not together with Frightful Aspect), Stoneskin.
-5. Start the duel without pausing any timer. Summon Monster VII to IX take a full round each, during preparation too.
+1. Long buffs: Mage Armor, Foresight, True Seeing on himself and on the skeleton, communal Resist Energy.
+2. Buffs of about half an hour: Seamantle, Bone Shield, Fiery Body.
+3. Short ones in sight of the enemy: the path summon (1 minute), Mirror Image, Haste through Draven's Hat.
+4. Put a Grandmaster's Rod on, open the Feast versions on the action bar and let the skeleton stand 30 feet to the side, out of the areas meant for him.
 
-Place the skeleton and summons on your side of the gap. They can screen, flank, attack and cast on their own turns, but they do not stop teleports or interrupt casting.
+Buffs that take an action are lost time once the fight has started. Keep Restore Undead on the bar next to Feast of Blood.
 
-### Opening turns
+### Opening, real time with pause
 
-Each line assumes the mask's free spell is available and the resources remain ([action economy](duel-rules-and-mechanics.md#action-economy)).
+Pause as soon as he can act, about 2 to 5 seconds after contact, and give the orders in this order. The mask's free cast goes to the first ability used, so the free spell comes first.
 
-| Situation | Free (mask) | Swift | Standard and move, or full round |
-|---|---|---|---|
-| Turn 1; the enemy depends on removable buffs and targeting is safe | **Corrupt Magic** | Deadly Magic if the next spell benefits | **Standard:** Absolute Death if its save and the enemy's death guards make it worth it, otherwise control or damage. **Move:** keep distance. |
-| Turn 1; the enemy's Spell Turning is still unresolved | A needed self-buff | Keep it, or a limited power | **Standard:** a ground-targeted area such as Selective Domain of the Hungry Flesh. **Move:** away from melee. |
-| Adding a big summon | — | Greater Quicken Rod: Summon Monster VIII or IX as a swift action | **Standard:** another spell. **Move:** reposition. Without the rod, the summon takes the full round. |
-| No mask free spell | — | Greater Quicken Rod: Corrupt Magic if targeting is safe | **Standard:** one other spell. **Move:** reposition. |
-| Your critical immunity was stripped | **Bone Shield** | Quicken one more key defense | **Standard:** pressure or recovery. **Move:** keep spacing. |
-| The enemy is under Trick Fate | More safe dispels or a defense | A power or quickened spell | Pressure without save-based spells; Trick Fate sets their saves to 20. |
-| The enemy's Last Stand is active | Defense or movement | A limited action | Keep control and distance until it ends; Absolute Death is not shown to bypass it. |
+| Order | Action | Effect |
+|---:|---|---|
+| 1 | **Deadly Magic** on | The enemy's spells stop with the first hit |
+| 2 | Free: Bolstered **Feast of Blood** with the Grandmaster's Rod | 456, at once |
+| 3 | Swift: Bolstered and Empowered Feast with the Greater Quicken rod | 313, at once |
+| 4 | Standard: Bolstered Feast with the Grandmaster's Rod | 456, after 2 seconds |
+| 5 | Skeleton: attack the main character | Arrows for the whole fight |
 
-### Matchups
+Aim the area at a point so that it covers everybody; it hurts only enemies. Then:
 
-- **Sword Saint:** keep at least one critical-immunity source (Bone Shield or Fiery Body) up at all times. Normal weapon damage still lands while it works.
-- **Another caster:** protect your ability to act, and restore only the defenses that matter most after an enemy dispel.
-- **Summoner or Swarm:** compare area removal with going for the summoner. Your own living summons can be hurt by your negative-energy and area spells.
+- **Every 6 seconds:** pause when the free cast is ready again. Free Feast, swift Feast, standard Feast.
+- **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast.
+- **His own Last Stand runs:** keep casting. Use Restore Undead in its last half second.
+- **The enemy's Last Stand runs (12 seconds):** damage does nothing, but temporary HP still come in. Save the rods. Start a standard cast 2 seconds before it ends and keep the free and the quickened Feast for the moment it is over.
+- **Deadly Magic:** turn it off when the enemy is silenced and no other cast follows in this round. Renew it before the silence runs out.
+
+### Against each kind of opponent
+
+| Opponent | What changes |
+|---|---|
+| Caster (Angel, Aeon, Trickster) | Silence decides: Deadly Magic with the first cast, and one Feast with it before every silence ends |
+| Angel Oracle | She has to be killed twice. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
+| Swarm-that-Walks | Center the area between the bodies. All of them reach Last Stand in the first seconds and lose it together 12 seconds later. Magic Nullification does not stop spells cast with the Grandmaster's Rod or under Deadly Magic |
+| Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
+| Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic also stops Dragon Might and his own spells, not the breath |
+| Another Lich | Feast of Blood does nothing. Silence him first with Undeath to Death under Deadly Magic: a silenced Lich cannot restore himself. Then Caustic Eruption, Tsunami, arrows and the summons |
+
+## Match-ups
+
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, not played duels.
+
+| Opponent | He needs | The opponent needs | Verdict |
+|---|---:|---:|---|
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | — | — | Close; not in the clock. The Wizard acts first |
+| [Angel Oracle](angel-oracle.md) | 31 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 38 against 41 seconds, nearly even |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 17 s | 24 s | Likely win, the closest one: he loses about 1 run in 12 |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
+| [Undying Azata](azata-paladin.md) | 14 s | 44 s | Clear win with a lawful weapon, clear loss without one |
+| [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 85 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 64 s | Clear win: no save, so Trick Fate does not help |
+
+## What beats him
+
+- **Another Lich who acts first** and silences him. A Lich against a Lich was not calculated.
+- **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
+- **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.
+- **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
+- **Undead and constructs** in general: his best spell does nothing to them.
+- **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
+
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 89% of the runs against every living opponent except the Angel, who would then win two of three ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+
+## Solo bosses on Unfair
+
+A side note; the duel decides this ranking. Feast of Blood ignores the high saves and the spell resistance of Unfair bosses, and Restore Undead heals him to full every 6 seconds, so a single living boss suits him. He carries about 16 big casts, he needs a rest after a long fight, and undead or construct bosses leave him with summons. The [Undying Azata](azata-paladin.md#solo-bosses-on-unfair) is the safer choice there. The builds made for bosses are on the [PvE page](pve-boss-builds.md).
 
 ## Limits and open questions
 
-- Spell Turning on an enemy mask may reflect targeted Corrupt Magic, Greater Dispel Magic or Absolute Death; spell resistance does not matter to it. Untested: area spells, self-cast spells, and two masks against each other.
-- Absolute Death is not shown to bypass Last Stand; the code points the other way. Test before relying on it.
-- Whether Razmir's Mask turns a full-round Summon Monster VIII or IX into a free action has not been checked in the current turn-based screen; budget the full round until it is.
-- Whether Selective Domain of the Hungry Flesh spares your summons is untested.
+**Test these three first.** All of them were read from the code and the data; nobody has seen them in game:
+
+1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (37% and 21%) and the one against the Azata gets closer (77%).
+2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
+3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the others do not.
+
+Other limits:
+
+- The number of Feast and Restore Undead copies is fixed before the fight. The spontaneous Sorcerer does not have this problem.
+- The skeleton's numbers (about 260 HP, +39 to hit, 15 damage an arrow) are estimates. Without him the verdicts stay the same.
+- Seamantle's cover bonus does not count against opponents with Freedom of Movement.
+- **Checked and left out:** the Ring of Circumstances (+2 to several scores) stands only in a vendor list that nothing in the game uses, so there is no copy of it.
 
 ## Sources
 
-Checked against Steam build 20212986 (see [verification](duel-rules-and-mechanics.md#sources-and-verification)). Blueprint paths are inside `blueprints.zip` in the game folder.
+Checked against Steam build 20212986 ([verification](duel-rules-and-mechanics.md#sources-and-verification)). Blueprint paths are inside `blueprints.zip` in the game folder.
 
 | Data | What it supports |
 |---|---|
+| `Mythic/Lich/LichSpells/FeastOfBlood.jbp`, `RestoreUndead.jbp`, `NegativeEruption.jbp` | Damage, area, no save for the damage, temporary HP; full heal within 100 feet; allowed metamagic |
+| `Mythic/Lich/LichUniqueAbilities/DeadlyMagic/` | Rounds a day, silence on every affected target, no save |
+| `MetamagicHelper.DefaultCost`, `RuleApplyMetamagic`, `AbilityData.RequireFullRoundAction` | Metamagic costs and favorites; prepared metamagic keeps the normal casting time |
+| `Classes/Pets/MythicLichSkeletonPets/`, `AddPet` | Skeletal Champion: level by rank, feats, weapon |
 | [Razmir's Mask](https://wrath.bubbleprints.dev/bp/get/9338510a8d5c4b43b1284470b706128d?strings=true), [mask feature](https://wrath.bubbleprints.dev/bp/get/13d5818737694021b001641437a4ba29?strings=true), [free-cast marker](https://wrath.bubbleprints.dev/bp/get/40d4548a8b1f42ba92f70fcc1c50b491?strings=true) | Glasses slot, Spell Turning and the free spell |
-| [Corrupt Magic](https://wrath.bubbleprints.dev/bp/get/6fd7bdd6dfa9dd943b36d65faf97ac41?strings=true) (`Mythic/Lich/LichSpells/CorruptMagic.jbp`) | Abjuration, spell buffs only, no caster level cap, removes every buff it beats |
-| [Absolute Death](https://wrath.bubbleprints.dev/bp/get/7d721be6d74f07f4d952ee8d6f8f44a0?strings=true), [Last Stand standby](https://wrath.bubbleprints.dev/bp/get/c5455f88975e16648b4abc47a28fa120?strings=true) | Save branches; the health guard is present before Last Stand visibly triggers |
 | [Wizard spell table](https://wrath.bubbleprints.dev/bp/get/78bb94ed2e75122428232950bb09e97b?strings=true) | Base slots at caster level 30 |
-| [Summon Monster VIII](https://wrath.bubbleprints.dev/bp/get/d3ac756a229830243a72e84f3ab050d0?strings=true), [Summon Monster IX](https://wrath.bubbleprints.dev/bp/get/52b5df2a97df18242aec67610616ded0?strings=true) | Full-round casting flag on every variant; Quicken allowed |
-| [Ascendant Summons buff](https://wrath.bubbleprints.dev/bp/get/3db4a1f9ffa46e7469f817bced1a0df2?strings=true), [Superior Summoning](https://wrath.bubbleprints.dev/bp/get/0477936c0f74841498b5c8753a8062a3?strings=true) | Summon bonuses |
-| [Expanded Arsenal](https://wrath.bubbleprints.dev/bp/get/f137089c48364014aa3ec3b92ccaf2e2?strings=true), [Favorite Metamagic: Selective](https://wrath.bubbleprints.dev/bp/get/3cdc012185334b7da4ed42c6fcc948cf?strings=true) | Focus transfer and the metamagic prerequisite |
 | [Sin Mage's Staff](https://wrath.bubbleprints.dev/bp/get/a37d1e737e21433392b8292e2810906c?strings=true), [Draven's Hat](https://wrath.bubbleprints.dev/bp/get/b3894ce33c4c0ce4abf0dbcff0d6729f?strings=true), [Wind Breath](https://wrath.bubbleprints.dev/bp/get/de1d3eee66d7cff478b55384dcbd735d?strings=true) | Untyped and profane INT; +4 morale initiative |
 | `World/Encounters/Ziggurat/Items/PlayersPhylactery*Item.jbp`, `World/Dialogs/c5/Mythic_Lich/TheDarkestRitual/` | The four phylactery forms and the ritual choice |
-| `Equipment/SpecialEditions/UniquePF2/BackersItems/WizardHat/DravensHatBuff.jbp` | Draven's Hat quickening stops at spell level 9 |
+| `Weapons/Items/UniquePF2/Chapter4/DeadeyeItem.jbp`, `Weapons/Items/TotalPlus7/AxiomaticBleedHeavyCrossbowPlus5.jbp` | The two lawful weapons |
+| `Classes/Basic/`, `Mythic/MythicAbilities/FavoriteMetamagic*.jbp` | Feat and mythic prerequisites |

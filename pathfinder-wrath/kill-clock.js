@@ -21,12 +21,14 @@
 //                             no-temp           Feast of Blood gives no temporary HP
 //                             no-incorporeal    the Sorcerer has no Incorporeal Form
 //                             plain-feasts      no Bolster Spell and no Empower Spell: every Feast of Blood is a plain level-7 spell
+//                             one-restore       only 1 Restore Undead prepared (the Wizard)
 //                             no-pet            the Skeletal Champion does nothing and does not count
 //                             no-apotheosis     damage can stop the Sorcerer's standard casts
 //                             intelligence-lich the Wizard Lich as his guide had him before: INT first, 252 HP
 //         about the others    no-pride          the Gold Dragon without Dragon Pride
 //                             no-kill-words     the Angel's Word spells do not kill
 //                             no-phoenix        the Angel's Phoenix Gift does not work
+//                             no-rebirth        the Angel does not come back 1 round after her death
 //                             radiant-ground    the Angel stands in her own Radiant Ground from the start
 //                             no-zero-state     the Aeon casts no Zero State
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
@@ -52,11 +54,11 @@ const PLAIN = CHECK.has('plain-feasts'), LAWFUL = !CHECK.has('no-lawful-weapons'
 // Slots of a Lich: s7 bolstered Feasts of Blood or Restore Undead, s8 and s9 bolstered and empowered Feasts (s9 also Negative Eruption), s10 the same but too high for a quicken rod
 const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: true, noCritical: true, evasion: true, trueSeeing: true, drW: 10, drO: 10, images: 8, phylactery: !CHECK.has('no-phylactery'), gm: GM, rods: QUICK + 1, deadly: CHECK.has('no-silence') ? 0 : 5 };
 const MAIN = {
-  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 412, temp: 76, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), ac: 62, sv: { F: 30, R: 26, W: 26 }, rollReflexTwice: true, s7: 8, s8: 8, s9: 6, s10: 3, cl: 38, concentration: CHECK.has('no-apotheosis') ? [50, 7] : null }),
+  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 392, temp: 76, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), ac: 59, sv: { F: 29, R: 28, W: 29 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 6, s10: 3, cl: 38, concentration: CHECK.has('no-apotheosis') ? [50, 7] : null }),
   Lich: () => (CHECK.has('intelligence-lich')
-    ? { ...LICH, init: 62, hp: 252, temp: 72, ac: 45, sv: { F: 24, R: 24, W: 25 }, s7: 7, s8: 6, s9: 5, s10: 4, cl: 36, concentration: [51, 8] }
-    : { ...LICH, init: 62, hp: 412, temp: 76, ac: 45, sv: { F: 30, R: 26, W: 26 }, rollReflexTwice: true, s7: 6, s8: 5, s9: 2, s10: 3, cl: 38, concentration: [48, 8] }),
-  Angel: () => ({ init: 6 + d20(), hp: 373, heal: CHECK.has('radiant-ground') ? 56 : 0, noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, sv: { F: 53, R: 50, W: 54 }, ac: 59, trueSeeing: true, phoenix: !CHECK.has('no-phoenix'), renewals: CHECK.has('no-phoenix') ? 0 : 2, storms: 8, words: 8, persistent: 5, heals: 6, potions: 6, gm: GM, rods: QUICK, concentration: [45, 8] }),
+    ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, cl: 36, concentration: [50, 8] }
+    : { ...LICH, init: 61, hp: 392, temp: 76, ac: 48, sv: { F: 29, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, cl: 38, concentration: [47, 8] }),
+  Angel: () => ({ init: 9 + d20(), hp: 353, heal: CHECK.has('radiant-ground') ? 56 : 0, noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, sv: { F: 49, R: 46, W: 51 }, ac: 57, trueSeeing: true, phoenix: !CHECK.has('no-phoenix'), rebirth: !CHECK.has('no-rebirth'), renewals: CHECK.has('no-phoenix') ? 0 : 2, storms: 8, words: 8, persistent: 5, heals: 6, potions: 6, gm: GM, rods: QUICK, concentration: [44, 8] }),
   Azata: () => ({ init: 12 + d20(), hp: 314, heal: 45, regeneration: !CHECK.has('no-regeneration'), songEnds: between(45, 58), refills: 8, noNegative: true, drW: 5, drO: 15, areaTaken: 0.5, fortification: 0.75, sv: { F: 41, R: 34, W: 38 }, rollTwice: true, ac: 42, trueSeeing: true, walk: 2.2, layOnHands: 19 }),
   Swarm: () => ({ init: 78, hp: CHECK.has('small-kit') ? 388 : 428, heal: 20, swarm: true, evil: true, areaTaken: 1.5, fortification: 0.75, evasion: true, noNegative: !CHECK.has('no-death-ward'), sv: { F: 38, R: 41, W: 43 }, ac: 54, trueSeeing: true, images: 4, attacks: 4, damage: 41 }),
   Dragon: () => ({ init: 66, hp: 375, temp: 20, noNegative: true, noFire: true, noCritical: true, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 8, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 4, caustics: 4, potions: 6, gm: GM }),
@@ -81,24 +83,32 @@ const LICHES = ['Sorcerer', 'Lich'];
 const NEAR = CHECK.has('spread-swarm') ? { 0: 0.25, 20: 0.35, 30: 0.4, 40: 0.5 } : { 0: 0.5, 20: 0.8, 30: 0.9, 40: 0.95 };
 
 // ---------- life, damage and saves ----------
-const guarded = (u, t) => u.lastStand === 'active' && u.guardEnds > t;
+const guarded = (u, t) => (u.lastStand === 'active' || u.away) && u.guardEnds > t;
 
 function save(u, kind, dc, t) {
   if (u.trickFate > t) return true;
   const bonus = u.sv[kind] + (u.stormBlessing > t ? 10 : 0);
   const once = () => { const r = d20(); return r === 20 || (r !== 1 && r + bonus >= dc); };
-  return u.rollTwice || (kind === 'R' && u.rollReflexTwice) ? once() || once() : once();
+  return u.rollTwice || (kind === 'R' && u.rollReflexTwice) || (kind === 'W' && u.rollWillTwice) ? once() || once() : once();
+}
+
+// Death. The Enlightened Philosopher comes back once with all HP and without her spell effects: 1 round dead, 1 more round untargetable and unable to act
+function die(u, t) {
+  if (!u.rebirth) { u.dead = true; return; }
+  Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, phoenix: false, incorporeal: false, displaced: false });
+  for (const s in u.sv) u.sv[s] -= 11; // Bestow Grace of the Champion
 }
 
 function settle(u, t) {
   if (u.dead) return;
+  if (u.away) { if (t < u.guardEnds) return; u.away = false; u.hp = u.max; u.silenced = 0; return; }
   if (u.lastStand === 'ready' && u.hp < 0.05 * u.max) { u.lastStand = 'active'; u.guardEnds = t + 12; u.hp = Math.max(u.hp, 1); return; }
   if (u.lastStand === 'active') { if (t < u.guardEnds) { u.hp = Math.max(u.hp, 1); return; } u.lastStand = 'used'; }
   if (u.hp <= 0 && u.phoenix) { u.phoenix = false; u.hp = u.max; return; }
   const sings = u.regeneration && u.songEnds > t;
   if (sings && !(u.suppressed > t)) return;
   if (u.hp <= 0 && u.phylactery) { u.phylactery = false; u.hp = u.max; return; }
-  if (u.hp <= (u.regeneration ? -44 : 0)) u.dead = true;
+  if (u.hp <= (u.regeneration ? -44 : 0)) die(u, t);
 }
 
 // A kill effect: uses up Last Stand first (1 HP and its 12 s), then kills through regeneration and Phoenix Gift
@@ -107,11 +117,11 @@ function kill(u, t) {
   if (u.dead || guarded(u, t)) return;
   if (u.lastStand === 'ready') { u.lastStand = 'active'; u.guardEnds = t + 12; u.hp = 1; return; }
   if (u.phylactery) { u.phylactery = false; u.hp = u.max; return; }
-  u.dead = true;
+  die(u, t);
 }
 
 function hurt(u, amount, how, t) {
-  if (u.dead || amount <= 0 || u.inPit > t) return 0;
+  if (u.dead || u.away || amount <= 0 || u.inPit > t) return 0;
   if (how.living && u.undead) return 0;
   if (how.type === 'physical') {
     if (u.edict > t || (how.weapon && u.swarm)) return 0;
@@ -275,7 +285,8 @@ function duel(first, second) {
       if (dealt > 0 && !CHECK.has('no-temp')) b.temp = dealt;
       return true;
     };
-    const restore = () => { if (!canRestore) return false; if (b.s7 > 0) b.s7--; else if (b.s8 > 0) b.s8--; else return false; for (const u of me.bodies) if (!u.dead) u.hp = u.max; return true; };
+    const restore = () => { if (!canRestore) return false; if (b.restores !== undefined) { if (b.restores <= 0) return false; b.restores--; } else if (b.s7 > 0) b.s7--; else if (b.s8 > 0) b.s8--; else return false; // prepared copies, or any open slot of the Sorcerer
+      for (const u of me.bodies) if (!u.dead) u.hp = u.max; return true; };
     const eruption = () => { if (b.s9 <= 0) return false; b.s9--; silence(); area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
     const worthIt = isOpen(x) || (b.temp < 0.2 * b.max && b.hp < 0.8 * b.max); // against a guarded target only for the temporary HP
 
@@ -300,13 +311,13 @@ function duel(first, second) {
       const me = b.side, foe = me.foe, dice = foe.main.undead ? 10 : foe.main.evil ? 8 : 6; // Storm of Justice: the die depends on the target
       const plain = 33 * (dice + 1) / 2 + 2 * dice, strong = 35 * dice * 1.5;
       const storm = (gm, metamagic) => { b.storms--; if (gm) b.gm--; const damage = gm ? strong + (metamagic ? 105 : 0) : plain + (metamagic ? 70 : 0); area(me, damage, damage, null, 0, 'holy', 30, { gm }); }; // Bolstered on free and quickened casts
-      // Blasphemy, Dictum, Holy Word or Word of Chaos, whichever fits: 40 feet around her, Will DC 41 (2 of it Unfailing Beacon), saves 3 lower through Piercing Rays
+      // Blasphemy, Dictum, Holy Word or Word of Chaos, whichever fits: 40 feet around her, Will DC 39 (2 of it Unfailing Beacon), saves 3 lower through Piercing Rays
       const word = persistent => {
         if (persistent) b.persistent--; else b.words--;
         const inside = foe.build === 'Swarm' ? NEAR[40] : CASTERS.includes(foe.build) ? 1 - 0.5 * foe.kiting : 1;
         for (const x of foe.bodies) {
           if (x.dead || rnd() > inside) continue;
-          const saved = save(x, 'W', 44, t) && (!persistent || save(x, 'W', 44, t));
+          const saved = save(x, 'W', 42, t) && (!persistent || save(x, 'W', 42, t));
           if (saved || CHECK.has('no-kill-words')) hurt(x, 43 * me.power, { type: 'sonic', area: true }, t); else kill(x, t);
         }
       };
@@ -329,7 +340,7 @@ function duel(first, second) {
       if (t >= b.swift) {
         if (b.heals > 0 && (left ? left < 0.5 : b.hp < 0.45 * b.max)) { b.heals--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 160); }
         else if (isOpen(target) && !(left && left < 5 && b.heals > 0)) {
-          const fails = (43 - target.sv.W - (target.stormBlessing > t ? 10 : 0)) / 20;
+          const fails = (41 - target.sv.W - (target.stormBlessing > t ? 10 : 0)) / 20;
           b.swift = t + 6;
           if (b.rods > 0 && b.storms > 0 && !target.nullified && !target.regeneration && fails < 0.5) { b.rods--; storm(false, true); } else if (b.words > 0) word(false);
         }
@@ -437,7 +448,7 @@ function duel(first, second) {
       if (t >= b.tick + 6) { b.tick = t; if (b.heal && !b.dead) b.hp = Math.min(b.max, b.hp + b.heal); }
       settle(b, t);
       if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', 59, t) ? 0 : t + 6; }
-      if (t < b.start || b.inPit > t) { b.queue.length = 0; continue; }
+      if (t < b.start || b.inPit > t || b.away) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
       (b.pet ? petAct : act[b.build])(b);
     }
