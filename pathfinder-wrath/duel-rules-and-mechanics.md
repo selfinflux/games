@@ -6,12 +6,12 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [Undead Sorcerer / Lich](undead-sorcerer-lich.md), level with it (outline)
 - [Oracle / Angel](angel-oracle.md) (outline)
 - [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
-- [INT Sword Saint / Swarm](swarm-sword-saint.md)
+- [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
 - [INT Sword Saint / Trickster](trickster-sword-saint.md)
 
-How the eight compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
+How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 
 ## Duel rules
 
@@ -93,7 +93,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Slot:** glasses. It conflicts with Goggles of Pure Sight, not with a headband.
 - **Scores:** +8 enhancement to INT, WIS and CHA, which does not stack with a +8 mental headband.
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
-- **Spell Turning** (component `SpellTurning`, read on 2026-12-22; not seen in game yet): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
+- **Spell Turning** (component `SpellTurning`; seen in game on 2026-12-22 against Enslave Soul, Devour and Studied Target, [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
 
 | Turned back at the caster | Lands on the wearer |
 |---|---|
@@ -132,7 +132,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 ## Last Stand and death effects
 
 - **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds (12 seconds) of immunity to damage that would knock you out.
-- Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code; the first lethal hit and the expiry have not been seen in game.
+- Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code. In game the guard held on two clones of a Swarm against lethal Tsunamis ([log](swarm-class-comparison.md#new-evidence-from-the-combat-log)); the end of the 12 seconds has not been seen.
 - **A kill effect uses Last Stand up:** the guard discards the death mark, HP goes to 1, and the 12 seconds start.
 - **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full. **Phoenix Gift** (Angel, level 10) does the same for 1 minute per caster level and can be cast again.
 - **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
@@ -155,7 +155,16 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 - **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from [axiomatic weapons](duel-score-sheet.md#lawful-weapons), a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
 - **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger, which the Freedom of Movement spell includes, removes that.
 - **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Nausea alone does not end it. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
-- **Trips and pits.** The Lich's Domain of the Hungry Flesh trips every round without a save; only immunity to the prone condition stops it (Boots of Outbreak). Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
+- **Pits.** Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
+
+### Knock-downs
+
+A prone unit cannot act for at least 3 seconds and loses its cast, its queued attacks and its performance. Two casts do this to a whole side without an attack roll, so every kit needs an answer to both (read on 2026-12-22, not seen in a duel):
+
+| Cast | Check | What stops it |
+|---|---|---|
+| **Tsunami** (Wizard, level 9) | d20 + the target's Mobility or Athletics against the spell's DC, also after a successful Fortitude save. On a failure pushed 40 feet and prone for 6 seconds | The **Freedom of Movement** spell, also from a scroll; Boots of Freest Rein or Free Rein. Immunity to prone stops the knock-down, not the push. The Cape of Morta's freedom of movement does not count |
+| **Domain of the Hungry Flesh** (Lich, level 8) | d20 + caster level + casting modifier, about d20 + 46, against the combat maneuver defense: at once and again every 6 seconds, 20-foot radius, no save | Only immunity to prone or to combat maneuvers: **Boots of Outbreak** (2 copies, also +20 feet speed). Every body of a Swarm has it |
 
 ## Bonus stacking
 
@@ -176,7 +185,7 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 ## Physical immunity and force damage
 
 - **Edict of Invulnerability** (Aeon): allies within 30 feet are immune to bludgeoning, piercing and slashing damage for 1 round (6 seconds) per 5 caster levels. Force, energy and divine damage still hurt.
-- **Swarm weapon protection:** stops physical damage from weapons only. An attacker with the Swarmbane Clasp ignores it, and the Swarm takes 1.5× damage from area attacks. Seen in game on 2026-12-22: a monster's natural attacks, a critical hit included, dealt 0 to the main, logged as "(Immune): Eye of the Swarm" ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)).
+- **Swarm weapon protection:** stops physical damage from weapons only. An attacker with the Swarmbane Clasp ignores it, and the Swarm takes 1.5× damage from area attacks (Tsunami on clones, seen in the [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)). Seen in game on 2026-12-22: a monster's natural attacks, a critical hit included, dealt 0 to the main, logged as "(Immune): Eye of the Swarm" ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)).
 - **Bane of Spirit** (ring, one copy): swift action; you lose HP equal to half your level, and the target creature gets +2 attack and a force-damage weapon for 1 round. Older reports of a free action are outdated.
 - **Bane Blade** (Magus arcana) adds +2d6 force damage to every hit.
 - **Joy of Life** (Azata, level 6) turns all damage the caster deals into holy damage for 1 round per 2 caster levels. Holy damage is not physical, so the Edict, damage reduction and the Swarm's weapon protection do not reduce it (read from the code).
@@ -185,21 +194,24 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 
 In real time a total only decides the place in the [start order](#start-of-the-fight): being first by 1 or by 20 is the same. The totals are for the loadouts listed on each page. Food, other permanent rewards and temporary effects such as Reduce Person are left out; declare and add them for both sides.
 
-| Unit | Fixed die | Class bonus | Hare | INT (Lightning Draw) | DEX | Pickpocket | Improved Initiative + Mythic | Wind Breath | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Lich, Divination Wizard | 20 | +10 | +4 | — | +7 | +2 | +14 | +4 | **61** |
-| Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
-| Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | **65** |
-| Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
-| Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | **57** |
-| Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | **76** |
-| Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | **69** |
-| Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | **63** |
-| Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | **d20 + 24** |
-| Angel Oracle | d20 | — | — | — | +5 | — | +4 | — | **d20 + 9** |
-| Azata Paladin | d20 | — | — | — | +4 | — | — | — | **d20 + 4** |
+| Unit | Fixed die | Class bonus | Hare | INT (Lightning Draw) | DEX | Pickpocket | Improved Initiative + Mythic | Wind Breath or ring | Inspirational Leader | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Swarm Diviner, main (measured) | 20 | +10 | +4 | — | +18 | +2 | +14 | +4 | +6 | **78** |
+| Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | — | **76** |
+| Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +8 (both) | +6 | **72** |
+| Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | — | **69** |
+| Lich, Divination Wizard | 20 | +10 | +4 | — | +7 | +2 | +14 | +4 | +6 | **67** |
+| Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | — | **65** |
+| Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | — | **63** |
+| Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | — | **62** |
+| Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | — | **57** |
+| Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | — | **d20 + 24** |
+| Angel Oracle | d20 | — | — | — | +5 | — | +4 | — | — | **d20 + 9** |
+| Azata Paladin | d20 | — | — | — | +4 | — | — | — | — | **d20 + 4** |
 
-Measured in game on 2026-12-22 with the better kit and the Accord of Balance: Swarm main 78, clones 73, 73, 72, 71 and 71. The Ring of Guiding Star (one copy, +4) puts the Gold Dragon Wizard at 66, ahead of the Aeon.
+Measured in game on 2026-12-22 with the better kits and the Accord of Balance: Swarm Sword Saint 78, clones 73, 73, 72, 71 and 71; Swarm Diviner 78, clones 78, 78, 78, 81 and 81.
+
+**Inspirational Leader** is a mythic ability that anybody can take: +6 initiative and concentration at MR10 for allies within 50 feet, the owner included. It decides who acts first between the Lich and the Gold Dragon, so both guides have it. The Ring of Guiding Star (+4, two copies) stacks with Wind Breath.
 
 The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 
@@ -207,8 +219,8 @@ The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes 
 
 These need an in-game combat log of a fight in real time. "By the code" means the decompiled game answers the question, but nobody has seen it happen.
 
-1. Spell Turning: by the code, areas and bursts are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
-2. Last Stand: by the code, Absolute Death does not get past it. The first lethal hit and the expiry have not been seen.
+1. Spell Turning works in game on single targets. By the code, areas and bursts are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
+2. Last Stand held against a lethal hit in game. By the code, Absolute Death does not get past it. The end of the 12 seconds has not been seen.
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
@@ -219,6 +231,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
 11. Feast of Blood under rods and metamagic feats, Restore Undead as the mask's free spell, and the length of Deadly Magic's silence ([what the winner should test first](lich-divination-wizard.md#limits-and-open-questions)).
 12. The kill words of a merged Angel, and her return 1 round after death ([Angel page](angel-oracle.md#limits-and-open-questions)).
+13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
 
 Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
