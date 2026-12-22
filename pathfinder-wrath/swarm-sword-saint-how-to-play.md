@@ -33,7 +33,8 @@ Played in **real time with pause**. Turn-based mode (`T`) is not used.
 
 - **Order:** Important first (11 minutes or longer), Normal second (Haste, Displacement and Greater Invisibility last only 2 minutes).
 - **Weak enemies need no buffs.** Swarm Feast and plain attacks are enough.
-- **Click them before the enemies notice you.** Once the fight has started the two buttons do nothing (seen on 2026-12-22 while walking toward the second Vavakia group).
+- **Click them before the enemies notice you**, about 30 meters or more away: once the fight has started the two buttons do nothing. There is no hurry after the click. In the test one click of each group lasted for two enemy groups in a row, with 1:30 of Haste left when the second fight began.
+- **To walk there:** `Ctrl+A`, open the map (`M`) and right-click the place; the whole party goes.
 - Let a few seconds pass after the click; the log then shows "Normal Buffs! Applied ...". A buff that is still running is skipped.
 - One rest pays for two full Normal sets and one Important set.
 - **Before a fear aura,** open the character sheet (`C`) and look for "Heroism, Greater" under Effects and Conditions on **all six** bodies. If the effect of clone 4's boots is missing, take the boots off and put them on again.
@@ -66,13 +67,14 @@ The ready save has all of this. Look again after a rest: once, clones 3 to 5 cam
 
 ### Arcane Accuracy on automatic
 
-The owner's tip, tested in three fights on 2026-12-22 ([numbers](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)): **right-click the Arcane Accuracy icon** and the body casts it again by itself in combat, whenever its swift action is free.
+The owner's tip, tested in five fights on 2026-12-22 ([numbers](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)): **right-click the Arcane Accuracy icon** and the body casts it again by itself in combat, whenever its swift action is free.
 
 - **Set it once per body:** select one body, right-click the icon, then the next body. The icon then also appears to the left of the portraits while that body is selected. The ready save has it on for all six, and it survives saving and loading.
 - **Switch it off** the same way: right-click again.
 - **Orders still work.** With one click on an enemy each body first casts it, then attacks that enemy.
 - **Give few orders.** If you change the target in the middle of a round, bodies whose swift action is not ready attack without the bonus until their full attack ends; then it comes back by itself. Let a target die before you click the next one.
-- **It costs the pool.** Three fights in a row took Fan from 33 to 13 points and clone 5 from 31 to 14 (Perfect Strike and Perfect Critical spend from the same pool). There is no free refill in this area, so switch it off against weak enemies with a touch AC under about 45: plain attacks at +41 to +49 hit them anyway.
+- **A smaller bonus after a kill (+10 to +13) is normal.** It is a bug in the game that lasts until the next cast, and those attacks still hit (38 of 40). Ignore it.
+- **It costs the pool.** A hard fight takes about 10 points per body (Perfect Strike and Perfect Critical spend from the same pool). There is no free refill in this area, so switch it off against weak enemies with a touch AC under about 45: plain attacks at +41 to +49 hit them anyway.
 - **One ability per body.** Only one ability can be on automatic, and it takes the swift action of every round. To use Bane of Spirit, Quickened Magic or another swift ability, switch it off first.
 
 ### What the special items add
@@ -90,9 +92,12 @@ The owner's tip, tested in three fights on 2026-12-22 ([numbers](swarm-sword-sai
 
 | Enemy | HP | Touch AC | What it does | Answer |
 |---|---:|---|---|---|
-| **Vavakia** | 2,071 | 45 to 53 | Fear aura of 60 feet every round (Will DC 50 to 55), breath 118 to 156 per body (about half on a save), Devour 164 | Greater Heroism on everybody, kill it **first** |
+| **Vavakia** | 2,071 | 39 to 53 | Fear aura of 60 feet every round (Will DC 50 to 55), breath 118 to 156 per body (about half on a save), Devour 164 | Greater Heroism on everybody, kill it **first** |
 | **Kalavakus Marauder** | 816 | 57 to 62 | Bite and claws do 0 (Eye of the Swarm). Winds of Vengeance deals 64 to an attacker whose Fortitude save rolls a 1 (the Vavakia has it too) | Arcane Accuracy (automatic); second |
 | **Coloxus Dominator** ×2 | 1,037 each | 52 to 60 | Up to 16 mirror images (True Seeing ignores them), Chain Lightning 88 per body, Tsunami up to 408, Mass Hold Monster (you are immune) | Arcane Accuracy (automatic), all six on one; last |
+| **Malignant Succubus Deadeye** ×2 | — | 34 | Longbow, 6 to 38 per hit | Plain attacks |
+| **Vrock Pillager** ×3 | — | 20 to 24 | Mirror Image. Clone 4 was stunned for a moment when the fight with them began (source not in the log) | Plain attacks |
+| **Mythic Painajai Dreamslayer** (summoned with 2 Babau Infiltrators) | — | 47 | Trips and hits one body for 58 to 72 | Kill it before the Babaus |
 
 ### When to turn Magic Nullification on
 
@@ -105,8 +110,9 @@ Leave it off by default; the won fight never needed it.
 
 ## After the fight
 
+- "Consciousness Malfunction" (a body attacks its nearest friend, for 9 to 16 per hit) ends by itself about 2 rounds after the fight. Wait for it.
 - Look for "Body Desynchronization" (blind, -4 to attacks, -10 damage) or "Mind Desynchronization". Clone 1's ended by itself; before the next hard fight remove it with Greater Dispel Magic or a Scroll of Synchronization.
-- Look at the pool: the ready save has 29 to 33 points on every body. With Arcane Accuracy on automatic that is about four or five fights; under about 10 points switch it off.
+- Look at the pool: the ready save has 29 to 33 points on every body. With Arcane Accuracy on automatic that is about three hard fights; under about 10 points switch it off.
 - Save to a new slot.
 
 ## Resting

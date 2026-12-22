@@ -241,22 +241,30 @@ How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).
 
 ### Automatic Arcane Accuracy (2026-12-22)
 
-Three fights in a row on Unfair, in real time with pause, with Arcane Accuracy set to automatic by a right-click on all six bodies. They were a test: the ready save was loaded again afterwards.
+Five fights on Unfair, in real time with pause, with Arcane Accuracy set to automatic by a right-click on all six bodies: three in a row, then the ready save again and two in a row with both buff groups on. They were a test: the ready save was loaded again afterwards.
 
 | Fight | Result | Attacks | With +20 to +22 | With +10 to +13 | Without | Hits |
 |---|---|---:|---:|---:|---:|---:|
 | 1 Calamitous Keketar | Dead within the first round; critical for 645 | 7 | 7 | 0 | 0 | 5 |
 | 1 Kalavakus Marauder (touch 57), 2 Malignant Succubus Deadeyes (touch 34) | All dead in about two rounds; 138 damage taken | 26 | 15 | 3 | 8 | 23 |
-| 1 Vavakia (touch 39 to 53), 3 Vrock Pillagers, 1 Painajai and 2 Babaus | All dead, no body lost; clones 3 and 4 ended at about a quarter of their HP | 31 | 12 | 17 | 2 | 26 |
+| 1 Vavakia (touch 39 to 53), 3 Vrock Pillagers, 1 Painajai and 2 Babaus; no Important Buffs | All dead, no body lost; clones 3 and 4 ended at about a quarter of their HP; 844 damage taken | 31 | 12 | 17 | 2 | 26 |
+| **Both buff groups:** the Kalavakus and Succubus group again | All dead, 291 damage taken | 23 | 14 | 9 | 0 | 22 |
+| **Both buff groups:** the Vavakia group again, right after it | All dead, 426 damage taken; clone 5 ended at 116 of 408 HP, Fan at 407 of 428, clones 1, 3 and 4 at full HP | 38 | 12 | 11 | 15 | 36 |
 
 Attacks of opportunity are not in the table.
 
 - **Why it works:** a right-click stores the ability in the character's brain (`UnitBrain.AutoUseAbility`, written into the save). The game allows this for a personal ability without variants. Every time the party AI is about to attack, it uses that ability first if it is ready and its action is not on cooldown.
 - **Orders by hand:** a click on an enemy also casts it first and then attacks that enemy. An attack ordered while the swift action is on cooldown is not interrupted, so it runs without the bonus to its end. That fits the 8 attacks without it against the Succubi.
-- **The bonus of the clones can drop:** after an enemy died, clones often showed +10 to +13 instead of +20 to +21 until their next cast. Fan always had +22. The cause was not checked; a recalculation when a kill changes the swarm is only a guess.
-- **Pool:** Fan went from 33 to 13 points and clone 5 from 31 to 14 over the three fights, one Arcane Weapon Enhancement, Perfect Strike and Perfect Critical included.
-- **Buffs in these fights:** none in the first, Normal Buffs before the second. In the third the enemies noticed the party before the buttons were clicked, and the buttons did nothing any more; Important Buffs were not active. So the full gear with **both** buff groups running still has no hard fight behind it.
-- **Damage taken in the third fight:** 844, most of it from the Vavakia (breath 130 to three bodies, Devour 164).
+- **Why the bonus drops to +10 to +13 after a kill: a bug in the game.** It happens to every body, Fan included. When an enemy dies, the swarm devours it and The Swarm (+19 INT) is applied again, which makes the game recalculate the Arcane Accuracy that is running. During the devour the "current target" is the dead enemy, and the bonus is read from the current target (`ContextValue.Calculate`, type `TargetProperty`), so for the rest of that cast the body fights with the **dead enemy's** INT modifier.
+  - Seen in the character sheet right after a kill: clone 2 still had INT 53 (+21) and Arcane Accuracy running, but its Combat Maneuver Bonus had gone from +57 to +46, exactly the 11 points between +21 and +10.
+  - The value follows the enemy and is the same for all bodies: +10 after a Kalavakus or a Vrock (base INT 15 and 14), +12 after a Painajai, Babau or Vavakia (18), +13 after a Succubus (22).
+  - **It costs nothing in practice.** The next cast, at most one round later, brings the full bonus back, and 38 of the 40 attacks with the smaller bonus hit. Nothing needs to be done about it.
+- **Pool:** Fan went from 33 to 13 points and clone 5 from 31 to 14 over the first three fights; in the two fights with all buffs Fan went from 33 to 13 again and clones 3 and 4 ended at 11. Arcane Weapon Enhancement, Perfect Strike and Perfect Critical are included. So a hard fight costs about 10 points per body.
+- **Buffs in the first three fights:** none in the first, Normal Buffs before the second. In the third the enemies noticed the party before the buttons were clicked, and the buttons did nothing any more.
+- **Both buff groups in a hard fight: tested, and worth it.** Clicked far away from the enemies (17 of 17 and 31 of 31 buffs applied), one click of each group covered both fights: Haste had 1:52 left in the first and 1:30 at the start of the second. Against the same Vavakia group the damage taken was about half (426 instead of 844), and nobody ran away from the fear aura. One fight each, so the numbers are a comparison, not an average.
+- **What hurt with all buffs on:** Devour (164) and the Painajai, both on clone 5.
+- **Attacks without the bonus:** 15 in the last fight, after two orders were given by hand in the middle of rounds; 14 of them hit.
+- **Consciousness Malfunction** (from the enemies' Anomaly Distortion, Will save): the body attacks the nearest creature, a friend included. Clone 2 hit clone 3 with it, and clone 5 hit Fan, for 9 to 16 per hit. It runs out by itself about 2 rounds after the fight.
 
 ### Clone names and mythic rank
 
