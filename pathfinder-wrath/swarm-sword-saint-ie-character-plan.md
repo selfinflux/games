@@ -6,7 +6,7 @@ Game: Pathfinder: Wrath of the Righteous – Enhanced Edition, Steam build 20212
 
 The character "Fan" was created and levelled in game on 2026-12-21. This page records what the game actually did, every pick that was made (including the mythic-path picks and spells that were later replaced) and where the game differed from the guide.
 
-Most useful parts: [current setup](#current-setup-2026-12-22) (gear, numbers, prepared spells), [won fight](#won-fight-2026-12-22), [saves](#difficulty-and-save). How to play the character is on its own page: [how to play](swarm-sword-saint-how-to-play.md).
+Most useful parts: [current setup](#current-setup-2026-12-22) (gear, numbers, prepared spells), [buff groups](#buff-groups-in-buff-it-2-the-limit), [resting](#resting-and-abyssal-corruption), [won fight](#won-fight-2026-12-22), [saves](#difficulty-and-save). How to play the character is on its own page: [how to play](swarm-sword-saint-how-to-play.md).
 
 ## How Inevitable Excess actually starts a new character
 
@@ -218,7 +218,7 @@ With full gear a third attempt (a test, not saved) went well for the bodies that
 
 ### Won fight (2026-12-22)
 
-The same four enemies on Unfair, played in real time with pause from the save "Fan Swarm READY". **All four died, no body was lost, and nobody ran away.** It took about 15 seconds of unpaused time after the first attack order, roughly three rounds.
+The same four enemies on Unfair, played in real time with pause from the save "Fan Swarm READY" (since removed). The gear was less complete than now: no armor, gloves, second ring on clones 2 to 5, or glasses on clones 3 to 5. **All four died, no body was lost, and nobody ran away.** It took about 15 seconds of unpaused time after the first attack order, roughly three rounds.
 
 What was different: Magic Nullification **off**, Greater Heroism on all six bodies (five potions, and the Boots of the Battle Herald on clone 4), and all six bodies always on one target.
 
@@ -247,44 +247,79 @@ How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).
 
 ### Current setup (2026-12-22)
 
-The state of the save "Fan Swarm READY". All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
+The state of the save **"Fan Swarm READY All Gear And Buffs"**, read from the save file and the character sheets. Every one of the 72 gear slots (12 on each of six bodies) is filled. The off-hand stays empty on purpose: the heavy pick is held in two hands. All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
 
 **Gear**
 
-| Slot | Main | Clone 1 | Clone 2 | Clone 3 | Clone 4 | Clone 5 |
+| Slot | Fan (main) | Clone 1 | Clone 2 | Clone 3 | Clone 4 | Clone 5 |
 |---|---|---|---|---|---|---|
 | Weapon | Death's Consonant (heavy pick) | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 | Heavy Pick +5 |
 | Head | Draven's Hat | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Headband of Vast Intelligence +6 | Headband of Vast Intelligence +6 |
-| Glasses | Razmir's Mask | Goggles of Pure Sight | Goggles of Pure Sight | — | — | — |
-| Belt | Flawless Belt +8 | Flawless Belt +8 | Flawless Belt +8 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
-| Body | Cloth of Heavy Fortification | — | — | — | — | — |
-| Wrists | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 |
+| Glasses | Razmir's Mask | Goggles of Pure Sight | Goggles of Pure Sight | Eyes of the Dragon | Goggles of Ferocious Pact | Goggles of Piercing Gaze |
 | Shoulders | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Cloak of Resistance +6 | Cloak of Resistance +6 | Cloak of Resistance +5 |
 | Neck | Wind Breath | Amulet of Natural Armor +6 | Amulet of Natural Armor +6 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 |
-| Rings | Bane of Spirit, Ring of Evasion | Ring of Evasion, Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 |
-| Boots | Boots of Perfect Grounding | — | — | — | **Boots of the Battle Herald** | — |
-| Gloves, off-hand | — | — | — | — | — | — |
+| Armor | Haramaki of Divine Guidance | Haramaki of Divine Guidance | Impending Eclipse | Arrow Catcher | Arrow Catcher | Haramaki +5 |
+| Shirt | Cloth of Heavy Fortification | Calming Warden | True Serenity | Loremaster's Robe | Robe of Magma | Robe of the Overmind |
+| Belt | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
+| Wrists | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 |
+| Gloves | Embroidered Gloves | Gloves of Resourceful Magus | Hammer Fists | Star Embroidered Gloves | Star Embroidered Gloves | Gloves of Resourceful Magus |
+| Ring 1 | Bane of Spirit | Ring of Evasion | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 |
+| Ring 2 | Ring of Evasion | Ring of Protection +6 | Hasting Expanse | Zaoris's Beauty | Hasting Expanse | Ring of Guiding Star |
+| Boots | Boots of Perfect Grounding | Boots of Freest Rein | Boots of Freest Rein | Ronneck's Sacrifice | **Boots of the Battle Herald** | Boots of Free Rein |
 
-Shared stash: 6 Potions of Heroism, Greater (1 left after the won fight).
+Fan's quick slots hold scrolls of Magic Missile, Shield and Expeditious Retreat from the character start.
 
-**Numbers on the character sheet** (Swarm Feast and Power Attack on, Arcane Weapon active; Greater Heroism only where noted)
+Shared stash: 5 Potions of Heroism, Greater; 100 Diamond Dust (Stoneskin costs 5 a cast); 2 Gloves of Enduring Wizard (useless here); the starting weapons, studded armor and torches.
 
-| | Main | Clones 1 and 2 | Clone 3 | Clone 4 (boots on) | Clone 5 |
-|---|---|---|---|---|---|
-| INT | 55 | 53 | 53 | 51 | 51 |
-| HP | 428 | 428 | 408 | 408 + 11 temporary | 408 |
-| AC / touch | 54 / 46 | 66 / 52 | 64 / 51 | 64 / 51 | 64 / 51 |
-| Attack | +44/+44/+39/+34 | +40/+40/+35/+30 | +39/+39/+34/+29 | +43/+43/+38/+33 | +39/+39/+34/+29 (+43 after the potion) |
-| Weapon damage | 36-46 | 40-50 | 38-48 | 38-48 | 38-48 |
-| Critical | 18-20 ×7 | 18-20 ×7 | 19-20 ×7 | 19-20 ×7 | 19-20 ×7 |
-| Fort / Ref / Will | +27 / +29 / +32 | +27 / +29 / +32 | +25 / +27 / +31 | +29 / +31 / +31 | +24 / +26 / +26 |
-| Arcane pool after a rest | 42 | 41 | 41 | 40 | 40 |
+**Why the last pieces were chosen** (added after the won fight; the armor, gloves, second-ring and most glasses, shirt and boots slots were empty before)
 
-The scores are 2 higher than in the guide because of the Accord of Balance.
+| Item | Worn by | What it does here |
+|---|---|---|
+| Haramaki of Divine Guidance, Impending Eclipse, Arrow Catcher, Haramaki +5 | All six | A haramaki counts as light armor: its enhancement (+4 or +5) is added to AC, Canny Defense stays and spell failure is 0%. Divine Guidance adds +4 sacred to all saves; Impending Eclipse gives immunity to elemental damage in the first 3 rounds; Arrow Catcher DR 6/— against ranged attacks |
+| Embroidered Gloves | Fan | +3 luck to AC and to all saves |
+| Star Embroidered Gloves | Clones 3, 4 | +2 luck to all saves |
+| Gloves of Resourceful Magus | Clones 1, 5 | +5 arcane pool |
+| Hammer Fists | Clone 2 | +2 morale to AC (its +4 Strength does not add to the belt) |
+| Hasting Expanse | Clones 2, 4 | One more attack at the full bonus in a full attack, on top of Haste |
+| Zaoris's Beauty | Clone 3 | The other five get +2 to hit and +1d6 precision damage on the target that clone 3 attacks |
+| Ring of Guiding Star | Clone 5 | +4 initiative; hitting an undamaged enemy gives the others +3 damage for one round |
+| Calming Warden | Clone 1 | Immunity to fear from ordinary enemies only. It is a descriptor immunity (`BuffDescriptorImmunity`), which mythic monsters ignore ([why](#why-the-party-lost-before)), so clone 1 still needs Greater Heroism before a fear aura |
+| Loremaster's Robe | Clone 3 | +2 Reflex |
+| True Serenity | Clone 2 | SR 34 against chaotic enemies (its own SR is 40) |
+| Robe of Magma | Clone 4 | Immunity to fire |
+| Robe of the Overmind | Clone 5 | DR 2/— |
+| Goggles of Ferocious Pact | Clone 4 | +4 damage, +3 Will, -2 AC, -2 Fortitude |
+| Goggles of Piercing Gaze | Clone 5 | +1 to hit and damage against outsiders |
+| Eyes of the Dragon | Clone 3 | Blindsense 60 feet: it notices invisible enemies |
+| Boots of Freest Rein, Boots of Free Rein | Clones 1, 2, 5 | Constant freedom of movement; Freest Rein also +10 speed |
+| Ronneck's Sacrifice | Clone 3 | +8 Dexterity; doubles what Haste gives to AC, attacks and Reflex |
 
-**Prepared spells** (read from the save file; every slot is filled)
+**Tried and removed:** Fencer's Gift and Ring of Imminent Demise do nothing with a heavy pick. The game checks whether the weapon itself is a two-handed weapon (`BlueprintItemWeapon.IsTwoHanded`), not whether a one-handed weapon is held in two hands.
 
-| Level | Main | Clones 1 to 3 | Clones 4 and 5 |
+**Numbers on the character sheet** (Swarm Feast and Power Attack on, Arcane Weapon Enhancement and Greater Heroism running, no other buff)
+
+| | Fan (main) | Clone 1 | Clone 2 | Clone 3 | Clone 4 | Clone 5 |
+|---|---|---|---|---|---|---|
+| STR / DEX / CON | 42 / 43 / 26 | 42 / 43 / 26 | 42 / 43 / 26 | 40 / 43 / 24 | 40 / 41 / 24 | 40 / 41 / 24 |
+| INT / WIS / CHA | 55 / 37 / 36 | 53 / 37 / 36 | 53 / 37 / 36 | 53 / 37 / 36 | 51 / 31 / 28 | 51 / 29 / 28 |
+| HP | 428 | 428 | 428 | 408 | 408 | 408 |
+| AC / touch / flat-footed | 61 / 49 / 25 | 70 / 52 / 34 | 73 / 54 / 37 | 70 / 52 / 34 | 67 / 49 / 32 | 69 / 51 / 34 |
+| Attack | +48/+48/+43/+38 | +44/+44/+39/+34 | +44/+44/+44/+39/+34 | +43/+43/+38/+33 | +43/+43/+43/+38/+33 | +43/+43/+38/+33 |
+| Weapon damage | 36-46 | 40-50 | 40-50 | 38-48 | 42-52 | 38-48 |
+| Critical | 18-20 ×7 | 18-20 ×7 | 18-20 ×7 | 19-20 ×7 | 19-20 ×7 | 19-20 ×7 |
+| Fort / Ref / Will | +38 / +40 / +43 | +35 / +37 / +40 | +31 / +33 / +36 | +31 / +36 / +36 | +29 / +33 / +37 | +28 / +30 / +30 |
+| Initiative bonus | +58 | +53 | +53 | +53 | +51 | +55 |
+| Speed | 30 | 40 | 40 | 30 | 30 | 30 |
+| Arcane pool: after a rest / in this save | 42 / 33 | 46 / 32 | 41 / 30 | 41 / 29 | 40 / 32 | 45 / 31 |
+
+- Fan's initiative bonus is taken from the won fight (total 78 with the fixed 20); the clones' are on their sheets. Clone 3's Wisdom shows 35 because of 2 points of Wisdom drain from that fight; a rest or Restoration removes it.
+- The scores are 2 higher than in the guide because of the Accord of Balance.
+- Before the last gear round AC was 54 / 66 / 66 / 64 / 64 / 64 and the saves 4 to 7 lower on Fan and clones 1 and 3.
+- With the Normal buff group on top, Fan showed AC 66, clone 1 AC 75 and clone 3 AC 76.
+
+**Prepared spells** (read from the save file; every slot is filled and unspent)
+
+| Level | Fan (main) | Clones 1 to 3 | Clones 4 and 5 |
 |---:|---|---|---|
 | 1 | Shield, Expeditious Retreat, Grease, Reduce Person, True Strike ×6 | Shield ×2, Expeditious Retreat, Grease, Reduce Person, True Strike ×5 | The same with True Strike ×4 |
 | 2 | Mirror Image ×3, Blur ×3, Frigid Touch ×3, Glitterdust | Mirror Image ×4, Blur ×2, Frigid Touch ×2, Glitterdust | As clones 1 to 3 |
@@ -294,6 +329,39 @@ The scores are 2 higher than in the guide because of the Accord of Balance.
 | 6 | True Seeing, Walk through Space, Greater Dispel Magic ×7 | True Seeing, Walk through Space, Greater Dispel Magic ×6 | As clones 1 to 3 |
 
 **Switched on for all six:** Swarm Feast, Power Attack, Spellstrike, Perfect Strike, Perfect Critical; Arcane Weapon choices Speed, Flaming Burst, Bane and Enduring Blade. **Off:** Magic Nullification, Spell Combat, Swarm Form, Swarm Infest.
+
+**Levels, feats and mythic picks of the clones:** each clone is a full copy of the main at level 20 / MR10, so it has every pick of the [creation log](#creation-log-2026-12-21); nothing is chosen separately ([details](#clone-names-and-mythic-rank)).
+
+### Buff groups in Buff It 2 The Limit
+
+Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not per save, so every save of this character has them. The three buttons at the lower left of the screen do the same thing and only differ in the list of buffs you put in them; two lists are enough here.
+
+| Button | Buff | On | Cast from | Lasts |
+|---|---|---|---|---|
+| **Normal Buffs** (first button) | Arcane Weapon Enhancement | All six | Own pool, 3 points each | 20 min |
+| | Shield | All six | Own spell | 20 min |
+| | Mirror Image | All six | Own spell | 20 min |
+| | Haste | All six | One cast covers everybody nearby | 2 min |
+| | Displacement | All six | Shared between the bodies | 2 min |
+| | Invisibility, Greater | All six | Shared between the bodies | 2 min |
+| **Important Buffs** (star button) | Heroism, Greater | Fan and clones 1, 2, 3, 5 (clone 4 has it from its boots) | Potion | 11 min |
+| | True Seeing | All six | Own spell | 20 min |
+| | Stoneskin | All six | Shared; 5 Diamond Dust each | 200 min |
+| **Quick Buffs** (clock button) | Empty | — | — | — |
+
+- **Test:** from the ready save, Normal and then Important put every listed buff on all six bodies, checked in the save file. A buff that is still running is skipped, so pressing again wastes nothing.
+- **Casts per rest, all bodies together:** Haste 20, Displacement 16, Greater Invisibility 13, Shield 11 (Fan only 1), Mirror Image 23 (each body only its own), Stoneskin 11, True Seeing 6. That is two full Normal sets and one Important set.
+- **"Allow in combat" stays off.** The mod casts at once without using actions, which in combat would be free actions. Use the buttons before the fight only.
+- The log shows "Fan reflects ... back to Fan" for each spell cast on Fan. It is Spell Turning from Razmir's Mask; Fan still gets the buff.
+- Blink is left out because it can make the caster's own attacks miss.
+
+### Resting and Abyssal Corruption
+
+- A rest restores every body's spells, arcane pool and Wisdom drain. The ready save was made **before** a rest on purpose.
+- Each rest in this area adds 30 Abyssal Corruption. The ready save has 60; **the next rest there reaches stage I**: INT and WIS -2, CMB and CMD -2, and **15% spell failure on every spell** until a rest in a safe place. In a test after such a rest, 7 of the 25 spells behind the Normal button did not take effect; from the ready save, without corruption, none failed.
+- Stage II adds STR, DEX and CHA -3; stage III adds -2 to five scores and -6 to concentration.
+- So do not rest there just to refill: about 30 pool points and all spells are left in the ready save. Go to a safe place first.
+- After this rest all six bodies kept Swarm Feast on and Spell Combat off. Earlier rests had switched clones 3 to 5 to Swarm Form, so still look.
 
 ### Final Magus spellbook (as shown in game)
 
@@ -315,14 +383,12 @@ The scores are 2 higher than in the guide because of the Accord of Balance.
 - Saved as **"Fan Swarm SwordSaint L20 MR10 Unfair"** (Threshold, 16 Arodus (VIII) 4715) in the "Fan - Inevitable Excess" group, before the opening dialog (Swarm Size 0); the game log showed "Game saved".
 - After the opening dialog, saved again as "Fan Swarm SwordSaint L20 MR10 Unfair Size15" (file `Manual_15_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15.zks`, 2026-12-21 21:56). The save file holds Swarm strength 12,100 and scale 15.
 - After making the clones, saved again as "Fan Swarm SwordSaint L20 MR10 Unfair Size15 5Clones" (file `Manual_16_Fan_Swarm_SwordSaint_L20_MR10_Unfair_Size15_5Clones.zks`, 2026-12-21 22:15), with the five clones in the party.
-- **Clean-up on 2026-12-22:** the owner asked for useless saves to be removed. The 13 older saves of this character, the three above included, went to the Windows Recycle Bin.
-- **Saves to use now:**
+- **Clean-up on 2026-12-22:** the owner asked twice for useless saves to be removed. All older saves of this character went to the Windows Recycle Bin: first 13 superseded ones, then "Fan Swarm READY", "Fan Swarm WON Vavakia Fight", "Fan Swarm Full Gear Before Rest", two test saves, a quicksave and an autosave.
+- **Save to use now:**
 
 | Save | File | State |
 |---|---|---|
-| **Fan Swarm READY** | `Manual_22_Fan_Swarm_READY.zks` | Fully set up, just before the Vavakia fight |
-| **Fan Swarm WON Vavakia Fight** | `Manual_23_Fan_Swarm_WON_Vavakia_Fight.zks` | Right after the win; continue the story from here |
-| Quicksave1 1 | `Quick_12.zks` | An almost ready state from shortly before the first one; not needed |
+| **Fan Swarm READY All Gear And Buffs** | `Manual_27_Fan_Swarm_READY_All_Gear_And_Buffs.zks` | The latest and only save of this character. After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested |
 
 ## Differences from the guide
 
@@ -337,9 +403,9 @@ The scores are 2 higher than in the guide because of the Accord of Balance.
 ## What is left to do in play
 
 1. **Swarm Size 15: done** (2026-12-21). Next story step: go to the fortress entrance (objective "Final Barrier").
-2. **Gear: done** (2026-12-22, with ToyBox, inside the [item caps](item-availability.md)); see [current setup](#current-setup-2026-12-22).
+2. **Gear: done** (2026-12-22, all slots of all six bodies, with ToyBox, inside the [item caps](item-availability.md)); see [current setup](#current-setup-2026-12-22).
 3. **Clones: made, named, equipped** (five). If a clone dies, a new one comes without items, buffs, spells or a name.
 4. **Spells: prepared** on all six bodies.
-5. **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#after-every-rest).
+5. **Buff buttons: set and tested** ([buff groups](#buff-groups-in-buff-it-2-the-limit)). **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#what-must-be-on-and-off).
 6. **Coloxus Dominator and Vavakia fight: won** (2026-12-22).
-7. **Next:** remove clone 1's Body Desynchronization, then go on from the save "Fan Swarm WON Vavakia Fight".
+7. **Next:** go on with the story from the save "Fan Swarm READY All Gear And Buffs". Clone 1's Body Desynchronization has ended by itself.

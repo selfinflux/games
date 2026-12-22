@@ -9,21 +9,26 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Find and maintain the strongest build, above all for **solo PvP**. The current answer is the [Swarm Sword Saint](swarm-sword-saint.md) at 8.0-8.4 ([scores](duel-score-sheet.md)).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
-- Write down how to play it, not only how to build it ([how to play](swarm-sword-saint-how-to-play.md)).
+- **Everything important is written down here, body by body:** gear, numbers, prepared spells, buffs, switched-on abilities and level picks of the main and of each clone.
+- Write down how to play it, not only how to build it ([how to play](swarm-sword-saint-how-to-play.md)), the buffs before a fight included.
+- **Use the English in-game names** of abilities, items and effects in every explanation, also in a Chinese chat: the owner plays the English client.
 
 ### Items
 
 - **Every item in the whole game may be used**, not only what the Inevitable Excess vendors sell.
 - **Cap:** at most as many copies as one normal playthrough of the whole game gives. The main character and the five clones share one count. The counts are in [item availability](item-availability.md); count an item there before adding it if it is not listed yet.
 - **Do not buy gear in the test game. Add it with ToyBox**, up to the cap (decided 2026-12-22). ToyBox is used for items only.
+- **No empty gear slot** on the main or on any clone, as far as the caps allow (asked and done on 2026-12-22; only the off-hand stays empty, for the two-handed grip).
 
 ### Test game
 
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Play in real time with pause, not turn-based** (decided 2026-12-22).
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities). It is "Fan Swarm READY"; when the setup changes, make a new one and say which save is the latest.
-- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin; that was done on 2026-12-22 for the 13 superseded saves of this character ([saves in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY All Gear And Buffs"**; when the setup changes, make a new one and say which save is the latest.
+- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
+- **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)).
+- **Mods:** keep the used ones up to date and remove those that are not needed.
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
 
 ### Repo
@@ -44,16 +49,20 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Mods installed
 
-Read from the game's `Mods` folder and the Unity Mod Manager settings on 2026-12-22.
+Read from the game's `Mods` folder and compared with the authors' newest releases on 2026-12-22. Unity Mod Manager is 0.32.4. An update takes effect after a restart of the game.
 
-| Mod | State | Used here for |
-|---|---|---|
-| ToyBox 1.7.36 | Enabled | Adding items, up to the cap (done for all six bodies on 2026-12-22) |
-| BuffIt2TheLimit | Enabled | Nothing so far |
-| HansenEquipmentManager | Enabled | Nothing so far |
-| PuzzleSkip | Enabled | Nothing so far |
-| WrathTactics | Enabled | Nothing so far |
-| HansenRuntimeEquipFix | In the folder, not listed in the manager's settings | Nothing so far |
+| Mod | Version | State | Used here for |
+|---|---|---|---|
+| ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
+| Buff It 2 The Limit | **1.22.3, the newest** (updated from 1.21.1) | Enabled | The two buff buttons before a fight |
+| Wrath Tactics | **1.40.0, the newest** (updated from 1.32.1; 1.37.1 fixed a stutter every second) | Enabled | Nothing: no rules are set for this character. Its presets and rules for other characters were kept |
+| Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
+| Hansen Equipment Manager | 0.2.0, the owner's own mod | Enabled | Nothing for this character. Kept because it holds the owner's gear profiles for other characters |
+| ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off; Hansen Equipment Manager replaces it |
+
+After the two updates the files were compared with the downloaded releases and the settings with their state before: all equal. **Not yet checked:** a start of the game with the new versions.
+
+**Other mods:** none is needed. Two are useful but optional: **ModFinder**, a separate program that shows and installs updates for mods, and **Quick Cast**, a movable panel for casting spells from all bodies. Do not add Tabletop Tweaks or other rule and bug-fix mods to this character: they change feats, stacking and items, so the numbers here would no longer hold, and some can no longer be removed from a save.
 
 ## Character settings
 
@@ -63,7 +72,7 @@ Read from the game's `Mods` folder and the Unity Mod Manager settings on 2026-12
 | Race, class | Human; Magus (Sword Saint) 20, chosen weapon Heavy Pick, INT raised at every step |
 | Mythic | Mythic Hero 7 / Swarm That Walks 3 (MR10); Swarm Size 15, five clones |
 | Alignment, deity | Neutral Evil, Atheism |
-| Gear on 2026-12-22 | All six bodies equipped: [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22). No gold was spent on it |
+| Gear on 2026-12-22 | All 72 slots of the six bodies filled: [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22). No gold was spent on it |
 
 ## Combat log on disk
 
