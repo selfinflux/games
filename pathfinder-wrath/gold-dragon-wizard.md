@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 18 seconds. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 18 seconds, as long as he acts first. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -12,7 +12,7 @@ This page is an outline. What decides a duel is worked out and was read from the
 | Opposition schools | Enchantment and Necromancy (Evocation and Illusion are needed) |
 | Mythic | First Ascension: Force Reality; any path from MR3 to MR7; **Gold Dragon at MR8** |
 | Race and alignment | Elf; Neutral Good, so that Smite Evil and holy weapons get nothing extra against him |
-| Key numbers, calculated | HP 395; initiative 66; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 900 (Bolstered), twice a day |
+| Key numbers, calculated | HP 395; initiative 72; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 900 (Bolstered), twice a day |
 | Opening plan | Dragon Pride before contact; then Dragon Storm (free), Dragon Might (swift) and the breath (standard) in one pause |
 | Main weakness | No second life after Last Stand; a silence stops everything but the breath; he can still be tripped and dazed |
 
@@ -41,7 +41,7 @@ The four breath improvements: **Overwhelming** (+10 DC), **Empowered** (10 more 
 | 4 | Toughness (Mythic) |
 | 5 | **Rupture Restraints** (his answer to stun and daze) |
 | 6 | Spell Focus (Mythic): Evocation |
-| 7 | School Mastery: Evocation |
+| 7 | **Inspirational Leader**: +6 initiative, so that he acts before the Lich |
 | 8 | Lightning Reflexes (Mythic) |
 | 9 | **Favorite Metamagic: Bolstered** (without it Dragon Storm, level 10, cannot be bolstered) |
 | 10 | Great Fortitude (Mythic) |
@@ -52,9 +52,9 @@ The four breath improvements: **Overwhelming** (+10 DC), **Empowered** (10 more 
 |---|---|
 | Glasses | **Razmir's Mask**: Spell Turning, first spell every 6 seconds free, +8 INT and CHA |
 | Main hand | **Sin Mage's Staff**: +3 caster level, +1 DC, +6 INT. Second set: **Axiomatic Bleed Heavy Crossbow +5**, the lawful weapon against an Azata |
-| Rings | **Ring of Evasion** + **Ring of Guiding Star** (+4 initiative: 66, ahead of the Lich and the Aeon) |
+| Rings | **Ring of Evasion** + **Ring of Guiding Star** (+4 initiative, stacks with Wind Breath) |
 | Neck, belt, cloak | Wind Breath; Flawless Belt of Physical Perfection +8; Flawless Cloak of Resistance +7 |
-| Body, gloves, boots | Cloth of Heavy Fortification; Embroidered Gloves (+3 luck on AC and saves); Boots of Perfect Grounding (immunity to stun and stagger) |
+| Body, gloves, boots | Cloth of Heavy Fortification; Embroidered Gloves (+3 luck on AC and saves); **Boots of Outbreak** (immunity to prone, +20 feet speed). Fiery Body stops stuns |
 | Head | Flawless Headband of Mental Perfection +8; Draven's Hat is not for good characters |
 | Rods, potions | 2 Greater Quicken (3 charges each, spell level 9 or lower); 2 Grandmaster's Rods (the path already empowers and maximizes; they only carry a spell through Magic Nullification); 6 Potions of Heal |
 
@@ -89,10 +89,11 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 24 s | 18 s | Likely loss, the closest race of the winner. Without the Lich's phylactery it would be even |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 24 s | 18 s | Likely loss, the closest race of the winner. Without the Lich's phylactery it would be even; without Inspirational Leader the Lich silences him first and wins every run (15 against 27 s) |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 24 s | 18 s | Likely loss |
 | [Angel Oracle](angel-oracle.md) | 68 s | 28 s | Likely loss: her saves are too high for his areas, and she comes back twice |
-| [Swarm Sword Saint](swarm-sword-saint.md) | 25 s | 18 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 23 s | 19 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand |
+| [Divination Wizard Swarm](swarm-diviner.md) | 29 s | 16 s | Likely loss: six casters act before him. If each casts only 1 plain spell a round, he is ahead in 60% of the runs |
 | [Undying Azata](azata-paladin.md) | 24 s | 49 s | Clear win with the crossbow, likely loss without a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 70 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 47 s | Clear win |

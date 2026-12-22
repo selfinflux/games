@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
-The strongest solo-duel build of this repo **by calculation** ([class comparison](swarm-class-comparison.md)), now also created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
+The stronger of the two Swarm characters **by calculation**: it beats the [Sword Saint Swarm](swarm-sword-saint.md) in every run ([class comparison](swarm-class-comparison.md)). It is not the strongest duel build of this repo: both Lich builds and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.
 - **Not checked:** a duel against another player or another Swarm. That ranking is still a calculation.
@@ -55,7 +55,7 @@ Save to a new slot. A full fight used 4 to 5 level-9 spells per body, about half
 
 ## Test fight: the Vavakia group
 
-The same four enemies the Sword Saint was tested against, Unfair, no turn-based mode. Read from the combat log.
+The same four enemies the Sword Saint was tested against, on Unfair, in real time with pause. Read from the combat log.
 
 | | Fan Diviner | Fan (Sword Saint), all buffs |
 |---|---:|---:|
@@ -226,6 +226,25 @@ What the important items do: Quarterstaff of the War Mage and Dagger of the Betr
 - "Applied 73/78" is the full result: the 5 missing ones are Life Bubble, counted per person although one cast covers everybody.
 - Angelic Aspect, Greater already gives immunity to acid, cold and electricity, so those three Protection spells are only a reserve in case it is dispelled.
 - While the main wears Razmir's Mask the log says "Fan Diviner reflects ... back to Fan Diviner" for his own buffs. They still land.
+
+## In a duel, by calculation
+
+Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); none of this was played.
+
+| Opponent | It needs | The opponent needs | Verdict |
+|---|---:|---:|---|
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 72 s | 21 s | Likely loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 144 s | 22 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 390 s | 17 s | Clear loss |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 16 s | 29 s | Likely win |
+| [Undying Azata](azata-paladin.md) | 24 s | 434 s | Likely win with a lawful weapon |
+| [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 35 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 174 s | Clear win |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 15 s | 30 s | Likely win, in every run |
+
+- **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 61% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
+- **Against a Lich,** one Feast of Blood hits most bodies for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies 30 to 40 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then the duel is even.
+- **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body, he is ahead in 60% of the runs.
 
 ## Still open
 

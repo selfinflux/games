@@ -4,7 +4,7 @@
 
 **Built and tested on 2026-12-22:** the Diviner now exists in game as [Fan Diviner](swarm-diviner.md) and won the fight against the Vavakia group without losing a body. That was a fight against monsters. The duel results on this page stay paper results: read from the game files, then calculated. No duel between two Swarms has been played. The model decides more than the dice do, so read "100%" as "the model leaves the other side no way to win", not as certainty.
 
-Rules: [requirements and settings](requirements-and-settings.md), [duel rules](duel-rules-and-mechanics.md). Solo PvP, real time with pause, 10 metres, level 20 / MR10, one playthrough's items for all six bodies. This page keeps the Swarm path fixed and changes only the class. Builds without the Swarm path are not compared here.
+Rules: [requirements and settings](requirements-and-settings.md), [duel rules](duel-rules-and-mechanics.md). Solo PvP, real time with pause, 10 metres, level 20 / MR10, one playthrough's items for all six bodies. This page keeps the Swarm path fixed and changes only the class. Builds without the Swarm path are compared on the [duel score sheet](duel-score-sheet.md); both Lich builds and the Angel are ahead of both Swarms there.
 
 How each claim is marked: **read** = in the game files, code, save or combat log; **calculated** = from read numbers, simulation included; **estimated** = judgement.
 
@@ -25,7 +25,7 @@ All percentages are calculated: 400 to 500 simulated duels per pair, assumptions
 
 1. **Swarm Feast cancels out.** Both sides have six auras of 19d6 a round, so the class decides everything else.
 2. **A Swarm is nearly immune to weapons.** Eye of the Swarm sets the weapon's physical damage to 0 unless the attacker wears a Swarmbane Clasp (read; seen as "0 damage" in the combat log). A Sword Saint hit on another Swarm is then worth only its 2d6 force and 1d6 fire, about 10.
-3. **A Swarm takes 1.5 times the damage from area spells** (read; seen in the combat log). One Tsunami deals 126 on average to **every** body that fails its save, with no spell resistance and no attack roll. SR 40 and Magic Nullification do nothing against it.
+3. **A Swarm takes 1.5 times the damage from area spells** (read; seen in the combat log). One Tsunami deals 126 on average to **every** body that fails its save, with no spell resistance and no attack roll. SR 40 does nothing against it. Magic Nullification would stop it by the code ([list](swarm-sword-saint.md#magic-nullification)), but not the six spells cast with the Grandmaster's Rods, and those are enough: 18 against 30 seconds on the [score sheet](duel-score-sheet.md#other-checks).
 4. **The path hands the caster its casting stat.** The Swarm's +19 INT puts every clone at INT 49 to 51 with a full level-9 spellbook.
 
 ## How clones work for other classes
@@ -165,7 +165,7 @@ One body with 400 HP, DR 10, critical and fire immunity and Last Stand, against 
 | Aeon, initiative 65, Edict of Invulnerability up | 9.6 s / 21.6 s | **4.1 s / 16.1 s** | 4.1 s / 16.1 s |
 | Trickster, initiative 57, Trick Fate making its saves succeed | **4.2 s / 16.2 s** | 5.3 s / 17.3 s | 2.9 s / 15.0 s |
 
-Every Swarm beats all three on paper. The Diviner is much better against the Aeon, because the Edict stops picks and Feast but not fire, acid, cold or sonic areas. The Sword Saint is a second faster against the Trickster.
+Every Swarm beats all three in this table, but **the Lich in it is out of date and nobody hits back**: it is the first version of his guide, with initiative 62 and without Feast of Blood, Restore Undead and the silence of Deadly Magic. On the [duel score sheet](duel-score-sheet.md), where both sides act, both Lich builds beat both Swarms; the Aeon and the Trickster lose to both, as here. The Diviner is much better against the Aeon, because the Edict stops picks and Feast but not fire, acid, cold or sonic areas. The Sword Saint is a second faster against the Trickster.
 
 ## Divination Wizard Swarm: the build
 
@@ -302,7 +302,7 @@ Pausing is allowed and costs nothing, so this is work, not a disadvantage in the
 
 Together these beat the current build in every simulated duel and cost little elsewhere. The Sword Saint still loses to the Diviner with them.
 
-1. **Inspirational Leader** instead of Magic Nullification at MR9: +6 initiative for every body (84 / 77 to 81). Magic Nullification removes the owner's own buffs and does not stop spells that ignore spell resistance.
+1. **Inspirational Leader** instead of Magic Nullification at MR9: +6 initiative for every body (84 / 77 to 81). Magic Nullification removes the owner's own buffs, and by the code it lets spells under a Grandmaster's Rod or the Lich's Deadly Magic through ([list](swarm-sword-saint.md#magic-nullification)).
 2. **Scroll of Tsunami, one per body**, as the opening. Use Magic Device is about +30 with The Swarm's CHA against DC 29, so it cannot fail; the cast takes 2 seconds, Fortitude DC 23. Count: 5 to 6 without random drops. Scroll of Clashing Rocks (8 copies) is the reserve.
 3. **Swarmbane Clasps on the five clones** against another Swarm: a hit goes from about 10 to about 41 before DR, and criticals work again. At least 7 copies exist. Like every item it is chosen before the opponent is known, so it costs the clones' Amulet of Natural Armor +5 in every duel. The main keeps Wind Breath and has Bane of Spirit.
 4. **Protection from Energy, Communal (fire)** from a scroll: the Magus list has no energy protection, and Meteor Swarm is mostly fire.

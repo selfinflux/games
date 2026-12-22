@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Lich MR10 — solo duel build
 
-First place in the [duel score sheet](duel-score-sheet.md), ahead of the Swarm as well. He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds.
+First place in the [duel score sheet](duel-score-sheet.md), level with the [Undead Sorcerer](undead-sorcerer-lich.md) and ahead of both Swarms. He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). Abilities and numbers were read from the game files or calculated from them; nothing on this page has been played as a duel. The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 
@@ -12,11 +12,11 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Opposition schools | Enchantment and Evocation |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Wizard spellbook |
 | Race | Aasimar, Emberkin (Peri-Blooded) heritage |
-| Key numbers with the listed gear | HP 392; initiative 61; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; DR 10/— |
+| Key numbers with the listed gear | HP 392; initiative 67; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,225 damage in 2 seconds to every living enemy in the area |
-| Main weakness | The undead: Feast of Blood does nothing to another Lich. The closest living opponents are the Gold Dragon and, if the silence fails, the Angel |
+| Main weakness | The undead: Feast of Blood does nothing to another Lich. The closest living opponent is the Gold Dragon; the Angel and the Divination Wizard Swarm come close if the silence fails |
 
-The [Undead-bloodline Sorcerer / Lich](undead-sorcerer-lich.md) runs the same plan and has the same score. He is harder to kill in a long fight; the Wizard acts earlier, puts metamagic on every cast without losing time and does a little better in the closest duel, the one against the Gold Dragon. Take the Wizard first.
+The [Undead-bloodline Sorcerer / Lich](undead-sorcerer-lich.md) runs the same plan and has the same score. He is harder to kill in a long fight; the Wizard acts earlier, puts metamagic on every cast without losing time and does a little better in the closest duel, the one against the Gold Dragon. Take the Wizard first; against the [Divination Wizard Swarm](swarm-diviner.md) the Sorcerer is the safer of the two.
 
 ## Why he wins duels
 
@@ -73,9 +73,10 @@ Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaini
 | Improved Initiative (Mythic) at MR10 | +10 |
 | DEX 24 (16 + belt 8) | +7 |
 | Wind Breath | +4 |
-| **Total** | **61** |
+| Inspirational Leader at MR10 | +6 |
+| **Total** | **67** |
 
-Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts before the Angel, the Azata, the Trickster and the Sorcerer, and after the Swarm, the Gold Dragon and the Aeon.
+Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts after both Swarms and after a Gold Dragon who has Inspirational Leader too (72), and before everybody else. A Gold Dragon without that pick acts after him and loses every run of the [kill clock](duel-score-sheet.md#other-checks) instead of 89%.
 
 ## Feats
 
@@ -114,10 +115,12 @@ First Ascension: **Danse Macabre**. At MR3 choose **Lich** and merge the Wizard 
 | 6 | **School Mastery: Necromancy** (+1 caster level) |
 | 7 | Archmage Armor |
 | 8 | Lightning Reflexes (Mythic): every Reflex save rolled twice |
-| 9 | Ascendant Summons |
+| 9 | **Inspirational Leader**: +6 initiative and concentration |
 | 10 | Iron Will (Mythic): every Will save rolled twice |
 
 Odd ranks are mythic abilities and even ranks are mythic feats. Each version needs its ordinary feat first: in the campaign MR3 can come before level 9; then take Archmage Armor at MR3 and the metamagic at MR7.
+
+**Inspirational Leader** replaced Ascendant Summons on 2026-12-22. By the code its aura works on its owner too, acting before the Gold Dragon is worth more than stronger summons, and with half the damage from summons every verdict stays the same.
 
 ### Lich choices
 
@@ -186,6 +189,7 @@ INT 32 at rest: 16 base + 8 mask (enhancement) + 6 staff (untyped) + 2 Draven's 
 
 - With both favorites, Bolstered costs nothing and Empower one level: a Bolstered and Empowered Feast fits a level-8 slot, which a Greater Quicken rod can still quicken. Extend and Maximize only fill the higher slots.
 - **Restore Undead** is a level-7 spell. Even 1 copy keeps every verdict of the [kill clock](duel-score-sheet.md#kill-clock), and 2 leave room for a mistake.
+- **Domain of the Hungry Flesh** (level 8) knocks down everybody within 20 feet at once and again every 6 seconds, without a save, unless the target is immune to prone ([knock-downs](duel-rules-and-mechanics.md#knock-downs)). By the clock it gains nothing over another Feast, so it is a pick for the campaign, or for an opponent who is known to have no answer.
 - **Corrupt Magic** and **Absolute Death** (levels 9 and 10) are targeted. An opponent with Razmir's Mask sends them back. Prepare them for the campaign, not for a duel.
 
 ## Equipment
@@ -204,9 +208,10 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Cloak | Flawless Cloak of Resistance +7 | +7 on saves |
 | Gloves | Embroidered Gloves | +3 luck on AC and saves |
 | Belt | Flawless Belt of Physical Perfection +8 | +8 DEX |
-| Boots | Boots of Perfect Grounding | Immunity to electricity, stun and stagger |
+| Boots | **Boots of Outbreak** | Immunity to prone: neither Tsunami nor another Lich's Domain of the Hungry Flesh knocks him down. +20 feet speed |
 | Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection |
 | Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 1 free | 6 spells empowered and maximized; 6 quickened spells of level 9 or lower |
+| Scroll | **Scroll of Freedom of Movement**, 1 a fight | 70 minutes in which Tsunami cannot push him either. Use Magic Device +31 against DC 24 |
 | Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
 
 A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported. The clock hardly notices: every verdict stays the same with 1 rod of each kind.
@@ -220,7 +225,7 @@ A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer un
 | Caster level of Feast of Blood 38 | 30 merged + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization |
 | Fortitude / Reflex / Will | about 29 / 27 / 28; Reflex and Will rolled twice; Evasion |
 | AC | about 48; 8 more from Seamantle against foes without Freedom of Movement |
-| Concentration | d20 + 47 against 10 + spell level + half the damage |
+| Concentration | d20 + 53 against 10 + spell level + half the damage. The kill clock still counts 47, the value without Inspirational Leader |
 
 | Feast of Blood | Slot | Damage to each living enemy in 20 feet |
 |---|---:|---:|
@@ -235,7 +240,7 @@ A Swarm-that-Walks body takes half as much again from every area. An Azata with 
 
 ### Before contact
 
-1. Long buffs: Mage Armor, Foresight, True Seeing on himself and on the skeleton, communal Resist Energy.
+1. Long buffs: Mage Armor, Foresight, True Seeing on himself and on the skeleton, communal Resist Energy, and the **Scroll of Freedom of Movement**.
 2. Buffs of about half an hour: Seamantle, Bone Shield, Fiery Body.
 3. Short ones in sight of the enemy: the path summon (1 minute), Mirror Image, Haste through Draven's Hat.
 4. Put a Grandmaster's Rod on, open the Feast versions on the action bar and let the skeleton stand 30 feet to the side, out of the areas meant for him.
@@ -269,6 +274,7 @@ Aim the area at a point so that it covers everybody; it hurts only enemies. Then
 | Caster (Angel, Aeon, Trickster) | Silence decides: Deadly Magic with the first cast, and one Feast with it before every silence ends |
 | Angel Oracle | She has to be killed twice. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
 | Swarm-that-Walks | Center the area between the bodies. All of them reach Last Stand in the first seconds and lose it together 12 seconds later. Magic Nullification does not stop spells cast with the Grandmaster's Rod or under Deadly Magic |
+| Six casters (the [Divination Wizard Swarm](swarm-diviner.md)) | They act before you and throw Tsunami from every body. Deadly Magic with the first Feast, and again before the first body gets its spells back. If your own Last Stand runs, let a standard Feast land in its last second: the temporary HP take the next volley |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
 | Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic also stops Dragon Might and his own spells, not the breath. Keep 50 to 60 feet away if you can: a Feast aimed at a point 40 feet off still reaches him there, but his breath is a 50-foot cone and his storm a 40-foot burst. The clock does not count that |
 | Another Lich | Feast of Blood does nothing. Silence him first with Undeath to Death under Deadly Magic: a silenced Lich cannot restore himself. Then Caustic Eruption, Tsunami, arrows and the summons |
@@ -283,20 +289,22 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Angel Oracle](angel-oracle.md) | 31 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 38 against 42 seconds, nearly even |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: he loses about 1 run in 9 |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 21 s | 72 s | Likely win. Without the silence he is ahead in 82% of the runs; without an answer to Tsunami's knock-down the duel is even |
 | [Undying Azata](azata-paladin.md) | 14 s | 44 s | Clear win with a lawful weapon, likely loss without one |
-| [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 85 s | Clear win |
+| [Aeon Wizard](aeon-divination-wizard.md) | 14 s | 87 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 64 s | Clear win: no save, so Trick Fate does not help |
 
 ## What beats him
 
 - **Another Lich who acts first** and silences him. A Lich against a Lich was not calculated.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
+- **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins about 1 run in 6; if he can be knocked down, every second one; if both happen, 9 of 10. Wear the boots and read the scroll.
 - **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Undead and constructs** in general: his best spell does nothing to them.
 - **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
-If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win two of three ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win two of three, and the Divination Wizard Swarm, which would win 87% ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
 
 ## Solo bosses on Unfair
 
@@ -308,7 +316,7 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (33% and 22%) and the one against the Azata gets closer (80%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
-3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the others do not.
+3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the one against the Divination Wizard Swarm gets closer without it (82%), the others hardly change.
 
 Other limits:
 
@@ -331,5 +339,6 @@ Checked against Steam build 20212986 ([verification](duel-rules-and-mechanics.md
 | [Wizard spell table](https://wrath.bubbleprints.dev/bp/get/78bb94ed2e75122428232950bb09e97b?strings=true) | Base slots at caster level 30 |
 | [Sin Mage's Staff](https://wrath.bubbleprints.dev/bp/get/a37d1e737e21433392b8292e2810906c?strings=true), [Draven's Hat](https://wrath.bubbleprints.dev/bp/get/b3894ce33c4c0ce4abf0dbcff0d6729f?strings=true), [Wind Breath](https://wrath.bubbleprints.dev/bp/get/de1d3eee66d7cff478b55384dcbd735d?strings=true) | Untyped and profane INT; +4 morale initiative |
 | `World/Encounters/Ziggurat/Items/PlayersPhylactery*Item.jbp`, `World/Dialogs/c5/Mythic_Lich/TheDarkestRitual/` | The four phylactery forms and the ritual choice |
+| `Mythic/MythicAbilities/InspirationalLeader/`, `Equipment/Boots/PF2/BootsOfOutbreakItem.jbp`, `Mythic/Lich/LichSpells/DomainOfTheHungryFlesh.jbp`, `Spells/Level9/Tsunami.jbp` | Initiative and concentration; immunity to prone; the two knock-downs |
 | `Weapons/Items/UniquePF2/Chapter4/DeadeyeItem.jbp`, `Weapons/Items/TotalPlus7/AxiomaticBleedHeavyCrossbowPlus5.jbp` | The two lawful weapons |
 | `Classes/Basic/`, `Mythic/MythicAbilities/FavoriteMetamagic*.jbp` | Feat and mythic prerequisites |

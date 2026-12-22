@@ -8,22 +8,23 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **The character in the test game:** [Swarm Sword Saint — how to play it](pathfinder-wrath/swarm-sword-saint-how-to-play.md) has the checklists for after a rest, before a fight and in a fight; [current setup](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) lists the gear, numbers and prepared spells of all six bodies, and [buff groups](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) what each buff button casts.
 
-**Strongest by calculation, and tested against monsters:** [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination Wizard 20 on the same Swarm path. It has its own page with the save, how to play it, and all gear, spells and buffs. Why it ranks above the Sword Saint Swarm: [class comparison](pathfinder-wrath/swarm-class-comparison.md). It is harder to play and not in the score table below yet.
+**The second character in the test game:** [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination Wizard 20 on the same Swarm path, tested against monsters. By calculation it beats the Sword Saint Swarm ([class comparison](pathfinder-wrath/swarm-class-comparison.md)) but not the two Lich builds and the Angel, and it is harder to play. Its page has the save, how to play it, and all gear, spells and buffs.
 
 ## Solo duel builds
 
 | Place | Build | Core | Initiative with listed gear | Score | Guide |
 |---:|---|---|---:|---:|---|
-| 1 | Lich | Divination Wizard 20 / Lich MR10 | 61 | **8.6** | [lich-divination-wizard.md](pathfinder-wrath/lich-divination-wizard.md) |
+| 1 | Lich | Divination Wizard 20 / Lich MR10 | 67 | **8.6** | [lich-divination-wizard.md](pathfinder-wrath/lich-divination-wizard.md) |
 | 1 | Undead Sorcerer | Undead-bloodline Sorcerer 20 / Lich MR10 | d20 + 24 | **8.6** | [undead-sorcerer-lich.md](pathfinder-wrath/undead-sorcerer-lich.md) (outline) |
 | 3 | Angel Oracle | Enlightened Philosopher Oracle 20 / Angel MR10 | d20 + 9 | **6.8** | [angel-oracle.md](pathfinder-wrath/angel-oracle.md) (outline) |
-| 4 | Gold Dragon | Divination Wizard 20 / Gold Dragon MR10 | 66 | **5.7** | [gold-dragon-wizard.md](pathfinder-wrath/gold-dragon-wizard.md) (outline) |
+| 4 | Gold Dragon | Divination Wizard 20 / Gold Dragon MR10 | 72 | **5.7** | [gold-dragon-wizard.md](pathfinder-wrath/gold-dragon-wizard.md) (outline) |
 | 5 | Swarm Sword Saint | INT Sword Saint 20 / Swarm MR10, Size 15, up to five clones; Inevitable Excess character | 76 (clones 69) | **5.4** | [swarm-sword-saint.md](pathfinder-wrath/swarm-sword-saint.md), [how to play](pathfinder-wrath/swarm-sword-saint-how-to-play.md) |
+| 5 | Swarm Diviner | Divination Wizard 20 / Swarm MR10, Size 15, five clones; Inevitable Excess character | 78 (clones 78 to 81) | **5.4** | [swarm-diviner.md](pathfinder-wrath/swarm-diviner.md) |
 | 6 | Undying Azata | Hospitaler Paladin 20 / Azata MR10 | d20 + 4 | **2.1** | [azata-paladin.md](pathfinder-wrath/azata-paladin.md) |
 | 7 | Aeon | Divination Wizard 20 / Aeon MR10 | 65 (62 without Perfect Form) | **1.4** | [aeon-divination-wizard.md](pathfinder-wrath/aeon-divination-wizard.md) |
 | 7 | Trickster Sword Saint | INT Sword Saint 20 / Trickster MR10, Death's Consonant heavy pick | 57 | **1.4** | [trickster-sword-saint.md](pathfinder-wrath/trickster-sword-saint.md) |
 
-All eight follow the same rules: all DLC, level 20 / MR10, real time with pause, about 10 metres apart, owned summons allowed, finite resources, and a kit that is fixed before the opponent is known. The rules and the mechanics the builds share (start of the fight, cooldowns, Razmir's Mask, dispel checks, silence, critical immunity, when a unit dies, stacking) are in [Duel rules and shared mechanics](pathfinder-wrath/duel-rules-and-mechanics.md). Any item may be used up to the number of copies one normal playthrough gives; the counts are in [item availability](pathfinder-wrath/item-availability.md).
+The two Swarms share one of the eight seats in the field ([how](pathfinder-wrath/duel-score-sheet.md#results)). All builds follow the same rules: all DLC, level 20 / MR10, real time with pause, about 10 metres apart, owned summons allowed, finite resources, and a kit that is fixed before the opponent is known. The rules and the mechanics the builds share (start of the fight, cooldowns, Razmir's Mask, dispel checks, silence, critical immunity, when a unit dies, stacking) are in [Duel rules and shared mechanics](pathfinder-wrath/duel-rules-and-mechanics.md). Any item may be used up to the number of copies one normal playthrough gives; the counts are in [item availability](pathfinder-wrath/item-availability.md).
 
 ## Boss PvE builds
 
@@ -37,20 +38,21 @@ Party-supported builds for boss fights, outside the duel comparison: [pve-boss-b
 
 ## How the duel builds compare
 
-A score says how many of its 7 duels against the other builds a build should win; 10 means all of them. It comes from a [kill clock](pathfinder-wrath/duel-score-sheet.md#kill-clock): a [small program](pathfinder-wrath/kill-clock.js) works out how many seconds each side needs to put the other one down, with every HP and damage input varied by 30% up and down, and a second run in which the weakest assumption goes against the side that is ahead. The scores rank these eight builds; they are not win rates. No duel has been played.
+A score says how many of its 7 duels against the other builds a build should win; 10 means all of them. It comes from a [kill clock](pathfinder-wrath/duel-score-sheet.md#kill-clock): a [small program](pathfinder-wrath/kill-clock.js) works out how many seconds each side needs to put the other one down, with every HP and damage input varied by 30% up and down, and a second run in which the weakest assumption goes against the side that is ahead. The scores rank these builds; they are not win rates. No duel has been played.
 
 | Build | Score | Main strength | Main limit |
 |---|---:|---|---|
-| **Divination Wizard / Lich** | **8.6** | Feast of Blood: up to 456 damage to every living enemy within 20 feet, no save, no spell resistance, not turned back by a mask, three casts in the first 2 seconds. Restore Undead to full HP as the free spell. Deadly Magic silences casters | Does nothing to undead and constructs. Two close duels: the Gold Dragon (18 against 24 seconds) and, if the silence fails, the Angel |
+| **Divination Wizard / Lich** | **8.6** | Feast of Blood: up to 456 damage to every living enemy within 20 feet, no save, no spell resistance, not turned back by a mask, three casts in the first 2 seconds. Restore Undead to full HP as the free spell. Deadly Magic silences casters | Does nothing to undead and constructs. The closest duels: the Gold Dragon (18 against 24 seconds) and, if the silence fails, the Angel and the Diviner Swarm |
 | **Undead Sorcerer / Lich** | **8.6** | The same plan; any open slot is a Feast of Blood or a Restore Undead; half damage from weapons | Acts later; no metamagic feat on the standard cast |
 | **Oracle / Angel** | **6.8** | Storm of Justice without a save, words that kill on a failed Will save, five lives, saves of 46 and more | A silence stops everything; acts late |
 | **Divination Wizard / Gold Dragon** | **5.7** | Every area empowered and maximized; a breath of 375 holy damage every 6 seconds that is not a spell; Dragon Pride halves 10 hits | No second life after Last Stand |
-| **INT Sword Saint / Swarm** | **5.4** | First in the start order; six bodies with about 50 feet of touch-attack reach; six stacking Swarm Feast auras; the only build proven in game, against monsters | All six bodies take one and a half times the damage of every area, at the same moment; needs five equipped clones |
+| **INT Sword Saint / Swarm** | **5.4** | First in the start order; six bodies with about 50 feet of touch-attack reach; six stacking Swarm Feast auras; proven in game, against monsters | All six bodies take one and a half times the damage of every area, at the same moment; needs five equipped clones |
+| **Divination Wizard / Swarm** | **5.4** | Six casters who act first, with Tsunami and Meteor Swarm from every body; the same six auras; tested in game, against monsters | The same weakness to areas; a silence stops it; every spell is placed by hand |
 | **Paladin / Azata** | **2.1** | No damage kills her while her song runs: without a lawful weapon on the other side she is ahead of everybody except the Angel | One lawful weapon in the opponent's second weapon set ends that; acts last; the rule behind it has not been seen in game |
 | **Divination Wizard / Aeon** | **1.4** | Zero State at d20 + 42; Edict of Invulnerability; Black Hole | Targeted spells come back from masks, and the areas deal little damage |
 | **INT Sword Saint / Trickster** | **1.4** | Trick Fate (automatic hits and saves) for 18 seconds; swift Hop into a full attack | Critical immunity takes most of its damage; Trick Fate does nothing against damage that asks for no roll |
 
-The two Lich builds are level. The Wizard is the recommended one, because he acts earlier and does a little better in the closest duel. The order changed on 2026-12-22, when everything was redone for real time; the score sheet says [what moved and why](pathfinder-wrath/duel-score-sheet.md#what-moved-from-the-first-version), which [other candidates](pathfinder-wrath/duel-score-sheet.md#not-scored) were left out and why, and what changes for a [new Inevitable Excess character](pathfinder-wrath/duel-score-sheet.md#inevitable-excess-rules), who has only what the DLC sells or contains.
+The two Lich builds are level. The Wizard is the recommended one, because he acts earlier and does a little better in the closest duel; against the Diviner Swarm the Sorcerer is the safer one. The order changed on 2026-12-22, when everything was redone for real time; the score sheet says [what moved and why](pathfinder-wrath/duel-score-sheet.md#what-moved-from-the-first-version), which [other candidates](pathfinder-wrath/duel-score-sheet.md#not-scored) were left out and why, and what changes for a [new Inevitable Excess character](pathfinder-wrath/duel-score-sheet.md#inevitable-excess-rules), who has only what the DLC sells or contains.
 
 ## Verification
 

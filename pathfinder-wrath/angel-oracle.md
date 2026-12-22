@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build (outline)
 
-Third in the [duel score sheet](duel-score-sheet.md), and the opponent who takes the winner, the [Lich](lich-divination-wizard.md), the longest to put down. She has the best saves and the most lives of all builds and beats the Swarm, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
+Third in the [duel score sheet](duel-score-sheet.md), and the opponent who takes the winner, the [Lich](lich-divination-wizard.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: archetype, path choices, damage, gear, opening. The level-by-level order of feats and spells is not. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). Nothing on this page has been seen in game.
 
@@ -74,9 +74,9 @@ Total cost 25. All five increases go to CHA: 25 at level 20, 33 with the mask.
 | Glasses | **Razmir's Mask**: Spell Turning, the first spell every 6 seconds free, +8 CHA |
 | Main hand | **Sin Mage's Staff**: +3 caster level, +1 DC. Second set: Axiomatic Bleed Heavy Crossbow +5, the lawful weapon against an Azata |
 | Neck | **Heartstone of the Night Hag Queen**: +3 DC, spell resistance 38, +7 natural armor |
-| Cloak | **Cape of Morta**: grows with her level; saves, DR 5/—, Freedom of Movement, +1 DC |
+| Cloak | **Cape of Morta**: grows with her level; saves, DR 5/—, +1 DC, freedom of movement (which does not stop Tsunami) |
 | Body, wrists, gloves | Cloth of Heavy Fortification; Bracers of Armor +8; Embroidered Gloves |
-| Belt, head, boots | Flawless Belt of Physical Perfection +8; Flawless Headband of Mental Perfection +8; Boots of Perfect Grounding |
+| Belt, head, boots | Flawless Belt of Physical Perfection +8; Flawless Headband of Mental Perfection +8; **Boots of Outbreak** (immunity to prone, against the Lich's Domain of the Hungry Flesh) |
 | Rings | **Ring of Evasion** + Ring of Protection +6 |
 | Rods and potions | 2 Grandmaster's Rods, 2 Greater Quicken rods, 6 Potions of Heal |
 
@@ -84,7 +84,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 
 ## Combat plan
 
-1. **Before contact:** long buffs with Enduring Spells; Bestow Grace of the Champion; Fortress of the Faithful; **Phoenix Gift**; last **Sun Form** (about 3 minutes: incorporeal, and a ray as the swift action). Switch the halo and the Sword of Heaven on.
+1. **Before contact:** long buffs with Enduring Spells, the spell Freedom of Movement among them (Tsunami would push her away and knock her down); Bestow Grace of the Champion; Fortress of the Faithful; **Phoenix Gift**; last **Sun Form** (about 3 minutes: incorporeal, and a ray as the swift action). Switch the halo and the Sword of Heaven on.
 2. **First pause, in this order:** free Storm of Justice, Bolstered, with the Grandmaster's Rod if the target has more than about 150 HP left; swift Storm with the Greater Quicken rod; standard Storm.
 3. **Phoenix Gift has fired:** the next free cast renews it. That comes before damage.
 4. **Low Will save on the other side** (Lich, Gold Dragon, a dispelled Trickster): use Word spells as the free and the quickened cast, within 40 feet.
@@ -101,6 +101,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 58 s | 32 s | Likely loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 30 against 38 s |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 134 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 17 s | 390 s | Clear win: her saves take half of every Tsunami and all of every Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 38 s | 258 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 139 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 77 s | Clear win: no save, so Trick Fate does not help him |

@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — solo duel build (outline)
 
-The twin of the winner: the same plan and the same score as the [Divination Wizard / Lich](lich-divination-wizard.md). A Sorcerer of the Undead bloodline is harder to kill in a long fight and cannot run out of the right spell. He acts later and gets less out of his standard casts. Build the Wizard first; take this one if you want more safety and fewer decisions before the fight.
+The twin of the winner: the same plan and the same score as the [Divination Wizard / Lich](lich-divination-wizard.md). A Sorcerer of the Undead bloodline is harder to kill in a long fight and cannot run out of the right spell. He acts later and gets less out of his standard casts. Build the Wizard first; take this one if you want more safety and fewer decisions before the fight, or if the opponent is a [Divination Wizard Swarm](swarm-diviner.md).
 
 This page is an outline. What differs from the Wizard is worked out and was read from the game files; for everything else follow the [Wizard's guide](lich-divination-wizard.md). Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -24,7 +24,7 @@ This page is an outline. What differs from the Wizard is worked out and was read
 | Metamagic on the free and the quickened cast | No extra time | No extra time |
 | Damage during a cast | Cannot stop him: Arcane Apotheosis adds 100 to concentration | d20 + 47 against 10 + spell level + half the damage |
 | Defense | **Incorporeal Form**, 20 rounds once a day: half damage from weapons and most spells, no critical hits; DR 5/— and immunity to cold from the bloodline | Divination: always acts early |
-| Start | d20 + 24, after the Wizard | Always 61 |
+| Start | d20 + 24, after the Wizard | Always 67 |
 | Feats | 3 bloodline feats and 1 bonus feat | 5 Wizard feats |
 
 Incorporeal Form does not halve holy, divine or force damage, and Zero State removes it.
@@ -72,7 +72,7 @@ At level 20 with CHA 32 he has 8 slots of level 7, 7 each of levels 8 and 9, and
 
 ### Equipment
 
-The [Wizard's list](lich-divination-wizard.md#equipment) with one change: **Heartstone of the Night Hag Queen** (+7 natural armor, spell resistance 38, +3 DC) at the neck instead of Wind Breath. Wind Breath would make his initiative d20 + 28, still behind the Wizards and the Swarm.
+The [Wizard's list](lich-divination-wizard.md#equipment), Boots of Outbreak and the Scroll of Freedom of Movement included, with one change: **Heartstone of the Night Hag Queen** (+7 natural armor, spell resistance 38, +3 DC) at the neck instead of Wind Breath. Wind Breath would make his initiative d20 + 28, still behind the Wizards and the Swarm.
 
 ## Combat plan
 
@@ -91,6 +91,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Angel Oracle](angel-oracle.md) | 32 s | 58 s | Likely win |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win; he loses about 1 run in 7 |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 71 s | Clear win |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 22 s | 144 s | Clear win: Incorporeal Form halves Tsunami, so he does not even need the silence |
 | [Undying Azata](azata-paladin.md) | 14 s | 65 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 103 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 84 s | Clear win |
