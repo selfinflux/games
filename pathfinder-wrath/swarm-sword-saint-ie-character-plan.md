@@ -239,6 +239,25 @@ What was different: Magic Nullification **off**, Greater Heroism on all six bodi
 
 How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).
 
+### Automatic Arcane Accuracy (2026-12-22)
+
+Three fights in a row on Unfair, in real time with pause, with Arcane Accuracy set to automatic by a right-click on all six bodies. They were a test: the ready save was loaded again afterwards.
+
+| Fight | Result | Attacks | With +20 to +22 | With +10 to +13 | Without | Hits |
+|---|---|---:|---:|---:|---:|---:|
+| 1 Calamitous Keketar | Dead within the first round; critical for 645 | 7 | 7 | 0 | 0 | 5 |
+| 1 Kalavakus Marauder (touch 57), 2 Malignant Succubus Deadeyes (touch 34) | All dead in about two rounds; 138 damage taken | 26 | 15 | 3 | 8 | 23 |
+| 1 Vavakia (touch 39 to 53), 3 Vrock Pillagers, 1 Painajai and 2 Babaus | All dead, no body lost; clones 3 and 4 ended at about a quarter of their HP | 31 | 12 | 17 | 2 | 26 |
+
+Attacks of opportunity are not in the table.
+
+- **Why it works:** a right-click stores the ability in the character's brain (`UnitBrain.AutoUseAbility`, written into the save). The game allows this for a personal ability without variants. Every time the party AI is about to attack, it uses that ability first if it is ready and its action is not on cooldown.
+- **Orders by hand:** a click on an enemy also casts it first and then attacks that enemy. An attack ordered while the swift action is on cooldown is not interrupted, so it runs without the bonus to its end. That fits the 8 attacks without it against the Succubi.
+- **The bonus of the clones can drop:** after an enemy died, clones often showed +10 to +13 instead of +20 to +21 until their next cast. Fan always had +22. The cause was not checked; a recalculation when a kill changes the swarm is only a guess.
+- **Pool:** Fan went from 33 to 13 points and clone 5 from 31 to 14 over the three fights, one Arcane Weapon Enhancement, Perfect Strike and Perfect Critical included.
+- **Buffs in these fights:** none in the first, Normal Buffs before the second. In the third the enemies noticed the party before the buttons were clicked, and the buttons did nothing any more; Important Buffs were not active. So the full gear with **both** buff groups running still has no hard fight behind it.
+- **Damage taken in the third fight:** 844, most of it from the Vavakia (breath 130 to three bodies, Devour 164).
+
 ### Clone names and mythic rank
 
 - **Every clone is Mythic rank 10**: Magus (Sword Saint) 20, Mythic Hero 7, Swarm That Walks 3, with the same picks as the main (seen on the Mythic Path page and read from the save file for all five).
@@ -247,7 +266,7 @@ How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).
 
 ### Current setup (2026-12-22)
 
-The state of the save **"Fan Swarm READY All Gear And Buffs"**, read from the save file and the character sheets. Every one of the 72 gear slots (12 on each of six bodies) is filled. The off-hand stays empty on purpose: the heavy pick is held in two hands. All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
+The state of the save **"Fan Swarm READY All Gear And Buffs"** (the newer "Fan Swarm READY Auto Arcane Accuracy" differs only in Arcane Accuracy being on automatic), read from the save file and the character sheets. Every one of the 72 gear slots (12 on each of six bodies) is filled. The off-hand stays empty on purpose: the heavy pick is held in two hands. All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
 
 **Gear**
 
@@ -388,7 +407,8 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 
 | Save | File | State |
 |---|---|---|
-| **Fan Swarm READY All Gear And Buffs** | `Manual_27_Fan_Swarm_READY_All_Gear_And_Buffs.zks` | The latest and only save of this character. After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested |
+| **Fan Swarm READY Auto Arcane Accuracy** | `Manual_28_Fan_Swarm_READY_Auto_Arcane_Accuracy.zks` | **The latest.** The state of the next line, plus Arcane Accuracy on automatic for all six bodies (checked in the save file) |
+| Fan Swarm READY All Gear And Buffs | `Manual_27_Fan_Swarm_READY_All_Gear_And_Buffs.zks` | After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested |
 
 ## Differences from the guide
 
@@ -406,6 +426,6 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 2. **Gear: done** (2026-12-22, all slots of all six bodies, with ToyBox, inside the [item caps](item-availability.md)); see [current setup](#current-setup-2026-12-22).
 3. **Clones: made, named, equipped** (five). If a clone dies, a new one comes without items, buffs, spells or a name.
 4. **Spells: prepared** on all six bodies.
-5. **Buff buttons: set and tested** ([buff groups](#buff-groups-in-buff-it-2-the-limit)). **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#what-must-be-on-and-off).
+5. **Buff buttons: set and tested** ([buff groups](#buff-groups-in-buff-it-2-the-limit)). **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off, Arcane Accuracy on automatic; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#what-must-be-on-and-off).
 6. **Coloxus Dominator and Vavakia fight: won** (2026-12-22).
-7. **Next:** go on with the story from the save "Fan Swarm READY All Gear And Buffs". Clone 1's Body Desynchronization has ended by itself.
+7. **Next:** go on with the story from the save "Fan Swarm READY Auto Arcane Accuracy". Clone 1's Body Desynchronization has ended by itself.

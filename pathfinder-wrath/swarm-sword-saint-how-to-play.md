@@ -13,7 +13,7 @@ Played in **real time with pause**. Turn-based mode (`T`) is not used.
 
 ## Which save to load
 
-**"Fan Swarm READY All Gear And Buffs"**: after the won Vavakia fight, every gear slot of all six bodies filled, all spells prepared, buff buttons set. It is the latest and the only save of this character.
+**"Fan Swarm READY Auto Arcane Accuracy"**, the latest: every gear slot of all six bodies filled, all spells prepared, buff buttons set, Arcane Accuracy on automatic for all six. "Fan Swarm READY All Gear And Buffs" is the same state without the automatic.
 
 ## One fight in five steps
 
@@ -33,6 +33,7 @@ Played in **real time with pause**. Turn-based mode (`T`) is not used.
 
 - **Order:** Important first (11 minutes or longer), Normal second (Haste, Displacement and Greater Invisibility last only 2 minutes).
 - **Weak enemies need no buffs.** Swarm Feast and plain attacks are enough.
+- **Click them before the enemies notice you.** Once the fight has started the two buttons do nothing (seen on 2026-12-22 while walking toward the second Vavakia group).
 - Let a few seconds pass after the click; the log then shows "Normal Buffs! Applied ...". A buff that is still running is skipped.
 - One rest pays for two full Normal sets and one Important set.
 - **Before a fear aura,** open the character sheet (`C`) and look for "Heroism, Greater" under Effects and Conditions on **all six** bodies. If the effect of clone 4's boots is missing, take the boots off and put them on again.
@@ -58,10 +59,21 @@ The ready save has all of this. Look again after a rest: once, clones 3 to 5 cam
 2. **Select everybody** (`Ctrl+A`), then click **one** enemy. Six yellow lines should run to it.
 3. Let time run for 2 to 5 seconds, pause, and look: who is dead, who is low, which enemy is next.
 4. **Kill order:** first the enemy that takes control away or breathes on everybody (the Vavakia), then the one standing next to you, then the casters one by one.
-5. **Arcane Accuracy** (swift, 1 pool point, +20 to +22 to every attack that round) when the target's touch AC is above about 50. Select the bodies one by one for it: each spends its own point. On the Vavakia (touch 45 to 53) plain attacks at +43 already hit.
+5. **Arcane Accuracy** (swift, 1 pool point, +20 to +22 to attacks for a round) runs **by itself** once it is on automatic; see [below](#arcane-accuracy-on-automatic). Nothing to click in the fight.
 6. Do not run after anything. Enemies that move inside the 50 feet provoke attacks of opportunity from all six bodies; that is where much of the damage comes from.
 7. Every body heals 20 HP a round by itself. Pull a body back only when it is under about 100 HP.
 8. **Greater Dispel Magic** when an enemy has a strong protective buff (each body has 6 or 7 prepared).
+
+### Arcane Accuracy on automatic
+
+The owner's tip, tested in three fights on 2026-12-22 ([numbers](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)): **right-click the Arcane Accuracy icon** and the body casts it again by itself in combat, whenever its swift action is free.
+
+- **Set it once per body:** select one body, right-click the icon, then the next body. The icon then also appears to the left of the portraits while that body is selected. The ready save has it on for all six, and it survives saving and loading.
+- **Switch it off** the same way: right-click again.
+- **Orders still work.** With one click on an enemy each body first casts it, then attacks that enemy.
+- **Give few orders.** If you change the target in the middle of a round, bodies whose swift action is not ready attack without the bonus until their full attack ends; then it comes back by itself. Let a target die before you click the next one.
+- **It costs the pool.** Three fights in a row took Fan from 33 to 13 points and clone 5 from 31 to 14 (Perfect Strike and Perfect Critical spend from the same pool). There is no free refill in this area, so switch it off against weak enemies with a touch AC under about 45: plain attacks at +41 to +49 hit them anyway.
+- **One ability per body.** Only one ability can be on automatic, and it takes the swift action of every round. To use Bane of Spirit, Quickened Magic or another swift ability, switch it off first.
 
 ### What the special items add
 
@@ -79,8 +91,8 @@ The ready save has all of this. Look again after a rest: once, clones 3 to 5 cam
 | Enemy | HP | Touch AC | What it does | Answer |
 |---|---:|---|---|---|
 | **Vavakia** | 2,071 | 45 to 53 | Fear aura of 60 feet every round (Will DC 50 to 55), breath 118 to 156 per body (about half on a save), Devour 164 | Greater Heroism on everybody, kill it **first** |
-| **Kalavakus Marauder** | 816 | 57 to 62 | Bite and claws do 0 (Eye of the Swarm). Winds of Vengeance deals 64 to an attacker whose Fortitude save rolls a 1 (the Vavakia has it too) | Arcane Accuracy; second |
-| **Coloxus Dominator** ×2 | 1,037 each | 52 to 60 | Up to 16 mirror images (True Seeing ignores them), Chain Lightning 88 per body, Tsunami up to 408, Mass Hold Monster (you are immune) | Arcane Accuracy, all six on one; last |
+| **Kalavakus Marauder** | 816 | 57 to 62 | Bite and claws do 0 (Eye of the Swarm). Winds of Vengeance deals 64 to an attacker whose Fortitude save rolls a 1 (the Vavakia has it too) | Arcane Accuracy (automatic); second |
+| **Coloxus Dominator** ×2 | 1,037 each | 52 to 60 | Up to 16 mirror images (True Seeing ignores them), Chain Lightning 88 per body, Tsunami up to 408, Mass Hold Monster (you are immune) | Arcane Accuracy (automatic), all six on one; last |
 
 ### When to turn Magic Nullification on
 
@@ -94,7 +106,7 @@ Leave it off by default; the won fight never needed it.
 ## After the fight
 
 - Look for "Body Desynchronization" (blind, -4 to attacks, -10 damage) or "Mind Desynchronization". Clone 1's ended by itself; before the next hard fight remove it with Greater Dispel Magic or a Scroll of Synchronization.
-- Look at the pool: after the won fight every body still had 29 to 33 points, enough for several more fights without a rest.
+- Look at the pool: the ready save has 29 to 33 points on every body. With Arcane Accuracy on automatic that is about four or five fights; under about 10 points switch it off.
 - Save to a new slot.
 
 ## Resting
@@ -109,7 +121,7 @@ Leave it off by default; the won fight never needed it.
 |---|---|---|
 | A body runs away and ignores orders | No fear immunity: potion ran out, or Magic Nullification removed it | Nullification off, drink a potion by hand (inventory → right-click → Use), boots off and on |
 | Little damage, no aura damage in the log | Swarm Form instead of Swarm Feast | Swarm Feast on |
-| Nearly every attack misses | Shaken (-2), no Arcane Accuracy, or the target's touch AC is above 55 | Greater Heroism and Arcane Accuracy |
+| Nearly every attack misses | Shaken (-2), Arcane Accuracy not on automatic, or the target's touch AC is above 55 | Greater Heroism; right-click Arcane Accuracy on every body |
 | "Miss (Mirror Image)" | No True Seeing: each miss removes an image | Keep attacking the same target; Important Buffs before the next such fight |
 | A buff button leaves a buff out | Corruption's 15% spell failure, or no casts left | Click the button again: only the missing buffs are cast |
 | Stoneskin is red in the buff window | No Diamond Dust left (5 a cast) | Add some with ToyBox ([count](item-availability.md#items-that-filled-the-last-slots)) |

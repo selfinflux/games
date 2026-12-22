@@ -25,9 +25,10 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The duel pages were first written for turn-based fights; their rules, turn plans and scores are being redone for real time on the branch `best-non-swarm-build`, and until that is merged their order is provisional.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY All Gear And Buffs"**; when the setup changes, make a new one and say which save is the latest.
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY Auto Arcane Accuracy"**; when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)).
+- **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Mods:** keep the used ones up to date and remove those that are not needed.
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
 
@@ -55,7 +56,7 @@ Read from the game's `Mods` folder and compared with the authors' newest release
 |---|---|---|---|
 | ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
 | Buff It 2 The Limit | **1.22.3, the newest** (updated from 1.21.1) | Enabled | The two buff buttons before a fight |
-| ~~Wrath Tactics~~ | 1.40.0 | **Removed** to the Recycle Bin | It plays companions by rules. Here all six bodies get one target by hand, and by its manual an attack ordered by hand holds back its swift rules, so it would not add Arcane Accuracy either. Its saved rules belonged to two campaigns that have no save left |
+| ~~Wrath Tactics~~ | 1.40.0 | **Removed** to the Recycle Bin | It plays companions by rules. Here all six bodies get one target by hand, and by its manual an attack ordered by hand holds back its swift rules, so it would not add Arcane Accuracy either; the game's own right-click automatic does that. Its saved rules belonged to two campaigns that have no save left |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
