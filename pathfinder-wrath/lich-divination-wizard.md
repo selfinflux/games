@@ -76,7 +76,7 @@ Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaini
 | Inspirational Leader at MR10 | +6 |
 | **Total** | **67** |
 
-Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts after both Swarms and after a Gold Dragon who has Inspirational Leader too (72), and before everybody else. A Gold Dragon without that pick acts after him and loses 100% of the runs of the [kill clock](duel-score-sheet.md#other-checks) instead of 90%.
+Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts after both Swarms, after a Gold Dragon who has Inspirational Leader too (72) and most of the time after the undead Gold Dragon (d20 + 60), and before everybody else. A Gold Dragon without that pick acts after him and loses 100% of the runs of the [kill clock](duel-score-sheet.md#other-checks) instead of 90%.
 
 ## Feats
 
@@ -300,13 +300,13 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 - **The Undead Sorcerer / Lich,** in 100% of the runs. The Wizard acts first and silences him, but he has too few spells for an undead opponent: 1 prepared Tsunami, which does nothing to an incorporeal target, and about 10 Explosive Runes.
 - **An [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in 90% of the runs.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
-- **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins about 1 run in 6; if he can be knocked down, every second one; if both happen, 9 of 10. Wear the boots and read the scroll.
+- **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins 15% of the runs; if he can be knocked down, 59%; if both happen, 91%. Wear the boots and read the scroll.
 - **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Undead and constructs** in general: his best spell does nothing to them.
 - **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
-If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win two of three, and the Divination Wizard Swarm, which would win 87% ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win 67%, and the Divination Wizard Swarm, which would win 84% ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
 
 ## Solo bosses on Unfair
 
@@ -316,9 +316,9 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 **Test these three first.** All of them were read from the code and the data; nobody has seen them in game:
 
-1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (33% and 22%) and the one against the Azata gets closer (80%).
+1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (35% and 20%) and the one against the Azata gets closer (81%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
-3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the one against the Divination Wizard Swarm gets closer without it (82%), the others hardly change.
+3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the one against the Divination Wizard Swarm gets closer without it (85%), the others hardly change.
 
 Other limits:
 
