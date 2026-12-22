@@ -124,12 +124,16 @@ Monte Carlo of six bodies against six, in steps of 0.05 seconds, 400 to 500 duel
 | Area spells reach 75% of the bodies | 98% | 1% | 1% |
 | Area spells reach 50% of the bodies | 80 to 86% | 5 to 7% | 9 to 13% |
 | Same, against the current Sword Saint | 97% | 0% | 3% |
+| **Area spells reach 50% of the bodies and the caster never waits** | 37% | **60%** | 4% |
+| Same, against the current Sword Saint | 93% | 0% | 7% |
+| One plain spell per body per round, spell DC 8 lower and always acting last | 73% | 26% | 1% |
+| Same, against the current Sword Saint | 100% | 0% | 1% |
 | Spell DC 5 lower | 100% | 1% | 0% |
 | No Fiery Body | 99% | 1% | 0% |
 | **No Last Stand on either side** | 4% | **83%** | 14% |
 | No Last Stand, against the current Sword Saint | 100% | 0% | 0% |
 
-So the answer depends on two things: that Last Stand works on clones, which the log now supports, and that the player times the second volley. Without Last Stand the improved Sword Saint wins because it acts first and opens with six Tsunami scrolls: again the caster's weapon, not the pick.
+So the answer depends on three things: that Last Stand works on clones, which the log now supports, that the player times the second volley, and that the area spells reach most of the enemy bodies. Poor timing and poor reach together hand the win to the improved Sword Saint; the current Sword Saint loses in every tested case. Without Last Stand the improved Sword Saint wins because it acts first and opens with six Tsunami scrolls: again the caster's weapon, not the pick.
 
 ## Against the single builds
 
