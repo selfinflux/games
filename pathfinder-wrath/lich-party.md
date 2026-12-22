@@ -1,6 +1,6 @@
 # Party for the Undead Sorcerer / Lich
 
-Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen, set up in the test game and tested in one fight on 2026-12-22.
+Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen, set up in the test game and tested in one fight on 2026-12-22; a second fight on 2026-12-23 shows [what happens without the opening](#second-fight-what-went-wrong).
 
 **This page is for party play only.** A solo duel counts the main character and his skeleton, nobody else, so nothing here changes the [duel ranking](duel-score-sheet.md).
 
@@ -259,6 +259,22 @@ Pause (Space) as soon as somebody can act.
 | Delamere | Attack the same enemy; Studied Target runs by itself (set to automatic with a right-click) | Full attacks |
 | Arueshalae | `1` Instant Enemy if needed | Full attacks on the same enemy |
 
+**The first 6 seconds, key by key.** Pause after each order; every Feast of Blood goes on the **ground** between the enemies.
+
+| Order | Who | Keys | For |
+|---:|---|---|---|
+| 1 | Main character | `5` | Deadly Magic on: whoever is hit cannot cast |
+| 2 | Main character | `6`, `3`, click | Grandmaster's Rod and Bolstered Feast: 456 to each, at once |
+| 3 | Main character | `8`, `2`, click | Greater Quicken rod and Bolstered, Empowered Feast: about 313 to each, at once |
+| 4 | Main character | `6`, `1`, click | Grandmaster's Rod and plain Feast: 342 to each, after 2 seconds |
+| 5 | Staunton | `1`, click the Vavakia (the biggest enemy) | Dispel Magic, Greater |
+| 6 | Galfrey | `1` | Inspire Courage |
+| 7 | Kestoglyr, Delamere, Arueshalae | Attack the enemy that Staunton dispelled | One target for all three |
+
+Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point.
+
+**Where to stand:** the main character behind Kestoglyr and Staunton, the archers away from the Coloxus, and nobody on the line between him and an enemy caster. Spells that his mask turns back fly along that line and hit friends.
+
 - **Everybody on one target.** Flanking, Distracting Shots and Leading Strike all need it.
 - **Against AC above about 65 switch Power Attack and Deadly Aim off** until the enemy is dispelled. In the test the companions needed a natural 20 before that.
 - **Healing:** Deadly Magic off, Restore Undead, Deadly Magic on. One cast healed the whole undead party at once.
@@ -280,6 +296,28 @@ One fight on 2026-12-22, Unfair, real time with pause: a Vavakia, two Coloxus Do
 | What else went wrong? | Consciousness Malfunction (a Will save) made Galfrey attack the skeleton for some seconds. Nobody was frightened |
 
 **What it means:** the main character does most of the work. The companions are worth their seats when Staunton dispels first, and for the big single target that Feast of Blood does not finish.
+
+## Second fight: what went wrong
+
+The same four enemies on 2026-12-23, Unfair, real time with pause, about 1 minute. **Won, but the skeleton died, Arueshalae went down, and the main character lost all his HP once** and was saved by Your Phylactery. The buffs were right. The strongest tools stayed unused; the numbers come from the combat log and from the saves before and after.
+
+| Not used | Left after the fight | What it cost |
+|---|---|---|
+| **Grandmaster's Rod** | All charges | The plain Feasts dealt 136 on average instead of 342 |
+| **Greater Quicken rod** | All charges | One Feast less each round: 9 casts in the whole fight |
+| **Deadly Magic** | 5 of 5 rounds | Both Coloxus cast spells from start to end |
+| **Restore Undead** | Not cast once | The skeleton was bitten to death over several rounds and could have been healed |
+| **Incorporeal Form** | 1 of 1 | He took 1,074 damage; weapons would have dealt half |
+| **Staunton's Dispel Magic, Greater** | 2 of 2 | Enemy AC stayed high: Vavakia mostly 71 to 79, Coloxus 71 to 79, Kalavakus 89 to 91. The five companions and the skeleton hit 13 times in 224 attacks, 11 of them with a natural 20 |
+| **Galfrey's Inspire Courage** | Not started | Less attack and damage for everybody |
+
+Three more mistakes:
+
+- **The main character stood among the enemies.** He provoked 11 attacks of opportunity, and between his spells he swung his staff 10 times by himself, without a hit. Give him the next spell before the last one ends.
+- **No common target.** Arueshalae shot 19 of her 26 arrows at the Kalavakus with AC 90, while the others were mostly on the Vavakia. All 26 missed.
+- **Arueshalae stood next to a Coloxus and in the line of fire.** It hit her three times for 190 in all. The mask turned back several Tsunamis; two of them hit her for 87 and 78, and the second one brought her down.
+
+**With the opening it would have been short:** the Kalavakus died after 1,116 damage in all and the two Coloxus after about 1,240 each, and the first three Feasts deal about 1,110 to everybody they cover.
 
 ## Who joins and leaves a Lich
 

@@ -30,7 +30,7 @@ Pause (Space) as soon as he can act.
 | 3 | `8` Greater Quicken rod, then `2` Bolstered and Empowered Feast | Click the ground | About **313** to each, at once: the swift cast |
 | 4 | `6` Grandmaster's Rod, then `1` plain Feast | Click the ground | **342** to each, after 2 seconds: the standard cast |
 
-Together about 1,110 damage to every living enemy within 20 feet of the point.
+Together about 1,110 damage to every living enemy within 20 feet of the point. **Without the rods it is a different fight:** on 2026-12-23 plain Feasts dealt only 136 on average ([what went wrong](lich-party.md#second-fight-what-went-wrong)).
 
 - **Only one rod can be on.** Switching the second one on turns the first one off, so press the rod before every spell.
 - **Click the ground, not the enemy.** A click on an enemy who wears Razmir's Mask sends the whole area back ([test](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and a click on any enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
