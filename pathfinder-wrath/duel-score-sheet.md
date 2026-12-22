@@ -20,7 +20,7 @@ A score answers one question: of the 7 duels against the other builds, how many 
 
 The field has eight seats, and one of them belongs to a Swarm. The main score puts the Sword Saint there, the next-to-last column the [Diviner](#the-divination-wizard-swarm). Each Swarm is scored against the same seven opponents. The last column gives the Gold Dragon's seat to his [undead version](#the-undead-gold-dragon), who was made to beat a Lich.
 
-- **The strongest build is a Lich, and the best Lich is the Undead Sorcerer**, whichever Swarm is in the field. Both Lich builds are ahead of every living opponent. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
+- **The strongest build is a Lich, and the best Lich is the Undead Sorcerer**, whichever Swarm is in the field. Both Lich builds are ahead of every living opponent. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and, clicked on the ground, is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
 - **Only one duel separates the two Lich builds: the one against each other.** Against everybody else both have 5.5 points. The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. If that duel did not count, they would be level.
 - **His two closest duels in this field:** the Gold Dragon, 18 against 24 seconds, where he loses about 1 run in 8; and the Angel, 32 against 58 seconds, which gets much closer if Deadly Magic does not silence her (72%).
 - **Only the undead can meet him as equals.** A Gold Dragon who turns undead for the fight is ahead of him in 58% of the runs and of the Wizard in 90%, but he loses to the Angel and to both Swarms. In the field he comes to 6.4, behind the Angel.
@@ -225,7 +225,7 @@ Checked against the code, the data and the clock on 2026-12-22, none of it in ga
 | Attempt | Result |
 |---|---|
 | Resist unholy damage | Only the Angel path does, by 10 a hit, and one Midnight Isles artifact in the glasses slot, by 20 a hit. One Feast deals 313 to 456: holds |
-| Save, spell resistance, spell immunity, Spell Turning | No save against the damage; spell resistance is not asked; the area is not aimed at a unit; rods and Deadly Magic pass Magic Nullification: holds |
+| Save, spell resistance, spell immunity, Spell Turning | No save against the damage; spell resistance is not asked; the area is placed on the ground, because [a click on a mask wearer is turned back](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning); rods and Deadly Magic pass Magic Nullification: holds |
 | Interrupt him | The Sorcerer's casts cannot be stopped (Arcane Apotheosis, +100 on the check), the Wizard's only in the standard cast (d20 + 47). Without Arcane Apotheosis the Sorcerer has at least 99%, and 83% against the Gold Dragon: holds |
 | Dispel him with Zero State | It takes images, critical immunity, True Seeing and Incorporeal Form, not the damage or the healing: holds |
 | The silence of Deadly Magic fails | The Angel becomes nearly an even match (72% for the Sorcerer, 65% for the Wizard). Against the other living opponents the Sorcerer stays at 83% or more, the Wizard at 85%: **real dependence** |

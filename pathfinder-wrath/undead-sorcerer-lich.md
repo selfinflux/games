@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — solo duel build
 
-First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. Against everybody else he scores the same as the [Divination Wizard / Lich](lich-divination-wizard.md); he is first because he wins the duel between the two.
+First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and, clicked on the ground, is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. Against everybody else he scores the same as the [Divination Wizard / Lich](lich-divination-wizard.md); he is first because he wins the duel between the two.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 

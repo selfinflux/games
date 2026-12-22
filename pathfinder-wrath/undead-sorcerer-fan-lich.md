@@ -33,7 +33,7 @@ Pause (Space) as soon as he can act.
 Together about 1,110 damage to every living enemy within 20 feet of the point.
 
 - **Only one rod can be on.** Switching the second one on turns the first one off, so press the rod before every spell.
-- **Click the ground, not the enemy.** A click on an enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
+- **Click the ground, not the enemy.** A click on an enemy who wears Razmir's Mask sends the whole area back ([test](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and a click on any enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
 - Repeat the free cast every 6 seconds.
 - **Temporary HP are replaced, not added up.** Each hit of Feast of Blood sets them to its own damage, even if they were higher before. The strongest Feast should come last if he is about to be hit.
 

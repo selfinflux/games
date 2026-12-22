@@ -94,11 +94,13 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Scores:** +8 enhancement to INT, WIS and CHA, which does not stack with a +8 mental headband.
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
 - **Spell Turning** (component `SpellTurning`; seen in game on 2026-12-22 against Enslave Soul, Devour and Studied Target, [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
-- **Friendly spells are turned back too** (seen in game on 2026-12-22): Freedom of Movement and Heroism, Greater from an ally ended on the ally. The wearer has to cast his own single-target buffs or use scrolls; area and communal spells reach him.
+- **Friendly spells are turned back too** (seen in game on 2026-12-22): Freedom of Movement and Heroism, Greater from an ally ended on the ally. The wearer has to cast his own single-target buffs or use scrolls; communal spells, and areas placed on the ground, reach him.
+- **An area spell is turned back too if it was clicked on the wearer** (seen in game on 2026-12-23). A Lich with Deadly Magic on cast Glitterdust at Arueshalae, who wore the mask. Clicked on her figure, the whole area went off around the Lich and his party, and nobody was silenced. Clicked on the ground beside her, it covered her: she was silenced for 3 rounds although she passed the Will save. The setting `convert-snap-logic` in `general_settings.json` decides what a click on a figure means: with `true`, as in this game, it takes the figure as the target; by the code, Ctrl then takes the ground.
 
 | Turned back at the caster | Lands on the wearer |
 |---|---|
-| Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed on a point, cones and lines, bursts around the caster (Zero State, Dictum) |
+| Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed **on the ground**, cones and lines, bursts around the caster (Zero State, Dictum) |
+| Areas that were **clicked on the wearer** (seen in game with Glitterdust) | The same area clicked on the ground beside the wearer (seen in game) |
 | Breath weapons that were **clicked on the wearer** (seen in game: the breath of a Vavakia came back at it) | A breath weapon aimed at the ground beside the wearer |
 | Kinetic blasts, and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
 | Sub-casts aimed at the wearer by a larger spell | Weapon attacks, auras such as Swarm Feast |
@@ -142,7 +144,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 
 ### Silence
 
-A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. **The caster can silence himself:** with Deadly Magic on, a spell that also touches the Lich or his allies (Restore Undead, Negative Eruption, a buff) silences them; seen in game, about 10 seconds. Switch it off before such a cast. Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
+A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. **The caster can silence himself:** with Deadly Magic on, a spell that also touches the Lich or his allies (Restore Undead, Negative Eruption, a buff) silences them; seen in game, about 10 seconds. Switch it off before such a cast. It works on characters with player classes as well: Arueshalae passed her save, got the effect for 3 rounds, and the game answered "Spellcasting forbidden" (2026-12-23). Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
 - **Every new hit rolls again, and the new roll replaces the old one, even if it is shorter** (the buff's stacking rule is Replace). Deadly Magic is a switch without a cost: turn it off after the hit and on again shortly before the silence ends.
 - **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
@@ -244,7 +246,7 @@ The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes 
 
 These need an in-game combat log of a fight in real time. "By the code" means the decompiled game answers the question, but nobody has seen it happen.
 
-1. Spell Turning works in game on single targets. By the code, areas and bursts are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
+1. Spell Turning works in game on single targets and on areas clicked on the wearer; areas clicked on the ground are not turned. By the code, bursts around the caster are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
 2. Last Stand held against a lethal hit in game. By the code, Absolute Death does not get past it. The end of the 12 seconds has not been seen.
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
