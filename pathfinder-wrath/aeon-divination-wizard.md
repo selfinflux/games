@@ -1,6 +1,8 @@
 # Divination Wizard 20 / Aeon MR10 — solo duel build
 
-An Elf Divination Wizard with the Aeon path kept as a separate spellbook. It shares the Lich's Forewarned initiative core and adds Zero State (a 30-foot burst dispel with +10 on every check), Greater Aeon's Bane (a standard-action spell can be cast as a move action), swift-action Edicts, free-action gazes and Perfect Form. One natural level 1-20 progression: no dips, no retraining, no mods.
+An Elf Divination Wizard with the Aeon path kept as a separate spellbook. It shares the Lich's Forewarned initiative core and adds Zero State (a 30-foot burst dispel with +10 on every check), Greater Aeon's Bane (a second standard-action spell every 6 seconds, cast as a move-type action), swift-action Edicts, free-action gazes and Perfect Form. One natural level 1-20 progression: no dips, no retraining, no mods.
+
+In the [duel score sheet](duel-score-sheet.md) it shares the last place with the [Trickster Sword Saint](trickster-sword-saint.md) at 1.4. Zero State is still the best dispel in the field, but targeted spells come back from Razmir's Mask, and the areas that do land deal little damage ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Aeon.
 
@@ -13,7 +15,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Mythic | First Ascension: Force Reality; Aeon at MR3, **not** merged with the Wizard book |
 | Race and alignment | Elf; Lawful Neutral, Irori |
 | Key numbers with the listed gear | Initiative 65 with Perfect Form active (62 without); INT 40; Zero State at CL 28 with a dispel check of d20 + 42; buffs at CL 27 (dispel DC 38) |
-| Opening plan | Activate Bane, step into range, Selective Zero State as a move action, then a standard-action Wizard spell |
+| Opening plan | Supernova as the free spell, Bane (or an Edict against weapon users) as the swift action, a step into range, then Zero State and a Wizard area spell one after the other |
 
 ## Character creation
 
@@ -136,9 +138,11 @@ The Robe of the Seven Sins (+3) has no counted copy ([item availability](item-av
 
 ### Greater Aeon's Bane
 
-Activating Aeon's Bane is a swift action; it lasts 20 rounds per rest at MR10, and rounds spent during preparation count. While Greater Aeon's Bane is active and you have not used your move action, the game lets you cast a standard-action spell or other non-weapon ability as a move action. This works for Wizard spells too, so a turn can hold one move-action spell, one standard-action spell and one swift action. It gives no second move or swift. Cast the converted spell before walking: once the move action is spent on movement, spells cost a standard action again.
+Activating Aeon's Bane is a swift action; it lasts 20 rounds per rest at MR10. It can only be switched on **in combat** (`OnlyInCombat` in its blueprint), so it takes the first or second swift action of the fight and cannot be prepared.
 
-The code suggests a full-round cast that is still a standard action underneath (a summon, or spontaneous metamagic) can also be converted. Check the action shown in the turn-based screen before relying on it.
+While it runs, a standard-action spell or other non-weapon ability becomes a move-type one whenever the move-type cooldown is free (`AbilityData.RuntimeActionType`). This works for Wizard spells too. In practice you cast one spell after the other: the first counts as move-type, the second as standard, each takes 2 seconds, and after 3 seconds the next move-type cast is ready. That is 2 casts every 6 seconds, sometimes 3, besides the mask's free spell and the swift action. Walking does not use any of them.
+
+By the code a full-round cast (a summon, or spontaneous metamagic) becomes a 2-second move-type cast too. That has not been seen in game.
 
 Bane's on-hit dispels trigger on successful attack rolls, so rays and weapon attacks can trigger them; spells without an attack roll do not. From MR6 your summons share Bane while you have it active.
 
@@ -150,7 +154,7 @@ The MR10 immunity feature gives a fixed 20 on initiative (the same die as Forewa
 
 ## Gazes
 
-Gazes activate as **free actions** and use no swift action. At MR10 run **Caster Level + Save DC + Relativity of Space** by default and swap the third when a fight needs it. The aura is 30 feet, so an enemy 10 metres away starts outside it. Enemies get their saving throw against the hostile part; allies get the benefit regardless. Gaze DC = 10 + half character level + MR + highest ability modifier = **45** at level 20, MR10, INT 40.
+Gazes activate as **free actions** and use no swift action. At MR10 run **Caster Level + Save DC + Relativity of Space** by default and swap the third when a fight needs it. The aura is 30 feet, so an enemy 10 metres away starts just outside it. Enemies get their saving throw against the hostile part; allies get the benefit regardless. Gaze DC = 10 + half character level + MR + highest ability modifier = **45** at level 20, MR10, INT 40.
 
 | Gaze | Use |
 |---|---|
@@ -208,7 +212,7 @@ Permanent INT at rest: 24 + Razmir's Mask +8 (enhancement) + Sin Mage's Staff +6
 | 6 (7) | Greater Heroism (two slots), **Greater Dispel Magic ×3**, Hellfire Ray ×2 | True Seeing |
 | 7 (7) | Summon Monster VII ×2, Waves of Exhaustion, Legendary Proportions ×2, Heightened Sirocco, Heightened Greater Dispel Magic | Heightened True Seeing |
 | 8 (6) | Mind Blank, Seamantle, Protection from Spells, Summon Monster VIII ×2, Heightened Hellfire Ray | Heightened True Seeing |
-| 9 (6) | **Fiery Body**; Summon Monster IX ×2; Clashing Rocks ×2; Icy Prison, Mass | **Foresight** |
+| 9 (6) | **Fiery Body**; Summon Monster IX ×2; **Tsunami ×3** (an area, so a mask does not turn it) | **Foresight** |
 
 Heightened entries need Heighten Spell (level 15). At INT 32 (no staff or hat) remove one open slot at levels 8 and 9. For a known opponent, swap a prepared control or damage spell for a Persistent or Selective version at its real cost.
 
@@ -247,9 +251,9 @@ At MR10 the Aeon casts **5 / 5 / 5 / 5 / 5 / 4 / 3** spells per day at levels 1-
 |---:|---|
 | 1-3 | Protection and utility; keep some for backup dispels |
 | 4 (5) | Freedom of Movement ×1, Death Ward ×1, three in reserve |
-| 5 (5) | **Zero State ×3**, two for another Zero State, Supernova or recovery |
+| 5 (5) | **Supernova ×3, Zero State ×2**; more Zero States against a Trickster or a Lich |
 | 6 (4) | Heal ×2, Greater Dispel Magic ×1, one flexible (Edict of Impenetrable Fortress if needed) |
-| 7 (3) | **Perfect Form ×1 before initiative, Edict of Invulnerability ×2 in combat**. Walk through Space, Black Hole or Greater Restoration replace one of these. |
+| 7 (3) | **Perfect Form ×1 before contact**; the other 2 in combat: **Edict of Invulnerability** against weapon users, **Black Hole** against a target with a Reflex save under about +31. Walk through Space or Greater Restoration replace one of these. |
 
 Extend Edict of Invulnerability would need a level-8 Aeon slot that does not exist, and no counted rod can extend it: the Greater Extend rod has no copy, and the ordinary Extend rod stops at level 6. A quickened Zero State fits the rod's level-9 limit but spends the swift action and a charge.
 
@@ -270,7 +274,9 @@ Extend Edict of Invulnerability would need a level-8 Aeon slot that does not exi
 | Ring 2 | **Ring of Evasion** | Evasion on a successful Reflex save |
 | Wrists | **Engraved Lucky Bracers** | +1 luck to AC and saves (Foretell's +2 luck on saves overrides it while active) |
 
-Consumables: one Greater Quicken Metamagic Rod and one ordinary Extend Metamagic Rod (spell level 6 or lower) with at most three uses each (no Greater Extend or Greater Persistent rod has a counted copy), plus Draven's Hat's daily charge. Declare any other consumable by name and quantity. One cast cannot be counted as the mask's free spell, a quickened spell and a Bane-converted spell at once.
+Second weapon set: **Axiomatic Bleed Heavy Crossbow +5**, the lawful weapon against an Azata (True Strike and 1 shot; [why](duel-score-sheet.md#lawful-weapons)).
+
+Consumables: 2 Greater Quicken rods, 2 Grandmaster's Rods (empowered and maximized, ignores spell immunity) and an ordinary Extend rod for the buffs (spell level 6 or lower), 3 uses each; Draven's Hat's daily charge; 6 Potions of Heal. No Greater Extend or Greater Persistent rod has a counted copy. Declare any other consumable by name and quantity. One cast cannot be counted as the mask's free spell, a quickened spell and a Bane-converted spell at once.
 
 Goggles of Pure Sight would replace the mask; then a +8 mental headband replaces Draven's Hat, and INT, slots and initiative must be recomputed. Razmir's Mask and Razmir's Ring are alternative rewards of the same quest. Every item here is within the copies one playthrough gives ([item availability](item-availability.md)).
 
@@ -290,48 +296,70 @@ Perfect Form (level-7 Aeon spell, 1 round per caster level) raises your lower ab
 | Wind Breath | +4 |
 | **Total** | **65** |
 
-Without Perfect Form, DEX 26 gives +8 and the total is **62**. Perfect Form must still be active when initiative is rolled, and it can be dispelled later.
+Without Perfect Form, DEX 26 gives +8 and the total is **62**. Perfect Form must still be active when initiative is rolled, and it can be dispelled later. In real time only the place in the [start order](duel-rules-and-mechanics.md#start-of-the-fight) counts: he starts after the Swarm and after a Gold Dragon with the Ring of Guiding Star, and before everybody else.
 
 ## Combat plan
 
 ### Summons
 
-Use the **Summon Adamantine Golems** path ability (standard action, two golems, 1 minute; it shares the path's daily summon uses and replaces the previous path summons when cast again) plus prepared Summon Monster spells. Default group before the duel: the golem pair, one multi-creature Summon Monster VIII and one Summon Monster IX. Summon Monster VIII and IX take a full round each, during preparation too. The other prepared copies stay in reserve.
+Use the **Summon Adamantine Golems** path ability (standard action, two golems, 1 minute; it shares the path's daily summon uses and replaces the previous path summons when cast again) plus prepared Summon Monster spells. Default group before the duel: the golem pair, one multi-creature Summon Monster VIII and one Summon Monster IX. Summon Monster VIII and IX take 6 seconds each to cast, during preparation too. The other prepared copies stay in reserve: as the mask's free spell they appear at once.
 
-### Before initiative
+### Before contact
 
 1. Rest with the declared gear on and prepare the Wizard book.
 2. Cast long defenses: Mage Armor, Shield, False Life, Mind Blank, Protection from Spells, energy protection; Freedom of Movement and Death Ward from the Aeon book.
 3. Spend Extend charges on the shortest essential buffs, then summon late enough that the group lasts the opening.
 4. Buff the summons once they exist (Haste and compatible protections; constructs do not take every buff).
 5. Cast Fiery Body, Foresight and then Perfect Form last. This spends one of the three level-7 Aeon casts.
-6. Optionally activate Foretell (aid) in the last window. Activate Bane late, or spend the first combat swift action on it. Gazes are free.
+6. Optionally activate Foretell (aid) in the last window. Gazes are free. Aeon's Bane has to wait for the fight.
+7. Put a Grandmaster's Rod on for the first Tsunami.
 
-### Opening turns
+### Opening, real time with pause
 
-A 5-foot step toward the enemy turns the 10-metre gap into about 8.48 metres, inside Zero State's 30-foot (9.14-metre) radius. If the step is blocked, use the movement fallback.
+Zero State reaches 30 feet (9.1 metres) and the fight starts at 10 metres. Walk 1 or 2 steps toward the enemy while the start delay runs: walking is not an action.
 
-| Situation | Free and 5-foot step | Swift | Move | Standard or full round |
-|---|---|---|---|---|
-| Opening, Bane not yet active | Mask free spell first, then gazes, then the step | **Activate Aeon's Bane** | **Selective Zero State** as the Bane-converted spell, if the screen shows the conversion and the enemy is within 30 feet | One Wizard spell: Greater Dispel Magic, control, damage or a defense. No Edict this turn. |
-| Opening, Bane already active | As above | **Edict of Invulnerability** if needed | **Selective Zero State** | One Wizard spell |
-| The step is not possible | Mask free spell | Bane or Edict | **Move** into range | **Zero State** as a standard action. A Selective version cast spontaneously may need the full round without the Bane conversion. |
-| Bane active, more summons or recovery needed | Mask free spell | Edict or a quickened spell | A converted spell or summon, if the screen confirms it | One standard spell; if the summon still shows full round, it takes the whole turn |
-| Bane inactive or used up | Mask free spell | Edict or a quickened spell | Reposition | One standard spell, or a full-round summon instead |
-| Emergency, both Edicts spent | Mask free defense | Any available swift | Bane-converted **Heal** | A Wizard defense, control or movement |
+1. **Pause as soon as he can act**, about 1 to 3 seconds after contact. Free: **Supernova** under the enemy, who then has to leave the area or burn every round. The mask's free cast goes to the first ability used, so it comes before the swift action.
+2. **Swift:** against a caster **Aeon's Bane**; against a weapon user **Edict of Invulnerability** first and Bane 6 seconds later.
+3. **Then cast without a gap,** one spell after the other: Selective Zero State if there is something to strip, Tsunami with the Grandmaster's Rod, another Supernova. Without Bane a Selective Zero State is a full-round cast, because the Aeon book is spontaneous; the plain one takes 2 seconds and strips your own summons too.
+4. **Every 6 seconds** pause when the free cast is ready again and look at the table.
+
+| What you see | Order |
+|---|---|
+| Trick Fate, Joy of Life, Phoenix Gift, an incorporeal enemy, a Lich's Bone Shield | **Selective Zero State** |
+| A target with a Reflex save under about +31 and no Trick Fate | **Black Hole**; it opens 2 seconds after the cast ends |
+| Weapon users in reach, no Edict running | **Edict of Invulnerability** (swift, 30 seconds at CL 28) |
+| Nothing to strip, no Edict needed | Quickened Tsunami (swift) |
+| The enemy's Last Stand runs (12 seconds) | Damage is wasted: summon with the free cast, renew Mirror Image, drink a potion. Start a cast 2 seconds before it ends |
+| Silenced by Deadly Magic | Potion of Heal every 6 seconds, walk away. Scrolls do not work either |
+| Own HP under about half | Potion of Heal (110) as the move-type action, or **Heal** as one of the two casts |
+| An Azata far below 0 HP, her Last Stand over | Change to the crossbow, True Strike as the free spell, 1 shot |
 
 Dimension Door follows the game's normal after-casting restrictions; the default approach does not depend on it.
 
 ### Matchups
 
-- **Lich:** 65 against 62 on initiative with the listed gear, which either side can change. Use Zero State on the Lich's spell buffs; its permanent undead features stay. Being an area spell centered on you, Zero State is an alternative to targeted dispels into the Lich's Spell Turning, but that is untested: read the log. Keep Last Stand, Edicts and recovery spells available.
-- **Trickster Sword Saint:** while Trick Fate is up, its saves are a natural 20, so do not open with save-based control. Trick Fate does not affect your dispel rolls, so Zero State can remove it. Fiery Body stops its critical burst; Edict of Invulnerability buys time against weapon damage but not against Bane of Spirit's force damage. Recast Fiery Body if it is dispelled; spread summons out.
-- **Swarm Sword Saint:** treat the original and each clone as separate units with their own gear; they may act before you. Ordinary weapon attacks from summons are a weak answer to the Swarm's weapon-damage protection; check Clashing Rocks on its own. Magic Nullification blocks the spells that allow spell resistance while it is on, at a cost to the Swarm's own spells; no-SR spells get through (corrected 2026-12-22 from the game code). Zero State strips the clones' spell buffs but not their path features, and Summoner's Gaze may not count clones as summons.
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, not played duels.
+
+| Opponent | He needs | The opponent needs | Verdict |
+|---|---:|---:|---|
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 85 s | 16 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 103 s | 17 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 139 s | 18 s | Clear loss |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 70 s | 18 s | Clear loss |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 29 s | 18 s | Clear loss |
+| [Undying Azata](azata-paladin.md) | 43 s | 28 s | Likely loss |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 20 s | 40 s | Likely win |
+
+- **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing and Mirror Image, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.
+- **Angel:** Zero State takes her incorporeal form, Phoenix Gift and the bonus on her saves. By then two Storms of Justice have landed.
+- **Trickster Sword Saint:** while Trick Fate is up, his saves are a natural 20, so do not open with save-based control. Trick Fate does not affect your dispel rolls, so Zero State can remove it, and Black Hole follows. Fiery Body stops his critical hits; the Edict buys time against weapon damage but not against Bane of Spirit's force damage.
+- **Swarm Sword Saint:** the original and each clone are separate units with their own gear, and they start before you. Weapon attacks from summons do nothing to them. Zero State strips the clones' spell buffs but not their path features, and Summoner's Gaze may not count clones as summons. Magic Nullification stops every spell that covers a body except those under the Grandmaster's Rod, bursts around you such as Zero State, and lingering areas such as Supernova ([list](swarm-sword-saint.md#magic-nullification)).
+- **Azata:** Joy of Life gets past the Edict, so strip it with Zero State. Aim Black Hole at her only while she is stuck in a full attack; her wings do not help against it.
 
 ## Limits and open questions
 
-- Zero State and Spell Turning: whether a mask reflects or blocks an area spell centered on the caster is untested.
-- The Bane conversion of a full-round summon or a spontaneous Selective cast needs a check in the current turn-based screen.
+- Zero State and Spell Turning: by the code a mask does not turn a burst that is centered on its caster; not seen in game.
+- The Bane conversion of a full-round summon or a spontaneous Selective cast into a 2-second cast needs a check in game.
 - Bane's no-check weapon-hit dispel and how summons inherit Bane upgrades need a combat-log check.
 - Supernova against fire immunity, and Black Hole's size, flight and save interactions, are unverified.
 

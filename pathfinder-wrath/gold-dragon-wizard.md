@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-The runner-up among the builds without the Swarm path, and the first choice when the opponent expects the [Undying Azata](azata-paladin.md) and brings a lawful weapon. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 17 seconds. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -12,9 +12,9 @@ This page is an outline. What decides a duel is worked out and was read from the
 | Opposition schools | Enchantment and Necromancy (Evocation and Illusion are needed) |
 | Mythic | First Ascension: Force Reality; any path from MR3 to MR7; **Gold Dragon at MR8** |
 | Race and alignment | Elf; Neutral Good, so that Smite Evil and holy weapons get nothing extra against him |
-| Key numbers, calculated | HP 375; initiative 66; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 780, twice a day |
+| Key numbers, calculated | HP 395; initiative 66; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 900 (Bolstered), twice a day |
 | Opening plan | Dragon Pride before contact; then Dragon Storm (free), Dragon Might (swift) and the breath (standard) in one pause |
-| Main weakness | No second life after Last Stand; he can still be tripped and dazed |
+| Main weakness | No second life after Last Stand; a silence stops everything but the breath; he can still be tripped and dazed |
 
 ## What the path gives
 
@@ -31,7 +31,7 @@ The four breath improvements: **Overwhelming** (+10 DC), **Empowered** (10 more 
 ## Build
 
 - **Scores:** the 25-point buy of the [Aeon guide](aeon-divination-wizard.md#25-point-buy). It matters less than usual, because the path lifts every score below 18 to 18.
-- **Feats that count:** Improved Initiative, Toughness, Spell Focus and Greater Spell Focus (Evocation), Great Fortitude, Lightning Reflexes, Iron Will. Order and the remaining feats are free.
+- **Feats that count:** Improved Initiative, Toughness, **Bolster Spell** (2 more damage per die on every storm), Spell Focus and Greater Spell Focus (Evocation), Great Fortitude, Lightning Reflexes, Iron Will. Order and the remaining feats are free.
 
 | MR | Mythic ability or feat |
 |---:|---|
@@ -43,7 +43,7 @@ The four breath improvements: **Overwhelming** (+10 DC), **Empowered** (10 more 
 | 6 | Spell Focus (Mythic): Evocation |
 | 7 | School Mastery: Evocation |
 | 8 | Lightning Reflexes (Mythic) |
-| 9 | Abundant Casting |
+| 9 | **Favorite Metamagic: Bolstered** (without it Dragon Storm, level 10, cannot be bolstered) |
 | 10 | Great Fortitude (Mythic) |
 
 ### Equipment
@@ -51,12 +51,12 @@ The four breath improvements: **Overwhelming** (+10 DC), **Empowered** (10 more 
 | Slot | Item |
 |---|---|
 | Glasses | **Razmir's Mask**: Spell Turning, first spell every 6 seconds free, +8 INT and CHA |
-| Main hand | **Sin Mage's Staff**: +3 caster level, +1 DC, +6 INT. Second set: **Light of Valor**, the lawful weapon against an Azata |
+| Main hand | **Sin Mage's Staff**: +3 caster level, +1 DC, +6 INT. Second set: **Axiomatic Bleed Heavy Crossbow +5**, the lawful weapon against an Azata |
 | Rings | **Ring of Evasion** + **Ring of Guiding Star** (+4 initiative: 66, ahead of the Lich and the Aeon) |
 | Neck, belt, cloak | Wind Breath; Flawless Belt of Physical Perfection +8; Flawless Cloak of Resistance +7 |
 | Body, gloves, boots | Cloth of Heavy Fortification; Embroidered Gloves (+3 luck on AC and saves); Boots of Perfect Grounding (immunity to stun and stagger) |
 | Head | Flawless Headband of Mental Perfection +8; Draven's Hat is not for good characters |
-| Rods | Greater Quicken (3 charges, spell level 9 or lower) |
+| Rods, potions | 2 Greater Quicken (3 charges each, spell level 9 or lower); 2 Grandmaster's Rods (the path already empowers and maximizes; they only carry a spell through Magic Nullification); 6 Potions of Heal |
 
 Every item is within the copies one playthrough gives ([item availability](item-availability.md)). The Bound of Possibility, in its Dragon form (+2 spell slots per level, +20 breath damage, +2 breath DC), would replace the resistance cloak; it is not in the numbers.
 
@@ -64,22 +64,24 @@ Every item is within the copies one playthrough gives ([item availability](item-
 
 | Cast | Action | Area | Damage, failed save / save | DC |
 |---|---|---|---:|---:|
-| **Dragon Storm** (Dragon book, level 10, 2 a day) | Standard; free with the mask | 40 feet around him, spares allies, no SR | 780 / 390 at caster level 20 | 33 |
+| **Dragon Storm** (Dragon book, level 10, 2 a day) | Standard; free with the mask | 40 feet around him, spares allies, no SR | 900 / 450, Bolstered, at caster level 20 | 33 |
 | **Gold Dragon Breath** | Standard, every round | 50-foot cone, no SR | 375 / 187 | 58 |
-| Meteor Swarm (Wizard 9) | Standard; free or quickened | Placed area, no SR | 408 / 204 | 39 |
+| Meteor Swarm (Wizard 9) | Standard; free or quickened | Placed area, no SR | 480 / 240, Bolstered | 39 |
 | Dragon Might (Dragon book, level 8) | Swift | Himself | +50% damage for 1 round | — |
 
-- INT: 24 + 8 path + 8 mask + 6 staff = 46. HP: 145 (d12) + 50 mythic + 160 (CON 26) + 20 Toughness = 375, and 20 more with Toughness (Mythic).
+- INT: 24 + 8 path + 8 mask + 6 staff = 46. HP: 145 (d12) + 50 mythic + 160 (CON 26) + 20 Toughness + 20 Toughness (Mythic) = 395.
 - The storm gives him and his allies +10 sacred on attack, damage and saves for 1 minute. That makes a Black Hole or a stun spell nearly useless against him.
-- **Dragon Pride** (level 9): halves the damage of the next 10 hits, for 10 minutes. Once it is used up it cannot be cast again for 1 minute.
+- **Dragon Pride** (level 9): halves the damage of the next 10 hits, for 10 minutes. Cast again while charges are left it goes back to 10; once it is used up it cannot be cast for 1 minute.
 
 ## Combat plan
 
 1. **Before contact:** Mage Armor, Shield, Mirror Image, Foresight, Fiery Body, Haste, one or two summons, and last **Dragon Pride**.
 2. **First pause, about 1 second after contact, in this order:** free Dragon Storm, if the target is within 40 feet (the 10-metre gap is 33 feet); swift Dragon Might; standard breath at the main character. The order matters: any other ability used first takes the mask's free cast away.
 3. **The target's Last Stand runs (12 seconds):** damage now is wasted. Renew Mirror Image, walk away, keep the big casts, and strike again when it ends: storm, Might, breath.
-4. **After both storms:** Meteor Swarm as the free spell, a breath every 6 seconds, the quicken rod for the kill.
-5. **Against the Azata:** burst her below 0 HP first, then hit once with Light of Valor. The hit has to leave at least 1 point after her damage reduction.
+4. **Dragon Pride:** watch its charges and renew it as the free spell while 1 to 4 are left. Used up, it is gone for a minute.
+5. **After both storms:** Meteor Swarm as the free spell, a breath every 6 seconds, the quicken rod for the kill.
+6. **Against a Lich:** his first Feast of Blood under Deadly Magic silences you for 1 to 3 rounds. Storm, Pride and Might are spells and stop; the breath is supernatural and goes on, and it counts double against undead. Keep breathing at him, drink Potions of Heal, and save a storm for the end of his Last Stand.
+7. **Against the Azata:** burst her more than 44 below 0 HP, wait for the end of her Last Stand, then change to the crossbow, cast True Strike as the free spell and shoot once. The hit has to leave at least 1 point after her damage reduction.
 
 ## Match-ups
 
@@ -87,11 +89,13 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Swarm Sword Saint](swarm-sword-saint.md) | 25 s for all six bodies | 18 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand. |
-| [Undying Azata](azata-paladin.md) | never; about 22 s with a lawful weapon (estimate) | 32 s | Likely loss without Light of Valor, clear win with it |
-| [Lich](lich-divination-wizard.md) | 20 s | 30 s | Likely win; closer if the Lich acts first |
-| [Aeon](aeon-divination-wizard.md) | 17 s | 34 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 31 s | Clear win |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 24 s | 18 s | Likely loss, the closest race of the winner. Without the Lich's phylactery it would be even |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 24 s | 18 s | Likely loss |
+| [Angel Oracle](angel-oracle.md) | 68 s | 28 s | Likely loss: her saves are too high for his areas, and she comes back twice |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 25 s | 18 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand |
+| [Undying Azata](azata-paladin.md) | 24 s | 49 s | Clear win with the crossbow, clear loss without a lawful weapon |
+| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 70 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 47 s | Clear win |
 
 ## Limits and open questions
 

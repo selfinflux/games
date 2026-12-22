@@ -214,7 +214,7 @@ With full gear a third attempt (a test, not saved) went well for the bodies that
 
 1. **Vavakia's Frightful Presence.** A 60-foot aura that acts every round: Will DC 55, then DC 50. The first failure makes a body Shaken, the second Frightened, and a frightened body flees. One success protects for 24 hours. The aura reaches farther than the party's 50 feet, so there is no safe place to attack from.
 2. **"Immune to mind-affecting" does not help against mythic monsters.** They carry the hidden buff `MonsterMythicFeature3Buff` with `MythicReduceResistances`; with it, the game's `BuffDescriptorImmunity` check returns "not immune". So the +8 headbands and similar items do not stop this fear. **Condition immunity** (`AddConditionImmunity`: Greater Heroism, Remove Fear and the like) is a separate check and does work.
-3. **Magic Nullification removed the cure.** It dispels its owner's own buffs every round, Greater Heroism included, so the two cannot be on together. It also stops less than its text says: in the game code an ability that ignores spell resistance is never blocked (`UnitPartSpellResistance.CanApply` returns false for it). Chain Lightning is blocked, **Tsunami is not**.
+3. **Magic Nullification removed the cure.** It dispels its owner's own buffs every round, Greater Heroism included, so the two cannot be on together. What it stops, by the code: every spell and spell-like ability, Tsunami included, but not breath weapons, supernatural abilities, bursts around their caster and most lingering areas ([list](swarm-sword-saint.md#magic-nullification)).
 
 ### Won fight (2026-12-22)
 
@@ -234,7 +234,7 @@ What was different: Magic Nullification **off**, Greater Heroism on all six bodi
 - **Damage taken:** 1,082 over the whole fight. The breath did 118 to four bodies and 58 to the two that saved, before the first order was given. Clone 1 took the most: breath 118, Devour 164.
 - **Mirror images** ate 22 attacks. Each attack removes one, and six bodies clear them in one to two rounds.
 - **One critical, from the log:** 7d6 maximized (42) + 60, ×7 = 462, plus 5 force after resistances = 467. The ×7 is the pick's 4 + Weapon Mastery + Improved Critical (Mythic) + Perfect Critical.
-- **Not needed:** Magic Nullification, any prepared spell, Dimension Door, turn-based mode.
+- **Not needed:** Magic Nullification, any prepared spell, Dimension Door.
 - **Left over:** 29 to 33 arcane pool points on every body, all spells, 1 potion. Clone 1 left the fight with Body Desynchronization (blind, -4 to attacks) and clone 3 with 2 points of Wisdom drain.
 
 How to repeat it is on the page [how to play](swarm-sword-saint-how-to-play.md).

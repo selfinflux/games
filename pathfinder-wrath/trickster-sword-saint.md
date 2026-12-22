@@ -1,6 +1,8 @@
 # INT Sword Saint 20 / Trickster MR10 — solo duel build
 
-A Human Sword Saint (Magus archetype) who raises only INT and fights with Death's Consonant, a heavy pick that adds INT to attack and damage. Trickster supplies Trick Fate (a natural 20 on every d20 roll for 3 rounds) and skill tricks: Perception II for the special critical feats, Knowledge (World) III to ignore feat prerequisites, Lore (Religion) II for the Luck and Travel domains, and Use Magic Device III for a Wizard spellbook. The plan is to teleport into reach, full attack, and dispel the enemy's critical immunity. One natural level 1-20 progression: no retraining, no mods.
+A Human Sword Saint (Magus archetype) who raises only INT and fights with Death's Consonant, a heavy pick that adds INT to attack and damage. Trickster supplies Trick Fate (a natural 20 on every d20 roll for 3 rounds) and skill tricks: Perception II for the special critical feats, Knowledge (World) III to ignore feat prerequisites, Lore (Religion) II for the Luck and Travel domains, and Use Magic Device III for a Wizard spellbook. The plan is to be in reach when his start delay ends, full attack, and get rid of the enemy's critical immunity. One natural level 1-20 progression: no retraining, no mods.
+
+In the [duel score sheet](duel-score-sheet.md) it shares the last place with the [Aeon Wizard](aeon-divination-wizard.md) at 1.4. Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll, almost every opponent is immune to critical hits, and his dispels come back from Razmir's Mask ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to this build.
 
@@ -13,7 +15,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Race and alignment | Human; Chaotic Neutral, no deity |
 | Weapon | Death's Consonant Heavy Pick +3 (INT to attack and damage), off-hand empty |
 | Key numbers with the listed gear | Initiative 57; INT 32 |
-| Opening plan | Swift Dimensional Hop (or a free Walk through Space teleport) into reach, then a full attack |
+| Opening plan | Walk into reach during the start delay, then swift Dimension Strike and a full attack in one pause |
 
 ## Character creation
 
@@ -90,8 +92,8 @@ Until you have Death's Consonant there is no INT-to-attack conversion, so the ea
 
 Sword Saint gets arcana at 3, 6, 12, 15 and 18; the archetype trades the level-9 arcana for Critical Perfection.
 
-- **Dimension Strike** (Magus 9): 2 pool points, swift action; every melee weapon attack until the end of your turn resolves as a touch attack. It shares the swift action with Hop, Arcane Accuracy, Arcane Weapon and quickened spells.
-- **Arcane Accuracy:** 1 pool point, swift action; an insight bonus equal to your INT modifier on attack rolls this turn.
+- **Dimension Strike** (Magus 9): 2 pool points, swift action; for 1 round (6 seconds) every melee weapon attack resolves as a touch attack. It shares the swift action with Hop, Arcane Accuracy, Arcane Weapon and quickened spells.
+- **Arcane Accuracy:** 1 pool point, swift action; an insight bonus equal to your INT modifier on attack rolls for 1 round. A right-click puts it on automatic ([how](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)), but then the swift action is gone every round, so leave it off while you need Hop or Dimension Strike.
 - **Enduring Blade** lengthens Arcane Weapon so it can be applied before the fight. It does not extend spells.
 - **Bane Blade** (Magus 15): the universal bane gives +2 effective enhancement and +2d6 force damage against any foe, more useful than Devoted Blade. Its extra dice do not get through critical immunity.
 - Arcane Weapon is a swift action costing 1 pool point, 2 with Bane, 3 with Bane and Enduring Blade.
@@ -119,7 +121,7 @@ First Ascension: **Bit of Fun**: a standard action, 3 times per day, creating 3 
 - **Domain Zealot:** domain abilities become swift actions. Lore (Religion) II counts for its prerequisite, and its list includes Dimensional Hop.
 - **Not taken:** Rupture Restraints (the headband gives Mind-Affecting immunity and the boots block stun and stagger; daze, paralysis and nausea from other sources remain possible) and the Enduring pair (finite Extend charges suffice for one duel).
 
-The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dimensional Hop: a teleport in 5-foot steps, normally a move action, from a limited daily pool. With Domain Zealot it is a **swift** action, so a full attack still fits in the same turn, but Dimension Strike, Arcane Accuracy, Arcane Weapon and quickened spells cannot. This build has no Magic domain, so its dispels come from spells only.
+The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dimensional Hop: a teleport in 5-foot steps, normally a move action, from a limited daily pool. With Domain Zealot it is a **swift** action, so a full attack can follow at once, but Dimension Strike, Arcane Accuracy, Arcane Weapon and quickened spells have to wait 6 seconds. This build has no Magic domain, so its dispels come from spells only.
 
 ## Equipment
 
@@ -130,7 +132,7 @@ The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dime
 | Head | **Flawless Headband of Mental Perfection +8** | Immunity to mind-affecting spells and conditions; its +8 does not stack with the mask |
 | Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; first spell each round is free; Spell Turning |
 | Body | **Cloth of Heavy Fortification** | 75% chance to negate critical hits and sneak attacks, which keeps working if Fiery Body is dispelled. The Robe of the Seven Sins has no counted copy ([item availability](item-availability.md)). |
-| Wrists | Bracers of Armor until Archmage Armor, then **Engraved Lucky Bracers** (the starting bracers) | The armor bonus does not stack with Mage Armor; the lucky bracers give +1 luck to AC and saves |
+| Wrists | Bracers of Armor until you have them, then **Bracers of Slaughter** | +3d10 force damage on every weapon hit, damage reduction ignored, +10 armor ([source](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)) |
 | Shoulders | **Flawless Cloak of Resistance +7** | Saves |
 | Belt | **Flawless Belt of Physical Perfection +8** | DEX and CON |
 | Neck | **Wind Breath** | +4 morale initiative |
@@ -139,6 +141,7 @@ The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dime
 | Ring 1 | **Ring of Protection +6** | +6 deflection. The Ring of Triumphant Advance has no counted copy, so morale bonuses are not doubled. |
 | Ring 2 | **Bane of Spirit** | +4 on saves against mind-affecting, fear, death and compulsion effects, −2 against poison, paralysis and movement effects. Swift action: lose HP equal to half your level for +2 attack and a force-damage weapon for 1 round ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It shares the swift action with Hop and Dimension Strike. |
 | Rods | Greater Quicken, ordinary Extend | Finite charges; the Extend rod stops at spell level 6, so it cannot extend Trick Fate (level 7) |
+| Second weapon set | **Tidebringer** (+5 axiomatic trident) | The lawful weapon that finishes an Azata far below 0 HP ([why](duel-score-sheet.md#lawful-weapons)) |
 
 - INT 32 = 24 + 8 from the mask; the headband's +8 does not add to it.
 - **Goggles of Pure Sight** can replace the mask (glasses slot); then the headband supplies the +8.
@@ -182,7 +185,7 @@ Freedom of Movement and Death Ward come from scrolls or potions. Trick Fate is i
 ### Preparation order
 
 1. Long protections first, then the summons late enough to last, then their buffs.
-2. Short defenses, the weapon enhancement, and **Trick Fate last**. It lasts 3 rounds; the Greater Extend rod that could make it 6 has no counted copy.
+2. Short defenses, the weapon enhancement, and **Trick Fate last**, in the moment before contact. It lasts 3 rounds (18 seconds), and up to 6 of them are start delay; the Greater Extend rod that could make it 6 rounds has no counted copy.
 3. Switch back to Death's Consonant before the duel if you held something else while casting.
 
 Do not use Transformation: it blocks the casting and spell items this plan needs. Record every remaining duration; nothing pauses.
@@ -191,64 +194,78 @@ Do not use Transformation: it blocks the casting and spell items this plan needs
 
 ### Actions
 
-A normal move or a move-action Hop leaves a standard action, not a full attack. A swift Hop (Domain Zealot) leaves the full attack. Pick a landing square inside the pick's reach.
+Walking is not an action in real time, so a full attack is allowed right after walking up. A move-type Hop blocks the full attack for 3 seconds, a swift Hop (Domain Zealot) does not. Land inside the pick's reach. The attacks of a full attack are spread over 6 seconds, and an enemy who walks away takes some of them with him: follow, and use a swift Hop when he is out of reach.
 
-The mask makes the first spell each round a free action ([action economy](duel-rules-and-mechanics.md#action-economy)). Trick Fate can also be quickened with a Greater Quicken rod (it is level 7), which spends the swift action; otherwise it costs a standard action.
+The mask makes the first spell every 6 seconds a free action ([action economy](duel-rules-and-mechanics.md#action-economy)). Trick Fate can also be quickened with a Greater Quicken rod (it is level 7), which spends the swift action; otherwise it costs a standard action.
 
-For an ordinary full attack keep **Spell Combat off**. Spell Combat is a separate full-round sequence with an eligible Magus spell, a free hand and an attack penalty; it does not let you add a Wizard-book spell to a full attack.
+For an ordinary full attack keep **Spell Combat off**. Spell Combat is a separate attack sequence with an eligible Magus spell, a free hand and an attack penalty; it does not let you add a Wizard-book spell to a full attack.
 
 ### Dispels and critical immunity
 
 Bone Shield and Fiery Body each give critical immunity, so **both** must be gone before your criticals count; until then the pick deals ordinary damage. Natural 20s, automatic confirmation and Dimension Strike do not override it.
 
-Your dispel check is d20 + the spell's caster level + 4 (the two feats) against 11 + each enemy buff's caster level. Trick Fate makes the die a 20, which is still not an automatic success. Targeted Greater Dispel Magic removes one effect per four caster levels, highest caster level first, with one roll for all of them; you cannot choose to remove Bone Shield or Fiery Body. Check the log after every cast. Before any of this, an enemy Razmir's Mask may turn a targeted dispel back on you ([Spell Turning](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)).
+Your dispel check is d20 + the spell's caster level + 4 (the two feats) against 11 + each enemy buff's caster level. Trick Fate makes the die a 20, which is still not an automatic success. Targeted Greater Dispel Magic removes one effect per four caster levels, highest caster level first, with one roll for all of them; you cannot choose to remove Bone Shield or Fiery Body. **Against a wearer of Razmir's Mask do not cast it at all:** the mask turns it back on you ([Spell Turning](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)). The area version is not turned, but it removes only one effect a cast.
 
-### Against a masked, critical-immune Lich
+### Opening, real time with pause
 
-Assumes your preparation is intact, Trick Fate has rounds left and the mask's free spell is available.
+1. **At contact order a walk** to the enemy's main character. He is slower than every fixed-20 build, so he waits up to 6 seconds, and with 50 to 60 feet of speed he arrives long before that.
+2. **When the wait ends, pause and give the orders in this order:** the mask's free spell (Mirror Image, or Trick Fate if less than 6 seconds of it are left), swift Dimension Strike, full attack.
+3. **Every 6 seconds** pause when the swift action is ready again and look at the table.
 
-| Turn | Free (mask) | Swift | Full round |
-|---|---|---|---|
-| 1, Spell Turning not yet shown safe | A needed self-buff, or nothing | Hop into reach | Full attack for ordinary damage. If too risky, hold position behind the summons. |
-| 1, testing shows your dispel reaches this opponent | Targeted Greater Dispel Magic; read what was removed | Hop into reach | Full attack (no Dimension Strike this turn) |
-| 2, in reach, critical immunity still up | Another Greater Dispel Magic | Dimension Strike if needed to hit | Full attack |
-| 2 or later, Trick Fate needs renewing | Trick Fate | Dimension Strike, or Hop to reposition | Full attack only if safely in reach; no free dispel this turn |
-| Later, critical immunity gone, Trick Fate up | The most useful spell | Dimension Strike if it helps | Full attack; count the Lich's Last Stand before expecting a kill |
-
-If the first dispel is turned back, do not repeat it hoping for a different result: rebuild what you lost, use ordinary weapon damage and let the summons work. Without the mask: standard-action Greater Dispel Magic then a move, or a swift Hop then a full attack; not a dispel plus a full attack.
+| What you see | Order |
+|---|---|
+| Less than 6 seconds of Trick Fate left | Free: **Trick Fate** again. 2 more casts are planned |
+| The enemy walked out of reach | Swift: **Hop** next to him, then the full attack again |
+| A critical-immune enemy | Nothing special: ordinary damage, the force dice of Bane Blade and the Bracers of Slaughter |
+| Swarm bodies, an incorporeal enemy or a running Edict of Invulnerability | Swift: **Bane of Spirit** every round (costs 10 HP) |
+| An Azata far below 0 HP, her Last Stand over | Change to **Tidebringer** and hit once |
+| The enemy's Last Stand runs (12 seconds) | Keep hitting only if nothing else can be killed; otherwise attack a pet or a clone, renew buffs, then come back |
+| Silenced by a Lich | No Trick Fate, no free spell: attacks, Hop and arcana still work |
 
 ### Walk through Space and the mask (untested)
 
-The Walk through Space teleport (after the spell is cast) is a spell-type move action, and the mask's free-cast feature accepts any spell-type ability. That supports a reported trick: the first teleport each round becomes free, allowing **free teleport → swift Dimension Strike → full attack**. The teleport reaches 30 feet to a visible, unoccupied spot, enough to close most of the opening gap. It uses the mask's free cast, so no free dispel or Trick Fate that turn. This has not been tested in the current turn-based mode; if it fails, use **swift Hop → full attack**. The Walk through Space buff can be dispelled; Hop cannot.
+The Walk through Space teleport (after the spell is cast) is a spell-type move action, and the mask's free-cast feature accepts any spell-type ability. That supports a reported trick: the first teleport every 6 seconds becomes free, allowing **free teleport → swift Dimension Strike → full attack**. The teleport reaches 30 feet to a visible, unoccupied spot, enough to catch an enemy who walks away. It uses the mask's free cast, so no free Trick Fate for the next 6 seconds. Nobody has tested it in real time; if it fails, use **swift Hop → full attack**. The Walk through Space buff can be dispelled; Hop cannot.
 
 ### After an enemy Corrupt Magic or dispel
 
 Corrupt Magic needs no failed save from you, so Trick Fate does not stop it, and each removed effect gives you −1 to attack, damage, saves and AC.
 
-| Turn | Do |
+| When | Do |
 |---|---|
-| First turn after it | Read what was removed, the penalties and Last Stand time. **Free:** restore the most important spell, usually Trick Fate. **Swift:** Hop to safety or into reach. Full attack only if position and remaining defenses allow; otherwise standard and move for protection and spacing. |
-| Next turn | **Free:** another key protection or a safe dispel. **Swift:** Dimension Strike or Hop. Then attack if the turn still allows it. |
-| Enemy Last Stand active | Keep attacking, defending or repositioning until its window ends; one big hit does not get through it. |
+| At once | Pause and read what was removed, the penalties and the Last Stand time. **Free:** restore the most important spell, usually Trick Fate. **Swift:** Hop to safety or into reach. Go on with the full attack if the remaining defenses allow it. |
+| 6 seconds later | **Free:** another key protection, Fiery Body first if criticals hurt. **Swift:** Dimension Strike or Hop. |
+| Enemy Last Stand active | Attack something else, defend or reposition until its window ends; one big hit does not get through it. |
 
-Without the mask, recasting takes a standard action; a Greater Quicken charge can pay instead, but then Hop and Dimension Strike are not available that turn.
+Without the mask, recasting takes a standard action (2 seconds, and no full attack for 6); a Greater Quicken charge can pay instead, but then Hop and Dimension Strike have to wait 6 seconds.
 
 ### Matchups
+
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, not played duels.
+
+| Opponent | He needs | The opponent needs | Verdict |
+|---|---:|---:|---|
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 64 s | 14 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 84 s | 16 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 77 s | 16 s | Clear loss |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 47 s | 15 s | Clear loss |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 37 s | 16 s | Clear loss |
+| [Undying Azata](azata-paladin.md) | 20 s | 21 s | Likely win |
+| [Aeon Wizard](aeon-divination-wizard.md) | 40 s | 20 s | Likely loss |
 
 | Opponent or defense | Response |
 |---|---|
 | High AC | Trick Fate's natural 20s and Dimension Strike's attack window |
 | Concealment or invisibility | Greater Blind Fight and sensory spells; True Seeing does not beat every source |
-| Critical immunity | Check Spell Turning first, then dispel both sources, or deal ordinary damage |
+| Critical immunity | Ordinary damage and force dice. Dispel both sources only if the enemy wears no mask |
 | High caster level caster | Protect your buffs and do the dispel math; your books are not caster level 30 |
 | Last Stand | Wait out its window |
 | Summons | Positioning, your own summons, control and area spells |
-| Lich Corrupt Magic or Aeon Zero State | Read the removals, then follow the recovery turns above |
+| Lich Corrupt Magic or Aeon Zero State | Your mask turns a targeted Corrupt Magic back. Zero State is not turned: follow the recovery table above |
 
 ## Limits and open questions
 
 - The free Walk through Space teleport with Razmir's Mask is a player report, not tested here.
-- Targeted dispels into an enemy mask may be turned back; area and two-mask cases are untested.
+- Targeted dispels into an enemy mask are turned back by the code; not seen in game.
 - How many daily uses Dimensional Hop has at this build's level is not worked out here; count them in game.
 
 ## Sources

@@ -281,7 +281,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | — | — | Close; not in the clock. The Wizard acts first |
 | [Angel Oracle](angel-oracle.md) | 31 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 38 against 41 seconds, nearly even |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 17 s | 24 s | Likely win, the closest one: he loses about 1 run in 12 |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: he loses about 1 run in 12 |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
 | [Undying Azata](azata-paladin.md) | 14 s | 44 s | Clear win with a lawful weapon, clear loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 85 s | Clear win |

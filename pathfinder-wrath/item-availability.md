@@ -117,9 +117,9 @@ Added later on 2026-12-22, when the owner asked for every empty slot to be fille
 
 Added by mistake and removed again: Ring of Imminent Demise 1 and Fencer's Gift 2, which do nothing with a heavy pick. Not added: Alkali Gloves, which exist only in the fifth DLC's campaign.
 
-## Items of the Azata Paladin and the Gold Dragon Wizard (2026-12-22)
+## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
-Counted for the [Undying Azata](azata-paladin.md) and the [Gold Dragon outline](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
+Counted for the [Lich](lich-divination-wizard.md), the [Undead Sorcerer](undead-sorcerer-lich.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
 
 | Item | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
@@ -129,14 +129,21 @@ Counted for the [Undying Azata](azata-paladin.md) and the [Gold Dragon outline](
 | Holy Devotee's Wrath | 1 | 2 | Virlong's vendor (Act 4); Inevitable Excess weapon vendor |
 | Aroden's Wrath (scabbard) | 1 | 1 | Main-campaign loot of the old crusaders (`PF2_OldCrusaders_Scabbard_ArodensWrathItem`) |
 | Radiance +6 | 1 | 1 | The sword Radiance after its last upgrade, in the Deskari fight in Iz |
-| Light of Valor (+5 holy axiomatic longsword) | 1 | 1 | A Dance of Masks: Issili's stock and the goblin vendor's. Counted once, because both may share one stock |
+| **Axiomatic Bleed Heavy Crossbow +5** (lawful; simple weapon) | 1 | 1 | Act 5 Quartermaster |
+| **Tidebringer** (+5 axiomatic trident, lawful) | 1 | 2 | Amina's stock (Act 5); Inevitable Excess weapon vendor |
+| **Deadeye** (+4 axiomatic composite longbow, lawful) | 0 | 1 | Inevitable Excess weapon vendor. Not counted: an Alushinyrra container and one unit there (`DrugVictimLeader`), because nobody checked whether they can be reached |
+| **Axiomatic Holy Glaive +5** (lawful) | 0 | 1 | Inevitable Excess weapon vendor |
+| Light of Valor, Lawbringer, Ring of Circumstances | **0** | **0** | Not counted. Their only entries are in vendor lists that nothing in the game uses (corrected on 2026-12-22; Light of Valor was listed with 1 before) |
+| Cape of Morta | 1 | 1 | Children of Morta content of the main campaign: Lucy's dialog or the container `PF2_Sarkoris_LootEnd`, counted once |
+| Potion of Heal | at least 6 | at least 6 | Containers: the Worldwound camps 2, Alushinyrra 2, Sarkoris 2. It can also be crafted, which is not counted |
 | The Bound of Possibility | 1 | 1 | Forged by the Storyteller in Act 5; its form follows the mythic path |
 | Scroll of True Seeing | at least 6 | at least 6 | Containers: Sarkoris in Act 5 4, Worldwound market 1, a magic laboratory 1; also in the stock of `ArcaneScrollsVendorTableIV` |
 | Scroll of Death Ward | more than 6 | more than 6 | Vendors in Acts 1, 2, 3, 4 and 5; Gesmerha in Inevitable Excess |
 
 - **Bracers of Slaughter:** +10 armor bonus, all damage reduction ignored, +3d10 force damage on every weapon attack. That makes them better than Bracers of Armor +8 or the Engraved Lucky Bracers for any weapon build: 1 body of the Swarm and the Trickster should wear them too. The kill clock counts them there.
 - **Tome of Ancient Perfection** (1, Razmir's dungeon in A Dance of Masks): +4 inherent to all six ability scores. It helps every main character equally, so it is in none of the numbers.
-- **Swarm bodies need 6 Scrolls of Death Ward** for a duel against the Lich ([why](swarm-sword-saint.md#matchups)); the count covers that.
+- **Lawful weapons:** every duel kit holds one, because only lawful damage stops the Azata's regeneration ([why](duel-score-sheet.md#lawful-weapons)). One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
+- **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little ([matchups](swarm-sword-saint.md#matchups)).
 
 ## What this changed in the builds (2026-12-22)
 

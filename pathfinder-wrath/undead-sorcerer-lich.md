@@ -89,10 +89,10 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | — | — | Close; not in the clock. The Wizard acts first, the Sorcerer can restore himself more often |
 | [Angel Oracle](angel-oracle.md) | 32 s | 58 s | Likely win |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 17 s | 24 s | Likely win; he loses about 1 run in 9 |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 69 s | Clear win |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win; he loses about 1 run in 9 |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 71 s | Clear win |
 | [Undying Azata](azata-paladin.md) | 14 s | 65 s | Clear win with a lawful weapon, clear loss without one |
-| [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 103 s | Clear win |
+| [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 103 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 84 s | Clear win |
 
 ## Limits and open questions

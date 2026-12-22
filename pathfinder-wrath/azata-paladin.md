@@ -1,6 +1,6 @@
 # Paladin 20 / Azata MR10 "Undying" — solo duel build
 
-The strongest solo PvP build found without the Swarm-that-Walks path. She wins by not being able to lose: the Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **First place holds only against an opponent without a lawful weapon** ([what beats it](#what-beats-it)).
+A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If nobody brings a lawful weapon she is first with 9.3.** Such a weapon costs an opponent nothing but a second weapon set, so the [duel score sheet](duel-score-sheet.md) gives every kit one, and with it she is only sixth with 2.1 ([what beats it](#what-beats-it)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **nothing here has been seen in game yet**, and one unseen rule decides the build ([what to test first](#limits-and-open-questions)).
 
@@ -12,7 +12,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Mythic | First Ascension: Bit of Fun; Azata from MR3 to MR10 |
 | Race | Aasimar, Angelkin (Angel-Blooded); Lawful Good |
 | What decides duels | Song of Defiance (regeneration, lawful) + Indomitable Life (Ferocity) + Rupture Restraints and immunities that keep the song running |
-| Key numbers, calculated | HP 334; AC 42, 53 against her Smite Evil target; Fortitude 41, Reflex 34, Will 36; six attacks from +54 for about 108 each; about 45 HP back per round plus Lay On Hands for 60 |
+| Key numbers, calculated | HP 314; AC 42, 53 against her Smite Evil target; Fortitude 41, Reflex 34, Will 38, each rolled twice; six attacks from +54 for about 108 each; about 45 HP back per round plus Lay On Hands for 60 |
 | Opening plan | Song and short buffs before contact, walk up while waiting, Smite Evil, then full attacks on one target until it is down |
 | Main weakness | One weapon that deals **lawful** damage ends the whole trick |
 
@@ -29,7 +29,8 @@ What is left is to stop everything that ends the song or kills without damage:
 | Threat | Answer |
 |---|---|
 | Damage of any size, critical hits included | Regeneration and Ferocity |
-| Death effects (kill spells) | Aura of Life (Hospitaler 11, not a spell, cannot be dispelled), Last Stand, Fortitude 41 rolled twice |
+| Death effects such as Absolute Death | Aura of Life (Hospitaler 11, not a spell, cannot be dispelled), Last Stand, Fortitude 41 rolled twice |
+| The kill words of a caster at caster level 30 or more (Holy Word, Dictum, Blasphemy, Word of Chaos) | Will 38 rolled twice; Last Stand takes the first failed save. Aura of Life does not help: they are not death effects |
 | Stun, daze, paralysis, nausea, fear, confusion | Rupture Restraints removes the first three of the day by itself; Freedom of Movement stops paralysis; the headband stops everything mind-affecting |
 | Trip and prone, such as the Lich's Domain of the Hungry Flesh | Boots of Outbreak: immune to prone |
 | Pits | Wings: every player-made pit except the Aeon's Black Hole |
@@ -88,7 +89,7 @@ Skills: Use Magic Device every level, for the Scroll of True Seeing. 20 ranks + 
 | 13 | Armor Focus: Heavy Armor Focus | Smite Evil, one more use |
 | 14 | — | Aura of Faith |
 | 15 | Lightning Reflexes | Mercy: Cursed |
-| 17 | Extra Lay On Hands | Aura of Righteousness (DR 5/evil) |
+| 17 | **Iron Will** | Aura of Righteousness (DR 5/evil) |
 | 18 | — | Mercy: Exhausted |
 | 19 | Extra Lay On Hands | Smite Evil, one more use |
 | 20 | — | Holy Champion (DR 10/evil, Lay On Hands always heals the maximum) |
@@ -113,17 +114,17 @@ First Ascension: **Bit of Fun** (3 mirror images, 3 times per day; +3 on skill c
 | 7 | **Abundant Smite** (ability) | Song of Courageous Defender |
 | 8 | **Lightning Reflexes (Mythic)** (feat) | Superpower: **Incredible Might** |
 | 9 | **Thundering Blows** (ability) | — |
-| 10 | **Toughness (Mythic)** (feat) | Superpower: Favorable Magic |
+| 10 | **Iron Will (Mythic)** (feat) | Superpower: Favorable Magic |
 
 - **Rupture Restraints:** 3 times per day it removes stun, daze, stagger, paralysis, nausea, fear and confusion by itself, the moment they land. It is what keeps the song alive.
 - **Supersonic Speed:** haste in combat, 20% miss chance on weapon attacks, 10% on targeted spells, and half damage from every area attack.
 - **Marvelous Endurance:** fast healing 40 at MR10 (5 + 5 per rank from the fourth on).
 - **Incredible Might:** +10 morale on attack and damage; a critical hit can stun, trip or push (Fortitude DC 28).
 - **Mythic Armor Focus — Endurance:** DR equal to half the armor's AC (5), and it adds to every other DR.
-- **Toughness (Mythic):** +20 HP, and DR 10/epic while she is below 0 HP, which is where she fights.
+- **Great Fortitude, Lightning Reflexes and Iron Will (Mythic):** every save is rolled twice. Iron Will is the answer to the Angel's kill words. Toughness (Mythic), 20 HP and DR 10/epic below 0 HP, had to go for it.
 - **Not taken: Life-Bonding Friendship.** It keeps allies fighting below 0 HP under a rule of its own and then lets them die after a number of hits.
 
-Aivu shares the song within 50 feet, brings the heroism spell as an aura and breathes sonic damage that spares allies. By the duel rule the opponent has to bring her down as well. No match-up on this page relies on her.
+Aivu shares the song within 50 feet, brings the heroism spell as an aura and breathes sonic damage that spares allies. By the duel rule the opponent has to bring her down as well. The kill clock counts her with 300 HP and 5 attacks of about 35 a round, both estimates.
 
 ## Songs and spells
 
@@ -177,12 +178,12 @@ One copy of each item is enough, and every item is within the copies one playthr
 
 | | Sum |
 |---|---|
-| HP | 10 + 19 × 6 (hit dice) + 50 (mythic) + 120 (CON 22) + 20 + 20 (Toughness, Mythic) = **334** |
+| HP | 10 + 19 × 6 (hit dice) + 50 (mythic) + 120 (CON 22) + 20 (Toughness) = **314** |
 | AC | 10 + 10 armor + 1 Heavy Armor Focus + 1 DEX + 7 natural + 6 deflection + 3 luck + 3 wings (melee) + 1 haste = **42**; + 11 sacred against the smite target = **53** |
 | Attack | 20 + 8 STR + 10 Incredible Might + 5 weapon + 1 focus + 1 haste + 3 Divine Favor + 1 Burst of Glory − 6 Power Attack = **+43**; + 11 smite = **+54** |
 | Damage per hit | 1d8 + 5 + 12 STR + 30 Power Attack + 10 + 3 + 2d6 holy + 20 smite = about 91; + 3d10 force = **about 108** (81 against a good opponent), and Unrelenting Assault adds 2 per round up to +10 |
 | Attacks | +54/+54/+54/+49/+44/+39 in 6 seconds; criticals on 16-20 |
-| Healing | 45 per round without an action, Lay On Hands 60 as a swift action, 25 uses per refill |
+| Healing | 45 per round without an action, Lay On Hands 60 as a swift action, 23 uses per refill |
 
 ## Combat plan
 
@@ -221,20 +222,22 @@ Do not switch targets without a reason: each new target costs a Smite Evil and t
 
 The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calculation with all inputs varied by 30%, not from played duels.
 
-| Opponent | She needs | Can the opponent finish her? | What to watch |
-|---|---|---|---|
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | about 104 s (80–140) | No, unless one body holds a lawful weapon | Main body first, then the nearest clone. Two Second Breaths. She will be hundreds of HP below 0 for most of the fight. |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | about 32 s (28–40) | No, unless he brings an axiomatic weapon | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds. |
-| [Lich](lich-divination-wizard.md) | about 29 s (24–37) | No, not even without the regeneration rule | No Brilliant Energy. Kill twice: the phylactery restores him once. |
-| [Aeon](aeon-divination-wizard.md) | about 32 s (29–37) | Only with a Black Hole while she is far below 0 | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
-| [Trickster Sword Saint](trickster-sword-saint.md) | about 21 s (20–25) | No, unless his weapon is axiomatic | Trick Fate makes his hits critical for 18 seconds. It does not matter while the song runs. |
+| Opponent | She needs | The opponent needs, with a lawful weapon | Verdict with it | Without it | What to watch |
+|---|---:|---:|---|---|---|
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 44 s | 14 s | Clear loss | Clear win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 65 s | 14 s | Clear loss | Clear win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
+| [Angel Oracle](angel-oracle.md) | 258 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 49 s | 24 s | Clear loss | Clear win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Clear win | Main body first, then the clone with the lawful weapon |
+| [Aeon Wizard](aeon-divination-wizard.md) | 28 s | 43 s | Likely win | Clear win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 21 s | 20 s | Likely loss | Clear win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
 
 ## What beats it
 
-An opponent who knows this build can prepare for it. In that case she loses first place ([prepared opponents](duel-score-sheet.md#prepared-opponents)).
+One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). That is the difference between 9.3 and 2.1 points.
 
 - **Lawful weapon damage.** 1 point per round after damage reduction is enough, and she then dies at 44 below 0 HP. Sources a player can have:
-  - an axiomatic weapon, for example Light of Valor from the A Dance of Masks vendors;
+  - an axiomatic weapon: Axiomatic Bleed Heavy Crossbow +5 (any caster; True Strike and 1 shot), Tidebringer, Deadeye or the Axiomatic Holy Glaive +5 ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22));
   - a Paladin's Divine Bond with Axiomatic; the Magus arcana Devoted Blade for a lawful Magus;
   - class features that make weapons lawful: a lawful Monk's or Sohei's Ki Strike, Hellknight, Warpriest or Champion of the Faith with the lawful choice, a level-15 Hellbound curse, and the Devil path;
   - lawful creatures. The axiomites of Summon Monster VI to VIII hit for 14 at most, and her DR 15 stops that.
@@ -242,16 +245,17 @@ An opponent who knows this build can prepare for it. In that case she loses firs
 - **A fourth stun or daze in one day,** after Rupture Restraints is used up, while she is below 0.
 - **Black Hole** when she cannot walk away: a failed Reflex and a failed Fortitude save disintegrate her, and even inside the hole the song stops.
 - **A lapsed song.** 10 rounds pass quickly; one forgotten refill below 0 HP is the end.
+- **Silence.** The refills are spells. A Lich's Deadly Magic keeps her from casting for 1 to 3 rounds with every hit, so the song runs out unless she refilled it just before.
 
 A spell never does it: no spell in the game deals lawful damage.
 
 ## Solo bosses on Unfair
 
-A side note; the duel decides this ranking. Demons deal chaotic and evil damage, not lawful, so the same rule should hold against most main-campaign bosses, and Smite Evil works on nearly all of them. The Inevitable Excess has axiomites and inevitables, whose attacks are lawful: there she is an ordinary Paladin with 334 HP. The builds made for bosses are on the [PvE page](pve-boss-builds.md).
+A side note; the duel decides this ranking. Demons deal chaotic and evil damage, not lawful, so the same rule should hold against most main-campaign bosses, and Smite Evil works on nearly all of them. The Inevitable Excess has axiomites and inevitables, whose attacks are lawful: there she is an ordinary Paladin with 314 HP. The builds made for bosses are on the [PvE page](pve-boss-builds.md).
 
 ## Limits and open questions
 
-**Test this first; it decides the build.** Start the song with Indomitable Life on, let an enemy bring HP below 0, and see whether she stays up and keeps her full attack. If she falls down, the rule was read wrongly, and she drops from 8.0 to about 3.5 points, behind the Swarm, the Gold Dragon and the Lich.
+**Test this first; it decides the build.** Start the song with Indomitable Life on, let an enemy bring HP below 0, and see whether she stays up and keeps her full attack. If she falls down, the rule was read wrongly, and she loses even to opponents without a lawful weapon.
 
 Read from the code and data, not seen in game:
 
@@ -275,4 +279,4 @@ Read on 2026-12-22 from Steam build 20212986 ([verification](duel-rules-and-mech
 | [Second Breath](https://wrath.bubbleprints.dev/bp/get/d7e6f8a0369530341b50987d3ebdfe57?strings=true), [Heroes Never Surrender](https://wrath.bubbleprints.dev/bp/get/a6a86db75c6af6d41aa480f05adae693?strings=true), [Joy of Life](https://wrath.bubbleprints.dev/bp/get/50497d3b8d0b40e4682fd643f5080f45?strings=true) | Refills; holy damage |
 | [Hospitaler](https://wrath.bubbleprints.dev/bp/get/fcdb27e1a6cef834ea1d7fab7c6e2b61?strings=true), [Aura of Life](https://wrath.bubbleprints.dev/bp/get/d19ef94d056fd1a45bb08017b10a5e93?strings=true), [Wings](https://wrath.bubbleprints.dev/bp/get/d9bd0fde6deb2e44a93268f2dfb3e169?strings=true) | Archetype changes; death-effect immunity; the Aasimar feat |
 | [Bracers of Slaughter](https://wrath.bubbleprints.dev/bp/get/5122fe7ea5af45aba48e8f7438f3e05d?strings=true), [Boots of Outbreak](https://wrath.bubbleprints.dev/bp/get/e55f0210859bb3b4883958e41c155490?strings=true), [Holy Devotee's Wrath](https://wrath.bubbleprints.dev/bp/get/2a1edf00e8d9b234088e58e59f3c97b2?strings=true), [Aroden's Wrath](https://wrath.bubbleprints.dev/bp/get/c5eb4864c764a9945809525dda77acc8?strings=true) | Item effects |
-| [Black Hole](https://wrath.bubbleprints.dev/bp/get/ea036c023f074c6c964d858607d123b3?strings=true), [Light of Valor](https://wrath.bubbleprints.dev/bp/get/6fc22d205db48d7419758984a0ecd3b0?strings=true) | The two easiest counters |
+| [Black Hole](https://wrath.bubbleprints.dev/bp/get/ea036c023f074c6c964d858607d123b3?strings=true), `Weapons/Items/TotalPlus7/AxiomaticBleedHeavyCrossbowPlus5.jbp`, `Weapons/Items/UniquePF2/Chapter5/TidebringerItem.jbp` | The easiest counters |

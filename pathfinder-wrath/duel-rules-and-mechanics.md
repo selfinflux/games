@@ -2,14 +2,16 @@
 
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
-- [Divination Wizard / Lich](lich-divination-wizard.md)
+- [Divination Wizard / Lich](lich-divination-wizard.md), first place
+- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), level with it (outline)
+- [Oracle / Angel](angel-oracle.md) (outline)
+- [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
+- [INT Sword Saint / Swarm](swarm-sword-saint.md)
+- [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
 - [INT Sword Saint / Trickster](trickster-sword-saint.md)
-- [INT Sword Saint / Swarm](swarm-sword-saint.md)
-- [Paladin / Azata](azata-paladin.md), the strongest build without the Swarm path
-- [Divination Wizard / Gold Dragon](gold-dragon-wizard.md), an outline of the runner-up
 
-How the six compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
+How the eight compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 
 ## Duel rules
 
@@ -17,7 +19,7 @@ How the six compare, pair by pair, is in the [duel score sheet](duel-score-sheet
 - **Real time with pause, nothing else.** Both players may pause and give orders whenever they want. The two main characters start about 10 metres apart.
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
 - Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
-- **A side has lost when its main character, its pets and its clones are all down.** That is the game's own rule (`GameOverController` counts the party and its pets). Summoned creatures with a timer do not count.
+- **A side has lost when its main character, its pets and its clones are all down.** That is the game's own rule (`GameOverController` counts the party and its pets). Summoned creatures with a timer do not count. In combat the game waits 2 rounds before it ends a lost fight, so a unit that comes back within that time, such as the [Angel Oracle](angel-oracle.md), has not lost.
 - **No order that targets an enemy before contact.** A side that already has such an order running acts without its start delay ([start of the fight](#start-of-the-fight)), which would decide the duel before it begins.
 - **The kit is fixed before the opponent is known:** gear, prepared spells and feats are chosen for any opponent, not for this one. The [score sheet](duel-score-sheet.md) says separately what changes when an opponent prepares for exactly one build.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before contact with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts with its own cooldowns. A summon does not automatically interrupt a cast, hit or block a teleport.
@@ -61,8 +63,8 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 | Order | Takes effect after | Blocks what, counted from its start |
 |---|---|---|
 | Standard action, most spells included | 2 s (touch spells about 1 s, wands at once) | The next standard action for 6 s and move-type abilities for 3 s |
-| Full-round spell: every Summon Monster from I to IX | 6 s; 2 s from a scroll | As a standard action, so the cast fills the whole round |
-| Move-type ability, change of weapon set | 2 s or less | Move-type abilities for 3 s |
+| Full-round spell: every Summon Monster from I to IX, and a spontaneous caster's standard spell with a metamagic feat on it | 6 s; 2 s from a scroll | As a standard action, so the cast fills the whole round |
+| Move-type ability, change of weapon set, drinking a potion | 2 s or less | Move-type abilities for 3 s |
 | Swift action, quickened spell | At once | Swift actions for 6 s |
 | Free action, the mask's free spell | At once | Nothing |
 | Walking | — | Nothing: walking is not an action |
@@ -71,7 +73,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **A full attack is a standard action that is spread over the round:** attack number *i* of *N* lands after *i* × 6 / *N* seconds. A bow shoots as fast as its animation allows, so its volley lands in the first seconds. A full attack is allowed right after walking up; it is not allowed within 3 seconds of a move-type ability, while staggered, or on a charge without Pounce.
 - **Movement:** a speed of 30 feet covers 30 feet in 3 seconds. The 10-metre gap takes about 3.3 seconds at 30 feet and 1.6 at 60. There is no 5-foot step: a unit simply walks, and leaving an enemy's reach provokes an attack of opportunity.
 - **Attacks of opportunity** come from leaving reach, standing up, shooting, and casting without a successful defensive check. A unit's own attacks of opportunity refill 5.4 seconds after the first one is used.
-- **A cast can be stopped.** Damage during its 2 (or 6) seconds forces a concentration check; stun, daze, prone, paralysis or death ends it. Swift and free spells cannot be hit this way.
+- **A cast can be stopped.** Damage during its 2 (or 6) seconds forces a concentration check: d20 + caster level + casting score modifier (+ 4 with Combat Casting) against 10 + spell level + half the damage. Stun, daze, prone, paralysis or death ends the cast. Swift and free spells cannot be hit this way, and breath weapons, supernatural abilities, potions and wands need no check.
 - **Pausing** costs nothing. Orders given on pause start together when it ends, so the swift, the free and the standard order of one round are given in one pause.
 - **Effects per round** tick every 6 seconds after they were gained, the first time after 6 seconds. A Swarm Feast aura therefore deals its first damage about 6 seconds after contact.
 
@@ -80,6 +82,8 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Razmir's Mask free spell.** Every 6 seconds the wearer gets a marker that makes the next Spell-type ability a free action. It still uses the spell slot, and spell-like abilities (domain powers) do not qualify. Using another ability takes the marker away, so cast the intended free spell first.
 - **The mask also makes a full-round Summon Monster free and instant** (by the code: the free action type replaces the full round). Not seen in game.
 - **Quickening.** A Greater Quicken Metamagic Rod turns a spell of level 9 or lower into a swift action and uses a charge; Draven's Hat does the same once per day (and always quickens Haste and Slow). Neither works on a level-10 spell such as Absolute Death. While the swift action is on cooldown, a quickened spell is cast as a normal standard action.
+- **Grandmaster's Rod:** 3 charges a day; the spell (level 10 or lower) is empowered and maximized and ignores spell resistance and spell immunity. Only one rod can be switched on at a time, and switching costs nothing. A rod's metamagic neither raises the spell level nor lengthens the cast.
+- **Metamagic feats and casting time:** a prepared caster and an Arcanist cast such a spell at normal speed. For a Sorcerer or an Oracle it becomes a full-round spell, unless it is the mask's free spell or a quickened one.
 - One cast cannot be both the mask's free spell and a quickened spell. A masked caster with a rod therefore gets three spells per round: free, swift and standard.
 - **Greater Aeon's Bane** turns any standard ability that is not physical into a move-type one, full-round summons included: 2 seconds instead of 6 (by the code).
 - **Automatic abilities.** A right-click makes a unit use one personal ability, such as Arcane Accuracy, by itself every round, on its swift action. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
@@ -129,7 +133,14 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 
 - **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds (12 seconds) of immunity to damage that would knock you out.
 - Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code; the first lethal hit and the expiry have not been seen in game.
-- **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full.
+- **A kill effect uses Last Stand up:** the guard discards the death mark, HP goes to 1, and the 12 seconds start.
+- **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full. **Phoenix Gift** (Angel, level 10) does the same for 1 minute per caster level and can be cast again.
+- **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
+- **Full heals.** Restore Undead (Lich, level 7) brings every allied undead within 100 feet to full HP. A Potion of Heal gives a living creature 110 HP as a move-type action (swift with the mythic feat Emergency Potion) and harms the undead.
+
+### Silence
+
+A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
 ### When a unit dies
 
@@ -141,9 +152,9 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 4. HP below 0 by at least the CON score, for a mythic character by twice the CON score: dead.
 5. Below 0 HP: conscious with Ferocity, otherwise unconscious.
 
-- **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from axiomatic weapons, a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
+- **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from [axiomatic weapons](duel-score-sheet.md#lawful-weapons), a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
 - **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger, which the Freedom of Movement spell includes, removes that.
-- **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
+- **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Nausea alone does not end it. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
 - **Trips and pits.** The Lich's Domain of the Hungry Flesh trips every round without a save; only immunity to the prone condition stops it (Boots of Outbreak). Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
 
 ## Bonus stacking
@@ -176,13 +187,16 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 
 | Unit | Fixed die | Class bonus | Hare | INT (Lightning Draw) | DEX | Pickpocket | Improved Initiative + Mythic | Wind Breath | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Lich, Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
+| Lich, Divination Wizard | 20 | +10 | +4 | — | +7 | +2 | +14 | +4 | **61** |
+| Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
 | Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | **65** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
 | Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | **57** |
 | Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | **76** |
 | Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | **69** |
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | **63** |
+| Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | **d20 + 24** |
+| Angel Oracle | d20 | — | — | — | +5 | — | +4 | — | **d20 + 9** |
 | Azata Paladin | d20 | — | — | — | +4 | — | — | — | **d20 + 4** |
 
 Measured in game on 2026-12-22 with the better kit and the Accord of Balance: Swarm main 78, clones 73, 73, 72, 71 and 71. The Ring of Guiding Star (one copy, +4) puts the Gold Dragon Wizard at 66, ahead of the Aeon.
@@ -198,11 +212,13 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
-6. Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic.
+6. Magic Nullification: by the code it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)).
 7. Regeneration together with Ferocity below 0 HP ([when a unit dies](#when-a-unit-dies)): by the code, the unit stays up and keeps fighting.
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
+11. Feast of Blood under rods and metamagic feats, Restore Undead as the mask's free spell, and the length of Deadly Magic's silence ([what the winner should test first](lich-divination-wizard.md#limits-and-open-questions)).
+12. The kill words of a merged Angel, and her return 1 round after death ([Angel page](angel-oracle.md#limits-and-open-questions)).
 
 Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
@@ -211,7 +227,7 @@ No live duel or round robin has been played, so there are no win rates.
 ## Sources and verification
 
 - **Game version:** Steam build 20212986 (app 1184370). Class features, feats, mythic menus, spells, items and the arithmetic on every page were checked on 2026-12-13; the real-time rules, Spell Turning, regeneration and the start order were read on 2026-12-22.
-- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`. The classes behind the real-time rules were decompiled from the installed file itself: `UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCombatEngagementController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`, `UnitActivatableAbilitiesController`, `FreeActionSpell`, `UnitPartFerocity`, `AddEffectRegeneration`, `ChangeOutgoingDamageType`, `SwarmDamageResistance`.
+- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `GameOverController`, `RuleCheckConcentration`, `AbilityData.RequireFullRoundAction`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`. The classes behind the real-time rules were decompiled from the installed file itself: `UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCombatEngagementController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`, `UnitActivatableAbilitiesController`, `FreeActionSpell`, `UnitPartFerocity`, `AddEffectRegeneration`, `ChangeOutgoingDamageType`, `SwarmDamageResistance`.
 - **Links:** bubbleprints.dev pages show a public blueprint export that may lag behind the installed version; the installed data wins where they differ.
 - **How claims are marked:** plain statements were read from blueprints; "the code suggests" means decompiled code; "untested" means it needs a combat log.
 

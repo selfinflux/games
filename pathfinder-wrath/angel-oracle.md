@@ -99,10 +99,10 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 58 s | 31 s | Likely loss. If Deadly Magic did not silence her: 41 against 38 s |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 58 s | 32 s | Likely loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 27 s | 65 s | Likely win. Without Phoenix Gift 29 against 37 s |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 29 against 37 s |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 134 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
-| [Undying Azata](azata-paladin.md) | 37 s | 256 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
-| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 114 s | Clear win |
+| [Undying Azata](azata-paladin.md) | 38 s | 258 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
+| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 139 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 77 s | Clear win: no save, so Trick Fate does not help him |
 
 Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 95% of the runs.

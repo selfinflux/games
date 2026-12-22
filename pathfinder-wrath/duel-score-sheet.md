@@ -56,33 +56,33 @@ Seconds until the other side is down: main character, clones and pets, each with
 
 | Pair | First needs | Second needs | First is ahead | Check run | Result of the check | Verdict |
 |---|---:|---:|---:|---|---|---|
-| Wizard Lich – Angel | 31 (25–38) | 58 (49–68) | 98% | Deadly Magic does not silence her | 64%, 38 against 41 s | Likely |
-| Wizard Lich – Gold Dragon | 17 (16–24) | 24 (23–31) | 92% | The phylactery does not restore him | 58%, 18 against 18 s | Likely |
-| Wizard Lich – Swarm | 19 (16–23) | 42 (36–54) | 100% | Restore Undead does not work | 100%, 19 against 33 s | Clear |
-| Wizard Lich – Azata | 14 (13–17) | 44 (37–54) | 99% | The skeleton does nothing | 98%, 18 against 39 s | Clear |
-| Wizard Lich – Aeon | 16 (16–17) | 85 (68–103) | 100% | Restore Undead does not work | 100%, 16 against 66 s | Clear |
-| Wizard Lich – Trickster | 14 (13–14) | 64 (49–81) | 100% | Restore Undead does not work | 100%, 14 against 50 s | Clear |
-| Sorcerer Lich – Angel | 32 (26–39) | 58 (49–68) | 100% | Deadly Magic does not silence her | 67%, 39 against 42 s | Likely |
-| Sorcerer Lich – Gold Dragon | 17 (16–28) | 24 (23–31) | 89% | The phylactery does not restore him | 54%, 18 against 18 s | Likely |
-| Sorcerer Lich – Swarm | 19 (17–23) | 69 (43–89) | 100% | Restore Undead does not work | 100%, 19 against 36 s | Clear |
-| Sorcerer Lich – Azata | 14 (13–22) | 65 (43–87) | 100% | The skeleton does nothing | 100%, 18 against 62 s | Clear |
-| Sorcerer Lich – Aeon | 16 (16–17) | 103 (80–133) | 100% | Restore Undead does not work | 100%, 16 against 67 s | Clear |
-| Sorcerer Lich – Trickster | 16 (16–17) | 84 (51–103) | 100% | Restore Undead does not work | 100%, 17 against 50 s | Clear |
-| Angel – Gold Dragon | 27 (16–62) | 65 (50–92) | 88% | Phoenix Gift does not work | 66%, 29 against 37 s | Likely |
-| Angel – Swarm | 17 (16–23) | 134 (109–163) | 100% | Magic Nullification stops her rods too | 95%, 29 against 136 s | Clear |
-| Angel – Azata | 37 (27–never) | 256 (162–412) | 74% | Phoenix Gift does not work | 74%, 36 against 164 s | Close |
-| Angel – Aeon | 18 (16–26) | 114 (81–157) | 100% | Phoenix Gift does not work | 100%, 16 against 94 s | Clear |
-| Angel – Trickster | 16 (16–18) | 77 (51–109) | 100% | Phoenix Gift does not work | 100%, 16 against 43 s | Clear |
-| Swarm – Gold Dragon | 18 (18–19) | 25 (19–30) | 98% | The smaller kit of the Swarm guide | 81%, 18 against 22 s | Likely |
-| Gold Dragon – Azata | 24 (23–29) | 48 (33–62) | 99% | No Dragon Pride | 97%, 24 against 42 s | Clear |
-| Gold Dragon – Aeon | 18 (16–23) | 71 (59–82) | 100% | No Dragon Pride | 100%, 17 against 51 s | Clear |
-| Gold Dragon – Trickster | 15 (13–16) | 46 (36–57) | 100% | No Dragon Pride | 100%, 14 against 40 s | Clear |
-| Swarm – Azata | 17 (16–18) | 105 (81–141) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 51 s | Clear |
-| Swarm – Aeon | 18 (16–19) | 23 (22–29) | 99% | The smaller kit of the Swarm guide | 98%, 18 against 23 s | Likely |
+| Wizard Lich – Angel | 31 (25–38) | 58 (49–68) | 98% | Deadly Magic does not silence her | 64%, 38 against 42 s | Likely |
+| Wizard Lich – Gold Dragon | 18 (16–28) | 24 (23–32) | 89% | The phylactery does not restore him | 53%, 18 against 18 s | Likely |
+| Wizard Lich – Swarm | 19 (16–23) | 42 (36–54) | 100% | Restore Undead does not work | 100%, 19 against 34 s | Clear |
+| Wizard Lich – Azata | 14 (13–16) | 44 (38–54) | 99% | The skeleton does nothing | 97%, 18 against 39 s | Clear |
+| Wizard Lich – Aeon | 16 (16–17) | 85 (67–104) | 100% | Restore Undead does not work | 100%, 16 against 66 s | Clear |
+| Wizard Lich – Trickster | 14 (13–14) | 64 (49–82) | 100% | Restore Undead does not work | 100%, 14 against 49 s | Clear |
+| Sorcerer Lich – Angel | 32 (26–38) | 58 (49–68) | 100% | Deadly Magic does not silence her | 67%, 39 against 42 s | Likely |
+| Sorcerer Lich – Gold Dragon | 18 (16–29) | 24 (23–33) | 85% | The phylactery does not restore him | 50%, 18 against 18 s | Likely |
+| Sorcerer Lich – Swarm | 19 (17–23) | 71 (43–89) | 100% | Restore Undead does not work | 100%, 19 against 36 s | Clear |
+| Sorcerer Lich – Azata | 14 (13–16) | 65 (45–87) | 100% | The skeleton does nothing | 100%, 18 against 61 s | Clear |
+| Sorcerer Lich – Aeon | 17 (16–17) | 103 (80–135) | 100% | Restore Undead does not work | 100%, 16 against 67 s | Clear |
+| Sorcerer Lich – Trickster | 16 (16–17) | 84 (53–104) | 100% | Restore Undead does not work | 100%, 16 against 50 s | Clear |
+| Angel – Gold Dragon | 28 (17–64) | 68 (50–99) | 88% | Phoenix Gift does not work | 65%, 30 against 38 s | Likely |
+| Angel – Swarm | 17 (16–23) | 134 (109–162) | 100% | Magic Nullification stops her rods too | 96%, 29 against 134 s | Clear |
+| Angel – Azata | 38 (26–never) | 258 (167–418) | 74% | Phoenix Gift does not work | 72%, 38 against 166 s | Close |
+| Angel – Aeon | 18 (16–25) | 139 (86–199) | 100% | Phoenix Gift does not work | 100%, 16 against 116 s | Clear |
+| Angel – Trickster | 16 (16–18) | 77 (50–110) | 100% | Phoenix Gift does not work | 100%, 16 against 42 s | Clear |
+| Swarm – Gold Dragon | 18 (18–19) | 25 (19–30) | 98% | The smaller kit of the Swarm guide | 82%, 18 against 23 s | Likely |
+| Gold Dragon – Azata | 24 (23–30) | 49 (36–63) | 100% | No Dragon Pride | 98%, 24 against 42 s | Clear |
+| Gold Dragon – Aeon | 18 (16–23) | 70 (58–82) | 100% | No Dragon Pride | 100%, 17 against 51 s | Clear |
+| Gold Dragon – Trickster | 15 (13–16) | 47 (37–58) | 100% | No Dragon Pride | 100%, 14 against 41 s | Clear |
+| Swarm – Azata | 17 (16–18) | 105 (81–141) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 52 s | Clear |
+| Swarm – Aeon | 18 (16–20) | 29 (24–31) | 100% | The smaller kit of the Swarm guide | 99%, 18 against 28 s | Clear |
 | Swarm – Trickster | 16 (16–17) | 37 (30–44) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 33 s | Clear |
-| Azata – Aeon | 30 (27–33) | 39 (31–55) | 88% | The regeneration rule fails | 40%, 30 against 27 s | Likely |
-| Trickster – Azata | 20 (16–22) | 21 (20–25) | 72% | The regeneration rule fails | 78%, 20 against 21 s | Close |
-| Aeon – Trickster | 20 (19–22) | 40 (36–50) | 100% | Zero State does nothing | 100%, 19 against 26 s | Likely |
+| Azata – Aeon | 28 (24–32) | 43 (34–58) | 97% | The regeneration rule fails | 64%, 28 against 32 s | Likely |
+| Trickster – Azata | 20 (16–22) | 21 (20–25) | 77% | The regeneration rule fails | 80%, 20 against 21 s | Likely |
+| Aeon – Trickster | 20 (19–22) | 40 (34–54) | 100% | Zero State does nothing | 99%, 20 against 27 s | Likely |
 
 The percentages count runs of this calculation. They say how much the inputs may be wrong before the answer changes, nothing about how often a player wins. Many first numbers lie between 14 and 19 seconds for the same reason: a few seconds of waiting, one burst that triggers Last Stand, 12 seconds of Last Stand, and the next hit.
 

@@ -2,7 +2,7 @@
 
 The short, practical page: what to press before a fight, in a fight and after a rest. It is written from the fight won on 2026-12-22 on Unfair ([fight log](swarm-sword-saint-ie-character-plan.md#won-fight-2026-12-22)). The build itself (feats, items, spells) is in the [guide](swarm-sword-saint.md); what each of the six bodies wears and has prepared is in the [character plan](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
-Played in **real time with pause**. Turn-based mode (`T`) is not used.
+Played in **real time with pause**, always.
 
 ## The idea
 
@@ -104,8 +104,8 @@ The owner's tip, tested in five fights on 2026-12-22 ([numbers](swarm-sword-sain
 Leave it off by default; the won fight never needed it.
 
 - **Never** while an enemy with a fear aura is alive: it dispels the Greater Heroism.
-- **Worth it** when only casters are left and a spell that allows spell resistance is killing you (Chain Lightning, Insanity).
-- It does **not** stop abilities that ignore spell resistance (Tsunami) or breath weapons.
+- **Worth it** when only casters are left and a spell is killing you (Chain Lightning, Insanity).
+- By the code it stops **every** spell and spell-like ability, Tsunami included. It does not stop breath weapons, supernatural abilities, bursts around their caster and most lingering clouds ([list](swarm-sword-saint.md#magic-nullification)). Not seen in game yet.
 - Turn it off again afterwards, then renew the buffs it removed.
 
 ## After the fight

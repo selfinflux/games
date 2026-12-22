@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Swarm Sword Saint](swarm-sword-saint.md) at 8.0-8.4 ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer, calculated and not yet played, is the [Divination Wizard / Lich](lich-divination-wizard.md) with 8.6 of 10; the [Swarm Sword Saint](swarm-sword-saint.md) of the test game is fifth with 5.4 ([scores](duel-score-sheet.md)).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
 - **Everything important is written down here, body by body:** gear, numbers, prepared spells, buffs, switched-on abilities and level picks of the main and of each clone.
@@ -23,7 +23,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 ### Test game
 
 - Difficulty **Unfair**; crusade mode **automatic**.
-- **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The duel pages were first written for turn-based fights; their rules, turn plans and scores are being redone for real time on the branch `best-non-swarm-build`, and until that is merged their order is provisional.
+- **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
 - **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY Auto Arcane Accuracy"**; when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).

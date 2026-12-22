@@ -1,5 +1,6 @@
 // Kill clock for duel-score-sheet.md: how many seconds each build needs to put the other one down.
 // Real time with pause, steps of 0.1 s. A calculation with the inputs below, not a simulation of the game and not a win rate.
+// The random numbers are seeded, so the same command always prints the same numbers.
 // Both clocks run to the end: a side that is already down keeps attacking, so that its own time is measured too.
 //
 // Usage: node kill-clock.js [runs] [only=Build] [check ...]      e.g. node kill-clock.js 1000 no-regeneration
@@ -39,7 +40,10 @@ const ONLY = (args.find(a => a.startsWith('only=')) || '').slice(5);
 const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !a.startsWith('only=')));
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
 
-const rnd = Math.random;
+// Seeded random numbers: the same command prints the same table, and every check of a pair starts from the same rolls
+let state = 0;
+const seed = text => { state = 0; for (const c of text) state = (Math.imul(state, 31) + c.charCodeAt(0)) | 0; };
+const rnd = () => { state = (state + 0x6D2B79F5) | 0; let x = Math.imul(state ^ (state >>> 15), 1 | state); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
 const between = (a, b) => a + (b - a) * rnd();
 const d20 = () => 1 + Math.floor(rnd() * 20);
 const d3 = () => 1 + Math.floor(rnd() * 3);
@@ -59,10 +63,10 @@ const MAIN = {
     ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, cl: 36, concentration: [50, 8] }
     : { ...LICH, init: 61, hp: 392, temp: 76, ac: 48, sv: { F: 29, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, cl: 38, concentration: [47, 8] }),
   Angel: () => ({ init: 9 + d20(), hp: 353, heal: CHECK.has('radiant-ground') ? 56 : 0, noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, sv: { F: 49, R: 46, W: 51 }, ac: 57, trueSeeing: true, phoenix: !CHECK.has('no-phoenix'), rebirth: !CHECK.has('no-rebirth'), renewals: CHECK.has('no-phoenix') ? 0 : 2, storms: 8, words: 8, persistent: 5, heals: 6, potions: 6, gm: GM, rods: QUICK, concentration: [44, 8] }),
-  Azata: () => ({ init: 12 + d20(), hp: 314, heal: 45, regeneration: !CHECK.has('no-regeneration'), songEnds: between(45, 58), refills: 8, noNegative: true, drW: 5, drO: 15, areaTaken: 0.5, fortification: 0.75, sv: { F: 41, R: 34, W: 38 }, rollTwice: true, ac: 42, trueSeeing: true, walk: 2.2, layOnHands: 19 }),
+  Azata: () => ({ init: 4 + d20(), hp: 314, heal: 45, regeneration: !CHECK.has('no-regeneration'), songEnds: between(45, 58), refills: 8, noNegative: true, drW: 5, drO: 15, areaTaken: 0.5, fortification: 0.75, sv: { F: 41, R: 34, W: 38 }, rollTwice: true, ac: 42, trueSeeing: true, walk: 2.2, layOnHands: 19 }),
   Swarm: () => ({ init: 78, hp: CHECK.has('small-kit') ? 388 : 428, heal: 20, swarm: true, evil: true, areaTaken: 1.5, fortification: 0.75, evasion: true, noNegative: !CHECK.has('no-death-ward'), sv: { F: 38, R: 41, W: 43 }, ac: 54, trueSeeing: true, images: 4, attacks: 4, damage: 41 }),
-  Dragon: () => ({ init: 66, hp: 375, temp: 20, noNegative: true, noFire: true, noCritical: true, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 8, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 4, caustics: 4, potions: 6, gm: GM }),
-  Aeon: () => ({ init: 65, hp: 352, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 21, R: 28, W: 26 }, evasion: true, ac: 49, novas: 3, zeroStates: CHECK.has('no-zero-state') ? 0 : 2, edicts: 2, holes: 1, tsunamis: 3, potions: 6, rods: QUICK + 1, gm: GM, trueSeeing: true, concentration: [40, 9] }),
+  Dragon: () => ({ init: 66, hp: 395, temp: 20, noNegative: true, noFire: true, noCritical: true, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 8, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 4, caustics: 4, potions: 6, gm: GM }),
+  Aeon: () => ({ init: 65, hp: 352, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 21, R: 28, W: 26 }, evasion: true, ac: 49, novas: 3, zeroStates: CHECK.has('no-zero-state') ? 0 : 2, sevens: 2, tsunamis: 3, potions: 6, rods: QUICK + 1, gm: GM, trueSeeing: true, concentration: [40, 9] }),
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
 // Swarm clones: initiative, attacks per 6 s, damage per hit, Fortitude, Reflex, Will, Evasion, AC, fire immunity
@@ -380,7 +384,7 @@ function duel(first, second) {
     },
     Dragon(b) {
       const me = b.side, boost = b.might > t ? 1.5 : 1, x = focus(me.foe);
-      if (b.cast && t >= b.cast) { b.cast = 0; area(me, 375, 187, 'R', 59, 'holy', 0, { boost, breath: true }); }
+      if (b.cast && t >= b.cast) { b.cast = 0; area(me, 375, 187, 'R', 58, 'holy', 0, { boost, breath: true }); }
       drink(b);
       finish(b, x);
       if (allGuarded(me.foe, 0) || finishing(x)) return;
@@ -401,7 +405,8 @@ function duel(first, second) {
       if (b.summons === undefined) b.summons = b.start + 5;
       if (t >= b.summons) { b.summons += 6; hurt(target, between(40, 110), { type: 'physical', weapon: true }, t); }
       if (b.silenced > t) { b.cast = 0; drink(b); return; }
-      const rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
+      // 3 level-7 Aeon casts a day: Perfect Form before contact, the other 2 (sevens) are Edicts of Invulnerability or Black Holes
+      const holeWorks = target.sv.R < 31, rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
       const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < NEAR[20] / 2 : rnd() < 0.4) }); };
       const tsunami = quickened => { if (b.tsunamis > 0) { b.tsunamis--; const gm = rod(quickened); area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
       const zeroState = () => {
@@ -427,16 +432,17 @@ function duel(first, second) {
       finish(b, target);
       if (finishing(target)) return;
       if (t >= b.free) { if (b.novas > 0) { b.free = t + 6; supernova(); } else if (isOpen(target)) { b.free = t + 6; tsunami(false); } }
-      if (t >= b.move) {
+      if (b.bane && t >= b.move) {
         if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build)) && (b.zeroStates > 1 || target.trickFate > t || target.phoenix)) { b.move = t + 6; zeroState(); }
         else if (b.novas > 0) { b.move = t + 6; supernova(); }
         else if (isOpen(target)) { b.move = t + 6; tsunami(false); }
       }
       if (t >= b.swift) {
-        if (melee && b.edicts > 0 && b.edict <= t) { b.edicts--; b.edict = t + 30; b.swift = t + 6; }
+        if (melee && b.sevens > (holeWorks ? 1 : 0) && b.edict <= t) { b.sevens--; b.edict = t + 30; b.swift = t + 6; }
+        else if (!b.bane) { b.bane = true; b.swift = t + 6; } // Aeon's Bane, which makes the move-type casts possible, can only be switched on in combat
         else if (b.rods > 0 && b.tsunamis > 0 && isOpen(target)) { b.rods--; b.swift = t + 6; tsunami(true); }
       }
-      if (t >= b.standard && !b.cast) { b.standard = t + 6; b.hole = b.holes > 0 && target.sv.R < 31 && !(target.trickFate > t); if (b.hole) b.holes--; b.cast = t + (b.hole ? 4 : 2); }
+      if (t >= b.standard && !b.cast) { b.standard = t + 6; b.hole = b.sevens > 0 && holeWorks && !(target.trickFate > t); if (b.hole) b.sevens--; b.cast = t + (b.hole ? 4 : 2); }
     },
   };
 
@@ -447,7 +453,7 @@ function duel(first, second) {
       if (b.dead && !(b.main && down(b.side))) continue;
       if (t >= b.tick + 6) { b.tick = t; if (b.heal && !b.dead) b.hp = Math.min(b.max, b.hp + b.heal); }
       settle(b, t);
-      if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', 59, t) ? 0 : t + 6; }
+      if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', 58, t) ? 0 : t + 6; }
       if (t < b.start || b.inPit > t || b.away) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
       (b.pet ? petAct : act[b.build])(b);
@@ -468,6 +474,7 @@ for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j
   if (LICHES.includes(builds[i]) && LICHES.includes(builds[j])) continue; // Feast of Blood does nothing to the undead
   const firstNeeds = [], secondNeeds = [];
   let ahead = 0;
+  seed(builds[i] + builds[j]);
   for (let n = 0; n < RUNS; n++) {
     const swap = n % 2, result = swap ? duel(builds[j], builds[i]) : duel(builds[i], builds[j]);
     const firstDown = result[swap], secondDown = result[1 - swap];
