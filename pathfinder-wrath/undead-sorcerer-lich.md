@@ -191,7 +191,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Boots | **Boots of Outbreak** | Immunity to prone: neither Tsunami nor another Lich's Domain of the Hungry Flesh knocks him down. +20 feet speed |
 | Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection while he is not incorporeal |
 | Quick slots | 2 **Grandmaster's Rods**, 3 **Greater Quicken** rods | 6 spells empowered and maximized; 9 quickened spells of level 9 or lower. Every rod has 3 uses a day and is full again after a rest |
-| Scroll | Scroll of Freedom of Movement, in reserve | The skeleton casts Freedom of Movement on him before the fight, so that Tsunami cannot push him |
+| Scroll | **Scroll of Freedom of Movement**, 1 a fight | He uses it himself before the fight, so that Tsunami cannot push him (Use Magic Device +40 against DC 27). The skeleton cannot cast it on him: Spell Turning sends it back ([seen in game](undead-sorcerer-fan-lich.md#buffs)) |
 | Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
 
 Wind Breath at the neck would make his initiative d20 + 28, still behind the same opponents. A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported; every verdict stays the same with 1 rod of each kind.
@@ -224,7 +224,7 @@ The numbers read in game were taken with the Accord of Balance, a story bonus of
 ### Before contact
 
 1. **Switch every rod, Draven's Hat and Deadly Magic off.** What is on loses its charges to the buffs.
-2. Long buffs: Mage Armor, Foresight, False Life, Greater, Stoneskin, Echolocation, communal Resist Energy, and Freedom of Movement from the skeleton.
+2. Long buffs: Mage Armor, Foresight, False Life, Greater, Stoneskin, Echolocation, communal Resist Energy, and the Scroll of Freedom of Movement.
 3. Buffs of about half an hour: Seamantle, Fiery Body, True Seeing on himself and on the skeleton, and **Heroism, Greater** on both: immunity to fear, +4 on saves and attacks, 35 temporary HP. It is not mind-affecting in this game, so it works on undead.
 4. Short ones in sight of the enemy: Bone Shield, the path summon (1 minute), Mirror Image, Haste, and last **Incorporeal Form** (2 minutes). With Buff It 2 The Limit the first three steps are two clicks ([groups](undead-sorcerer-fan-lich.md#buffs)).
 5. Put a Grandmaster's Rod on, open the Feast versions on the action bar with Restore Undead next to them, and let the skeleton stand 30 feet to the side.

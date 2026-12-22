@@ -7,7 +7,7 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 ## Which save to load
 
-**"Fan Lich READY Final"** (`Manual_40`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running. It is the latest save of this character and the only manual one. The earlier ones went to the Recycle Bin on 2026-12-22, because the owner asked for useless saves to be removed.
+**"Fan Lich READY Final"** (`Manual_40`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
 
 ## How to play it
 
@@ -15,8 +15,8 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 1. **Save** to a new slot.
 2. Check that both Grandmaster's Rods, all three Greater Quicken rods and Draven's Hat are **off**. A rod that is on loses its charges to the buffs.
-3. Click **Important Buffs** once: 9 long buffs.
-4. Right before contact click **Normal Buffs**: 13 short buffs, among them **Heroism, Greater**. Without it a Vavakia or another mythic monster frightens him, although he is undead ([why](#fear)).
+3. Click **Important Buffs** once: the long buffs.
+4. Right before contact click **Normal Buffs**: the short buffs. Both buttons cast **Heroism, Greater** if it is missing. Without it a Vavakia or another mythic monster frightens him, although he is undead ([why](#fear)).
 5. Last, `Incorporeal Form` (slot 14), 2 minutes, once a day. Only for hard fights and duels.
 
 ### The opening
@@ -52,7 +52,7 @@ Everything here comes back with a rest.
 | What | Uses a day |
 |---|---:|
 | Grandmaster's Rod | 2 rods with 3 spells each: 6 |
-| Greater Quicken Metamagic Rod | 3 rods with 3 spells each: 9 |
+| Greater Quicken Metamagic Rod | 3 rods with 3 spells each: 9. The party save has a fourth rod in the bag (the cap is 4); all 5 quick slots are full |
 | Draven's Hat | 1 spell; Haste and Slow are always quickened |
 | Deadly Magic | 5 |
 | Eclipse Chill | 3 rounds |
@@ -62,7 +62,7 @@ Everything here comes back with a rest.
 
 Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It still uses up its spell slot.
 
-**Do not rest outdoors in Threshold for nothing.** Each rest there adds 30 Abyssal Corruption. The ready save has 60, so the next one reaches stage I, with its first penalty.
+**Do not rest outdoors in Threshold for nothing.** Each rest there adds 30 Abyssal Corruption. The first penalty (stage I) comes at 90 and the solo save has 60, so the next rest reaches it. With companions Protective Rituals cut the growth by a third ([rest](lich-party.md#rest)).
 
 ## Test results
 
@@ -123,8 +123,10 @@ Groups of Buff It 2 The Limit. The two buttons are at the lower left.
 
 | Button | Buffs |
 |---|---|
-| **Important** (long, press first) | Mage Armor (with Archmage Armor), Echolocation, False Life, Greater, Foresight, Resist Acid and Resist Electricity, Communal, Stoneskin on both; from the skeleton Freedom of Movement |
+| **Important** (long, press first) | Mage Armor (with Archmage Armor), Echolocation, False Life, Greater, Foresight, Resist Acid and Resist Electricity, Communal, Stoneskin and **Heroism, Greater** on both; Freedom of Movement from the **scroll** |
 | **Normal** (short, right before contact) | Shield, Mirror Image, Haste, Displacement, Bone Shield, True Seeing, Seamantle, Fiery Body, **Heroism, Greater** on both; from the skeleton Prayer, Burst of Glory, Divine Power |
+
+**The skeleton cannot buff him.** Spell Turning from Razmir's Mask sends a friend's spell back to the friend: every Freedom of Movement and Heroism, Greater cast on him ended on the caster (seen on 2026-12-22; an earlier version of this page had it wrong). So he uses the Scroll of Freedom of Movement himself (Use Magic Device +40 against DC 27; it lasted 3 h 19 min) and casts his own Heroism, Greater. The solo save holds 1 scroll: add more with ToyBox before the second use.
 
 Both groups together leave 8 level-7, 7 level-8 and 6 level-9 slots, and all charges.
 
@@ -163,7 +165,7 @@ Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
 | Stash | Scroll of Freedom of Movement; Diamond Dust | 1; 100 |
 | **Skeleton** | Deadeye, Flawless Headband of Mental Perfection +8, Flawless Belt of Physical Perfection +8 | 1 each |
 
-The skeleton casts Freedom of Movement, so the scroll stays in the stash as a reserve.
+The scroll is used up by the Important button, one for each press after the old one has run out ([why](#buffs)). The party save holds 6.
 
 ## Level picks
 

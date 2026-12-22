@@ -386,7 +386,7 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 
 - A rest restores every body's spells, arcane pool and Wisdom drain. The ready save was made **before** a rest on purpose.
 - Each rest in this area adds 30 Abyssal Corruption. The ready save has 60; **the next rest there reaches stage I**: INT and WIS -2, CMB and CMD -2, and **15% spell failure on every spell** until a rest in a safe place. In a test after such a rest, 7 of the 25 spells behind the Normal button did not take effect; from the ready save, without corruption, none failed.
-- Stage II adds STR, DEX and CHA -3; stage III adds -2 to five scores and -6 to concentration.
+- Stage I starts at 90, stage II at 150, stage III at 210. Stage II adds STR, DEX and CHA -3; stage III adds -2 to five scores and -6 to concentration.
 - So do not rest there just to refill: about 30 pool points and all spells are left in the ready save. Go to a safe place first.
 - After this rest all six bodies kept Swarm Feast on and Spell Combat off. Earlier rests had switched clones 3 to 5 to Swarm Form, so still look.
 

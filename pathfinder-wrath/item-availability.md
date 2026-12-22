@@ -138,7 +138,7 @@ Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spe
 
 ## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
-Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
+Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. What Fan Lich wears was added to the test game later ([his gear](undead-sorcerer-fan-lich.md#gear)).
 
 | Item | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
@@ -169,15 +169,25 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 
 ## Items of the Lich's party (2026-12-22)
 
-Counted for the [five companions](lich-party.md#gear). "Copies" is what the clear sources of one playthrough give, Inevitable Excess included. Nothing of this was added to the test game.
+Counted for the [five companions](lich-party.md#gear). "Copies" is what the clear sources of one playthrough give, Inevitable Excess included. "Added" is what ToyBox put into the test game on 2026-12-22.
 
-| Item | Copies | Where |
-|---|---:|---|
-| Dawnflower's Kiss | 1 | Ivory Labyrinth (Act 5). One sword with four forms; the restored form comes from Kestoglyr's dialog |
-| Killing Pace | 2 | Act 5 ranged-weapon trader; Inevitable Excess weapon vendor |
-| Bracers of Archery | 2 | Cave skeleton (early campaign); Inevitable Excess jeweler |
-| Longbow of Leeching Strike | 2 | Virlong's vendor (Act 4); Inevitable Excess weapon vendor |
-| Rupturing Storm | 2 | Drop: Darrazand (Midnight Fane); Inevitable Excess weapon vendor |
+| Item | Copies | Where | Added |
+|---|---:|---|---:|
+| Dawnflower's Kiss | 1 | Ivory Labyrinth (Act 5). One sword with four forms; the restored form comes from Kestoglyr's dialog | 1 restored; the plain one was removed |
+| Killing Pace | 2 | Act 5 ranged-weapon trader; Inevitable Excess weapon vendor | 2 |
+| Bracers of Archery | 2 | Cave skeleton (early campaign); Inevitable Excess jeweler | 1; Arueshalae has her own |
+| Longbow of Leeching Strike | 2 | Virlong's vendor (Act 4); Inevitable Excess weapon vendor | 1 |
+| Rupturing Storm | 2 | Drop: Darrazand (Midnight Fane); Inevitable Excess weapon vendor | 0; Kestoglyr has his own |
+| Bracers of Heavy Hand | 2 | Crusade battle reward (Acts 3 and 4); Inevitable Excess jeweler | 1 |
+| Goggles of Quick Grasp | 2 | Crusade rank-up (Diplomacy); Inevitable Excess jeweler | 1 |
+| Marksman's Steady Hand | 1 | Inevitable Excess tailor. Arueshalae's starting pair is not counted | 1 |
+| Calming Warden | 2 | [Counted above](#items-that-filled-the-last-slots) | 2 |
+| Goggles of Ferocious Pact | 1 | Counted above | 1 |
+| Boots of Free Rein | 3 | Counted above | 1 |
+| Scroll of Freedom of Movement | more than 6 | [Counted above](#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22) | 5, now 6 |
+| Greater Quicken Metamagic Rod | 4 | Counted above | 1, now 4 |
+
+The Flawless items, rings, cloaks and boots in the [table of the party page](lich-party.md#gear) were added up to the numbers there. Checked in the save `Manual_44`: no item is above its cap. The companions who stay in the camp hold their own starting gear, which is not counted.
 
 The gear the DLC gives each companion at the start is not in these numbers. Elemental Punisher has no usable source and Disfigured Angel only one unclear container, so neither is used.
 

@@ -1,12 +1,19 @@
 # Party for the Undead Sorcerer / Lich
 
-Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen on 2026-12-22.
+Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen, set up in the test game and tested in one fight on 2026-12-22.
 
 **This page is for party play only.** A solo duel counts the main character and his skeleton, nobody else, so nothing here changes the [duel ranking](duel-score-sheet.md).
 
 - **Checked in the game files:** who joins and leaves a Lich, the prebuilt levels and gear, which buffs work on undead, which spells hit allies, the item counts.
+- **Checked in game:** all gear, the prepared spells, both buff buttons, a rest, and one fight against four Unfair demons, which the party won without a loss ([test](#test-results)).
 - **Calculated:** the damage table.
-- **Not done:** the party has not been set up or played in game. The spell lists and the gear changes below are a plan.
+- **Not checked:** whether Restore Undead heals Arueshalae under Blessing of Unlife (she took no damage in the test), and any fight against other enemies.
+
+## Which save to load
+
+**"Fan Lich Party READY"** (`Manual_44`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running. Press **Important Buffs** first.
+
+For a solo duel load "Fan Lich READY Final" (`Manual_40`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
 ## The answer: four undead and one living archer
 
@@ -20,13 +27,13 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 
 The skeleton (Skeletal Marksman) comes on top of the five seats.
 
-**Not all undead, because no undead companion can open locks and disarm traps**, and the fifth undead, Ciar, deals about a tenth of Arueshalae's damage against high AC. One living companion costs one level-7 slot for `Blessing of Unlife` every 200 minutes. Two or more living ones cost more slots and gain little.
+**Not all undead, because no undead companion can open locks and disarm traps**, and the fifth undead, Ciar, deals about a tenth of Arueshalae's damage against high AC. One living companion costs one level-7 slot for `Blessing of Unlife` every 6 hours. Two or more living ones cost more slots and gain little.
 
 **Mostly undead, because of one spell:** `Restore Undead` brings every ally within 100 feet who is healed by negative energy back to full HP. Razmir's Mask makes it a free cast every 6 seconds. The team then needs no healer.
 
 ## Damage compared
 
-Average damage of one full attack (6 seconds) after a few rounds of fighting. Everybody has Haste, Inspire Courage, Heroism, Greater, Prayer and a +6 belt. Enemy AC in the Inevitable Excess combat logs was mostly 34 to 60.
+Average damage of one full attack (6 seconds) after a few rounds of fighting. Everybody has Haste, Inspire Courage, Heroism, Greater, Prayer and a +6 belt. Enemy AC in the earlier Inevitable Excess combat logs was mostly 34 to 60, but the fully buffed demons of the party test had **80 to 82**: they have to be dispelled first ([test](#test-results)).
 
 | Companion | AC 39 | AC 45 | AC 50 | AC 55 | AC 60 | AC 65 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -51,11 +58,23 @@ Rules: what the DLC gives a companion at the start stays with that companion. Ev
 
 | Companion | Keep | Change or add |
 |---|---|---|
-| **Kestoglyr** | Rupturing Storm (off hand), Adamantine Full Plate +5, Rugged Helmet, Boots of Outbreak, Gloves of Dueling, Amulet of Natural Armor +5 | Dawnflower's Kiss in its restored form ([how](#kestoglyrs-sword)); **Flawless Belt of Physical Perfection +8** (third and last copy) instead of Belt of Bloodlust; Flawless Cloak of Resistance +7; Ring of Protection +6; **Hasting Expanse** as second ring; Goggles of Piercing Gaze |
-| **Staunton Vhane** | Death Pact (glaive), Adamantine Full Plate +5, Tunic of Ardent Warpriest, Belt of Physical Flow +6, Bracers of Balance, Amulet of Natural Armor +5 | **Flawless Headband of Mental Perfection +8** instead of +4: WIS for spells, and CHA, which gives an undead its HP; Cloak of Resistance +6 (or keep Thick Pelt Cloak for immunity to fire); Ring of Protection +6; Ring of Guiding Star; Boots of Freest Rein. His Gloves of Dueling do nothing for a Warpriest |
-| **Delamere** | Royal Messenger's Chainshirt, Belt of Physical Flow +6, Headband of Alluring Charisma +6, Amulet of Natural Armor +5, Ring of Protection +5 | **Killing Pace** instead of the plain +5 longbow; **Hasting Expanse** instead of Avenging Ring; Bracers of Archery instead of Bracers of Harmful Conversion; Goggles of Piercing Gaze; Flawless Cloak of Resistance +7; Boots of Freest Rein |
-| **Queen Galfrey** | Heartbreaker (heavy crossbow), Eternal Ballad, Cloth of Heavy Fortification, Belt of Physical Flow +6, Amulet of Epic Songs, Ring of Bardic Resourcefulness, Ring of Protection +5 | **Flawless Headband of Mental Perfection +8** instead of Charisma +6; Cloak of Resistance +6 instead of Skinned Leather Cloak |
+| **Kestoglyr** | Rupturing Storm (off hand), Adamantine Full Plate +5, Rugged Helmet, Boots of Outbreak, Gloves of Dueling, Amulet of Natural Armor +5 | Dawnflower's Kiss in its restored form ([how](#kestoglyrs-sword)); **Flawless Belt of Physical Perfection +8** (third and last copy) instead of Belt of Bloodlust; Flawless Cloak of Resistance +7; Ring of Protection +6; **Hasting Expanse** as second ring; Goggles of Piercing Gaze; Bracers of Heavy Hand (+3 damage off hand); Calming Warden (shirt) |
+| **Staunton Vhane** | Death Pact (glaive), Adamantine Full Plate +5, Tunic of Ardent Warpriest, Belt of Physical Flow +6, Bracers of Balance, Amulet of Natural Armor +5 | **Flawless Headband of Mental Perfection +8** instead of +4: WIS for spells, and CHA, which gives an undead its HP; Cloak of Resistance +6 (or keep Thick Pelt Cloak for immunity to fire); Ring of Protection +6; Ring of Guiding Star; Boots of Freest Rein; Goggles of Ferocious Pact. His Gloves of Dueling do nothing for a Warpriest |
+| **Delamere** | Royal Messenger's Chainshirt, Belt of Physical Flow +6, Headband of Alluring Charisma +6, Amulet of Natural Armor +5, Ring of Protection +5 | **Killing Pace** instead of the plain +5 longbow; **Hasting Expanse** instead of Avenging Ring; Bracers of Archery instead of Bracers of Harmful Conversion; Goggles of Piercing Gaze; Flawless Cloak of Resistance +7; Boots of Freest Rein; Calming Warden (shirt); Marksman's Steady Hand (gloves) |
+| **Queen Galfrey** | Heartbreaker (heavy crossbow), Eternal Ballad, Cloth of Heavy Fortification, Belt of Physical Flow +6, Amulet of Epic Songs, Ring of Bardic Resourcefulness, Ring of Protection +5 | **Flawless Headband of Mental Perfection +8** instead of Charisma +6; Cloak of Resistance +6 instead of Skinned Leather Cloak; Goggles of Quick Grasp (Lore (Religion) +44, for the [rest](#rest)); Boots of Free Rein (constant freedom of movement) |
 | **Arueshalae** | Desert Mirage (+15 Trickery), Hag's Demise, Headband of Mental Perfection +4, Goggles of Malocchio, Sure Footing, Marksman's Steady Hand, Ring of Guiding Star, Ring of Protection +5, Bracers of Archery, Amulet of Natural Armor +5 | **Killing Pace** in set 1, Longbow of Leeching Strike in set 2; Belt of Physical Perfection +6 instead of Flow (she is living, so CON gives HP); Flawless Cloak of Resistance +7 |
+
+**Every slot of all five is filled.** Numbers on their sheets, without buffs:
+
+| Companion | HP | AC | Attack | Saves (Fort / Ref / Will) |
+|---|---:|---:|---|---|
+| Kestoglyr | 314 | 42 | +48/+48/+43/+38/+33, 1d6+35; off hand +47/+42/+37, 1d6+37; critical 14–20/×4 | 22 / 26 / 19 |
+| Staunton Vhane | 373 | 40 | +35/+30/+25, 1d10+28 | 20 / 20 / 29 |
+| Delamere | 394 | 34 | +42/+42/+42/+42/+37/+32/+27, 1d8+26; critical 19–20/×4 | 26 / 36 / 14 |
+| Queen Galfrey | 473 | 32 | +31/+26/+21 | 22 / 28 / 23 |
+| Arueshalae | 354 | 34 with Important | with Important +43/+43/+43/+39/+35/+31, 2d6+21; critical 19–20/×4 | with Important 30 / 34 / 22 |
+
+The Lich's *Lord Beyond the Grave* is in these numbers: it gives his undead allies +6 Strength.
 
 Copies used by the five together with the main character and the skeleton:
 
@@ -73,6 +92,12 @@ Copies used by the five together with the main character and the skeleton:
 | Ring of Protection +6 | 3 | 7 |
 | Cloak of Resistance +6 | 2 | 4 |
 | Belt of Physical Perfection +6 | 1 | 3 |
+| Calming Warden | 2 | 2 |
+| Boots of Free Rein | 1 | 3 |
+| Bracers of Heavy Hand | 1 | 2 |
+| Goggles of Quick Grasp | 1 | 2 |
+| Goggles of Ferocious Pact | 1 | 1 |
+| Marksman's Steady Hand | 1 besides Arueshalae's own | 1 |
 
 **An imported campaign party** brings its campaign gear, not the DLC starting gear in the "Keep" column. Cloth of Heavy Fortification then exists only once, for the main character. The other items of that column were not counted one by one.
 
@@ -86,7 +111,7 @@ Dawnflower's Kiss exists once, and the campaign decides its form:
 2. Show it to the ghost **Cessily** there and choose the merciful way. Beheading her makes the sword vicious instead, and the next step is then gone.
 3. Talk to Kestoglyr and choose "[Give the Dawnflower's Kiss to Kestoglyr]". It becomes +5 with 2d6 holy damage, one extra attack for 1 round after a critical hit, and +2 damage for the off-hand weapon. It can no longer be taken off him.
 
-A Kestoglyr from a new Inevitable Excess game carries the plain form.
+A Kestoglyr from a new Inevitable Excess game carries the plain form. In the test game it was replaced with the restored form with ToyBox, so there is still only one Dawnflower's Kiss.
 
 ## Levels, feats and mythic picks
 
@@ -106,43 +131,44 @@ The DLC gives all five at level 20 with mythic rank 10, with these picks. For a 
 
 ### Queen Galfrey
 
-Spontaneous. With CHA 33 she has 8 / 8 / 8 / 7 / 7 / 7 slots of levels 1 to 6.
+Spontaneous. With the +8 headband (CHA 41) she casts 8 spells each of levels 5 and 6 a day.
 
 | Level | Known | Use |
 |---:|---|---|
 | 1 | Ear-Piercing Scream, Grease, Unbreakable Heart, Haze of Dreams, Cause Fear, Flare Burst | Grease |
 | 2 | Heroism, Hold Person, Cacophonous Call, Blindness, Mirror Image, Sound Burst | Mirror Image on herself |
 | 3 | Confusion, Crushing Despair, Overwhelming Grief, Haste, Thundering Drums, Slow | Haste when the main character is busy; Slow |
-| 4 | Hold Monster, Dominate Person, Shout, Shield of Dawn, Serenity, Freedom of Movement | **Freedom of Movement** on Kestoglyr, Arueshalae and herself |
-| 5 | **Heroism, Greater**, Song of Discord, Cloak of Dreams, Resonating Word, Cacophonous Call, Mass | **Heroism, Greater** on all five |
+| 4 | Hold Monster, Dominate Person, Shout, Shield of Dawn, Serenity, Freedom of Movement | **Freedom of Movement** on Kestoglyr and Arueshalae; the others have it from their boots |
+| 5 | **Heroism, Greater**, Song of Discord, Cloak of Dreams, Resonating Word, Cacophonous Call, Mass | **Heroism, Greater** on the companions |
 | 6 | Shout, Greater, Overwhelming Presence, Brilliant Inspiration, Eyebite, Waves of Ecstasy | Shout, Greater |
 
-Greater Enduring Spells makes her buffs that last more than 5 minutes run for **24 hours**. Cast Heroism, Greater and Freedom of Movement once after each rest.
+Greater Enduring Spells makes her buffs that last more than 5 minutes run for **24 hours** (seen on the sheets: 23 h 59 min for Heroism, Greater and Freedom of Movement). The Important button casts both.
 
 ### Staunton Vhane
 
-Prepared. With WIS 22 and Abundant Casting he has 11 / 11 / 10 / 6 / 6 / 6 slots of levels 1 to 6. Suggested:
+Prepared in the ready save, with the +8 headband (WIS 26) and Abundant Casting:
 
-| Level | Prepare |
+| Level | Prepared |
 |---:|---|
-| 1 | Divine Favor, Remove Fear, Shield of Faith, rest free |
-| 2 | Grace ×2, Protection from Alignment, Communal ×2, Restoration, Lesser ×2, rest free |
-| 3 | **Prayer** ×4, Dispel Magic ×4, Resist Energy, Communal ×2 |
-| 4 | **Divine Power** ×5, Restoration |
-| 5 | **True Seeing** ×4 (Kestoglyr, Delamere, Arueshalae, himself), Burst of Glory, Inflict Light Wounds, Mass |
-| 6 | **Harm** ×4 (150 HP for one undead ally), Dispel Magic, Greater ×2 |
+| 1 | Divine Favor ×4, Remove Fear ×2, Shield of Faith ×2, Inflict Light Wounds ×3 |
+| 2 | Grace ×2, Protection from Alignment, Communal ×2, Restoration, Lesser ×2, Inflict Moderate Wounds ×4, Effortless Armor |
+| 3 | **Prayer** ×4, Dispel Magic ×4, Resist Energy, Communal ×3 |
+| 4 | **Divine Power** ×6, Restoration |
+| 5 | **Burst of Glory** ×2, Righteous Might ×2, Inflict Light Wounds, Mass ×2 |
+| 6 | **Dispel Magic, Greater** ×2, **True Seeing, Communal** ×1, Harm ×3 |
 
-- Fervor casts Divine Power on himself as a swift action.
+- **Dispel Magic, Greater (Target)** is his most important spell; it is on key `1` of his action bar. In the test one cast took 5 buffs from the Vavakia.
+- Harm was not needed, because Restore Undead heals everybody. At the next rest prepare a third and a fourth Dispel Magic, Greater instead of two of them.
 - With Selective Channel his negative channel for damage spares living allies.
 
 ### Arueshalae
 
-| Level | Cast | On |
+| Level | Prepared | Use |
 |---:|---|---|
-| 1 | Hurricane Bow, minutes | herself, before a fight |
-| 2 | **Sense Vitals**, rounds: +5d6 sneak attack when the target is flanked | herself, first action |
-| 3 | **Instant Enemy**, a swift action, minutes | any big target that is not a demon of her list, an undead or a human |
-| 4 | Freedom of Movement | reserve |
+| 1 | Hurricane Bow ×3, Aspect of the Falcon, Longstrider, Feather Step | Hurricane Bow and Aspect of the Falcon with Important |
+| 2 | **Sense Vitals** ×4, Barkskin ×2 | Sense Vitals with Normal: +5d6 sneak attack when the target is flanked |
+| 3 | **Instant Enemy** ×4, Life Bubble | Key `1`, a swift action: any big target that is not a demon of her list, an undead or a human |
+| 4 | Blessing of the Salamander ×2, Freedom of Movement ×2, Aspect of the Wolf | Blessing of the Salamander with Normal |
 
 Kestoglyr and Delamere have no spells.
 
@@ -150,7 +176,7 @@ Kestoglyr and Delamere have no spells.
 
 | Spell | On | Note |
 |---|---|---|
-| **Blessing of Unlife** (7) | Arueshalae | 200 minutes. Undead immunities, DR 5/bludgeoning, healed by negative energy. Without it Restore Undead does nothing for her |
+| **Blessing of Unlife** (7) | Arueshalae | 6 hours, in the Important group. Undead immunities, DR 5/bludgeoning, healed by negative energy. Without it Restore Undead does nothing for her |
 | Haste (3) | all | In the Normal group; quickened with Draven's Hat |
 | Stoneskin (4) | Kestoglyr, Staunton | Before hard fights |
 | **Deny Death** (5) | Kestoglyr, Staunton, Arueshalae | Hard fights. Who would die is saved, but paralyzed until the fight ends |
@@ -177,31 +203,83 @@ Undead are immune to mind-affecting effects, but the game checks only the descri
 
 With a party **Feast of Blood** is the main attack. Use the spells on the right only before the front line is in contact.
 
+## Buff buttons
+
+Buff It 2 The Limit, the same two buttons as for the [main character](undead-sorcerer-fan-lich.md#buffs). Its settings belong to the playthrough, so the solo save and the party save share them; buffs for people who are not there are left out.
+
+| Button | When | What | Result in game |
+|---|---|---|---|
+| **Important** (star) | Once after each rest | The long buffs of the main character; **Heroism, Greater** on everybody; Freedom of Movement on the main character, Kestoglyr and Arueshalae; Blessing of Unlife on Arueshalae; True Seeing, Communal from Staunton (10 Diamond Dust); Hurricane Bow and Aspect of the Falcon; Barkskin | 24 of 24 |
+| **Normal** | Right before contact, everybody close together | The short buffs of the main character; Haste, Prayer and Burst of Glory for all; Divine Power on Staunton; Sense Vitals; Blessing of the Salamander | 21 of 21; 13 when Heroism, Greater and True Seeing are still running |
+
+- **Nobody else can buff the main character.** Spell Turning from Razmir's Mask sends every spell aimed at him back to its caster, a friend's spell too. Area and communal spells (Haste, Prayer, True Seeing, Communal) do reach him. So he casts his own Heroism, Greater, and he uses a **Scroll of Freedom of Movement** (Use Magic Device +40 against DC 27, 3 h 19 min).
+- **One scroll for each press of Important.** The ready save has 6. The mod's window cannot limit a scroll, so the limit (1, the main character only) stands in the mod's settings file. Without it the mod uses 3 scrolls, although Galfrey casts the spell for 24 hours.
+- **Diamond Dust:** Important uses 20, 10 for Stoneskin and 10 for True Seeing. The ready save has 90.
+- Durations: Heroism, Greater from Galfrey 24 hours, from the main character 35 minutes; Blessing of Unlife 6 hours; Barkskin 3 hours; True Seeing 22 minutes; Hurricane Bow and Aspect of the Falcon 19 minutes. More than 20 minutes after the first press, press Important again before a hard fight: only what is missing is cast.
+
 ## How to play the party
+
+### Party window
+
+In the camp ask the companions there, or open ToyBox: Bag of Tricks, Common, "Change Party".
+
+### Rest
+
+**Galfrey does the Protective Rituals, Staunton helps.** Her Lore (Religion) +44 always reaches the DC of 45, and the rest then adds a third less Abyssal Corruption: about 20 instead of 30. Watch: Arueshalae and Delamere.
+
+| Abyssal Corruption | Effect |
+|---|---|
+| below 90 | None |
+| 90 | Stage I: the first penalties and 15% spell failure |
+| 150 / 210 | Stages II / III |
+
+The ready save stands at about 80. **The next rest in the Threshold camp reaches stage I**, even with the rituals.
 
 ### After each rest
 
-1. Galfrey: Heroism, Greater on all five, Freedom of Movement on Kestoglyr, Arueshalae and herself.
-2. Main character: Blessing of Unlife on Arueshalae, then **Important Buffs**.
+1. Rods, Draven's Hat and Deadly Magic off.
+2. **Important Buffs**, once.
 
 ### Before a fight
 
 1. Save to a new slot. Rods, Draven's Hat and Deadly Magic off.
-2. Staunton: True Seeing if the enemy has Displacement, Mirror Image or invisibility. Arueshalae: Hurricane Bow.
-3. **Normal Buffs** with everybody close together, so that Haste reaches all.
+2. `Backspace` selects everybody. Walk up together; a click on one portrait sends only that one.
+3. **Normal Buffs** right before contact, with everybody close together, so that Haste reaches all.
 
 ### In a fight
 
+Pause (Space) as soon as somebody can act.
+
 | Who | First action | Then |
 |---|---|---|
-| Galfrey | Inspire Courage | Slow, Shout, Greater, crossbow |
-| Main character | Deadly Magic, Feast of Blood three times as in [the opening](undead-sorcerer-fan-lich.md#the-opening) | Feast of Blood every 6 seconds; Restore Undead when somebody is below half |
-| Kestoglyr | Attack the biggest enemy, Power Attack on | Stay on it |
-| Staunton | Fervor: Divine Power, then the same enemy from the other side | Harm on whoever is low |
-| Delamere | Studied Target on the same enemy | Full attacks |
-| Arueshalae | Instant Enemy if needed, Sense Vitals | Full attacks on the same enemy |
+| Staunton | `1` **Dispel Magic, Greater (Target)** on the biggest enemy | The same again on the next one; then attack from the other side |
+| Main character | Deadly Magic, then Feast of Blood three times as in [the opening](undead-sorcerer-fan-lich.md#the-opening) | Feast of Blood every 6 seconds; Restore Undead when somebody is below half |
+| Galfrey | `1` Inspire Courage | Slow, Shout, Greater, crossbow |
+| Kestoglyr | Attack the biggest enemy | Stay on it |
+| Delamere | Attack the same enemy; Studied Target runs by itself (set to automatic with a right-click) | Full attacks |
+| Arueshalae | `1` Instant Enemy if needed | Full attacks on the same enemy |
 
-**Everybody on one target.** Flanking, Distracting Shots and Leading Strike all need it.
+- **Everybody on one target.** Flanking, Distracting Shots and Leading Strike all need it.
+- **Against AC above about 65 switch Power Attack and Deadly Aim off** until the enemy is dispelled. In the test the companions needed a natural 20 before that.
+- **Healing:** Deadly Magic off, Restore Undead, Deadly Magic on. One cast healed the whole undead party at once.
+
+## Test results
+
+One fight on 2026-12-22, Unfair, real time with pause: a Vavakia, two Coloxus Dominators and a Kalavakus Marauder in their Inevitable Excess versions. **All four died, nobody of the party fell.** The numbers come from the combat log.
+
+| Question | Result |
+|---|---|
+| Who starts? | Main character and Galfrey 43, Kestoglyr 38, Arueshalae 37, Staunton 34, Delamere 30, skeleton 26. Enemies 41, 34, 32 and 21 |
+| What does Feast of Blood do? | 456, 342 and 342 to the Vavakia in the first seconds. 7 casts in the whole fight; they killed both Coloxus and the Marauder |
+| Do the companions hit? | **Not before a dispel.** Vavakia AC 82, Coloxus AC 80, and 50% concealment that True Seeing does not remove |
+| What does one Dispel Magic, Greater do? | It removed 5 buffs (Heroism, Heroism, Greater, Foresight, Winds of Vengeance, Magical Vestment). With Distracting Shots the Vavakia's AC fell to **65** |
+| And then? | Kestoglyr hit for 50 and killed the Vavakia with a critical hit for **250**; Arueshalae hit for 90, 47 and 89 with sneak attack |
+| Restore Undead | One cast: Galfrey +407, Kestoglyr +81, Staunton +59, skeleton +61 |
+| Spell Turning | Turned back Enslave Soul, a dispel, an Energy Drain and a summoning: six Keketars then fought for the party |
+| What hurt? | The Vavakia's breath weapon 104 to four companions, its longspear 160, Anomaly Distortion 176. Galfrey fell to about 33 HP |
+| What else went wrong? | Consciousness Malfunction (a Will save) made Galfrey attack the skeleton for some seconds. Nobody was frightened |
+
+**What it means:** the main character does most of the work. The companions are worth their seats when Staunton dispels first, and for the big single target that Feast of Blood does not finish.
 
 ## Who joins and leaves a Lich
 
@@ -247,4 +325,4 @@ No rule makes Ember, Lann, Wenduag, Daeran, Regill, Nenio, Woljif, Greybor, Came
 
 ## Sources
 
-Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, and the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear. A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).
+Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (`Manual_42` to `Manual_44`). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).

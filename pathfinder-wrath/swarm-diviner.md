@@ -41,7 +41,7 @@ The game runs in slow motion while all effects are on screen (about 1 game secon
 
 ### After the fight
 
-Save to a new slot. A full fight used 4 to 5 level-9 spells per body, about half. Rest when a body has fewer than 3 left. Each rest outdoors at Threshold adds about 30 Abyssal Corruption; the ready save stands at about 30 and the first penalty comes at about 60, so do not rest for nothing.
+Save to a new slot. A full fight used 4 to 5 level-9 spells per body, about half. Rest when a body has fewer than 3 left. Each rest outdoors at Threshold adds about 30 Abyssal Corruption; the ready save stands at about 30 and the first penalty comes at 90, so do not rest for nothing.
 
 ## Test fight: the Vavakia group
 
