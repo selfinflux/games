@@ -12,17 +12,21 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 ## Duel rules
 
 - All DLC. Character level 20 and MR10 (a Legend uses its level-40 progression).
-- Turn-based combat. The two main characters start about 10 metres apart.
+- **Real time with pause, nothing else.** Both players may pause and give orders whenever they want. The two main characters start about 10 metres apart.
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
-- Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter.
-- Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before initiative with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts on its own initiative with its own actions. A summon does not automatically interrupt a cast, hit or block a teleport.
+- Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
+- **No order that targets an enemy before contact.** A side that already has such an order running acts without its start delay ([start of the fight](#start-of-the-fight)), which would decide the duel before it begins.
+- **The kit is fixed before the opponent is known:** gear, prepared spells and feats are chosen for any opponent, not for this one. The [score sheet](duel-score-sheet.md) says separately what changes when an opponent prepares for exactly one build.
+- Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before contact with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts with its own cooldowns. A summon does not automatically interrupt a cast, hit or block a teleport.
 - Not allowed: outside teammates, an imported army of captured enemies (Repurpose), unlimited rest or preparation loops, repeated combat resets, more copies of an item than one playthrough gives ([equipment access](#equipment-access)). Each side has one rest's prepared and daily resources plus a declared, finite consumable inventory.
 - Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, and no ToyBox or other mod for the progression.
 - A Swarm must declare a fixed Swarm Size, a legal clone count and real gear for every clone.
 
+The start distance, the preparation rule and the item rule are the same as in the first version of this page; real time did not force a change there. The two bold rules about orders and kits are new.
+
 ## Equipment access
 
-- Declare the loadout before initiative. An alternative item replaces the default in its slot; no free swaps during combat.
+- Declare the loadout before contact. An alternative item replaces the default in its slot; no swaps during combat, except between the declared weapon sets, which is a move-type command (up to 3 seconds of cooldown).
 - **Any item may be used, up to the number of copies one normal playthrough gives:** the main campaign with the DLC content inside it, continued into Inevitable Excess by import. How the character was made does not matter. The counts, either-or rewards and what is not counted are in [item availability](item-availability.md). One build's main character and everything it fields (clones, pets, summons) share one count. Gear worn by a named enemy at a fixed place counts as a copy, because a dead unit's equipped items are lootable; random content and separate DLC campaigns do not. Both sides get the same allowance.
 - Path-bound items stay with their path: only a Lich has a phylactery, and taking the wrist phylactery uses up the Engraved Lucky Bracers.
 - **Inevitable Excess.** The DLC either imports a main-campaign save from before Threshold, with its inventory, gold, companions and pets, or creates a new character who has only what the DLC sells or contains. In game (checked 2026-12-21) the new character is made at level 1 and raised to level 20 / MR10 in a level-up dialog; Swarm-that-Walks is offered there only from MR8 ([creation log](swarm-sword-saint-ie-character-plan.md#how-inevitable-excess-actually-starts-a-new-character)). See [what that changes](duel-score-sheet.md#inevitable-excess-rules).
@@ -31,18 +35,65 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 
 ## Action economy
 
-- A turn has one standard, one move and one swift action, or one full-round action plus a swift. A 5-foot step is separate from ordinary movement.
-- **Summon Monster spells take a full round.** Every Summon Monster spell from I to IX, in every variant, has the full-round flag in its blueprint, even though its action type reads "Standard". This applies during preparation too.
-- **Quickening.** A Greater Quicken Metamagic Rod turns a spell of level 9 or lower into a swift action and uses a charge; Draven's Hat does the same once per day (and always quickens Haste and Slow). Neither works on a level-10 spell such as Absolute Death. A quickened Summon Monster VIII or IX is a swift action.
-- **Razmir's Mask free spell.** The first Spell-type cast each round is a free action. It still uses the spell slot, it is not an extra swift action, and spell-like abilities (domain powers) do not qualify. Using another ability first can use up the round's marker, so cast the intended free spell first. One cast cannot count as both the mask's free spell and a quickened spell.
-- Unverified: whether the mask turns a full-round Summon Monster into a free action. Budget the full round until a combat log shows otherwise.
+Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`). A round is 6 seconds. There are no turns: every unit acts whenever its own cooldowns allow, both sides at the same time.
+
+### Start of the fight
+
+- Every unit that enters combat in the same moment is sorted by initiative result. The first one waits **1 second**, the last one **6 seconds**, the others are spread evenly in between: place *k* of *N* waits 1 + 5 × (*k* − 1) / (*N* − 1) seconds.
+- **Only the order counts, not the margin.** 78 against 57 gives the same head start as 58 against 57: 5 seconds in a duel of two units, less for the first of several own units.
+- Summons take over their caster's initiative result and stand next to it in the order. Own units therefore shorten the wait of a slower main character: alone against one faster main it waits 6 seconds, with four summons of its own about 2.
+- A waiting unit can walk, but it cannot act or make attacks of opportunity, and it is flat-footed.
+- All cooldowns are cleared when the fight starts, so whatever was cast just before contact costs nothing.
+- A unit that appears later (a summon, for example) waits 1 second; several that appear together are spread from 1 to 6 seconds.
+
+| Units in the fight | Waiting time by place, in seconds |
+|---:|---|
+| 2 | 1.0, 6.0 |
+| 3 | 1.0, 3.5, 6.0 |
+| 5 | 1.0, 2.3, 3.5, 4.8, 6.0 |
+| 7 (one body against a Swarm with five clones) | 1.0, 1.8, 2.7, 3.5, 4.3, 5.2, 6.0 |
+
+### Cooldowns and cast times
+
+| Order | Takes effect after | Blocks what, counted from its start |
+|---|---|---|
+| Standard action, most spells included | 2 s (touch spells about 1 s, wands at once) | The next standard action for 6 s and move-type abilities for 3 s |
+| Full-round spell: every Summon Monster from I to IX | 6 s; 2 s from a scroll | As a standard action, so the cast fills the whole round |
+| Move-type ability, change of weapon set | 2 s or less | Move-type abilities for 3 s |
+| Swift action, quickened spell | At once | Swift actions for 6 s |
+| Free action, the mask's free spell | At once | Nothing |
+| Walking | — | Nothing: walking is not an action |
+
+- So each 6 seconds a unit has one standard action, one swift action, one move-type ability and any number of free ones, and it can walk in between.
+- **A full attack is a standard action that is spread over the round:** attack number *i* of *N* lands after *i* × 6 / *N* seconds. A bow shoots as fast as its animation allows, so its volley lands in the first seconds. A full attack is allowed right after walking up; it is not allowed within 3 seconds of a move-type ability, while staggered, or on a charge without Pounce.
+- **Movement:** a speed of 30 feet covers 30 feet in 3 seconds. The 10-metre gap takes about 3.3 seconds at 30 feet and 1.6 at 60. There is no 5-foot step: a unit simply walks, and leaving an enemy's reach provokes an attack of opportunity.
+- **Attacks of opportunity** come from leaving reach, standing up, shooting, and casting without a successful defensive check. A unit's own attacks of opportunity refill 5.4 seconds after the first one is used.
+- **A cast can be stopped.** Damage during its 2 (or 6) seconds forces a concentration check; stun, daze, prone, paralysis or death ends it. Swift and free spells cannot be hit this way.
+- **Pausing** costs nothing. Orders given on pause start together when it ends, so the swift, the free and the standard order of one round are given in one pause.
+- **Effects per round** tick every 6 seconds after they were gained, the first time after 6 seconds. A Swarm Feast aura therefore deals its first damage about 6 seconds after contact.
+
+### Extra and faster spells
+
+- **Razmir's Mask free spell.** Every 6 seconds the wearer gets a marker that makes the next Spell-type ability a free action. It still uses the spell slot, and spell-like abilities (domain powers) do not qualify. Using another ability takes the marker away, so cast the intended free spell first.
+- **The mask also makes a full-round Summon Monster free and instant** (by the code: the free action type replaces the full round). Not seen in game.
+- **Quickening.** A Greater Quicken Metamagic Rod turns a spell of level 9 or lower into a swift action and uses a charge; Draven's Hat does the same once per day (and always quickens Haste and Slow). Neither works on a level-10 spell such as Absolute Death. While the swift action is on cooldown, a quickened spell is cast as a normal standard action.
+- One cast cannot be both the mask's free spell and a quickened spell. A masked caster with a rod therefore gets three spells per round: free, swift and standard.
+- **Greater Aeon's Bane** turns any standard ability that is not physical into a move-type one, full-round summons included: 2 seconds instead of 6 (by the code).
+- **Automatic abilities.** A right-click makes a unit use one personal ability, such as Arcane Accuracy, by itself every round, on its swift action. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
 
 ## Razmir's Mask and Spell Turning
 
 - **Slot:** glasses. It conflicts with Goggles of Pure Sight, not with a headband.
 - **Scores:** +8 enhancement to INT, WIS and CHA, which does not stack with a +8 mental headband.
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
-- **Spell Turning:** not limited to spells that allow spell resistance. The code cancels an eligible spell and casts it back at its caster, so "SR: no" on Corrupt Magic, Greater Dispel Magic or Absolute Death does not make them safe. Untested: area spells, spells centered on the caster, and two masks against each other.
+- **Spell Turning** (component `SpellTurning`, read on 2026-12-22; not seen in game yet): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
+
+| Turned back at the caster | Lands on the wearer |
+|---|---|
+| Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed on a point, cones and lines, bursts around the caster (Zero State, Dictum), breath weapons |
+| Kinetic blasts, and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
+| Sub-casts aimed at the wearer by a larger spell | Weapon attacks, auras such as Swarm Feast |
+
 - **Source:** a quest choice in the A Dance of Masks DLC; Razmir's Ring is the alternative reward.
 
 ## Dispel checks
@@ -52,12 +103,14 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - **Bonuses that do not:** spell DC bonuses from Spell Focus, the Save DC gaze or the Heartstone.
 - **Targeted Greater Dispel Magic:** one roll for all effects; removes one effect per four caster levels, highest caster level first. You cannot choose which.
 - **Corrupt Magic (Lich, level 9):** no caster level cap and a separate roll per effect; removes every spell effect it beats, from the highest spell level down, and gives −1 to attack, damage, saves and AC per removed effect. Spell effects only: no items, feats or class features.
-- **Zero State (Aeon, level 5):** a 30-foot burst around the caster with +10 on every check, separate rolls and no caster level cap; the caster is skipped.
+- **Zero State (Aeon, level 5):** a 30-foot burst around the caster with +10 on every check, separate rolls and no caster level cap; the caster is skipped. It is not aimed at a unit, so Spell Turning does not stop it.
+- **Greater Dispel Magic (Area):** not turned either, but it removes only one spell effect per unit and cast.
+- **Only spell effects can be dispelled.** Performances, auras, class features, feats and items stay.
 - **Trick Fate:** on the dispeller it fixes the dispel die at 20; on the target it does nothing against your dispel.
 
 ## Trick Fate
 
-A Trickster level-7 spell: standard action, touch, 3 rounds. Only a Greater Extend rod could make it 6, and that rod has no counted copy; the ordinary Extend rod stops at spell level 6. The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
+A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a Greater Extend rod could make it 6, and that rod has no counted copy; the ordinary Extend rod stops at spell level 6. The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
 
 - It affects only its owner's rolls. It does not set an enemy's dispel die, and it does not protect against effects without a roll, such as Corrupt Magic.
 - It does not get through critical immunity, concealment, spell resistance or fortification.
@@ -71,9 +124,23 @@ A Trickster level-7 spell: standard action, touch, 3 rounds. Only a Greater Exte
 
 ## Last Stand and death effects
 
-- **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds of immunity to damage that would knock you out.
-- Its standby feature already carries the health guard before it visibly triggers. The code honors that guard for ordinary death, and Absolute Death does not use the forced-kill path, so **Absolute Death is not shown to bypass Last Stand**. The first lethal hit and the expiry are untested.
+- **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds (12 seconds) of immunity to damage that would knock you out.
+- Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code; the first lethal hit and the expiry have not been seen in game.
 - **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full.
+
+### When a unit dies
+
+The game checks every unit in this order (`UnitLifeController`, read on 2026-12-22):
+
+1. A **death mark** (kill effects, an ability score at 0, vorpal), a forced kill, negative levels equal to the character level, or petrification: dead, unless Last Stand's guard holds.
+2. **Regeneration** that is not suppressed: the unit cannot die from damage, however far below 0 its HP is. It falls unconscious there, unless it has Ferocity.
+3. Last Stand's guard: conscious.
+4. Damage of at least HP + CON score: dead.
+5. Below 0 HP: conscious with Ferocity, otherwise unconscious.
+
+- **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by at least 1 point of damage that carries the lawful alignment, for about one round. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from axiomatic weapons, a few class features that make weapons lawful, and lawful summons such as axiomites.
+- **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger removes that.
+- A performance ends at once when its singer is stunned, dazed, prone, helpless or in a pit. Without it, a singer far below 0 HP dies in the same moment.
 
 ## Bonus stacking
 
@@ -87,14 +154,15 @@ A Trickster level-7 spell: standard action, touch, 3 rounds. Only a Greater Exte
 
 ## Physical immunity and force damage
 
-- **Edict of Invulnerability** (Aeon): allies within 30 feet are immune to bludgeoning, piercing and slashing damage for 1 round per 5 caster levels. Force, energy and divine damage still hurt.
+- **Edict of Invulnerability** (Aeon): allies within 30 feet are immune to bludgeoning, piercing and slashing damage for 1 round (6 seconds) per 5 caster levels. Force, energy and divine damage still hurt.
 - **Swarm weapon protection:** stops physical damage from weapons only. An attacker with the Swarmbane Clasp ignores it, and the Swarm takes 1.5× damage from area attacks. Seen in game on 2026-12-22: a monster's natural attacks, a critical hit included, dealt 0 to the main, logged as "(Immune): Eye of the Swarm" ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)).
 - **Bane of Spirit** (ring, one copy): swift action; you lose HP equal to half your level, and the target creature gets +2 attack and a force-damage weapon for 1 round. Older reports of a free action are outdated.
 - **Bane Blade** (Magus arcana) adds +2d6 force damage to every hit.
+- **Joy of Life** (Azata, level 6) turns all damage the caster deals into holy damage for 1 round per 2 caster levels. Holy damage is not physical, so the Edict, damage reduction and the Swarm's weapon protection do not reduce it (read from the code).
 
 ## Initiative comparison
 
-For the loadouts listed on each page. Food, other permanent rewards and temporary effects such as Reduce Person are left out; declare and add them for both sides.
+In real time a total only decides the place in the [start order](#start-of-the-fight): being first by 1 or by 20 is the same. The totals are for the loadouts listed on each page. Food, other permanent rewards and temporary effects such as Reduce Person are left out; declare and add them for both sides.
 
 | Unit | Fixed die | Class bonus | Hare | INT (Lightning Draw) | DEX | Pickpocket | Improved Initiative + Mythic | Wind Breath | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -106,27 +174,30 @@ For the loadouts listed on each page. Food, other permanent rewards and temporar
 | Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | **69** |
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | **63** |
 
-The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit rolls on its own: six bodies do not all act before the opponent unless the order says so.
+The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 
 ## Untested interactions
 
-These need an in-game turn-based combat log. Until then, every page plans as if the answer is unfavorable.
+These need an in-game combat log of a fight in real time. "By the code" means the decompiled game answers the question, but nobody has seen it happen.
 
-1. Spell Turning against area spells, spells centered on the caster (Zero State), and two masks.
-2. Absolute Death against Last Stand at the first lethal hit and at expiry.
-3. Razmir's Mask on full-round Summon Monster casts.
+1. Spell Turning: by the code, areas and bursts are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
+2. Last Stand: by the code, Absolute Death does not get past it. The first lethal hit and the expiry have not been seen.
+3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
-5. Greater Aeon's Bane converting full-round casts to move actions.
+5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
 6. Magic Nullification against Deadly Magic, Absolute Death and Corrupt Magic.
-7. Swarm clones: flanking at long reach. Settled on 2026-12-22: in a real fight, six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)). An ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
-8. Selective lingering areas sparing your own summons.
+7. Regeneration together with Ferocity below 0 HP ([when a unit dies](#when-a-unit-dies)): by the code, the unit stays up and keeps fighting.
+8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
+9. Selective lingering areas sparing your own summons.
+
+Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
 No live duel or round robin has been played, so there are no win rates.
 
 ## Sources and verification
 
-- **Game version:** Steam build 20212986 (app 1184370). The most recent check was on 2026-12-13 and covered class features, feats, mythic menus, spells, items and the arithmetic on every page.
-- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`.
+- **Game version:** Steam build 20212986 (app 1184370). Class features, feats, mythic menus, spells, items and the arithmetic on every page were checked on 2026-12-13; the real-time rules, Spell Turning, regeneration and the start order were read on 2026-12-22.
+- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`. The classes behind the real-time rules were decompiled from the installed file itself: `UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCombatEngagementController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`, `UnitActivatableAbilitiesController`, `FreeActionSpell`, `UnitPartFerocity`, `AddEffectRegeneration`, `ChangeOutgoingDamageType`, `SwarmDamageResistance`.
 - **Links:** bubbleprints.dev pages show a public blueprint export that may lag behind the installed version; the installed data wins where they differ.
 - **How claims are marked:** plain statements were read from blueprints; "the code suggests" means decompiled code; "untested" means it needs a combat log.
 
