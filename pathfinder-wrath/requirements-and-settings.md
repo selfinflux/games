@@ -23,7 +23,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 ### Test game
 
 - Difficulty **Unfair**; crusade mode **automatic**.
-- **Play in real time with pause, not turn-based** (decided 2026-12-22).
+- **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The duel pages were first written for turn-based fights; their rules, turn plans and scores are being redone for real time on the branch `best-non-swarm-build`, and until that is merged their order is provisional.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
 - **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY All Gear And Buffs"**; when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
