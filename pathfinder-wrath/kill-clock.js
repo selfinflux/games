@@ -18,6 +18,7 @@
 //                             main-only         the duel ends when the main character is down, clones or not
 //                             one-spell         the Diviner Swarm casts 1 plain spell a body a round: no rods, no free spell
 //                             (with spread-swarm its six bodies all cast, but they stand far apart)
+//                             sunburst          every body of the Diviner Swarm has 5 Sunbursts prepared, for the undead
 //         about the Liches    no-restore        Restore Undead does not work
 //                             no-silence        Deadly Magic does not stop spells
 //                             no-phylactery     the phylactery does not work
@@ -28,8 +29,11 @@
 //                             no-pet            the Skeletal Champion does nothing and does not count
 //                             no-apotheosis     damage can stop the Sorcerer's standard casts
 //                             intelligence-lich the Wizard Lich as his guide had him before: INT first, 252 HP
+//                             runes-hit         Explosive Runes always hit (otherwise 1 in 2, because they go off 2 seconds after the cast)
+//                             runes-miss        Explosive Runes never hit
 //         about the others    no-pride          the Gold Dragon without Dragon Pride
 //                             late-dragon       the Gold Dragon without Inspirational Leader: he acts after the Wizard Lich
+//                             no-form           the undead Gold Dragon stays out of Carrion Form
 //                             no-kill-words     the Angel's Word spells do not kill
 //                             no-phoenix        the Angel's Phoenix Gift does not work
 //                             no-rebirth        the Angel does not come back 1 round after her death
@@ -60,19 +64,24 @@ const spread = () => between(1 - SPREAD, 1 + SPREAD);
 // gm: spells a day through Grandmaster's Rods (maximized, empowered, ignore immunity to spells). rods: quickened spells.
 // concentration: bonus and spell level of the standard cast; damage during its 2 seconds can stop it.
 const GM = CHECK.has('one-rod') ? 3 : 6, QUICK = CHECK.has('one-rod') ? 3 : 6, SUMMON = CHECK.has('half-summons') ? 0.5 : 1;
+const RUNES = CHECK.has('runes-hit') ? 1 : CHECK.has('runes-miss') ? 0 : 0.5;
 const ONE = CHECK.has('one-spell'), PLAIN = CHECK.has('plain-feasts'), LAWFUL = !CHECK.has('no-lawful-weapons');
-// Slots of a Lich: s7 bolstered Feasts of Blood or Restore Undead, s8 and s9 bolstered and empowered Feasts (s9 also Negative Eruption), s10 the same but too high for a quicken rod
+// Slots of a Lich: s7 bolstered Feasts of Blood or Restore Undead, s8 and s9 bolstered and empowered Feasts, s10 the same but too high for a quicken rod. Against the undead:
+// waves (prepared Tsunamis; the Sorcerer uses any slot of level 9 and 10), runes (Explosive Runes in slots of level 3 to 6) and slows (quickened by Draven's Hat, only to carry the silence)
+// formEnds: Incorporeal Form lasts 20 rounds, once a day, and is cast about 8 seconds before the start. The Angel's Sun Form lasts 33 rounds and can be cast again.
 const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: true, noCritical: true, evasion: true, trueSeeing: true, drW: 10, drO: 10, images: 8, phylactery: !CHECK.has('no-phylactery'), gm: GM, rods: QUICK + 1, deadly: CHECK.has('no-silence') ? 0 : 5 };
 const MAIN = {
-  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 392, temp: 76, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), ac: 59, sv: { F: 29, R: 28, W: 29 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 6, s10: 3, cl: 38, concentration: CHECK.has('no-apotheosis') ? [50, 7] : null }),
+  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 412, temp: 76, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 55 : 61, sv: { F: 30, R: 28, W: 29 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 20, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
   Lich: () => (CHECK.has('intelligence-lich')
-    ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, cl: 36, concentration: [50, 8] }
-    : { ...LICH, init: 67, hp: 392, temp: 76, ac: 48, sv: { F: 29, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, cl: 38, concentration: [47, 8] }),
+    ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, waves: 1, runes: 10, slows: 2, waveDC: 36, cl: 36, concentration: [50, 8] }
+    : { ...LICH, init: 67, hp: 412, temp: 76, ac: 48, sv: { F: 30, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, waves: 1, runes: 10, slows: 2, waveDC: 33, cl: 38, concentration: [47, 8] }),
   Angel: () => ({ init: 9 + d20(), hp: 353, heal: CHECK.has('radiant-ground') ? 56 : 0, noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, sv: { F: 49, R: 46, W: 51 }, ac: 57, trueSeeing: true, phoenix: !CHECK.has('no-phoenix'), rebirth: !CHECK.has('no-rebirth'), renewals: CHECK.has('no-phoenix') ? 0 : 2, storms: 8, words: 8, persistent: 5, heals: 6, potions: 6, gm: GM, rods: QUICK, concentration: [44, 8] }),
   Azata: () => ({ init: 4 + d20(), hp: 314, heal: 45, regeneration: !CHECK.has('no-regeneration'), songEnds: between(45, 58), refills: 8, noNegative: true, drW: 5, drO: 15, areaTaken: 0.5, fortification: 0.75, sv: { F: 41, R: 34, W: 38 }, rollTwice: true, ac: 42, trueSeeing: true, walk: 2.2, layOnHands: 19 }),
   Swarm: () => ({ init: 78, hp: CHECK.has('small-kit') ? 388 : 428, heal: 20, swarm: true, evil: true, areaTaken: 1.5, fortification: 0.75, evasion: true, noNegative: !CHECK.has('no-death-ward'), sv: { F: 38, R: 41, W: 43 }, ac: 54, trueSeeing: true, images: 4, attacks: 4, damage: 41 }),
   Dragon: () => ({ init: CHECK.has('late-dragon') ? 66 : 72, hp: 395, temp: 20, noNegative: true, noFire: true, noCritical: true, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 8, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 4, caustics: 4, potions: 6, gm: GM }),
   Aeon: () => ({ init: 65, hp: 352, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 21, R: 28, W: 26 }, evasion: true, ac: 49, novas: 3, zeroStates: CHECK.has('no-zero-state') ? 0 : 2, sevens: 2, tsunamis: 3, potions: 6, rods: QUICK + 1, gm: GM, trueSeeing: true, concentration: [40, 9] }),
+  // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3: against a Lich he fights in Carrion Form, undead and a swarm
+  Carrion: () => ({ init: 60 + d20(), hp: 395, temp: 20, evil: true, noNegative: true, noFire: true, noAcid: true, fortification: 0.75, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 5, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 0, caustics: 0, potions: 6, gm: GM }),
   Diviner: () => diviner(DIVINERS[0]),
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
@@ -93,12 +102,12 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Aeon: 4, Trickster: 4 };
-const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Aeon', 'Diviner'];
+const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4 };
+const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner'];
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
 // The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone. All six have to stand next to their target to hit it.
-const NEAR = CHECK.has('spread-swarm') ? { 0: 0.25, 20: 0.35, 30: 0.4, 40: 0.5 } : { 0: 0.5, 20: 0.8, 30: 0.9, 40: 0.95 };
+const NEAR = CHECK.has('spread-swarm') ? { 0: 0.25, 10: 0.2, 20: 0.35, 30: 0.4, 40: 0.5 } : { 0: 0.5, 10: 0.5, 20: 0.8, 30: 0.9, 40: 0.95 };
 
 // The chance that Domain of the Hungry Flesh trips (d20 + 46 against the target's combat maneuver defense, estimated)
 const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
@@ -141,16 +150,20 @@ function kill(u, t) {
   die(u, t);
 }
 
+const ORDINARY = new Set(['fire', 'ascendant', 'acid', 'cold', 'electricity', 'sonic']); // ascendant: fire that burns through immunity and resistance
+
 function hurt(u, amount, how, t) {
   if (u.dead || u.away || amount <= 0 || u.inPit > t) return 0;
   if (how.living && u.undead) return 0;
   if (how.type === 'physical') {
     if (u.edict > t || (how.weapon && u.swarm)) return 0;
-    if (u.incorporeal) amount /= 2;
+    if (u.incorporeal) { if (!how.weapon || how.summon) return 0; amount /= 2; }
+    if (how.weapon && u.halfWeapon) amount /= 2;
     amount -= how.ignoresDR ? 0 : how.weapon ? u.drW || 0 : u.drO || 0;
   }
+  if (how.type === 'acid' && u.noAcid) return 0;
   if ((how.type === 'negative' && u.noNegative) || (how.type === 'fire' && u.noFire)) return 0;
-  if ((how.type === 'fire' || how.type === 'ascendant') && u.incorporeal) amount /= 2; // ascendant: fire that burns through immunity and resistance
+  if (u.incorporeal && ORDINARY.has(how.type)) amount /= 2; // holy, unholy, divine and force damage count in full
   if (u.resist) amount -= u.resist[how.type] || 0;
   if (how.area) amount *= u.areaTaken || 1;
   if (u.pride > 0) { amount *= 0.5; u.pride--; }
@@ -192,6 +205,7 @@ function duel(first, second) {
     // Magic Nullification: immune to spells, but its own spell buffs (True Seeing, Death Ward) are gone
     if (me.build === 'Swarm' && !CHECK.has('no-nullification') && (foe.build === 'Angel' || (CHECK.has('nullification') && CASTERS.includes(foe.build)))) for (const b of me.bodies) Object.assign(b, { nullified: true, trueSeeing: false, images: 0, noNegative: false });
   }
+  for (const me of [X, Y]) if (me.build === 'Carrion' && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, potions: 0 });
   // Start delay by place in the order: 1 + 5k / (N - 1) seconds
   order.sort((p, q) => q[0] - p[0]).forEach(([, b], k) => { if (b) { const s = 1 + 5 * k / (order.length - 1); Object.assign(b, { start: s, standard: s, swift: s, free: s, move: s }); } });
   const units = [...X.bodies, ...Y.bodies], supernovas = [], domains = [];
@@ -237,10 +251,12 @@ function duel(first, second) {
   // Returns the damage dealt to the last target
   function area(me, full, half, kind, dc, type, radius, { boost = 1, breath = false, gm = false, living = false, wave = false } = {}) {
     let last = 0;
-    const target = focus(me.foe), deadly = me.main.deadlyUntil > t;
+    const target = focus(me.foe), alive = me.foe.bodies.filter(b => !b.dead);
+    // Deadly Magic is a toggle and a new roll replaces the running silence: on for this cast if at least half of the enemies have less than 2 rounds of it left
+    const deadly = me.main.deadlyUntil > t && (alive.some(b => b.nullified) || 2 * alive.filter(b => b.silenced < t + 12).length >= alive.length);
     for (const b of me.foe.bodies) {
       if (b.dead || (b !== target && rnd() > (b.pet || target.pet ? 0.3 : NEAR[radius]))) continue;
-      if (deadly) b.silenced = Math.max(b.silenced, t + 6 * d3());
+      if (deadly) b.silenced = t + 6 * d3();
       if (b.nullified && !breath && !(gm && !CHECK.has('rods-blocked')) && !deadly) continue;
       const saved = kind && save(b, kind, dc, t);
       let damage = saved ? (b.evasion && kind === 'R' ? 0 : half) : full;
@@ -291,12 +307,26 @@ function duel(first, second) {
     const dice = b.cl * 3.5, most = b.cl * 6, bolster = 2 * b.cl;
     // Deadly Magic: 1 round at a time, renewed when the silence runs out
     const silence = () => {
-      const wanted = foe.build === 'Dragon' ? true : ['Angel', 'Aeon', 'Trickster'].includes(foe.build) ? x.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
+      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
       if (b.deadly > 0 && !(b.deadlyUntil > t) && wanted) { b.deadly--; b.deadlyUntil = t + 6; }
     };
     // Feast of Blood: the strongest version this action allows. A spontaneous caster gets metamagic only into free and quickened casts.
     const strip = x.pride > 0 && !x.dead && !isOpen(x); // Dragon Pride: use up its charges while his Last Stand runs
+    // Against the undead: Tsunami or Explosive Runes, whichever should deal more to this target. Metamagic as for the Feasts; the rod maximizes and empowers
+    const wave = mode => {
+      const metamagic = mode !== 'standard' || !b.spontaneous, gm = mode !== 'swift' && b.gm > 0, taken = x.areaTaken || 1;
+      const tsunami = gm ? (metamagic ? 288 : 216) : metamagic ? 132 : 84, rune = gm ? (metamagic ? 72 : 54) : metamagic ? 49 : 21;
+      const slot = b.spontaneous ? (mode === 'swift' ? ['s9'] : ['s10', 's9']).find(k => b[k] > 0) : b.waves > 0 && 'waves', fails = Math.min(0.95, Math.max(0.05, (b.waveDC - 1 - x.sv.F) / 20));
+      const water = slot && !x.incorporeal ? Math.max(0, tsunami * (0.5 + fails / 2) - (x.drO || 0)) : 0;
+      if (!water && b.runes <= 0) return false;
+      silence();
+      if (gm) b.gm--;
+      if (water && (water >= rune * RUNES || b.runes <= 0)) { b[slot]--; area(me, tsunami, tsunami / 2, 'F', b.waveDC, 'physical', 30, { gm, wave: true }); }
+      else { b.runes--; if (rnd() < RUNES) area(me, rune, rune, null, 0, 'force', 10, { gm }); }
+      return true;
+    };
     const feast = mode => {
+      if (foe.main.undead) return wave(mode);
       const metamagic = !PLAIN && (mode !== 'standard' || !b.spontaneous);
       const gm = mode !== 'swift' && b.gm > 0 && !strip && (x.nullified || x.hp + (x.temp || 0) > bolster);
       const spend = levels => { const s = levels.find(k => b[k] > 0); if (s) b[s]--; return s; };
@@ -313,23 +343,25 @@ function duel(first, second) {
     };
     const restore = () => { if (!canRestore) return false; if (b.restores !== undefined) { if (b.restores <= 0) return false; b.restores--; } else if (b.s7 > 0) b.s7--; else if (b.s8 > 0) b.s8--; else return false; // prepared copies, or any open slot of the Sorcerer
       for (const u of me.bodies) if (!u.dead) u.hp = u.max; return true; };
-    const eruption = () => { if (b.s9 <= 0) return false; b.s9--; silence(); area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
+    const eruption = () => { if (!b.spontaneous || b.s9 <= 0) return false; b.s9--; silence(); area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
     const worthIt = isOpen(x) || (b.temp < 0.2 * b.max && b.hp < 0.8 * b.max); // against a guarded target only for the temporary HP
 
-    if (b.cast && t >= b.cast) { b.cast = 0; if (!(b.hp < 0.6 * b.max && !(canRestore || x.noNegative) && eruption())) if (!feast('standard')) area(me, 60, 30, 'R', 36, 'divine', 20); }
+    if (b.summons === undefined) b.summons = b.start + 6;
+    if (t >= b.summons) { b.summons += 6; hurt(x, SUMMON * between(20, 60), { type: 'physical', weapon: true, summon: true }, t); }
+    if (b.silenced > t) { b.cast = 0; return; } // only another Lich can do this
+    if (b.cast && t >= b.cast) { b.cast = 0; if (!(b.hp < 0.6 * b.max && !(canRestore || x.noNegative) && eruption())) if (!feast('standard')) area(me, 60, 30, 'R', 36, foe.main.noAcid ? 'acid' : 'divine', 20); }
     if (b.lost) { b.lost = false; if (b.s7 > 0) b.s7--; }
     finish(b, x);
     if (t >= b.free && !(finishing(x) && b.hp > 0.45 * b.max)) {
-      const saveFree = b.phylactery && foe.build === 'Dragon' && x.guardEnds - t < 6; // his Last Stand is about to end: the free cast is worth more as damage
+      const saveFree = b.phylactery && ['Dragon', 'Carrion'].includes(foe.build) && x.guardEnds - t < 6; // his Last Stand is about to end: the free cast is worth more as damage
       if ((left ? left < 0.4 : b.hp < 0.45 * b.max) && !saveFree) { if (restore()) b.free = t + 6; }
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
     }
+    if (LICHES.includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; silence(); area(me, 0, 0, null, 0, 'none', 30); }
     if (t >= b.swift && b.rods > 0 && (isOpen(x) || (strip && b.rods > 3 && x.guardEnds - t > 5.8)) && !finishing(x) && feast('swift')) { b.rods--; b.swift = t + 6; }
     const beforeVolley = foe.build === 'Diviner' && left && left <= 2.4 && b.temp < 0.6 * b.max; // temporary HP for the moment his own Last Stand ends
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
-    if (b.summons === undefined) b.summons = b.start + 6;
-    if (t >= b.summons) { b.summons += 6; hurt(x, SUMMON * between(20, 60), { type: 'physical', weapon: true }, t); }
   }
 
   const act = {
@@ -409,17 +441,19 @@ function duel(first, second) {
     // Six casters with Swarm Feast on. They act first, cast only at a target that can be hurt, and start the next standard cast 2 seconds before a Last Stand ends
     Diviner(b) {
       const me = b.side, foe = me.foe, x = focus(foe), open = isOpen(x);
-      if (b.feast === undefined) b.feast = 6;
+      if (b.feast === undefined) { b.feast = 6; b.sunbursts = CHECK.has('sunburst') ? 5 : 0; }
       if (t >= b.feast) { b.feast += 6; for (const u of foe.build === 'Swarm' ? foe.bodies : [x]) hurt(u, 66 * between(0.85, 1.15), { type: 'physical' }, t); }
       // Tsunami or Meteor Swarm, whichever should deal more to this target; lower spells when both are used up
       const spell = rod => {
         const gm = rod && b.gm > 0, twice = kind => x.rollTwice || (kind === 'R' && x.rollReflexTwice);
         const fails = kind => { const p = Math.min(0.95, Math.max(0.05, (b.dc - 1 - x.sv[kind]) / 20)); return x.trickFate > t ? 0 : twice(kind) ? p * p : p; };
-        const rock = damage => (x.edict > t ? 0 : Math.max(0, damage / (x.incorporeal ? 2 : 1) - (x.drO || 0)));
+        const rock = damage => (x.edict > t || x.incorporeal ? 0 : Math.max(0, damage - (x.drO || 0)));
         const wave = gm ? 216 : 84, fire = gm ? 216 : 84, meteor = share => fire * share + rock((gm ? 72 : 28) * share);
         const best = fails('F') * rock(wave) + (1 - fails('F')) * rock(wave / 2) >= fails('R') * meteor(1) + (x.evasion ? 0 : (1 - fails('R')) * meteor(0.5));
         if (gm) b.gm--;
-        if (b.tsunamis > 0 && (best || b.meteors <= 0)) { b.tsunamis--; area(me, wave, wave / 2, 'F', b.dc, 'physical', 30, { gm, wave: true }); }
+        // Sunburst: 25d6 divine damage to the undead, half after a Reflex save
+        if (b.sunbursts > 0 && x.undead) { b.sunbursts--; area(me, gm ? 225 : 87.5, gm ? 112.5 : 43.75, 'R', b.dc - 1, 'divine', 40, { gm }); }
+        else if (b.tsunamis > 0 && !x.incorporeal && (best || b.meteors <= 0)) { b.tsunamis--; area(me, wave, wave / 2, 'F', b.dc, 'physical', 30, { gm, wave: true }); }
         else if (b.meteors > 0) { b.meteors--; area(me, meteor(1), meteor(0.5), 'R', b.dc, 'ascendant', 40, { gm }); }
         else area(me, 50, 25, 'R', b.dc - 2, 'divine', 20);
       };
@@ -432,6 +466,7 @@ function duel(first, second) {
       if (b.rods > 0 && t >= b.swift && open) { b.rods--; b.swift = t + 6; spell(false); }
       if (t >= b.standard && !b.cast && (open || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
     },
+    Carrion(b) { act.Dragon(b); },
     Dragon(b) {
       const me = b.side, boost = b.might > t ? 1.5 : 1, x = focus(me.foe);
       if (b.cast && t >= b.cast) { b.cast = 0; area(me, 375, 187, 'R', 58, 'holy', 0, { boost, breath: true }); }
@@ -453,12 +488,12 @@ function duel(first, second) {
     Aeon(b) {
       const me = b.side, foe = me.foe, target = focus(foe), melee = ['Azata', 'Trickster', 'Swarm'].includes(foe.build), physical = melee || foe.build === 'Diviner';
       if (b.summons === undefined) b.summons = b.start + 5;
-      if (t >= b.summons) { b.summons += 6; hurt(target, SUMMON * between(40, 110), { type: 'physical', weapon: true }, t); }
+      if (t >= b.summons) { b.summons += 6; hurt(target, SUMMON * between(40, 110), { type: 'physical', weapon: true, summon: true }, t); }
       if (b.silenced > t) { b.cast = 0; drink(b); return; }
       // 3 level-7 Aeon casts a day: Perfect Form before contact, the other 2 (sevens) are Edicts of Invulnerability or Black Holes
       const holeWorks = target.sv.R < 31, rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
       const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < NEAR[20] / 2 : rnd() < 0.4) }); };
-      const tsunami = quickened => { if (b.tsunamis > 0) { b.tsunamis--; const gm = rod(quickened); area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
+      const tsunami = quickened => { if (b.tsunamis > 0 && !target.incorporeal) { b.tsunamis--; const gm = rod(quickened); area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
       const zeroState = () => {
         b.zeroStates--;
         for (const x of foe.bodies) {
@@ -503,6 +538,7 @@ function duel(first, second) {
       if (b.dead && !(b.main && down(b.side))) continue;
       if (t >= b.tick + 6) { b.tick = t; if (b.heal && !b.dead) b.hp = Math.min(b.max, b.hp + b.heal); }
       settle(b, t);
+      if (b.incorporeal && t >= b.formEnds) { b.incorporeal = false; b.ac -= 6; }
       if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', 58, t) ? 0 : t + 6; }
       if (t < b.start || b.inPit > t || b.away || b.prone > t) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
@@ -522,7 +558,6 @@ console.log(`checks: ${[...CHECK].join(', ') || 'none'}; ${RUNS} runs a pair; se
 console.log('pair'.padEnd(22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
 for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) {
   if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY) continue;
-  if (LICHES.includes(builds[i]) && LICHES.includes(builds[j])) continue; // Feast of Blood does nothing to the undead
   const firstNeeds = [], secondNeeds = [];
   let ahead = 0;
   seed(builds[i] + builds[j]);

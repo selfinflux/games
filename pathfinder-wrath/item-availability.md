@@ -138,7 +138,7 @@ Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spe
 
 ## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
-Counted for the [Lich](lich-divination-wizard.md), the [Undead Sorcerer](undead-sorcerer-lich.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
+Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
 
 | Item | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
@@ -153,6 +153,7 @@ Counted for the [Lich](lich-divination-wizard.md), the [Undead Sorcerer](undead-
 | **Deadeye** (+4 axiomatic composite longbow, lawful) | 0 | 1 | Inevitable Excess weapon vendor. Not counted: an Alushinyrra container and one unit there (`DrugVictimLeader`), because nobody checked whether they can be reached |
 | **Axiomatic Holy Glaive +5** (lawful) | 0 | 1 | Inevitable Excess weapon vendor |
 | Light of Valor, Lawbringer, Ring of Circumstances | **0** | **0** | Not counted. Their only entries are in vendor lists that nothing in the game uses (corrected on 2026-12-22; Light of Valor was listed with 1 before) |
+| **Grand Festival Cloak** (+7 on saves, +2 circumstance bonus to CHA) | 1 | 1 | A Dance of Masks, carnival vendor, the same stock as the Dagger of the Betrayer and the Robe of Magma |
 | Cape of Morta | 1 | 1 | Children of Morta content of the main campaign: Lucy's dialog or the container `PF2_Sarkoris_LootEnd`, counted once |
 | Potion of Heal | at least 6 | at least 6 | Containers: the Worldwound camps 2, Alushinyrra 2, Sarkoris 2. It can also be crafted, which is not counted |
 | The Bound of Possibility | 1 | 1 | Forged by the Storyteller in Act 5; its form follows the mythic path |

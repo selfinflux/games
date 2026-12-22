@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest opponent of the winner: his race against the [Lich](lich-divination-wizard.md) is 24 against 18 seconds, as long as he acts first. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 5.7, and the closest living opponent of both Lich builds: he acts first and needs 24 seconds for the winner, the [Undead Sorcerer](undead-sorcerer-lich.md), who needs 18 for him. A [version that turns undead](#the-undead-gold-dragon) is slightly ahead of the winner and scores 6.4 in this field. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -14,7 +14,7 @@ This page is an outline. What decides a duel is worked out and was read from the
 | Race and alignment | Elf; Neutral Good, so that Smite Evil and holy weapons get nothing extra against him |
 | Key numbers, calculated | HP 395; initiative 72; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 900 (Bolstered), twice a day |
 | Opening plan | Dragon Pride before contact; then Dragon Storm (free), Dragon Might (swift) and the breath (standard) in one pause |
-| Main weakness | No second life after Last Stand; a silence stops everything but the breath; he can still be tripped and dazed |
+| Main weakness | No second life after Last Stand; a living body, which Feast of Blood can hurt; a silence stops everything but the breath; he can still be tripped and dazed |
 
 ## What the path gives
 
@@ -89,14 +89,32 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 24 s | 18 s | Likely loss, the closest race of the winner. Without the Lich's phylactery it would be even; without Inspirational Leader the Lich silences him first and wins every run (15 against 27 s) |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 24 s | 18 s | Likely loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 24 s | 18 s | Likely loss, the closest race of the winner. Without the Lich's phylactery it would be even |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 24 s | 18 s | Likely loss. Without Inspirational Leader this Lich silences him first and wins 100% of the runs (15 against 27 s) |
 | [Angel Oracle](angel-oracle.md) | 68 s | 28 s | Likely loss: her saves are too high for his areas, and she comes back twice |
 | [Swarm Sword Saint](swarm-sword-saint.md) | 23 s | 19 s | Likely loss. His storms empty the bodies fast, but each has its own Last Stand |
 | [Divination Wizard Swarm](swarm-diviner.md) | 29 s | 16 s | Likely loss: six casters act before him. If each casts only 1 plain spell a round, he is ahead in 60% of the runs |
 | [Undying Azata](azata-paladin.md) | 24 s | 49 s | Clear win with the crossbow, likely loss without a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 70 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 47 s | Clear win |
+
+## The undead Gold Dragon
+
+A version made against the Lich builds. Feast of Blood does nothing to the undead, and what a Gold Dragon needs in a duel comes from the mythic path, not from the class: the breath, both Dragon Storms, Dragon Might and Dragon Pride. So the class levels can buy the undead type.
+
+| | |
+|---|---|
+| Class | Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3; evil, because the Bloodseeker has to be |
+| What the classes give | Slayer 10: **Carrion Form**, undead for 1 round per character level ([rules](duel-rules-and-mechanics.md#undead-opponents)). Sword Saint 7: Lightning Draw, INT to initiative. Wizard 3: Hare familiar and low buffs |
+| Initiative | d20 + 60, before the Sorcerer always and before the Wizard Lich most of the time |
+| What it costs | Meteor Swarm and every other Wizard spell above level 2, Forewarned's fixed 20. In the form also the staff, potions, and one and a half times the damage from areas |
+| How he plays | Carrion Form and Dragon Pride just before contact, and only against a Lich. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting**, which counts double against undead |
+
+- **Against the winner he is slightly ahead:** 24 against 25 seconds, 61% of the runs. That counts as a close duel. The Wizard Lich, who has fewer spells for the undead, loses 90% of the runs. Without the form he would win only 13% and 8%.
+- **In the field of the score sheet he is the better Gold Dragon:** 6.4 instead of 5.7, because two of his seven opponents are Liches. Against the living he is a little worse: his win over the Azata is only likely.
+- **He does not take the first place,** because the Angel (97% of the runs) and both Swarms (82% and 96%) beat him ([table](duel-score-sheet.md#the-undead-gold-dragon)).
+- **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 97% of the runs.
+- Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 
 ## Limits and open questions
 
@@ -114,4 +132,5 @@ Read on 2026-12-22 from Steam build 20212986 ([verification](duel-rules-and-mech
 | [Gold Dragon Breath](https://wrath.bubbleprints.dev/bp/get/22862fcda5a1d8a4f91e6154d0d8d721?strings=true), `Mythic/GoldenDragon/DragonBreathImprovements/` | Damage, DC, cone, improvements and their prerequisites |
 | [Dragon Storm](https://wrath.bubbleprints.dev/bp/get/cff9e3bf5ccf40c489023bf368c2c802?strings=true), [Dragon Pride](https://wrath.bubbleprints.dev/bp/get/f7bc6e97e7d44ed8ba5c4d9f76a5a3d3?strings=true) | 2d12 per caster level, 40 feet, bonus for allies; 10 charges |
 | [Perfect Mind](https://wrath.bubbleprints.dev/bp/get/d1f01519ffbe9144dac703b579a0c073?strings=true), [Perfect Soul](https://wrath.bubbleprints.dev/bp/get/f1631a20b6f14e58924a32c81da95840?strings=true) | SR, immunities, score minimum; empowered and maximized abilities, damage dice |
+| `Classes/Slayer/Archetypes/Bloodseeker/`, `Classes/Magus/Archetypes/SwordSaint/` | Carrion Form, alignment, blood pool; Lightning Draw |
 | `Mythic/GoldenDragon/GoldenDragonProgression.jbp`, `GoldDragonSpellsPerDay.jbp`, `RuleCalculateAbilityParams` | Menus by rank, 2 level-10 casts a day, DC 10 + spell level + MR for a separate mythic book |

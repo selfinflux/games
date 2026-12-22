@@ -2,8 +2,8 @@
 
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
-- [Divination Wizard / Lich](lich-divination-wizard.md), first place
-- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), level with it (outline)
+- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), first place
+- [Divination Wizard / Lich](lich-divination-wizard.md), second place
 - [Oracle / Angel](angel-oracle.md) (outline)
 - [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
@@ -142,6 +142,27 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 
 A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
+- **Every new hit rolls again, and the new roll replaces the old one, even if it is shorter** (the buff's stacking rule is Replace). Deadly Magic is a switch without a cost: turn it off after the hit and on again shortly before the silence ends.
+- **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
+
+### Undead opponents
+
+Two kinds of player characters count as undead: a **Lich**, and a **Bloodseeker** (a Slayer archetype of the A Dance of Masks DLC, evil only) with 10 Slayer levels while his **Carrion Form** runs, 1 round per character level for 1 point of his blood pool. The spell Blessing of Unlife gives an ally the immunities of the undead, not the type. Nothing was found that makes a player character a construct.
+
+- **Carrion Form** is also a swarm of Tiny creatures: no spell can be aimed at it, slashing and piercing weapons do half, there are no critical hits, and areas do one and a half times the damage. He can cast in it, but not use weapons, a hand-held staff, potions or scrolls. It is not a spell effect, so ordinary dispels leave it alone.
+
+What a caster can still do to an undead (average damage, in brackets with a Grandmaster's Rod; the first four are Wizard and Sorcerer spells):
+
+| Spell | Damage | What reduces it |
+|---|---|---|
+| **Tsunami** (level 9) | 84 (216), 132 (288) with Bolster Spell | Half after a Fortitude save; nothing to an incorporeal target |
+| **Explosive Runes** (level 3, needs A Dance of Masks) | 21 (54), 33 (72) with Bolster Spell; force damage to everybody within 10 feet of a point | No save and no spell resistance, and a mask does not turn it back. The runes go off 2 seconds after the cast, so a target that keeps walking can leave the circle |
+| **Sunburst** (level 8) | 87 (225); divine damage, only this much to undead | Half after a Reflex save, nothing with Evasion; spell resistance |
+| **Caustic Eruption** (level 7) | 70 (180); acid | Half after a Reflex save, nothing with Evasion |
+| Storm of Justice (Angel), Gold Dragon Breath with Disrupting | Extra damage to undead ([Angel](angel-oracle.md), [Gold Dragon](gold-dragon-wizard.md)) | Resistance to holy damage |
+
+Feast of Blood does nothing. Undeath to Death only works after a failed Will save and deals 100 damage to a creature with 9 or more hit dice. Disintegrate, Consume Undead, Bone Explosion and Destruction are aimed at the target, so a mask sends them back.
+
 ### When a unit dies
 
 The game checks every unit in this order (`UnitLifeController`, read on 2026-12-22):
@@ -186,6 +207,7 @@ A prone unit cannot act for at least 3 seconds and loses its cast, its queued at
 
 - **Edict of Invulnerability** (Aeon): allies within 30 feet are immune to bludgeoning, piercing and slashing damage for 1 round (6 seconds) per 5 caster levels. Force, energy and divine damage still hurt.
 - **Swarm weapon protection:** stops physical damage from weapons only. An attacker with the Swarmbane Clasp ignores it, and the Swarm takes 1.5× damage from area attacks (Tsunami on clones, seen in the [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)). Seen in game on 2026-12-22: a monster's natural attacks, a critical hit included, dealt 0 to the main, logged as "(Immune): Eye of the Swarm" ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)).
+- **Incorporeal** (the Undead Sorcerer's Incorporeal Form, the Angel's Sun Form): physical damage without an enhancement bonus does nothing. That covers Tsunami, the rocks of Meteor Swarm, Swarm Feast auras and the natural attacks of most summons. Enchanted weapons, fire, cold, acid, electricity and sonic damage do half, without critical hits. **Holy, unholy, divine, positive, negative and force damage count in full**, and so do ghost touch weapons. The CHA bonus counts as a deflection bonus to AC, and the unit cannot be tripped. Read from the code on 2026-12-22; an earlier version of these pages gave half damage for everything.
 - **Bane of Spirit** (ring, one copy): swift action; you lose HP equal to half your level, and the target creature gets +2 attack and a force-damage weapon for 1 round. Older reports of a free action are outdated.
 - **Bane Blade** (Magus arcana) adds +2d6 force damage to every hit.
 - **Joy of Life** (Azata, level 6) turns all damage the caster deals into holy damage for 1 round per 2 caster levels. Holy damage is not physical, so the Edict, damage reduction and the Swarm's weapon protection do not reduce it (read from the code).
@@ -199,6 +221,7 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 | Swarm Diviner, main (measured) | 20 | +10 | +4 | — | +18 | +2 | +14 | +4 | +6 | **78** |
 | Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | — | **76** |
 | Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +8 (both) | +6 | **72** |
+| Gold Dragon, [undead version](gold-dragon-wizard.md#the-undead-gold-dragon) | d20 | +1 | +4 | +16 | +9 | +2 | +14 | +8 (both) | +6 | **d20 + 60** |
 | Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | — | **69** |
 | Lich, Divination Wizard | 20 | +10 | +4 | — | +7 | +2 | +14 | +4 | +6 | **67** |
 | Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | — | **65** |
@@ -229,9 +252,11 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
-11. Feast of Blood under rods and metamagic feats, Restore Undead as the mask's free spell, and the length of Deadly Magic's silence ([what the winner should test first](lich-divination-wizard.md#limits-and-open-questions)).
+11. Feast of Blood under rods and metamagic feats, Restore Undead as the mask's free spell, a Sorcerer's metamagic feats on free and quickened casts, and the length of Deadly Magic's silence ([what the winner should test first](undead-sorcerer-lich.md#limits-and-open-questions)).
 12. The kill words of a merged Angel, and her return 1 round after death ([Angel page](angel-oracle.md#limits-and-open-questions)).
 13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
+14. What an incorporeal unit takes from Tsunami and from summons ([rule](#physical-immunity-and-force-damage)): by the code, nothing.
+15. Carrion Form against Feast of Blood ([undead opponents](#undead-opponents)): by the data, no damage and no silence.
 
 Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
@@ -240,7 +265,7 @@ No live duel or round robin has been played, so there are no win rates.
 ## Sources and verification
 
 - **Game version:** Steam build 20212986 (app 1184370). Class features, feats, mythic menus, spells, items and the arithmetic on every page were checked on 2026-12-13; the real-time rules, Spell Turning, regeneration and the start order were read on 2026-12-22.
-- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `GameOverController`, `RuleCheckConcentration`, `AbilityData.RequireFullRoundAction`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`. The classes behind the real-time rules were decompiled from the installed file itself: `UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCombatEngagementController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`, `UnitActivatableAbilitiesController`, `FreeActionSpell`, `UnitPartFerocity`, `AddEffectRegeneration`, `ChangeOutgoingDamageType`, `SwarmDamageResistance`.
+- **Data:** `blueprints.zip` in the game folder, English text from `Wrath_Data/StreamingAssets/Localization/enGB.json`, and engine behavior from the installed `Wrath_Data/Managed/Assembly-CSharp.dll`, read alongside the public [decompiled snapshot](https://github.com/xADDBx/WrathDecompiled/tree/6ce4a6ba6d35039cc73ba16faf70c2d9952a63c2/Assembly-CSharp/Kingmaker) (older than the installed build): `ContextActionKill`, `UnitHealthGuard`, `UnitLifeController`, `GameOverController`, `RuleCheckConcentration`, `AbilityData.RequireFullRoundAction`, `SpellTurning`, `RuleDispelMagic`, `ModifyD20`, `ExpandedArsenalMagicSchools`, `ModifierDescriptorHelper`. The classes behind the real-time rules were decompiled from the installed file itself: `UnitCombatPrepareController`, `UnitCombatCooldownsController`, `UnitCombatEngagementController`, `UnitCommand`, `UnitAttack`, `UnitUseAbility`, `UnitActivatableAbilitiesController`, `FreeActionSpell`, `UnitPartFerocity`, `AddEffectRegeneration`, `ChangeOutgoingDamageType`, `SwarmDamageResistance`, `SwarmAoeVulnerability`, `AddIncorporealDamageDivisor`, `IncorporealACBonus`, `BuffCollection`, `AbilityDeliverDelay`, `ApplySpellbook`, `Spellbook`.
 - **Links:** bubbleprints.dev pages show a public blueprint export that may lag behind the installed version; the installed data wins where they differ.
 - **How claims are marked:** plain statements were read from blueprints; "the code suggests" means decompiled code; "untested" means it needs a combat log.
 
@@ -249,6 +274,7 @@ No live duel or round robin has been played, so there are no win rates.
 | Razmir's Mask | [item](https://wrath.bubbleprints.dev/bp/get/9338510a8d5c4b43b1284470b706128d?strings=true), [feature](https://wrath.bubbleprints.dev/bp/get/13d5818737694021b001641437a4ba29?strings=true), [free-cast marker](https://wrath.bubbleprints.dev/bp/get/40d4548a8b1f42ba92f70fcc1c50b491?strings=true) |
 | Corrupt Magic | [spell](https://wrath.bubbleprints.dev/bp/get/6fd7bdd6dfa9dd943b36d65faf97ac41?strings=true) |
 | Absolute Death and Last Stand | [Absolute Death](https://wrath.bubbleprints.dev/bp/get/7d721be6d74f07f4d952ee8d6f8f44a0?strings=true), [Last Stand standby](https://wrath.bubbleprints.dev/bp/get/c5455f88975e16648b4abc47a28fa120?strings=true) |
+| Explosive Runes, Carrion Form | `Spells/DLC6NewSpells/ExplosiveRunes.jbp`, `Classes/Slayer/Archetypes/Bloodseeker/CarrionFormBuff.jbp` in `blueprints.zip` |
 | Trick Fate | [buff](https://wrath.bubbleprints.dev/bp/get/29d646e16e2539e45964f708f4c4f000?strings=true) |
 | Wind Breath | [initiative enchantment](https://wrath.bubbleprints.dev/bp/get/de1d3eee66d7cff478b55384dcbd735d?strings=true) |
 | Summon Monster VIII and IX | [VIII](https://wrath.bubbleprints.dev/bp/get/d3ac756a229830243a72e84f3ab050d0?strings=true), [IX](https://wrath.bubbleprints.dev/bp/get/52b5df2a97df18242aec67610616ded0?strings=true) |
