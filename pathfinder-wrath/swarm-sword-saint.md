@@ -284,8 +284,8 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | The Swarm needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 42 s | 19 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 71 s | 19 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 134 s | 17 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 78 s | 19 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 167 s | 17 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 19 s | 23 s | Likely win: ahead in 81% of the runs, with the smaller kit in 29% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 30 s | 15 s | Likely loss, in every run ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |

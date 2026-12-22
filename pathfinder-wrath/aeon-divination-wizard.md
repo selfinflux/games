@@ -343,7 +343,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 87 s | 14 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 103 s | 17 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 109 s | 16 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | 139 s | 18 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 70 s | 18 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 29 s | 18 s | Clear loss |
@@ -351,7 +351,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Undying Azata](azata-paladin.md) | 43 s | 28 s | Likely loss |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 20 s | 40 s | Likely win |
 
-- **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing and Mirror Image, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.
+- **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing, Mirror Image and the Sorcerer's Incorporeal Form, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.
 - **Angel:** Zero State takes her incorporeal form, Phoenix Gift and the bonus on her saves. By then two Storms of Justice have landed.
 - **Trickster Sword Saint:** while Trick Fate is up, his saves are a natural 20, so do not open with save-based control. Trick Fate does not affect your dispel rolls, so Zero State can remove it, and Black Hole follows. Fiery Body stops his critical hits; the Edict buys time against weapon damage but not against Bane of Spirit's force damage.
 - **Swarm Sword Saint:** the original and each clone are separate units with their own gear, and they start before you. Weapon attacks from summons do nothing to them. Zero State strips the clones' spell buffs but not their path features, and Summoner's Gaze may not count clones as summons. Magic Nullification stops every spell that covers a body except those under the Grandmaster's Rod, bursts around you such as Zero State, and lingering areas such as Supernova ([list](swarm-sword-saint.md#magic-nullification)).

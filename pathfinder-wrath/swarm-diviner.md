@@ -233,9 +233,9 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 
 | Opponent | It needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 72 s | 21 s | Likely loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 144 s | 22 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 390 s | 17 s | Clear loss |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 74 s | 21 s | Likely loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 150 s | 21 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | never | 17 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 16 s | 29 s | Likely win |
 | [Undying Azata](azata-paladin.md) | 24 s | 434 s | Likely win with a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 35 s | Clear win |
@@ -243,7 +243,8 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | [Swarm Sword Saint](swarm-sword-saint.md) | 15 s | 30 s | Likely win, in every run |
 
 - **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 61% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
-- **Against a Lich,** one Feast of Blood hits most bodies for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies 30 to 40 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then the duel is even.
+- **Against a Lich,** one Feast of Blood hits most bodies for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies 30 to 40 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then the duel against the Wizard is even.
+- **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and only if his silence fails, he is ahead in 88% of the runs instead of 100%.
 - **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body, he is ahead in 60% of the runs.
 
 ## Still open

@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build (outline)
 
-Third in the [duel score sheet](duel-score-sheet.md), and the opponent who takes the winner, the [Lich](lich-divination-wizard.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
+Third in the [duel score sheet](duel-score-sheet.md), and the living opponent who takes the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: archetype, path choices, damage, gear, opening. The level-by-level order of feats and spells is not. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). Nothing on this page has been seen in game.
 
@@ -97,11 +97,11 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | She needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 58 s | 31 s | Likely loss. If Deadly Magic did not silence her: 42 against 38 s |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 57 s | 31 s | Likely loss. If Deadly Magic did not silence her: 42 against 38 s |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 58 s | 32 s | Likely loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 30 against 38 s |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 134 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
-| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 17 s | 390 s | Clear win: her saves take half of every Tsunami and all of every Meteor Swarm |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 167 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 17 s | never | Clear win: in Sun Form she is incorporeal, so Tsunami does nothing to her, and her saves avoid every Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 38 s | 258 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 139 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 77 s | Clear win: no save, so Trick Fate does not help him |
