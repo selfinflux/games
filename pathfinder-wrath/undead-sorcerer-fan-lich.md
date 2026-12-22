@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
 
-The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md).
+The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs and one opening against four Unfair demons.
 - **Not checked:** a duel against another player, and Tsunami against Incorporeal Form. The ranking is still a calculation.
@@ -86,7 +86,7 @@ One opening on 2026-12-22 against a Vavakia (CR 28, 2,071 HP, spell resistance 3
 
 The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and then Frightened for over a minute, with no action bar. Undead are immune to mind-affecting effects, but mythic monsters ignore that kind of immunity.
 
-**Heroism, Greater** is the answer: immunity to fear, +4 on attacks, saves and skills, and 35 temporary HP for about 35 minutes. It is mind-affecting too, but the Undead bloodline lets his own mind-affecting spells work on undead, himself and the skeleton included. His saves went from 30 to **34 each**.
+**Heroism, Greater** is the answer: immunity to fear, +4 on attacks, saves and skills, and 35 temporary HP for about 35 minutes. In this game it is not mind-affecting, so it works on undead from any caster, from a scroll and from a potion. His saves went from 30 to **34 each**.
 
 ### Still open
 

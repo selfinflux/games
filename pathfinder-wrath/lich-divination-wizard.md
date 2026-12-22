@@ -322,7 +322,7 @@ The [Sorcerer in the test game](undead-sorcerer-fan-lich.md#test-results) uses t
 
 Other limits:
 
-- **Fear:** mythic monsters ignore an undead's immunity to mind-affecting effects, and Heroism, Greater works on undead only for a caster with the Undead bloodline. Against a Vavakia he needs another immunity to fear. No build of the duel table uses fear.
+- **Fear:** mythic monsters ignore an undead's immunity to mind-affecting effects, so against a Vavakia he needs **Heroism, Greater**: immunity to fear, +4 on saves and attacks, 35 temporary HP. In this game it is not mind-affecting and works on undead. Enchantment is an opposition school, so it takes 2 slots of level 6; a potion does the same for about 11 minutes. In the duel calculation it changes no verdict (at most 72% instead of 65% in the check run against the Angel), so the tables leave it out.
 - The 20 HP of the favored class are missing in his 412; with them no verdict changes.
 - The number of Feast and Restore Undead copies is fixed before the fight. The spontaneous Sorcerer does not have this problem.
 - The skeleton's numbers (about 260 HP, +39 to hit, 15 damage an arrow) are estimates. Without him the verdicts stay the same.

@@ -167,6 +167,20 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 - **Boots of Outbreak:** immunity to prone and +20 feet speed. The Lich, the Angel, the Azata and the Gold Dragon wear them ([why](duel-rules-and-mechanics.md#knock-downs)); one pair per build is enough.
 - **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little ([matchups](swarm-sword-saint.md#matchups)).
 
+## Items of the Lich's party (2026-12-22)
+
+Counted for the [five companions](lich-party.md#gear). "Copies" is what the clear sources of one playthrough give, Inevitable Excess included. Nothing of this was added to the test game.
+
+| Item | Copies | Where |
+|---|---:|---|
+| Dawnflower's Kiss | 1 | Ivory Labyrinth (Act 5). One sword with four forms; the restored form comes from Kestoglyr's dialog |
+| Killing Pace | 2 | Act 5 ranged-weapon trader; Inevitable Excess weapon vendor |
+| Bracers of Archery | 2 | Cave skeleton (early campaign); Inevitable Excess jeweler |
+| Longbow of Leeching Strike | 2 | Virlong's vendor (Act 4); Inevitable Excess weapon vendor |
+| Rupturing Storm | 2 | Drop: Darrazand (Midnight Fane); Inevitable Excess weapon vendor |
+
+The gear the DLC gives each companion at the start is not in these numbers. Elemental Punisher has no usable source and Disfigured Angel only one unclear container, so neither is used.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

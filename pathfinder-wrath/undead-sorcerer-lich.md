@@ -68,7 +68,7 @@ Total cost 25. All five increases go to **CHA**: 24 at level 20, 34 with the mas
 
 Skills: Use Magic Device and Perception every level, Persuasion with what is left. INT 12 gives 3 points at odd levels and 2 at even ones. Use Magic Device reaches +35, enough for every scroll here without a roll.
 
-Before the Lich transformation he is an ordinary fragile Sorcerer. Stay behind the party and use summons and pits.
+Before the Lich transformation he is an ordinary fragile Sorcerer. Stay behind the party and use summons and pits. Which companions to take, act by act: [party page](lich-party.md).
 
 ### Initiative
 
@@ -225,7 +225,7 @@ The numbers read in game were taken with the Accord of Balance, a story bonus of
 
 1. **Switch every rod, Draven's Hat and Deadly Magic off.** What is on loses its charges to the buffs.
 2. Long buffs: Mage Armor, Foresight, False Life, Greater, Stoneskin, Echolocation, communal Resist Energy, and Freedom of Movement from the skeleton.
-3. Buffs of about half an hour: Seamantle, Fiery Body, True Seeing on himself and on the skeleton, and **Heroism, Greater** on both: immunity to fear, +4 on saves and attacks, 35 temporary HP. The Undead bloodline makes it work on undead.
+3. Buffs of about half an hour: Seamantle, Fiery Body, True Seeing on himself and on the skeleton, and **Heroism, Greater** on both: immunity to fear, +4 on saves and attacks, 35 temporary HP. It is not mind-affecting in this game, so it works on undead.
 4. Short ones in sight of the enemy: Bone Shield, the path summon (1 minute), Mirror Image, Haste, and last **Incorporeal Form** (2 minutes). With Buff It 2 The Limit the first three steps are two clicks ([groups](undead-sorcerer-fan-lich.md#buffs)).
 5. Put a Grandmaster's Rod on, open the Feast versions on the action bar with Restore Undead next to them, and let the skeleton stand 30 feet to the side.
 

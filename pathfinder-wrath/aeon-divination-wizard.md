@@ -216,7 +216,7 @@ Permanent INT at rest: 24 + Razmir's Mask +8 (enhancement) + Sin Mage's Staff +6
 
 Heightened entries need Heighten Spell (level 15). At INT 32 (no staff or hat) remove one open slot at levels 8 and 9. For a known opponent, swap a prepared control or damage spell for a Persistent or Selective version at its real cost.
 
-Fiery Body is the main critical-immunity defense; it is a body change, so not together with Frightful Aspect. Greater Heroism is mind-affecting and may be blocked by the Aeon's own immunity: check that it actually applies before counting it.
+Fiery Body is the main critical-immunity defense; it is a body change, so not together with Frightful Aspect. Greater Heroism is not mind-affecting in this game, so the Aeon's own immunity does not block it.
 
 ### Aeon spellbook
 
