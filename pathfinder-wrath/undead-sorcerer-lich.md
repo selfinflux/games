@@ -280,7 +280,7 @@ Pause as soon as he can act and give the orders in this order. The mask's free c
 
 Aim the area at a point on the ground so that it covers everybody; it hurts only enemies. Only one rod can be on at a time, so switch the right one on before each spell. The keys are on the [character's page](undead-sorcerer-fan-lich.md#the-opening). Then:
 
-- **Every 6 seconds:** pause when the free cast is ready again. Free Feast, swift Feast, standard Feast.
+- **Every 6 seconds:** pause when the free cast is ready again. Free Feast, swift Feast, standard Feast ([key by key](undead-sorcerer-fan-lich.md#the-next-rounds)).
 - **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast. **Switch Deadly Magic off first**, or he silences himself: in the test he could not cast for about 10 seconds. The same goes for Negative Eruption and for buffs.
 - **His own Last Stand runs:** keep casting. Use Restore Undead in its last half second.
 - **The enemy's Last Stand runs (12 seconds):** damage does nothing, but temporary HP still come in. Each hit replaces them, so a weak Feast can lower them. Save the rods. Start a standard cast 2 seconds before it ends and keep the free and the quickened Feast for the moment it is over.

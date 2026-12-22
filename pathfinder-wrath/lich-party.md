@@ -253,7 +253,7 @@ Pause (Space) as soon as somebody can act.
 | Who | First action | Then |
 |---|---|---|
 | Staunton | `1` **Dispel Magic, Greater (Target)** on the biggest enemy | The same again on the next one; then attack from the other side |
-| Main character | Deadly Magic, then Feast of Blood three times as in [the opening](undead-sorcerer-fan-lich.md#the-opening) | Feast of Blood every 6 seconds; Restore Undead when somebody is below half |
+| Main character | Deadly Magic, then Feast of Blood three times as in [the opening](undead-sorcerer-fan-lich.md#the-opening) | [The next rounds](undead-sorcerer-fan-lich.md#the-next-rounds); Restore Undead when somebody is below half |
 | Galfrey | `1` Inspire Courage | Slow, Shout, Greater, crossbow |
 | Kestoglyr | Attack the biggest enemy | Stay on it |
 | Delamere | Attack the same enemy; Studied Target runs by itself (set to automatic with a right-click) | Full attacks |
@@ -264,14 +264,14 @@ Pause (Space) as soon as somebody can act.
 | Order | Who | Keys | For |
 |---:|---|---|---|
 | 1 | Main character | `5` | Deadly Magic on: whoever is hit cannot cast |
-| 2 | Main character | `6`, `3`, click | Grandmaster's Rod and Bolstered Feast: 456 to each, at once |
-| 3 | Main character | `8`, `2`, click | Greater Quicken rod and Bolstered, Empowered Feast: about 313 to each, at once |
-| 4 | Main character | `6`, `1`, click | Grandmaster's Rod and plain Feast: 342 to each, after 2 seconds |
+| 2 | Main character | `6`, then `3`, then click the ground | Grandmaster's Rod and Bolstered Feast: 456 to each, at once |
+| 3 | Main character | `8`, then `2`, then click the ground | Greater Quicken rod and Bolstered, Empowered Feast: about 313 to each, at once |
+| 4 | Main character | `6`, then `1`, then click the ground | Grandmaster's Rod and plain Feast: 342 to each, after 2 seconds |
 | 5 | Staunton | `1`, click the Vavakia (the biggest enemy) | Dispel Magic, Greater |
 | 6 | Galfrey | `1` | Inspire Courage |
 | 7 | Kestoglyr, Delamere, Arueshalae | Attack the enemy that Staunton dispelled | One target for all three |
 
-Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point. Why each rod goes with this spell, and which keys follow in the next rounds, is on the [character page](undead-sorcerer-fan-lich.md#why-these-three-casts).
+Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point. His page has [every round key by key](undead-sorcerer-fan-lich.md#the-next-rounds) and [the reasons](undead-sorcerer-fan-lich.md#why-these-three-casts).
 
 **Where to stand:** the main character behind Kestoglyr and Staunton, the archers away from the Coloxus, and nobody on the line between him and an enemy caster. Spells that his mask turns back fly along that line and hit friends.
 

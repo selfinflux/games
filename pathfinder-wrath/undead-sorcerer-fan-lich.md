@@ -21,21 +21,60 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 ### The opening
 
-Pause (Space) as soon as he can act.
+Pause (Space) as soon as he can act, then give the orders one by one. **After every `1`, `2` or `3` click the ground between the enemies**; only then is the spell cast. The numbers are the damage to every living enemy within 20 feet of that point.
 
-| Order | Press | Then | Result in the test |
-|---:|---|---|---|
-| 1 | `5` Deadly Magic | — | Enemies hit by his spells cannot cast for 1 to 3 rounds |
-| 2 | `6` Grandmaster's Rod, then `3` Bolstered Feast of Blood | Click the ground between the enemies | **456** to each, at once: the mask's free cast |
-| 3 | `8` Greater Quicken rod, then `2` Bolstered and Empowered Feast | Click the ground | About **313** to each, at once: the swift cast |
-| 4 | `6` Grandmaster's Rod, then `1` plain Feast | Click the ground | **342** to each, after 2 seconds: the standard cast |
+**Round 1**
 
-Together about 1,110 damage to every living enemy within 20 feet of the point. **Without the rods it is a different fight:** on 2026-12-23 plain Feasts dealt only 136 on average ([what went wrong](lich-party.md#second-fight-what-went-wrong)).
+1. Press `5`: Deadly Magic on. Enemies hit by his spells cannot cast for 1 to 3 rounds.
+2. Press `6`: the first Grandmaster's Rod on.
+3. Press `3`, click the ground: **456**, at once.
+4. Press `8`: the first Greater Quicken rod on. Rod `6` goes off by itself.
+5. Press `2`, click the ground: **313**, at once.
+6. Press `6`: the Grandmaster's Rod on again. Rod `8` goes off by itself.
+7. Press `1`, click the ground: **342**, after 2 seconds.
 
-- **Only one rod can be on.** Switching the second one on turns the first one off, so press the rod before every spell.
+Together about 1,110. **Without the rods it is a different fight:** on 2026-12-23 plain Feasts dealt only 136 on average ([what went wrong](lich-party.md#second-fight-what-went-wrong)).
+
+### The next rounds
+
+A round is 6 seconds. Pause again when the free cast is ready.
+
+**Round 2.** Rod `6` is still on: do not press it.
+
+1. Press `3`, click the ground: **456**. That was the last charge of rod `6`; it goes off by itself.
+2. Press `8`: the Greater Quicken rod on.
+3. Press `2`, click the ground: **313**.
+4. Press `7`: the second Grandmaster's Rod on.
+5. Press `1`, click the ground: **342**.
+
+**Round 3.** Rod `7` is still on: do not press it.
+
+1. Press `3`, click the ground: **456**.
+2. Press `8`: the Greater Quicken rod on.
+3. Press `2`, click the ground: **313**. That was the last charge of rod `8`.
+4. Press `7`: the Grandmaster's Rod on again.
+5. Press `1`, click the ground: **342**. That was the last charge of rod `7`.
+
+**Rounds 4 and 5.** Both Grandmaster's Rods are empty.
+
+1. Press `2`, click the ground: **313**.
+2. Press `9`: the second Greater Quicken rod on.
+3. Press `2`, click the ground: **313**.
+4. Press `9` again: the rod off. If it stays on, the next free cast wastes a charge.
+5. Keep the last level 7 slot for Restore Undead. Only if nobody will need a heal: press `1`, click the ground: **133**.
+
+Two full rounds deal about 2,220 to each enemy. The toughest one on 2026-12-23, the Vavakia, died after 2,183.
+
+**Rules behind the steps**
+
+- **Look at the frame of the rod.** Bright means on. A rod stays on after the cast until its 3 charges are gone, and pressing its key while it is on switches it off.
+- **Only one rod can be on.** Switching one on switches the other one off.
 - **Click the ground, not the enemy.** A click on an enemy who wears Razmir's Mask sends the whole area back ([test](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and a click on any enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
-- **Every 6 seconds** all three casts are ready again ([which keys](#the-next-rounds)).
+- **Slots.** After the buffs 7 slots of level 7 and 7 of level 8 are left. Rounds 1 to 3 use 6 and 3 of them, rounds 4 and 5 the last 4 of level 8.
+- **Deadly Magic lasts 5 rounds a day.** Switch it off before a heal or a buff.
 - **Temporary HP are replaced, not added up.** Each hit of Feast of Blood sets them to its own damage, even if they were higher before. The strongest Feast should come last if he is about to be hit.
+
+The damage numbers of round 1 were seen in game. The rounds after it are calculated from the game files and have not been played yet.
 
 ### Why these three casts
 
@@ -68,28 +107,15 @@ The numbers in bold are the three casts of the opening. They follow from the tab
 
 **In short: Grandmaster's Rod on → `3` for the free cast, `1` for the standard cast. Grandmaster's Rod off → `2`.**
 
-### The next rounds
-
-A rod **stays on after the cast** until its 3 charges are gone, then it switches itself off. Its frame is bright while it is on, and pressing its key again switches it off. So look at the frame before pressing a rod key.
-
-| Round | Free | Swift | Standard | Damage to each |
-|---:|---|---|---|---:|
-| 1 | `6`, `3` | `8`, `2` | `6`, `1` | 1,111 |
-| 2 | `3` (rod `6` is still on; this is its last charge) | `8`, `2` | `7`, `1` | 1,111 |
-| 3 | `3` (rod `7` is still on) | `8`, `2` (last charge) | `7`, `1` (last charge) | 1,111 |
-| 4 and 5 | `2` | `9`, `2`, then `9` off | None, or `1` if nobody needs a heal | 627, with `1` 760 |
-
-- **From round 4 on switch the Greater Quicken rod off after the swift cast.** If it is still on, the next free cast wastes a charge on a spell that is instant anyway. In rounds 1 to 3 the Grandmaster's Rod switches it off.
-- **Keep one level 7 slot for Restore Undead.** After the buffs 7 slots of level 7 and 7 of level 8 are left. Rounds 1 to 3 use 6 and 3 of them, rounds 4 and 5 the last 4 of level 8.
-- **Deadly Magic lasts 5 rounds a day.** Switch it off before a heal or a buff.
-
-456, 313 and 342 were seen in game, and so were plain Feasts without a rod (118 to 155). The rest of the table and the rounds after the first are calculated from the game files.
+456, 313 and 342 were seen in game, and so were plain Feasts without a rod (118 to 155). The rest of the table is calculated.
 
 ### Healing
 
-1. **Switch Deadly Magic off** (`5`).
-2. Press `4` **Restore Undead**. It is cast at once, without a click, and brings him and the skeleton to full HP.
-3. Switch Deadly Magic on again before the next Feast.
+1. Press `5`: **Deadly Magic off**.
+2. Press `4`: **Restore Undead**, without a click. It brings him and the skeleton to full HP.
+3. Press `5`: Deadly Magic on again, before the next Feast.
+
+The heal takes the place of one of the three casts. As the first spell of a round it is the free cast and works at once. Later in the round switch a Greater Quicken rod on before step 2: it uses a charge and makes the heal the swift cast, also at once (by the game files). Without that it takes 2 seconds. A Grandmaster's Rod that is on loses no charge to it.
 
 **Never cast Restore Undead, Negative Eruption or a buff while Deadly Magic is on.** The silence then lands on himself: in the test he could not cast for about 10 seconds. Feast of Blood is safe, because it only touches enemies.
 
