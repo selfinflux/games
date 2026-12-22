@@ -1,0 +1,246 @@
+# Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
+
+The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md).
+
+- **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs and one opening against four Unfair demons.
+- **Not checked:** a duel against another player, and Tsunami against Incorporeal Form. The ranking is still a calculation.
+
+## Which save to load
+
+**"Fan Lich READY Final"** (`Manual_40`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running. It is the latest save of this character and the only manual one. The earlier ones went to the Recycle Bin on 2026-12-22, because the owner asked for useless saves to be removed.
+
+## How to play it
+
+### Before a fight
+
+1. **Save** to a new slot.
+2. Check that both Grandmaster's Rods, all three Greater Quicken rods and Draven's Hat are **off**. A rod that is on loses its charges to the buffs.
+3. Click **Important Buffs** once: 9 long buffs.
+4. Right before contact click **Normal Buffs**: 13 short buffs, among them **Heroism, Greater**. Without it a Vavakia or another mythic monster frightens him, although he is undead ([why](#fear)).
+5. Last, `Incorporeal Form` (slot 14), 2 minutes, once a day. Only for hard fights and duels.
+
+### The opening
+
+Pause (Space) as soon as he can act.
+
+| Order | Press | Then | Result in the test |
+|---:|---|---|---|
+| 1 | `5` Deadly Magic | — | Enemies hit by his spells cannot cast for 1 to 3 rounds |
+| 2 | `6` Grandmaster's Rod, then `3` Bolstered Feast of Blood | Click the ground between the enemies | **456** to each, at once: the mask's free cast |
+| 3 | `8` Greater Quicken rod, then `2` Bolstered and Empowered Feast | Click the ground | About **313** to each, at once: the swift cast |
+| 4 | `6` Grandmaster's Rod, then `1` plain Feast | Click the ground | **342** to each, after 2 seconds: the standard cast |
+
+Together about 1,110 damage to every living enemy within 20 feet of the point.
+
+- **Only one rod can be on.** Switching the second one on turns the first one off, so press the rod before every spell.
+- **Click the ground, not the enemy.** A click on an enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
+- Repeat the free cast every 6 seconds.
+- **Temporary HP are replaced, not added up.** Each hit of Feast of Blood sets them to its own damage, even if they were higher before. The strongest Feast should come last if he is about to be hit.
+
+### Healing
+
+1. **Switch Deadly Magic off** (`5`).
+2. Press `4` **Restore Undead**. It is cast at once, without a click, and brings him and the skeleton to full HP.
+3. Switch Deadly Magic on again before the next Feast.
+
+**Never cast Restore Undead, Negative Eruption or a buff while Deadly Magic is on.** The silence then lands on himself: in the test he could not cast for about 10 seconds. Feast of Blood is safe, because it only touches enemies.
+
+### Limited uses
+
+Everything here comes back with a rest.
+
+| What | Uses a day |
+|---|---:|
+| Grandmaster's Rod | 2 rods with 3 spells each: 6 |
+| Greater Quicken Metamagic Rod | 3 rods with 3 spells each: 9 |
+| Draven's Hat | 1 spell; Haste and Slow are always quickened |
+| Deadly Magic | 5 |
+| Eclipse Chill | 3 rounds |
+| Incorporeal Form | 1, for 20 rounds |
+| Grasp of the Dead | 3 |
+| Slots of levels 7 / 8 / 9 / 10 | 8 / 8 / 8 / 3 with the Accord of Balance |
+
+Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It still uses up its spell slot.
+
+**Do not rest outdoors in Threshold for nothing.** Each rest there adds 30 Abyssal Corruption. The ready save has 60, so the next one reaches stage I, with its first penalty.
+
+## Test results
+
+One opening on 2026-12-22 against a Vavakia (CR 28, 2,071 HP, spell resistance 39, Fortitude +44), two Coloxus Dominators and a Kalavakus Marauder. Two of the four died in the opening. The numbers come from the combat log.
+
+| Question | Result |
+|---|---|
+| Does Feast of Blood ignore the save and spell resistance? | **Yes.** All three targets in the area passed the Fortitude save (DC 36) and took the full **456**. Spell resistance was not rolled |
+| Which caster level? | 38: (38d6 + 76) × 1.5, maximized, is 456 |
+| Does metamagic cost time on the free and the quickened cast? | **No.** Both were instant. The quickened Feast dealt 297, 310 and 318; the calculated average is 313 |
+| The standard Feast with the rod | **342** on every target |
+| Temporary HP | Equal to the damage dealt to the last target, and they **replace** the older ones |
+| Restore Undead as the mask's free spell | **Works**, on the skeleton and on himself. It used no rod charge |
+| Deadly Magic | **Works.** The effect was on the Vavakia, and the silenced Coloxus only fought in melee. Breath weapons and natural attacks are not stopped |
+| Spell Turning | Turned back Enslave Soul, Chains of Light and the Vavakia's **breath weapon**, which had been aimed at him |
+| Explosive Runes, Bolstered, with the rod | **72** force damage to everybody in the area, himself included, 2 seconds after the cast, no save |
+| Incorporeal Form | AC 66, flat-footed 55, touch 39 |
+| Tsunami | Takes Bolstered, but **not Empowered**: the spell level plus the ordinary cost of the feat may not pass 10 |
+
+### Fear
+
+The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and then Frightened for over a minute, with no action bar. Undead are immune to mind-affecting effects, but mythic monsters ignore that kind of immunity.
+
+**Heroism, Greater** is the answer: immunity to fear, +4 on attacks, saves and skills, and 35 temporary HP for about 35 minutes. It is mind-affecting too, but the Undead bloodline lets his own mind-affecting spells work on undead, himself and the skeleton included. His saves went from 30 to **34 each**.
+
+### Still open
+
+- Tsunami against Incorporeal Form: by the code no damage.
+- Restore Undead while Last Stand runs, and Your Phylactery when HP fall below 0.
+- Heighten Spell, which this character does not have ([below](#what-to-do-differently)).
+
+## Numbers
+
+Read in game. The Accord of Balance is a story bonus of the DLC, +2 to all abilities; a duel character does not have it.
+
+| Value | With the Accord of Balance | Without |
+|---|---:|---:|
+| HP | **452** | 432 |
+| STR / DEX / CON / INT / WIS / CHA | 17 / 28 / — / 30 / 22 / 36 | 15 / 26 / — / 28 / 20 / 34 |
+| AC / touch / flat-footed, no buffs | 36 / 26 / 29 | 35 / 26 / 28 |
+| AC / touch / flat-footed, all buffs | 59 / 32 / 48 | 58 |
+| AC / touch / flat-footed, Incorporeal Form too | 66 / 39 / 55 | 64 |
+| Saves with all buffs | 34 each | 33 each |
+| Temporary HP from buffs | 79 | 79 |
+| Initiative | d20 + 25 | d20 + 24 |
+| Speed | 50, with Haste 80 | the same |
+| Caster level of the spellbook | 30; spell penetration 35; concentration +152 | the same |
+| DC of Feast of Blood / Tsunami | 35, with metamagic 36 / 41 | 1 less |
+| **Skeletal Marksman**, level 22 | HP 341 | HP 319 |
+
+The skeleton attacks at +35/+35/+30/+25/+20 for 1d8+11, critical 19–20/×3, saves +13/+23/+16 without buffs.
+
+20 of the HP are the favored class bonus, which the first version of the guide had left out.
+
+## Buffs
+
+Groups of Buff It 2 The Limit. The two buttons are at the lower left.
+
+| Button | Buffs |
+|---|---|
+| **Important** (long, press first) | Mage Armor (with Archmage Armor), Echolocation, False Life, Greater, Foresight, Resist Acid and Resist Electricity, Communal, Stoneskin on both; from the skeleton Freedom of Movement |
+| **Normal** (short, right before contact) | Shield, Mirror Image, Haste, Displacement, Bone Shield, True Seeing, Seamantle, Fiery Body, **Heroism, Greater** on both; from the skeleton Prayer, Burst of Glory, Divine Power |
+
+Both groups together leave 8 level-7, 7 level-8 and 6 level-9 slots, and all charges.
+
+## Action bar
+
+| Key | Slot | Key | Slot |
+|---|---|---|---|
+| `1` | Feast of Blood, plain (level 7) | `8` `9` `0` | Greater Quicken Metamagic Rods |
+| `2` | Feast of Blood, Bolstered and Empowered (level 8) | `-` | Draven's Hat |
+| `3` | Feast of Blood, Bolstered (level 7) | `=` | Eclipse Chill |
+| `4` | Restore Undead | slot 13 | Tsunami, Bolstered (level 9) |
+| `5` | Deadly Magic | slot 14 | Incorporeal Form |
+| `6` `7` | Grandmaster's Rods | | |
+
+Metamagic versions written into the spellbook: Bolstered Feast of Blood (7), Bolstered and Empowered Feast of Blood (8), Bolstered Tsunami (9), Bolstered Explosive Runes (3), Bolstered and Empowered Explosive Runes (4).
+
+## Gear
+
+Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
+
+| Slot | Item | Copies in use |
+|---|---|---:|
+| Head | Draven's Hat | 1 |
+| Glasses | Razmir's Mask | 1 |
+| Body | Cloth of Heavy Fortification | 1 |
+| Weapon set 1 | Sin Mage's Staff | 1 |
+| Weapon set 2 | Axiomatic Bleed Heavy Crossbow +5 | 1 |
+| Neck | Heartstone of the Night Hag Queen | 1 |
+| Wrists | Your Phylactery (wrist form) | 1 |
+| Cloak | Grand Festival Cloak | 1 |
+| Gloves | Embroidered Gloves | 1 |
+| Belt | Flawless Belt of Physical Perfection +8 | 2 with the skeleton's, cap 3 |
+| Boots | Boots of Outbreak | 1 |
+| Rings | Ring of Evasion, Ring of Protection +6 | 1 each |
+| Quick slots | 2 Grandmaster's Rods, 3 Greater Quicken Metamagic Rods | 2 (cap 2), 3 (cap 4) |
+| Stash | Scroll of Freedom of Movement; Diamond Dust | 1; 100 |
+| **Skeleton** | Deadeye, Flawless Headband of Mental Perfection +8, Flawless Belt of Physical Perfection +8 | 1 each |
+
+The skeleton casts Freedom of Movement, so the scroll stays in the stash as a reserve.
+
+## Level picks
+
+Aasimar, Musetouched; Sorcerer with the Undead bloodline; Pickpocket; Neutral Evil. STR 7, DEX 18, CON 12, INT 12, WIS 12, CHA 19 at level 1; CHA at levels 4, 8, 12, 16 and 20.
+
+**Order in Inevitable Excess:** the first mythic rank needs character level 8, and **MR10 needs character level 19**. Skill points with INT 12: 3 at odd levels, 2 at even ones. At level 20: Use Magic Device 20, Perception 20, Persuasion 10.
+
+| Level | Feats | Spells |
+|---:|---|---|
+| 1 | Improved Initiative; Spell Focus: Conjuration | Mage Armor, Grease |
+| 3 | Toughness | Shield |
+| 4 | — | Mirror Image |
+| 5 | Augment Summoning | True Strike, Create Pit |
+| 6 | — | Haste |
+| 7 | Superior Summoning; Iron Will | Protection from Alignment, Resist Energy, Slow |
+| 8 | — | Invisibility, Greater |
+| 9 | Bolster Spell | Blur, Explosive Runes, Stoneskin |
+| 10 | — | Summon Monster V |
+| 11 | Spell Focus: Necromancy | Web, Resist Energy, Communal, Enervation, Echolocation |
+| 12 | — | Dispel Magic, Greater |
+| 13 | Empower Spell; Great Fortitude | Boneshatter, Cloudkill, Heroism, Greater |
+| 14 | — | Caustic Eruption |
+| 15 | Lightning Reflexes | Animal Growth, Chain Lightning, Waves of Exhaustion |
+| 16 | — | Seamantle |
+| 17 | Dodge | Legendary Proportions, Mind Blank |
+| 18 | — | Tsunami |
+| 19 | Spell Specialization: Feast of Blood; Greater Spell Focus: Conjuration | Stormbolts, Fiery Body |
+| 20 | Spell Specialization page again: Feast of Blood | Power Word Kill |
+
+### Mythic ranks
+
+| MR | Abilities and feats | Extra spells |
+|---:|---|---|
+| 1 | Danse Macabre; Last Stand | — |
+| 2 | Improved Initiative (Mythic) | — |
+| 3 | **Lich**; Favorite Metamagic: Bolstered; merged spellbook: Sorcerer; Skeletal Marksman; Deadly Magic | Magic Missile, Expeditious Retreat, Glitterdust, Displacement, Dimension Door, Hungry Pit, Break Enchantment, Disintegrate, Cold Ice Strike |
+| 4 | Toughness (Mythic); Skeletal Fighter I: Clustered Shots, Weapon Focus: Heavy Crossbow, Weapon Training: Bows | Ray of Enfeeblement, Enlarge Person, Invisibility, See Invisibility, Communal, Shadow Conjuration, Vampiric Shadow Shield, Repulsion |
+| 5 | Second Bloodline: Arcane, with Arcane Bond: Object, Knowledge (World), School Power: Conjuration, New Arcana: Meteor Swarm, Polar Ray, Protection from Spells | Command Undead, Blindness, Protection From Energy, Power Word Blind, Circle of Clarity |
+| 6 | School Mastery: Necromancy; Indestructible Bones | Magic Weapon, Greater, False Life, Greater, Walk through Space |
+| 7 | Favorite Metamagic: Empower | Ice Storm, Sunburst, Rift of Ruin |
+| 8 | Lightning Reflexes (Mythic); Skeletal Cleric I | Icy Prison, Banshee Blast, Frightful Aspect |
+| 9 | Archmage Armor; Eclipse Chill | True Seeing, Communal, Foresight, Mind Blank, Communal |
+| 10 | Iron Will (Mythic); Skeletal Bard I | Soulreaver, Winds of Vengeance |
+
+The Arcane bloodline also gives Magic Missile, Invisibility, Dispel Magic, Dimension Door, Break Enchantment, True Seeing, Banishment and Power Word Stun for nothing.
+
+### Lich spells in the merged book
+
+| Level | Spells |
+|---:|---|
+| 3 | Corrupted Blood, Mastery of Flesh, Power from Death, Vampiric Touch |
+| 4 | Vampiric Blade |
+| 5 | Bone Explosion, Deny Death, Exsanguinate, Repurpose, Waves of Fatigue |
+| 6 | Bone Shield, False Grace, Siphon Life, Siphon Time, Undeath to Death |
+| 7 | Blessing of Unlife, Bone Spear, **Feast of Blood**, Finger of Death, **Restore Undead**, Waves of Exhaustion |
+| 8 | Domain of the Hungry Flesh, Embrace of Death, Horrid Wilting |
+| 9 | Clashing Rocks, Corrupt Magic, Energy Drain, Flay for Purpose, Negative Eruption |
+| 10 | Absolute Death, Death's Realm, Doom to Servitude, Pit of Despair |
+
+**Deny Death is not for him:** at 0 HP it leaves the target paralyzed and out of reach until the fight ends. Alone, that is a stalemate at best.
+
+### The skeleton's spells
+
+The Cleric book has caster level 10. Prepared: Divine Favor ×3, Shield of Faith ×2; Blessing of Luck and Resolve ×2, Aid ×2, Grace; Dispel Magic ×2, Prayer, Magical Vestment; Divine Power ×2, Restoration; Break Enchantment, Burst of Glory. The Bard book, also caster level 10, has Freedom of Movement, Haste, Heroism, Vanish and Feather Step.
+
+After loading a save only his own portrait is in the party bar during a fight. The skeleton acts by itself.
+
+## What to do differently
+
+If the character is built again, these picks are better:
+
+- **Heighten Spell at level 17 instead of Dodge.** A slot of a Sorcerer holds only spells of exactly its level: an open level-9 slot is no Feast of Blood and no Restore Undead. Heighten Spell raises them to any level up to 10. Without it 8 Feasts of level 8 and 8 level-7 slots for Feast or Restore Undead are all he has, which is enough for every duel except a long one.
+- **Another spell than Legendary Proportions at level 17:** it does not work on undead and needs a Dinosaur Bone.
+- **No Magic Missile, Invisibility, Dimension Door and Break Enchantment as mythic picks.** The Arcane bloodline gives them later for nothing.
+- **Spell Specialization comes at 19, not at 11.** Its list has only spells of a school with Spell Focus, and Feast of Blood is a Necromancy spell. That is why Spell Focus: Necromancy comes at 11.
+- True Seeing, Communal costs 10 Diamond Dust a cast. Plain True Seeing is on the Normal button.
+
+## Sources
+
+Combat log and character sheets of 2026-12-22, the save file `Manual_40_Fan_Lich_READY_Final.zks`, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).

@@ -4,6 +4,7 @@
 // Both clocks run to the end: a side that is already down keeps attacking, so that its own time is measured too.
 //
 // Usage: node kill-clock.js [runs] [only=Build] [check ...]      e.g. node kill-clock.js 1000 no-regeneration
+//        only=Sorcerer-Angel runs a single pair with the same rolls as in the whole table, so pairs can run side by side.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
 // Checks, about the Azata     no-regeneration   her song does not keep her alive
@@ -27,6 +28,7 @@
 //                             plain-feasts      no Bolster Spell and no Empower Spell: every Feast of Blood is a plain level-7 spell
 //                             one-restore       only 1 Restore Undead prepared (the Wizard)
 //                             no-pet            the Skeletal Champion does nothing and does not count
+//                             no-heighten       the Sorcerer without Heighten Spell: his slots of levels 9 and 10 cannot hold Feasts and Restore Undead
 //                             no-apotheosis     damage can stop the Sorcerer's standard casts
 //                             intelligence-lich the Wizard Lich as his guide had him before: INT first, 252 HP
 //                             runes-hit         Explosive Runes always hit (otherwise 1 in 2, because they go off 2 seconds after the cast)
@@ -40,7 +42,8 @@
 //                             radiant-ground    the Angel stands in her own Radiant Ground from the start
 //                             no-zero-state     the Aeon casts no Zero State
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
-//         about everybody     no-boots          only the Azata and the Swarms can stop a knock-down (nobody else has Boots of Outbreak or Freedom of Movement):
+//         about everybody     favored-class     the 20 HP of the favored class for every build whose HP were added up by hand (the Swarms were read in game and have them)
+//                             no-boots          only the Azata and the Swarms can stop a knock-down (nobody else has Boots of Outbreak or Freedom of Movement):
 //                                               Tsunami knocks down, and a Lich opens with Domain of the Hungry Flesh
 //                             half-summons      summoned creatures deal half the damage
 'use strict';
@@ -65,13 +68,16 @@ const spread = () => between(1 - SPREAD, 1 + SPREAD);
 // concentration: bonus and spell level of the standard cast; damage during its 2 seconds can stop it.
 const GM = CHECK.has('one-rod') ? 3 : 6, QUICK = CHECK.has('one-rod') ? 3 : 6, SUMMON = CHECK.has('half-summons') ? 0.5 : 1;
 const RUNES = CHECK.has('runes-hit') ? 1 : CHECK.has('runes-miss') ? 0 : 0.5;
+const HEIGHTEN = !CHECK.has('no-heighten');
 const ONE = CHECK.has('one-spell'), PLAIN = CHECK.has('plain-feasts'), LAWFUL = !CHECK.has('no-lawful-weapons');
-// Slots of a Lich: s7 bolstered Feasts of Blood or Restore Undead, s8 and s9 bolstered and empowered Feasts, s10 the same but too high for a quicken rod. Against the undead:
-// waves (prepared Tsunamis; the Sorcerer uses any slot of level 9 and 10), runes (Explosive Runes in slots of level 3 to 6) and slows (quickened by Draven's Hat, only to carry the silence)
+// Slots of a Lich: s7 bolstered Feasts of Blood or Restore Undead, s8 and s9 bolstered and empowered Feasts, s10 the same but too high for a quicken rod.
+// A slot of a Sorcerer holds only spells of exactly its level. Heighten Spell raises a spell to any level up to 10, but like every metamagic feat it only fits a free or quickened cast. Against the undead:
+// waves (prepared Tsunamis; the Sorcerer uses his slots of level 9, and those of level 10 for heightened free ones), runes (Explosive Runes in slots of level 3 to 6) and slows (quickened by Draven's Hat, only to carry the silence)
 // formEnds: Incorporeal Form lasts 20 rounds, once a day, and is cast about 8 seconds before the start. The Angel's Sun Form lasts 33 rounds and can be cast again.
 const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: true, noCritical: true, evasion: true, trueSeeing: true, drW: 10, drO: 10, images: 8, phylactery: !CHECK.has('no-phylactery'), gm: GM, rods: QUICK + 1, deadly: CHECK.has('no-silence') ? 0 : 5 };
 const MAIN = {
-  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 412, temp: 76, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 55 : 61, sv: { F: 30, R: 28, W: 29 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 20, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
+  // AC, saves and temporary HP were read in game on 2026-12-22, less the Accord of Balance
+  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 412, temp: 79, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 58 : 64, sv: { F: 33, R: 33, W: 33 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 11, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
   Lich: () => (CHECK.has('intelligence-lich')
     ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, waves: 1, runes: 10, slows: 2, waveDC: 36, cl: 36, concentration: [50, 8] }
     : { ...LICH, init: 67, hp: 412, temp: 76, ac: 48, sv: { F: 30, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, waves: 1, runes: 10, slows: 2, waveDC: 33, cl: 38, concentration: [47, 8] }),
@@ -180,6 +186,7 @@ function hurt(u, amount, how, t) {
 // ---------- one duel ----------
 function side(build) {
   const main = { build, main: true, ...MAIN[build]() };
+  if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
   const bodies = [main];
   if (build === 'Swarm') {
     for (const [init, attacks, damage, F, R, W, evasion, ac, noFire] of CLONES) bodies.push({ build, init, hp: CHECK.has('small-kit') ? 368 : 415, heal: 20, swarm: true, evil: true, areaTaken: 1.5, noNegative: main.noNegative, sv: { F, R, W }, evasion, attacks, damage, ac, noFire, trueSeeing: true });
@@ -316,7 +323,7 @@ function duel(first, second) {
     const wave = mode => {
       const metamagic = mode !== 'standard' || !b.spontaneous, gm = mode !== 'swift' && b.gm > 0, taken = x.areaTaken || 1;
       const tsunami = gm ? (metamagic ? 288 : 216) : metamagic ? 132 : 84, rune = gm ? (metamagic ? 72 : 54) : metamagic ? 49 : 21;
-      const slot = b.spontaneous ? (mode === 'swift' ? ['s9'] : ['s10', 's9']).find(k => b[k] > 0) : b.waves > 0 && 'waves', fails = Math.min(0.95, Math.max(0.05, (b.waveDC - 1 - x.sv.F) / 20));
+      const slot = b.spontaneous ? (mode === 'free' && HEIGHTEN ? ['s10', 's9'] : ['s9']).find(k => b[k] > 0) : b.waves > 0 && 'waves', fails = Math.min(0.95, Math.max(0.05, (b.waveDC - 1 - x.sv.F) / 20));
       const water = slot && !x.incorporeal ? Math.max(0, tsunami * (0.5 + fails / 2) - (x.drO || 0)) : 0;
       if (!water && b.runes <= 0) return false;
       silence();
@@ -331,9 +338,9 @@ function duel(first, second) {
       const gm = mode !== 'swift' && b.gm > 0 && !strip && (x.nullified || x.hp + (x.temp || 0) > bolster);
       const spend = levels => { const s = levels.find(k => b[k] > 0); if (s) b[s]--; return s; };
       let damage;
-      if (gm && spend(['s7', 's8'])) damage = 1.5 * (metamagic ? most + bolster : most);
-      else if (!strip && metamagic && spend(mode === 'swift' ? ['s9', 's8'] : ['s10', 's9', 's8'])) damage = 1.5 * (dice + bolster);
-      else if (spend(['s7', 's8', 's9'])) damage = metamagic ? dice + bolster : dice;
+      if (gm && spend(b.spontaneous && mode === 'standard' ? ['s7'] : ['s7', 's8'])) damage = 1.5 * (metamagic ? most + bolster : most);
+      else if (!strip && metamagic && spend(b.spontaneous && !HEIGHTEN ? ['s8'] : mode === 'swift' ? ['s9', 's8'] : ['s10', 's9', 's8'])) damage = 1.5 * (dice + bolster);
+      else if (spend(b.spontaneous ? ['s7'] : ['s7', 's8', 's9'])) damage = metamagic ? dice + bolster : dice;
       else return false;
       if (gm) b.gm--;
       silence();
@@ -341,9 +348,10 @@ function duel(first, second) {
       if (dealt > 0 && !CHECK.has('no-temp')) b.temp = dealt;
       return true;
     };
-    const restore = () => { if (!canRestore) return false; if (b.restores !== undefined) { if (b.restores <= 0) return false; b.restores--; } else if (b.s7 > 0) b.s7--; else if (b.s8 > 0) b.s8--; else return false; // prepared copies, or any open slot of the Sorcerer
+    const restore = () => { if (!canRestore) return false; if (b.restores !== undefined) { if (b.restores <= 0) return false; b.restores--; } else if (b.s7 > 0) b.s7--; else { const s = HEIGHTEN && ['s8', 's9', 's10'].find(k => b[k] > 0); if (!s) return false; b[s]--; } // prepared copies, or a slot of the Sorcerer: level 7, or a higher one with Heighten Spell
       for (const u of me.bodies) if (!u.dead) u.hp = u.max; return true; };
-    const eruption = () => { if (!b.spontaneous || b.s9 <= 0) return false; b.s9--; silence(); area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
+    // Deadly Magic has to be off for it: the silence would land on himself (seen in game)
+    const eruption = () => { if (!b.spontaneous || b.s9 <= 0) return false; b.s9--; area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
     const worthIt = isOpen(x) || (b.temp < 0.2 * b.max && b.hp < 0.8 * b.max); // against a guarded target only for the temporary HP
 
     if (b.summons === undefined) b.summons = b.start + 6;
@@ -557,7 +565,7 @@ const builds = Object.keys(MAIN);
 console.log(`checks: ${[...CHECK].join(', ') || 'none'}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
 console.log('pair'.padEnd(22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
 for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) {
-  if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY) continue;
+  if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY && `${builds[i]}-${builds[j]}` !== ONLY) continue;
   const firstNeeds = [], secondNeeds = [];
   let ahead = 0;
   seed(builds[i] + builds[j]);

@@ -97,7 +97,8 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 
 | Turned back at the caster | Lands on the wearer |
 |---|---|
-| Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed on a point, cones and lines, bursts around the caster (Zero State, Dictum), breath weapons |
+| Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed on a point, cones and lines, bursts around the caster (Zero State, Dictum) |
+| Breath weapons that were **clicked on the wearer** (seen in game: the breath of a Vavakia came back at it) | A breath weapon aimed at the ground beside the wearer |
 | Kinetic blasts, and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
 | Sub-casts aimed at the wearer by a larger spell | Weapon attacks, auras such as Swarm Feast |
 
@@ -140,7 +141,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 
 ### Silence
 
-A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
+A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. **The caster can silence himself:** with Deadly Magic on, a spell that also touches the Lich or his allies (Restore Undead, Negative Eruption, a buff) silences them; seen in game, about 10 seconds. Switch it off before such a cast. Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
 - **Every new hit rolls again, and the new roll replaces the old one, even if it is shorter** (the buff's stacking rule is Replace). Deadly Magic is a switch without a cost: turn it off after the hit and on again shortly before the silence ends.
 - **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
@@ -252,13 +253,15 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
-11. Feast of Blood under rods and metamagic feats, Restore Undead as the mask's free spell, a Sorcerer's metamagic feats on free and quickened casts, and the length of Deadly Magic's silence ([what the winner should test first](undead-sorcerer-lich.md#limits-and-open-questions)).
+11. The length of Deadly Magic's silence, Restore Undead during a Last Stand, and Heighten Spell for a Sorcerer's higher slots ([open questions of the winner](undead-sorcerer-lich.md#limits-and-open-questions)).
 12. The kill words of a merged Angel, and her return 1 round after death ([Angel page](angel-oracle.md#limits-and-open-questions)).
 13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
 14. What an incorporeal unit takes from Tsunami and from summons ([rule](#physical-immunity-and-force-damage)): by the code, nothing.
 15. Carrion Form against Feast of Blood ([undead opponents](#undead-opponents)): by the data, no damage and no silence.
 
-Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
+Settled in game with the [Fan Lich](undead-sorcerer-fan-lich.md#test-results) on 2026-12-22: Feast of Blood deals its full damage after a successful save and takes the Grandmaster's Rod and metamagic feats; a Sorcerer's metamagic feats cost no time on the free and the quickened cast; Restore Undead works as the mask's free spell; Deadly Magic silences without a save.
+
+Settled earlier: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
 No live duel or round robin has been played, so there are no win rates.
 

@@ -225,7 +225,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 | Opponent | She needs | The opponent needs, with a lawful weapon | Verdict with it | Without it | What to watch |
 |---|---:|---:|---|---|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 75 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 117 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
 | [Angel Oracle](angel-oracle.md) | 258 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 49 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |

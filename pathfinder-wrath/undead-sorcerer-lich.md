@@ -2,7 +2,9 @@
 
 First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. Against everybody else he scores the same as the [Divination Wizard / Lich](lich-divination-wizard.md); he is first because he wins the duel between the two.
 
-Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). Abilities and numbers were read from the game files or calculated from them; nothing on this page has been played as a duel. The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
+Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
+
+**Built and tested in game on 2026-12-22:** the character [Fan Lich](undead-sorcerer-fan-lich.md) has the save, how to play it, every pick, all gear and buffs, and the [test results](undead-sorcerer-fan-lich.md#test-results) against monsters. The damage, the healing and the silence work as calculated. No duel against another player has been played.
 
 ## At a glance
 
@@ -11,30 +13,30 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Class | Sorcerer 20 (no archetype), Undead bloodline |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Sorcerer spellbook; Arcane bloodline through Second Bloodline |
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
-| Key numbers with the listed gear | HP 412; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC about 61 in Incorporeal Form; DR 10/— |
+| Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,110 damage in 2 seconds to every living enemy in the area |
-| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), is slightly ahead of him (61% of the runs) |
+| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), is slightly ahead of him (58% of the runs) |
 
 ## Why he wins duels
 
 - **No defense stops the damage.** Feast of Blood deals 1d6 unholy damage per caster level in a 20-foot radius. The Fortitude save only avoids the Strength damage and the bleed. No path in the field resists unholy damage except the Angel, by 10 points a hit.
-- **He heals as fast as he hits.** Each Feast gives him temporary HP equal to the largest damage it dealt. Restore Undead brings him, his skeleton and his undead summons within 100 feet to full HP, from any open slot of level 7 or higher.
-- **He takes the enemy's spells away.** While Deadly Magic is on, a creature hit by his spells cannot cast for 1d3 rounds. There is no save against it.
+- **He heals as fast as he hits.** Each Feast sets his temporary HP to the damage it dealt; a new Feast replaces the old ones. Restore Undead brings him, his skeleton and his undead summons within 100 feet to full HP, from a level-7 slot, or from a higher one with Heighten Spell.
+- **He takes the enemy's spells away.** While Deadly Magic is on, a creature hit by his spells cannot cast for 1d3 rounds. There is no save against it. It has to be off when he casts on himself, or the silence lands on him.
 - **Damage does not stop his casts.** Arcane Apotheosis adds 100 to his concentration checks.
 - **Incorporeal Form**, 20 rounds (2 minutes) once a day, cast last before contact: Tsunami, Swarm Feast auras and summoned beasts do nothing to him, enchanted weapons, fire and acid half; no critical hits; his Charisma bonus counts for AC. Holy, unholy, divine and force damage still count in full.
 - **Three lives.** Last Stand (12 seconds at 1 HP or more), a full Restore Undead at its last moment, and Your Phylactery, which restores all HP once when they fall below 0. His [Skeletal Champion](lich-divination-wizard.md#lich-choices) has to go down as well.
-- **He is undead.** Immune to stun, paralysis, poison, bleed, nausea, death effects, ability damage and mind-affecting effects; Charisma instead of Constitution for HP and Fortitude.
+- **He is undead.** Immune to stun, paralysis, poison, bleed, nausea, death effects, ability damage and mind-affecting effects; Charisma instead of Constitution for HP and Fortitude. Mythic monsters ignore the immunity to mind-affecting effects, so fear still works on him unless Heroism, Greater is on.
 
 ### Sorcerer or Wizard
 
 | | Sorcerer | [Wizard](lich-divination-wizard.md) |
 |---|---|---|
-| Their duel | He wins it in 100% of the runs, in about 64 seconds | Has too little that hurts an incorporeal undead |
-| Casting | Any open slot is a Feast of Blood, a Restore Undead, a Tsunami or an Explosive Runes | The number of each is fixed before the fight |
+| Their duel | He wins it in 100% of the runs, in about 66 seconds | Has too little that hurts an incorporeal undead |
+| Casting | An open slot is any spell of its level, with Heighten Spell also any lower one | The number of each is fixed before the fight |
 | Metamagic feats on the standard cast | 6 seconds instead of 2, so the standard Feast goes without them: 342 with the Grandmaster's Rod | 2 seconds, 456 with the rod |
 | Metamagic feats on the free and the quickened cast | No extra time | No extra time |
 | Start | d20 + 24, after the Wizard | Always 67 |
-| Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 86% of the runs | 90% |
+| Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 87% of the runs | 90% |
 | Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 85% without the silence |
 
 Without their own duel both have 5.5 points in the [score sheet](duel-score-sheet.md#results). The Wizard is a little better against the Gold Dragon, the Sorcerer against the Divination Wizard Swarm and the [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon).
@@ -64,7 +66,7 @@ Without their own duel both have 5.5 points in the [score sheet](duel-score-shee
 
 Total cost 25. All five increases go to **CHA**: 24 at level 20, 34 with the mask and the cloak. Charisma gives him spells, save DCs, HP and Fortitude at the same time.
 
-Skills: Use Magic Device, Persuasion and Perception every level. Use Magic Device reaches +35, enough for every scroll here without a roll.
+Skills: Use Magic Device and Perception every level, Persuasion with what is left. INT 12 gives 3 points at odd levels and 2 at even ones. Use Magic Device reaches +35, enough for every scroll here without a roll.
 
 Before the Lich transformation he is an ordinary fragile Sorcerer. Stay behind the party and use summons and pits.
 
@@ -81,15 +83,16 @@ d20 + 24: Improved Initiative 4, Improved Initiative (Mythic) 10, DEX 26 (18 + b
 | 5 | Augment Summoning | — |
 | 7 | Superior Summoning | Bloodline feat: **Iron Will** |
 | 9 | **Bolster Spell** | — |
-| 11 | **Spell Specialization** | — |
+| 11 | **Spell Focus: Necromancy** | — |
 | 13 | **Empower Spell** | Bloodline feat: **Great Fortitude** |
 | 15 | **Lightning Reflexes** | — |
-| 17 | Dodge | — |
-| 19 | Free pick, for example Extend Spell | Bloodline feat: **Greater Spell Focus: Conjuration** |
+| 17 | **Heighten Spell** | — |
+| 19 | **Spell Specialization: Feast of Blood** | Bloodline feat: **Greater Spell Focus: Conjuration** |
 
-- **Spell Specialization** adds 2 caster levels to one spell. The spell can be changed at every level-up: use a summoning spell first and switch to **Feast of Blood** once it is known.
+- **Spell Specialization** adds 2 caster levels to one spell. Its list has only spells of a school with Spell Focus, so Feast of Blood needs **Spell Focus: Necromancy** first. The page for the spell comes a second time at level 19 and again at level 20: pick Feast of Blood each time.
+- **Heighten Spell** lets his slots of levels 8 to 10 hold Restore Undead and every Feast. Without it an open slot fits only spells of exactly its level. Like all metamagic feats it goes on free and quickened casts only. The character in the test game has Dodge instead. In the calculation his verdicts stay the same without it; read from the code, not seen in game.
 - **Bolster Spell** adds 2 damage per die and costs 1 spell level by the code, 0 with Favorite Metamagic. **Empower Spell** costs 2, or 1 with its favorite.
-- **Spell Focus goes into Conjuration, not Necromancy.** The damage of Feast of Blood asks for no save. Tsunami does, and it is his main weapon against another undead.
+- **Greater Spell Focus goes into Conjuration, not Necromancy.** The damage of Feast of Blood asks for no save. Tsunami does, and it is his main weapon against another undead.
 - The summoning feats carry the campaign. In a duel they are worth little.
 - **No Quicken Spell.** The rods and Draven's Hat give 7 quickened spells a day, enough for 6 rounds.
 
@@ -110,7 +113,7 @@ First Ascension: **Danse Macabre**. At MR3 choose **Lich** and merge the Sorcere
 | 9 | Archmage Armor |
 | 10 | Iron Will (Mythic): every Will save rolled twice |
 
-Each version needs its ordinary feat first: in the campaign MR3 can come before level 9; then take Archmage Armor at MR3 and the metamagic at MR9.
+Each version needs its ordinary feat first: in the campaign MR3 can come before level 9; then take Archmage Armor at MR3 and the metamagic at MR9. In Inevitable Excess take the mythic ranks last: MR1 needs level 8 and MR10 needs level 19.
 
 **What the two bloodlines give at level 20:**
 
@@ -125,7 +128,7 @@ The Lich powers and the skeleton are those of the [Wizard](lich-divination-wizar
 
 ### Spells known
 
-Lich spells, Feast of Blood, Restore Undead and Bone Shield among them, come automatically with the merged path, and so do the spells of both bloodlines: Animate Dead, Undeath to Death, Finger of Death, Horrid Wilting and Energy Drain from the Undead one, Dispel Magic, Dimension Door, Break Enchantment, True Seeing, Banishment and Clashing Rocks from the Arcane one. The class picks, with the duel spells in bold:
+Lich spells, Feast of Blood, Restore Undead and Bone Shield among them, come automatically with the merged path, and so do the spells of both bloodlines: Animate Dead, Undeath to Death, Finger of Death, Horrid Wilting and Energy Drain from the Undead one, Magic Missile, Invisibility, Dispel Magic, Dimension Door, Break Enchantment, True Seeing, Banishment and Power Word Stun from the Arcane one. The class picks, with the duel spells in bold:
 
 | Sorcerer level | New spells |
 |---:|---|
@@ -140,28 +143,28 @@ Lich spells, Feast of Blood, Restore Undead and Bone Shield among them, come aut
 | 10 | Summon Monster V |
 | 11 | Web; Resist Energy, Communal; Enervation; **Echolocation** |
 | 12 | Greater Dispel Magic |
-| 13 | Boneshatter, Cloudkill, Greater Heroism |
+| 13 | Boneshatter, Cloudkill, **Heroism, Greater** |
 | 14 | Caustic Eruption |
 | 15 | Animal Growth, Chain Lightning, Waves of Exhaustion |
 | 16 | **Seamantle** |
-| 17 | Legendary Proportions, Mind Blank |
+| 17 | Rift of Ruin, Mind Blank |
 | 18 | **Tsunami** |
 | 19 | Sunburst, **Foresight** |
 | 20 | **Fiery Body** |
 
-The 35 extra spells from the mythic ranks and the 3 from the Arcane bloodline are free picks. Take the bold ones with them if you want them earlier. Explosive Runes needs the A Dance of Masks DLC.
+The 35 extra spells from the mythic ranks and the 3 from the Arcane bloodline are free picks. Take the bold ones with them if you want them earlier, and leave out the spells of the Arcane bloodline, which come for nothing. Legendary Proportions does nothing for an undead. Explosive Runes needs the A Dance of Masks DLC.
 
 ### Slots in a duel
 
-At caster level 30 the Sorcerer table gives six slots at levels 1 to 9 and two at level 10. CHA 34 adds 3 at levels 1 to 4, 2 at levels 5 to 8 and 1 at levels 9 and 10.
+At caster level 30 the Sorcerer table gives six slots at levels 1 to 9 and two at level 10. CHA 34 adds 3 at levels 1 to 4, 2 at levels 5 to 8 and 1 at levels 9 and 10. The use of the slots of levels 9 and 10 for Feasts needs Heighten Spell.
 
 | Level | Slots | Before the fight | In the fight |
 |---:|---:|---|---|
-| 10 | 3 | — | Feast of Blood, Bolstered and Empowered; Tsunami against undead |
-| 9 | 7 | **Foresight**, **Fiery Body** | 5: the same |
+| 10 | 3 | — | Heightened Feast of Blood, Bolstered and Empowered; heightened Tsunami against undead |
+| 9 | 7 | **Foresight**, **Fiery Body** | 5: the same, or Tsunami as it is |
 | 8 | 8 | **Seamantle** | 7: Feast of Blood, Bolstered and Empowered |
 | 7 | 8 | — | 8: Feast of Blood, Bolstered; **Restore Undead** |
-| 6 | 8 | Bone Shield, True Seeing for himself and for the skeleton | Explosive Runes with metamagic against undead |
+| 6 | 8 | Bone Shield, True Seeing for himself and for the skeleton, **Heroism, Greater** for both | Explosive Runes with metamagic against undead |
 | 5 | 8 | Echolocation | The same |
 | 4 | 9 | Stoneskin for the skeleton | The same |
 | 3 | 9 | Haste; Resist Energy, Communal | Slow and Explosive Runes against undead |
@@ -187,8 +190,8 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Belt | Flawless Belt of Physical Perfection +8 | +8 DEX |
 | Boots | **Boots of Outbreak** | Immunity to prone: neither Tsunami nor another Lich's Domain of the Hungry Flesh knocks him down. +20 feet speed |
 | Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection while he is not incorporeal |
-| Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 1 free | 6 spells empowered and maximized; 6 quickened spells of level 9 or lower |
-| Scroll | **Scroll of Freedom of Movement**, 1 a fight | 70 minutes in which Tsunami cannot push him |
+| Quick slots | 2 **Grandmaster's Rods**, 3 **Greater Quicken** rods | 6 spells empowered and maximized; 9 quickened spells of level 9 or lower. Every rod has 3 uses a day and is full again after a rest |
+| Scroll | Scroll of Freedom of Movement, in reserve | The skeleton casts Freedom of Movement on him before the fight, so that Tsunami cannot push him |
 | Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
 
 Wind Breath at the neck would make his initiative d20 + 28, still behind the same opponents. A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported; every verdict stays the same with 1 rod of each kind.
@@ -197,12 +200,14 @@ Wind Breath at the neck would make his initiative d20 + 28, still behind the sam
 
 | Value | Sum |
 |---|---|
-| HP 412 | 82 (d6) + 240 (CHA 34, +12 a level) + 50 mythic + 20 Toughness + 20 Toughness (Mythic) |
+| HP 432 | 82 (d6) + 240 (CHA 34, +12 a level) + 50 mythic + 20 Toughness + 20 Toughness (Mythic) + 20 favored class. Read in game |
 | CHA 34 | 17 + 2 race + 5 levels + 8 mask + 2 cloak |
 | Caster level of Feast of Blood 38 | 30 merged + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization |
-| Tsunami DC 39 | 10 + 9 spell level + 12 CHA + 3 Heartstone + 1 staff + 2 Spell Focus and Greater Spell Focus + 2 School Power |
-| Fortitude / Reflex / Will | about 30 / 28 / 29; Reflex and Will rolled twice; Evasion |
-| AC about 61 | 10 + 8 DEX + 14 Mage Armor with Archmage Armor + 4 Shield + 7 Heartstone + 3 gloves + 12 Incorporeal Form + 2 Foresight + 1 Haste. About 55 without the form |
+| Tsunami DC 39 | 10 + 9 spell level + 12 CHA + 3 Heartstone + 1 staff + 2 Spell Focus and Greater Spell Focus + 2 School Power. The game shows 1 more |
+| Fortitude / Reflex / Will | 33 each with all buffs, Heroism, Greater included; Reflex and Will rolled twice; Evasion. Read in game |
+| AC 64 | In Incorporeal Form with all buffs, touch 38; 58 without the form. Read in game |
+
+The numbers read in game were taken with the Accord of Balance, a story bonus of Inevitable Excess (+2 to all abilities), and are given here without it ([both](undead-sorcerer-fan-lich.md#numbers)).
 
 | Cast | Free or quickened | Standard | Notes |
 |---|---:|---:|---|
@@ -218,10 +223,11 @@ Wind Breath at the neck would make his initiative d20 + 28, still behind the sam
 
 ### Before contact
 
-1. Long buffs: Mage Armor, Foresight, True Seeing on himself and on the skeleton, communal Resist Energy, and the **Scroll of Freedom of Movement**.
-2. Buffs of about half an hour: Seamantle, Bone Shield, Fiery Body.
-3. Short ones in sight of the enemy: the path summon (1 minute), Mirror Image, Haste through Draven's Hat, and last **Incorporeal Form** (2 minutes).
-4. Put a Grandmaster's Rod on, open the Feast versions on the action bar with Restore Undead next to them, and let the skeleton stand 30 feet to the side.
+1. **Switch every rod, Draven's Hat and Deadly Magic off.** What is on loses its charges to the buffs.
+2. Long buffs: Mage Armor, Foresight, False Life, Greater, Stoneskin, Echolocation, communal Resist Energy, and Freedom of Movement from the skeleton.
+3. Buffs of about half an hour: Seamantle, Fiery Body, True Seeing on himself and on the skeleton, and **Heroism, Greater** on both: immunity to fear, +4 on saves and attacks, 35 temporary HP. The Undead bloodline makes it work on undead.
+4. Short ones in sight of the enemy: Bone Shield, the path summon (1 minute), Mirror Image, Haste, and last **Incorporeal Form** (2 minutes). With Buff It 2 The Limit the first three steps are two clicks ([groups](undead-sorcerer-fan-lich.md#buffs)).
+5. Put a Grandmaster's Rod on, open the Feast versions on the action bar with Restore Undead next to them, and let the skeleton stand 30 feet to the side.
 
 ### Opening, real time with pause
 
@@ -235,12 +241,12 @@ Pause as soon as he can act and give the orders in this order. The mask's free c
 | 4 | Standard: Feast **without metamagic feats**, with the Grandmaster's Rod | 342, after 2 seconds |
 | 5 | Skeleton: attack the main character | Arrows for the whole fight |
 
-Aim the area at a point so that it covers everybody; it hurts only enemies. Then:
+Aim the area at a point on the ground so that it covers everybody; it hurts only enemies. Only one rod can be on at a time, so switch the right one on before each spell. The keys are on the [character's page](undead-sorcerer-fan-lich.md#the-opening). Then:
 
 - **Every 6 seconds:** pause when the free cast is ready again. Free Feast, swift Feast, standard Feast.
-- **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast.
+- **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast. **Switch Deadly Magic off first**, or he silences himself: in the test he could not cast for about 10 seconds. The same goes for Negative Eruption and for buffs.
 - **His own Last Stand runs:** keep casting. Use Restore Undead in its last half second.
-- **The enemy's Last Stand runs (12 seconds):** damage does nothing, but temporary HP still come in. Save the rods. Start a standard cast 2 seconds before it ends and keep the free and the quickened Feast for the moment it is over.
+- **The enemy's Last Stand runs (12 seconds):** damage does nothing, but temporary HP still come in. Each hit replaces them, so a weak Feast can lower them. Save the rods. Start a standard cast 2 seconds before it ends and keep the free and the quickened Feast for the moment it is over.
 - **Deadly Magic is a switch, and every new hit rolls the silence again,** even if the old one would have lasted longer. Turn it off after the hit and on again when the silence is about to run out.
 
 ### Against each kind of opponent
@@ -253,7 +259,7 @@ Aim the area at a point so that it covers everybody; it hurts only enemies. Then
 | [Divination Wizard Swarm](swarm-diviner.md) | They act first, but Tsunami does nothing to him in Incorporeal Form, and Meteor Swarm only half of its fire. Silence them all the same: Sunburst would hurt him in full |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
 | Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic stops his spells, not the breath, and the breath is holy: Incorporeal Form does not help. Keep 50 to 60 feet away if you can |
-| **Another Lich, or an undead Gold Dragon** | Feast of Blood does nothing. **Silence him first**, with a quickened Slow under Deadly Magic if nothing better is ready: a silenced Lich cannot restore himself. Free Tsunami with the Grandmaster's Rod (288), quickened Tsunami, standard Tsunami with the rod. When the slots of levels 9 and 10 are empty, Explosive Runes from levels 3 to 6, aimed at the point he is walking to. Keep Restore Undead for the free cast when HP fall below half |
+| **Another Lich, or an undead Gold Dragon** | Feast of Blood does nothing. **Silence him first**, with a quickened Slow under Deadly Magic if nothing better is ready: a silenced Lich cannot restore himself. Free Tsunami with the Grandmaster's Rod (288), quickened Tsunami, standard Tsunami with the rod. When the slots of levels 9 and 10 are empty, Explosive Runes from levels 3 and 4 (with Heighten Spell also 5 and 6), aimed at the point he is walking to. Keep Restore Undead for the free cast when HP fall below half |
 
 ## Match-ups
 
@@ -261,19 +267,19 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 64 s | never | Clear win: 100% of the runs, and 98% without Incorporeal Form |
-| [Angel Oracle](angel-oracle.md) | 32 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 39 against 43 seconds |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: 86% of the runs |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 78 s | Clear win |
-| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 21 s | 150 s | Clear win. If it prepares Sunburst for the undead and the silence fails as well, 88% |
-| [Undying Azata](azata-paladin.md) | 14 s | 75 s | Clear win with a lawful weapon, likely loss without one |
-| [Aeon Wizard](aeon-divination-wizard.md) | 16 s | 109 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 86 s | Clear win: no save, so Trick Fate does not help |
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 25 s | 24 s | Close: he is ahead in 39% of the runs |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 66 s | never | Clear win: 100% of the runs, and 99% without Incorporeal Form |
+| [Angel Oracle](angel-oracle.md) | 32 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 39 against 45 seconds |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: 87% of the runs |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 113 s | Clear win |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 18 s | 219 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (99%) |
+| [Undying Azata](azata-paladin.md) | 14 s | 117 s | Clear win with a lawful weapon, likely loss without one |
+| [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 162 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 120 s | Clear win: no save, so Trick Fate does not help |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 26 s | 24 s | Close: he is ahead in 42% of the runs |
 
 ## What beats him
 
-- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one is slightly ahead of him (61% of the runs). It is the only duel in which he is not the favorite.
+- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one is slightly ahead of him (58% of the runs). It is the only duel in which he is not the favorite.
 - **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty him from full HP.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
@@ -285,19 +291,20 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 ## Limits and open questions
 
-**Test these first.** All of them were read from the code and the data; nobody has seen them in game:
+**Settled in game on 2026-12-22** ([results](undead-sorcerer-fan-lich.md#test-results)): Feast of Blood deals 456 with the rod also after a successful save and without a roll against spell resistance; the free and the quickened cast take metamagic feats without losing time; Restore Undead works as the mask's free spell; Deadly Magic silences without a save.
 
-1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every living enemy in the area, also after a successful save, and temporary HP equal to the largest hit.
-2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
-3. **A metamagic feat on the free and on the quickened cast costs a Sorcerer no time.** On a standard cast it does. If the free and quickened casts lost time too, the Gold Dragon would be an even match (43%) and the score 8.9.
-4. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1.
-5. **Incorporeal Form against Tsunami:** no damage at all. Alone this decides nothing (98% against the Wizard without it).
+**Still open:**
+
+1. **Incorporeal Form against Tsunami:** by the code no damage at all. Alone this decides nothing (99% against the Wizard without it).
+2. **Restore Undead while his own Last Stand runs**, and Your Phylactery.
+3. **Heighten Spell** on Restore Undead and Feast of Blood in slots of levels 8 to 10. By the code it goes up to level 10.
+4. How long the silence lasts. The code says 1d3 rounds, the game text 1d3+1.
 
 Other limits:
 
 - The [duel against the other Lich](duel-score-sheet.md#the-duel-of-the-two-liches) is a calculation with one large guess: how often Explosive Runes hit a target that walks. The verdict does not depend on it.
-- AC, saves and HP are sums from the listed gear, not read off a character sheet.
-- The skeleton's numbers (about 260 HP, +39 to hit, 15 damage an arrow) are estimates.
+- The kill clock leaves the 20 HP of the favored class out for every build that was added up by hand, this one included. With them no verdict changes.
+- It still uses estimates for the skeleton (about 260 HP, +39 to hit, 15 damage an arrow). In game he has 319 HP and attacks from +35 for 1d8+11, before buffs.
 - How well the build plays the early campaign was not tested.
 
 ## Sources
@@ -309,6 +316,7 @@ Read on 2026-12-22 from Steam build 20212986 ([verification](duel-rules-and-mech
 | `Classes/Sorcerer/UndeadBloodline/`, `AddIncorporealDamageDivisor`, `IncorporealACBonus` | Incorporeal Form: 1 round per Sorcerer level, what it stops, the AC bonus; One of Us; bonus spells and feats |
 | `Classes/Sorcerer/ArcaneBloodline/`, `Mythic/MythicAbilities/SecondBloodline.jbp` | Arcane Apotheosis, School Power, New Arcana, the bonded object; the whole second bloodline |
 | `AbilityData.RequireFullRoundAction` | Metamagic makes a spontaneous standard cast a full-round action; free and quickened casts and rods do not |
+| `Spellbook.SpendInternal`, `MetamagicBuilder.SetHeightenLevel`, `RuleCollectMetamagic.AddMetamagic` | A slot fits only spells of exactly its level; Heighten Spell up to level 10; a spell takes a metamagic feat only if its level plus the ordinary cost is at most 10 (Tsunami: Bolster yes, Empower no) |
 | `Mythic/Lich/LichSpellbookSelection/LichIncorporateSpellbookFeature.jbp`, `Mythic/MythicSpontaneousSpellsKnownTable.jbp`, `Classes/Sorcerer/SorcererSpellsKnownTable.jbp`, `SorcererSpellsDailyTable.jbp` | The merge, spells known and slots |
 | `Spells/DLC6NewSpells/ExplosiveRunes.jbp`, `Spells/Level9/Tsunami.jbp` | Damage, saves, areas, the 2-second delay |
 | `Equipment/DLC6BonusItems/GrandFestivalCloak.jbp`, `Items/Vendors/DLC6_CarnivalVendorTable.jbp` | The cloak and its vendor |

@@ -415,8 +415,7 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 
 | Save | File | State |
 |---|---|---|
-| **Fan Swarm READY Auto Arcane Accuracy** | `Manual_28_Fan_Swarm_READY_Auto_Arcane_Accuracy.zks` | **The latest.** The state of the next line, plus Arcane Accuracy on automatic for all six bodies (checked in the save file) |
-| Fan Swarm READY All Gear And Buffs | `Manual_27_Fan_Swarm_READY_All_Gear_And_Buffs.zks` | After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested |
+| **Fan Swarm READY Auto Arcane Accuracy** | `Manual_28_Fan_Swarm_READY_Auto_Arcane_Accuracy.zks` | **The only one kept.** After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested, Arcane Accuracy on automatic for all six bodies (checked in the save file). The older "Fan Swarm READY All Gear And Buffs" (`Manual_27`) went to the Recycle Bin on 2026-12-22 |
 
 ## Differences from the guide
 

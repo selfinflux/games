@@ -16,7 +16,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,225 damage in 2 seconds to every living enemy in the area |
 | Main weakness | The undead: Feast of Blood does nothing to them. The Undead Sorcerer and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) beat him for that reason. The closest living opponent is the Gold Dragon; the Angel and the Divination Wizard Swarm come close if the silence fails |
 
-The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan and is the stronger of the two: he turns any slot into the spell he needs, and in Incorporeal Form the Wizard has almost nothing that hurts him. The Wizard acts earlier, puts metamagic on every cast without losing time and does a little better against the Gold Dragon (90% against 86% of the runs). Take him if no other Lich can be the opponent, or if you like a prepared caster more.
+The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan and is the stronger of the two: he turns an open slot into the spell he needs, and in Incorporeal Form the Wizard has almost nothing that hurts him. The Wizard acts earlier, puts metamagic on every cast without losing time and does a little better against the Gold Dragon (90% against 87% of the runs). Take him if no other Lich can be the opponent, or if you like a prepared caster more.
 
 ## Why he wins duels
 
@@ -263,7 +263,7 @@ Pause as soon as he can act, about 2 to 5 seconds after contact, and give the or
 Aim the area at a point so that it covers everybody; it hurts only enemies. Then:
 
 - **Every 6 seconds:** pause when the free cast is ready again. Free Feast, swift Feast, standard Feast.
-- **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast.
+- **HP below about half:** the free cast goes to **Restore Undead**, not to a Feast. **Switch Deadly Magic off first**, or the silence lands on himself (seen in game with the Sorcerer).
 - **His own Last Stand runs:** keep casting. Use Restore Undead in its last half second.
 - **The enemy's Last Stand runs (12 seconds):** damage does nothing, but temporary HP still come in. Save the rods. Start a standard cast 2 seconds before it ends and keep the free and the quickened Feast for the moment it is over.
 - **Deadly Magic:** turn it off as soon as the enemy is silenced, because every new hit rolls the silence again and can shorten it. Renew it before the silence runs out.
@@ -286,7 +286,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | never | 64 s | Clear loss ([why](duel-score-sheet.md#the-duel-of-the-two-liches)) |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | never | 66 s | Clear loss ([why](duel-score-sheet.md#the-duel-of-the-two-liches)) |
 | [Angel Oracle](angel-oracle.md) | 31 s | 57 s | Likely win. She comes back once after her death. Without the silence it is 38 against 42 seconds |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: ahead in 90% of the runs |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
@@ -314,7 +314,7 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 ## Limits and open questions
 
-**Test these three first.** All of them were read from the code and the data; nobody has seen them in game:
+The [Sorcerer in the test game](undead-sorcerer-fan-lich.md#test-results) uses the same spells. With him the first and the third point and the free Restore Undead were confirmed on 2026-12-22. Not seen: the same during a Last Stand, and the length of the silence.
 
 1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (35% and 20%) and the one against the Azata gets closer (81%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
@@ -322,6 +322,8 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 Other limits:
 
+- **Fear:** mythic monsters ignore an undead's immunity to mind-affecting effects, and Heroism, Greater works on undead only for a caster with the Undead bloodline. Against a Vavakia he needs another immunity to fear. No build of the duel table uses fear.
+- The 20 HP of the favored class are missing in his 412; with them no verdict changes.
 - The number of Feast and Restore Undead copies is fixed before the fight. The spontaneous Sorcerer does not have this problem.
 - The skeleton's numbers (about 260 HP, +39 to hit, 15 damage an arrow) are estimates. Without him the verdicts stay the same.
 - Seamantle's cover bonus does not count against opponents with Freedom of Movement.

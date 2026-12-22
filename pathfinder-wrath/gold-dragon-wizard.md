@@ -76,7 +76,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 ## Combat plan
 
 1. **Before contact:** Mage Armor, Shield, Mirror Image, Foresight, Fiery Body, Haste, one or two summons, and last **Dragon Pride**.
-2. **First pause, about 1 second after contact, in this order:** free Dragon Storm, if the target is within 40 feet (the 10-metre gap is 33 feet); swift Dragon Might; standard breath at the main character. The order matters: any other ability used first takes the mask's free cast away.
+2. **First pause, about 1 second after contact, in this order:** free Dragon Storm, if the target is within 40 feet (the 10-metre gap is 33 feet); swift Dragon Might; standard breath at the main character. **Aim the breath at the ground beside him, not at him:** Razmir's Mask turns a breath back that was clicked on its wearer (seen in game with a Vavakia's breath). The order matters: any other ability used first takes the mask's free cast away.
 3. **The target's Last Stand runs (12 seconds):** damage now is wasted. Renew Mirror Image, walk away, keep the big casts, and strike again when it ends: storm, Might, breath.
 4. **Dragon Pride:** watch its charges and renew it as the free spell while 1 to 4 are left. Used up, it is gone for a minute.
 5. **After both storms:** Meteor Swarm as the free spell, a breath every 6 seconds, the quicken rod for the kill.
@@ -110,7 +110,7 @@ A version made against the Lich builds. Feast of Blood does nothing to the undea
 | What it costs | Meteor Swarm and every other Wizard spell above level 2, Forewarned's fixed 20. In the form also the staff, potions, and one and a half times the damage from areas |
 | How he plays | Carrion Form and Dragon Pride just before contact, and only against a Lich. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting**, which counts double against undead |
 
-- **Against the winner he is slightly ahead:** 24 against 25 seconds, 61% of the runs. That counts as a close duel. The Wizard Lich, who has fewer spells for the undead, loses 90% of the runs. Without the form he would win only 13% and 8%.
+- **Against the winner he is slightly ahead:** 24 against 26 seconds, 58% of the runs. That counts as a close duel. The Wizard Lich, who has fewer spells for the undead, loses 90% of the runs. Without the form he would win only 12% and 8%.
 - **In the field of the score sheet he is the better Gold Dragon:** 6.4 instead of 5.7, because two of his seven opponents are Liches. Against the living he is a little worse: his win over the Azata is only likely.
 - **He does not take the first place,** because the Angel (97% of the runs) and both Swarms (82% and 96%) beat him ([table](duel-score-sheet.md#the-undead-gold-dragon)).
 - **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 97% of the runs.

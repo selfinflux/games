@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer, calculated and not yet played, is the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 9.3 of 10. The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 5.4 each ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 9.3 of 10. The score is calculated; his spells were tested in game with the character [Fan Lich](undead-sorcerer-fan-lich.md), a duel was not. The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 5.4 each ([scores](duel-score-sheet.md)).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
 - **Everything important is written down here, body by body:** gear, numbers, prepared spells, buffs, switched-on abilities and level picks of the main and of each clone.
@@ -25,8 +25,8 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint and **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its saves](swarm-diviner.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
-- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)) and **"Fan Lich READY Final"** for the Lich ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
+- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of each character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Mods:** keep the used ones up to date and remove those that are not needed.
@@ -61,13 +61,13 @@ Read from the game's `Mods` folder and compared with the authors' newest release
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
 
-After the update of Buff It 2 The Limit its files were compared with the downloaded release and its settings with their state before: all equal. **Not yet checked:** a start of the game with the new version. The game was running during the removals, so 4 cache and log files of Wrath Tactics (3) and Hansen Equipment Manager (1) could not be removed; without their `Info.json` the two folders are not mods any more and can be deleted once the game is closed.
+After the update of Buff It 2 The Limit its files were compared with the downloaded release and its settings with their state before: all equal. **Not yet checked:** a start of the game with the new version. The game was running during the removals, so 4 cache and log files of Wrath Tactics (3) and Hansen Equipment Manager (1) could not be removed; both leftover folders went to the Recycle Bin later the same day.
 
 **Other mods:** none is needed. Two are useful but optional: **ModFinder**, a separate program that shows and installs updates for mods, and **Quick Cast**, a movable panel for casting spells from all bodies. Do not add Tabletop Tweaks or other rule and bug-fix mods to this character: they change feats, stacking and items, so the numbers here would no longer hold, and some can no longer be removed from a save.
 
 ## Character settings
 
-This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character).
+This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so is the third, [Fan Lich](undead-sorcerer-fan-lich.md).
 
 | Field | Value |
 |---|---|

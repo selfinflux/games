@@ -9,17 +9,7 @@ The stronger of the two Swarm characters **by calculation**: it beats the [Sword
 
 **"Fan Diviner READY Final Hotkeys 123"** (`Manual_35`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
 
-| Save | State |
-|---|---|
-| `Manual_29` Fan Diviner L20 MR10 Before Dialog | Level-ups finished, Swarm Size still 0 |
-| `Manual_30` Fan Diviner Size15 5Clones No Gear | After the opening dialog and one Swarm Clone cast |
-| `Manual_31` Fan Diviner All Gear Spells Before Rest | Gear on, spells chosen, not rested |
-| `Manual_32` Fan Diviner READY Buffed Swarm Feast | As 35, without the hotkeys |
-| `Manual_33` Fan Diviner Before Vavakia Quick Buffs On | Right before the test fight, for repeating it |
-| `Manual_34` Fan Diviner Vavakia Group Dead | After the won fight |
-| **`Manual_35` Fan Diviner READY Final Hotkeys 123** | **The one to play** |
-
-The Sword Saint's saves (`Manual_27` and `Manual_28`) were not touched.
+It is the only save of this character. The six earlier ones (`Manual_29` to `Manual_34`, from before the opening dialog to after the won fight) went to the Recycle Bin on 2026-12-22, because the owner asked for useless saves to be removed.
 
 ## How to play it
 
@@ -234,7 +224,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | Opponent | It needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 74 s | 21 s | Likely loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 150 s | 21 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 219 s | 18 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | never | 17 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 16 s | 29 s | Likely win |
 | [Undying Azata](azata-paladin.md) | 24 s | 434 s | Likely win with a lawful weapon |
@@ -244,7 +234,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 
 - **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 61% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
 - **Against a Lich,** one Feast of Blood hits most bodies for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies 30 to 40 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then the duel against the Wizard is even.
-- **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and only if his silence fails, he is ahead in 88% of the runs instead of 100%.
+- **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and if his silence fails too, he is still ahead in 99% of the runs.
 - **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body, he is ahead in 60% of the runs.
 
 ## Still open

@@ -245,7 +245,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 66 s | 14 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 86 s | 16 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 120 s | 16 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | 77 s | 16 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 47 s | 15 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 37 s | 16 s | Clear loss |
