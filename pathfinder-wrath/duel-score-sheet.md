@@ -280,11 +280,12 @@ How much gold a new character can spend has not been checked. The duel rules do 
 
 ## Not scored
 
-Looked at on 2026-12-22 and left out, because none can pass the Lich:
+Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 
 | Candidate | Why it is behind |
 |---|---|
 | Other Lich merges: Arcanist, Witch, Exploiter Wizard, Crossblooded Sorcerer, Overwhelming Mage | The same two spells decide, so they land close behind. Only an Undead-bloodline Sorcerer with all 20 levels has Incorporeal Form, open slots and a second full bloodline together. The Arcanist has flexible slots and metamagic at normal speed, but no Incorporeal Form, and he needs INT and CHA. The Crossblooded Sorcerer gets 1 power of the two bloodlines at each level, knows fewer spells and has −2 on Will saves. The Overwhelming Mage only adds spell penetration, which Feast of Blood does not need |
+| Geomancer (Undead bloodline) / Lich | Not behind but about equal: extra damage with every spell in 4 of 6 terrains, 3 feats less. Ahead of the undead Gold Dragon in 66% instead of 43% of the runs, and no verdict changes ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)) |
 | Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the areas of the first four; targeted spells come back from masks; no second life |
 | Dual-Cursed Oracle / Angel | Scored in the form of the [Angel Oracle](angel-oracle.md). War Sight rolls three dice for initiative and does not replace a fixed 20 |
 | Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the Azata's song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |

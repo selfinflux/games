@@ -10,7 +10,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 
 | | |
 |---|---|
-| Class | Sorcerer 20 (no archetype), Undead bloodline |
+| Class | Sorcerer 20 ([no archetype](#geomancer-or-no-archetype)), Undead bloodline |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Sorcerer spellbook; Arcane bloodline through Second Bloodline |
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
 | Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
@@ -40,6 +40,43 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 85% without the silence |
 
 Without their own duel both have 5.5 points in the [score sheet](duel-score-sheet.md#results). The Wizard is a little better against the Gold Dragon, the Sorcerer against the Divination Wizard Swarm and the [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon).
+
+### Geomancer or no archetype
+
+Compared on 2026-12-23. **Geomancer is the only archetype that could be better than the plain Sorcerer**, and only in the right terrain. It keeps the whole Undead bloodline, the Sorcerer spellbook and the Lich merge. It was not built or seen in game.
+
+| | Geomancer |
+|---|---|
+| Gives up | The 3 bloodline feats: Iron Will, Great Fortitude and Greater Spell Focus: Conjuration (−2 on Fortitude and Will, −1 on the DC of Tsunami) |
+| **Geomancy** | A free switch without a daily limit. While it is on, every spell he casts also deals 1d6 a spell level to all enemies within 30 feet of him: no save against the damage, no spell resistance, the undead included. He pays 1d8 HP a spell |
+| Favored Terrain | Up to +6 initiative in one terrain |
+| By the code | The burst is centered on himself, so a mask does not turn it back, and under Deadly Magic it silences too |
+
+What Geomancy does depends on the terrain of the area:
+
+| Terrain | Effect | Areas in the game files |
+|---|---|---:|
+| Abyss | Untyped damage; Fortitude or −2 on attacks, damage and spell DCs | 99 |
+| Urban | Bludgeoning damage; Fortitude or stunned for 1 round. Spells of level 8 heal instead: the file points to the Forest version | 61 |
+| Desert (the Threshold camp of Inevitable Excess) | Slashing damage; Reflex or blinded for 1d4 rounds | 47 |
+| Underground | Piercing damage; Reflex or unable to move for 1 round | 43 |
+| Forest | No damage: heals him and his allies for 1d6 a spell level | 51 |
+| Highlands | No damage: damage reduction of twice the spell level for 1 round | 16 |
+| None | Nothing | 72 |
+
+Kill clock with these changes, 2,000 runs a pair, all enemies in reach of the burst:
+
+| Opponent | No archetype is ahead | Geomancer in a terrain with damage | Geomancer elsewhere |
+|---|---:|---:|---:|
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 43% | **66%** | 43% |
+| Gold Dragon | 86% | **94%** | 86% |
+| The seven others | 100% | 100%, up to a quarter faster | 100% |
+
+- **The damage does it.** With only the initiative and no damage the results stay at 42% and 86%.
+- **No verdict changes:** 66% is still a close duel and 94% still a likely one, so his score and his place stay the same.
+- **Not worth rebuilding a finished character.** The archetype is fixed at level 1. For a new character who will fight in the Abyss, in a desert, in a city or underground it is the better pick.
+
+The other archetypes are behind: a Seeker with the Undead bloodline has no Incorporeal Form; Sage, Empyreal and Sylvan Sorcerers have a fixed bloodline of their own; a Nine-Tailed Heir learns no bloodline spells. Crossblooded and Overwhelming Mage are in the [score sheet](duel-score-sheet.md#not-scored).
 
 ## Character creation
 
@@ -314,6 +351,7 @@ Read on 2026-12-22 from Steam build 20212986 ([verification](duel-rules-and-mech
 | Data | What it supports |
 |---|---|
 | `Classes/Sorcerer/UndeadBloodline/`, `AddIncorporealDamageDivisor`, `IncorporealACBonus` | Incorporeal Form: 1 round per Sorcerer level, what it stops, the AC bonus; One of Us; bonus spells and feats |
+| `Classes/Sorcerer/Archetypes/`, `Geomancy*Buff`, `Geomancy*Ability7`, `BlueprintArea.Setting` | What each archetype removes and adds, the effect of Geomancy by terrain, the number of areas |
 | `Classes/Sorcerer/ArcaneBloodline/`, `Mythic/MythicAbilities/SecondBloodline.jbp` | Arcane Apotheosis, School Power, New Arcana, the bonded object; the whole second bloodline |
 | `AbilityData.RequireFullRoundAction` | Metamagic makes a spontaneous standard cast a full-round action; free and quickened casts and rods do not |
 | `Spellbook.SpendInternal`, `MetamagicBuilder.SetHeightenLevel`, `RuleCollectMetamagic.AddMetamagic` | A slot fits only spells of exactly its level; Heighten Spell up to level 10; a spell takes a metamagic feat only if its level plus the ordinary cost is at most 10 (Tsunami: Bolster yes, Empower no) |
