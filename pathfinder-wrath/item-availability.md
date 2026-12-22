@@ -1,6 +1,6 @@
 # Item availability in one normal playthrough
 
-How many copies of each item the four duel builds use can be obtained in one normal run of the whole game. The [equipment rule](duel-rules-and-mechanics.md#equipment-access) caps every loadout at these numbers.
+How many copies of each item the duel builds use can be obtained in one normal run of the whole game. The [equipment rule](duel-rules-and-mechanics.md#equipment-access) caps every loadout at these numbers.
 
 Counted from the blueprints of Steam build 20212986 on 2026-12-21: every vendor table, container, dialog reward, crusade reward and unit that holds each item was found by its blueprint ID, and each source was placed by its area or vendor.
 
@@ -20,7 +20,7 @@ Counted from the blueprints of Steam build 20212986 on 2026-12-21: every vendor 
 | Razmir's Mask | 1 | 1 | A Dance of Masks, Razmir's palace. **Either** the mask **or** Razmir's Ring: "I'll take the mask" or "I won't touch the mask" |
 | Sin Mage's Staff | 1 | 1 | A Dance of Masks, Razmir's dungeon (two container entries list it; only one is counted) |
 | Wind Breath | 1 | 1 | Drop: Villodus, Greybor's Act 4 quest |
-| Heartstone of the Night Hag Queen | 1 | 1 | A Dance of Masks, arena trophy |
+| Heartstone of the Night Hag Queen | 1 | 1 | A Dance of Masks, trophy of the arena's second tier |
 | Bane of Spirit | 1 | 1 | Broken Phylactery relic, Act 2 crusade event. **Either** the ring **or** the scythe |
 | Death's Consonant | 1 | 1 | Ancient Map relic, Act 3 crusade event. **Either** the heavy pick **or** the bardiche |
 | Engraved Lucky Bracers | 1 | 1 | Starting item. A Lich gives them up in the Darkest Ritual for the wrist phylactery |
@@ -117,6 +117,27 @@ Added later on 2026-12-22, when the owner asked for every empty slot to be fille
 
 Added by mistake and removed again: Ring of Imminent Demise 1 and Fencer's Gift 2, which do nothing with a heavy pick. Not added: Alkali Gloves, which exist only in the fifth DLC's campaign.
 
+## Items of the Azata Paladin and the Gold Dragon Wizard (2026-12-22)
+
+Counted for the [Undying Azata](azata-paladin.md) and the [Gold Dragon outline](gold-dragon-wizard.md) from the same blueprints, by the same rules. Read from the data; none of these was added to the test game.
+
+| Item | Main campaign | + Inevitable Excess | Where |
+|---|---:|---:|---|
+| **Indomitable Life** (banded mail) | 1 | 1 | Relic Plague, Act 3 crusade event. **Either** the armor **or** Plague of Madness. A quarterstaff has the same name; the build needs the armor |
+| **Bracers of Slaughter** | 1 | 1 | A Dance of Masks, trophy of the arena's last tier |
+| Boots of Outbreak | 1 | 2 | Act 3 vendor (`StreetRat_Chapter3VendorTable`); Inevitable Excess tailor |
+| Holy Devotee's Wrath | 1 | 2 | Virlong's vendor (Act 4); Inevitable Excess weapon vendor |
+| Aroden's Wrath (scabbard) | 1 | 1 | Main-campaign loot of the old crusaders (`PF2_OldCrusaders_Scabbard_ArodensWrathItem`) |
+| Radiance +6 | 1 | 1 | The sword Radiance after its last upgrade, in the Deskari fight in Iz |
+| Light of Valor (+5 holy axiomatic longsword) | 1 | 1 | A Dance of Masks: Issili's stock and the goblin vendor's. Counted once, because both may share one stock |
+| The Bound of Possibility | 1 | 1 | Forged by the Storyteller in Act 5; its form follows the mythic path |
+| Scroll of True Seeing | at least 6 | at least 6 | Containers: Sarkoris in Act 5 4, Worldwound market 1, a magic laboratory 1; also in the stock of `ArcaneScrollsVendorTableIV` |
+| Scroll of Death Ward | more than 6 | more than 6 | Vendors in Acts 1, 2, 3, 4 and 5; Gesmerha in Inevitable Excess |
+
+- **Bracers of Slaughter:** +10 armor bonus, all damage reduction ignored, +3d10 force damage on every weapon attack. That makes them better than Bracers of Armor +8 or the Engraved Lucky Bracers for any weapon build: 1 body of the Swarm and the Trickster should wear them too. The kill clock counts them there.
+- **Tome of Ancient Perfection** (1, Razmir's dungeon in A Dance of Masks): +4 inherent to all six ability scores. It helps every main character equally, so it is in none of the numbers.
+- **Swarm bodies need 6 Scrolls of Death Ward** for a duel against the Lich ([why](swarm-sword-saint.md#matchups)); the count covers that.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |
@@ -128,4 +149,4 @@ Added by mistake and removed again: Ring of Imminent Demise 1 and Fencer's Gift 
 
 The Swarm clones' Belts of Physical Perfection +6 (five) and Bracers of Armor +8 (six with the main) fit only with named enemy drops; from fixed sources there are 3 belts and 4 bracers.
 
-Everything else the four loadouts use fits: each build is a separate character, so one copy of each unique item per build is enough, and the Flawless items and the boots come from the Inevitable Excess part of the run. The [score sheet](duel-score-sheet.md) was redone with these loadouts: only the Trickster's total moved, from 5.8-6.2 to 5.6-6.0.
+Everything else the four loadouts use fits: each build is a separate character, so one copy of each unique item per build is enough, and the Flawless items and the boots come from the Inevitable Excess part of the run. The [score sheet](duel-score-sheet.md) uses these loadouts.

@@ -6,8 +6,10 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
 - [INT Sword Saint / Trickster](trickster-sword-saint.md)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md)
+- [Paladin / Azata](azata-paladin.md), the strongest build without the Swarm path
+- [Divination Wizard / Gold Dragon](gold-dragon-wizard.md), an outline of the runner-up
 
-The item-by-item comparison of these four is the [duel score sheet](duel-score-sheet.md).
+How the six compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 
 ## Duel rules
 
@@ -15,6 +17,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - **Real time with pause, nothing else.** Both players may pause and give orders whenever they want. The two main characters start about 10 metres apart.
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
 - Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
+- **A side has lost when its main character, its pets and its clones are all down.** That is the game's own rule (`GameOverController` counts the party and its pets). Summoned creatures with a timer do not count.
 - **No order that targets an enemy before contact.** A side that already has such an order running acts without its start delay ([start of the fight](#start-of-the-fight)), which would decide the duel before it begins.
 - **The kit is fixed before the opponent is known:** gear, prepared spells and feats are chosen for any opponent, not for this one. The [score sheet](duel-score-sheet.md) says separately what changes when an opponent prepares for exactly one build.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before contact with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts with its own cooldowns. A summon does not automatically interrupt a cast, hit or block a teleport.
@@ -22,7 +25,7 @@ The item-by-item comparison of these four is the [duel score sheet](duel-score-s
 - Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, and no ToyBox or other mod for the progression.
 - A Swarm must declare a fixed Swarm Size, a legal clone count and real gear for every clone.
 
-The start distance, the preparation rule and the item rule are the same as in the first version of this page; real time did not force a change there. The two bold rules about orders and kits are new.
+The start distance, the preparation rule and the item rule are the same as in the first version of this page; real time did not force a change there. The bold rules about defeat, orders and kits are new.
 
 ## Equipment access
 
@@ -120,7 +123,7 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 
 - Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count.
 - Natural 20s, automatic confirmation (Sword Saint Weapon Mastery), Dimension Strike and critical feats do not override it. Ordinary weapon damage still lands.
-- **Cloth of Heavy Fortification** (body slot, the default for all four builds once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity.
+- **Cloth of Heavy Fortification** (body slot, the default for every build here once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity.
 
 ## Last Stand and death effects
 
@@ -135,22 +138,29 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 1. A **death mark** (kill effects, an ability score at 0, vorpal), a forced kill, negative levels equal to the character level, or petrification: dead, unless Last Stand's guard holds.
 2. **Regeneration** that is not suppressed: the unit cannot die from damage, however far below 0 its HP is. It falls unconscious there, unless it has Ferocity.
 3. Last Stand's guard: conscious.
-4. Damage of at least HP + CON score: dead.
+4. HP below 0 by at least the CON score, for a mythic character by twice the CON score: dead.
 5. Below 0 HP: conscious with Ferocity, otherwise unconscious.
 
-- **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by at least 1 point of damage that carries the lawful alignment, for about one round. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from axiomatic weapons, a few class features that make weapons lawful, and lawful summons such as axiomites.
-- **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger removes that.
-- A performance ends at once when its singer is stunned, dazed, prone, helpless or in a pit. Without it, a singer far below 0 HP dies in the same moment.
+- **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from axiomatic weapons, a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
+- **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger, which the Freedom of Movement spell includes, removes that.
+- **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
+- **Trips and pits.** The Lich's Domain of the Hungry Flesh trips every round without a save; only immunity to the prone condition stops it (Boots of Outbreak). Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
 
 ## Bonus stacking
 
 - **Same type, no stacking:** enhancement (mask +8 with headband +8), luck (Foretell +2 with Engraved Lucky Bracers +1), morale (Greater Heroism with Heroic Invocation), armor (Mage Armor and Archmage Armor with Bracers of Armor), shield (Shield with Bone Shield).
 - **Stacking:** untyped (Sin Mage's Staff +6 INT, the Swarm's +19, Unrelenting Assault), dodge, and racial bonuses with each other (the game's default stacking list includes Racial). Different types add together: the mask's +8 enhancement, the staff's +6 untyped and Draven's Hat's +2 profane give INT +16.
-- **Damage reduction** does not add: Indestructible Bones' DR 10/— with Stoneskin's DR 10 is still DR 10.
+- **Damage reduction** does not add: Indestructible Bones' DR 10/— with Stoneskin's DR 10 is still DR 10. The exception is the mythic feat Mythic Armor Focus (Heavy Armor) — Endurance, whose DR stacks with everything.
 - Temporary HP from different sources do not add.
 - **Ring of Triumphant Advance** doubles morale bonuses only on the stats it lists (saves, attack, AC, damage, skills, ability scores, temporary HP, BAB). Initiative is not listed, so Wind Breath stays +4. Untyped bonuses are not doubled. The ring has no counted copy, so no build uses it now.
 - Two "initiative roll is a natural 20" features give one 20, not 40.
 - Fiery Body and Frightful Aspect are alternative body changes, not a pair.
+
+## Seeing through illusions
+
+- **Mirror Image** absorbs hits and near misses: with *n* images a hit strikes the real body only 1 time in *n* + 1. The attacker's True Seeing (or being blind) skips the images completely; blindsight does not. The check looks only at the attacker, so by the code it also works against a wearer of Razmir's Mask.
+- **Concealment** (Displacement, Blur, invisibility) is ignored inside the range of blindsight, for example from the Echolocation spell. True Seeing covers it as well.
+- A masked caster can renew Mirror Image every 6 seconds as the free spell. Without True Seeing that swallows almost every hit of a six-attack round.
 
 ## Physical immunity and force damage
 
@@ -166,13 +176,16 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 
 | Unit | Fixed die | Class bonus | Hare | INT (Lightning Draw) | DEX | Pickpocket | Improved Initiative + Mythic | Wind Breath | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Lich | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
+| Lich, Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
 | Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | **65** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | **62** |
 | Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | **57** |
 | Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | **76** |
 | Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | **69** |
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | **63** |
+| Azata Paladin | d20 | — | — | — | +4 | — | — | — | **d20 + 4** |
+
+Measured in game on 2026-12-22 with the better kit and the Accord of Balance: Swarm main 78, clones 73, 73, 72, 71 and 71. The Ring of Guiding Star (one copy, +4) puts the Gold Dragon Wizard at 66, ahead of the Aeon.
 
 The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 
@@ -189,6 +202,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 7. Regeneration together with Ferocity below 0 HP ([when a unit dies](#when-a-unit-dies)): by the code, the unit stays up and keeps fighting.
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
+10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
 
 Settled in game: six Swarm Feast auras each roll their own 19d6, with damage reduction subtracted from each roll ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)), and an ordinary rest fills a clone's arcane pool to the same cap as the main's (37 for every body at INT 45; [rest check](swarm-sword-saint-ie-character-plan.md#rest-check-2026-12-22)).
 
