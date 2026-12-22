@@ -2,6 +2,8 @@
 
 The short, practical page: what to press before a fight, in a fight and after a rest. It is written from the fight won on 2026-12-22 on Unfair ([fight log](swarm-sword-saint-ie-character-plan.md#won-fight-2026-12-22)). The build itself (feats, items, spells) is in the [guide](swarm-sword-saint.md); what each of the six bodies wears and has prepared is in the [character plan](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
+This is the page for the Sword Saint. The Divination Wizard Swarm is played differently: [Fan Diviner](swarm-diviner.md#how-to-play-it).
+
 Played in **real time with pause**. Turn-based mode (`T`) is not used.
 
 ## The idea

@@ -117,6 +117,25 @@ Added later on 2026-12-22, when the owner asked for every empty slot to be fille
 
 Added by mistake and removed again: Ring of Imminent Demise 1 and Fencer's Gift 2, which do nothing with a heavy pick. Not added: Alkali Gloves, which exist only in the fifth DLC's campaign.
 
+### Items for Fan Diviner
+
+Added on 2026-12-22 for the [Divination Wizard Swarm](swarm-diviner.md#gear). The character is a campaign of its own, so its items are counted from zero. "Copies" is what the clear sources of one playthrough give, Inevitable Excess and named drops included.
+
+| Item | Copies | Where | Added |
+|---|---:|---|---:|
+| Quarterstaff of the War Mage | 2 | Hidden Worldwound loot; drop: Axiomite caster mini-boss (Inevitable Excess) | 2 |
+| Dagger of the Betrayer | 1 | A Dance of Masks, carnival vendor | 1 |
+| Firestarter | 2 | Chapter 3 lich vendor; Inevitable Excess weapon vendor | 2 |
+| Robe of Determination | 3 to 4 | Alushinyrra chest (Act 4); Inevitable Excess tailor; drops | 3 |
+| Caster's Dream | 2 | Iz Heritage crusade project (caster variant); Inevitable Excess jeweler | 2 |
+| Amulet of Quick Draw | 3 | Alushinyrra loot; Rvany's stock (Act 4); Inevitable Excess jeweler | 3 |
+| Ring of Pyromania | 2 | Chapter 3 scroll vendor; Inevitable Excess jeweler | 2 |
+| Ring of Guiding Star | 2 | As in the table above | 2 |
+| Dinosaur Bone | more than 200 | Containers of fixed loot | 60 |
+| Diamond Dust | about 2,400 | As in the table above | 301 |
+
+Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spell Weaver 1 to 2, Swarmbane Clasp at least 7, Scroll of Tsunami 5 to 6 without random drops, Scroll of Clashing Rocks 8.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

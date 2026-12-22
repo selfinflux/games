@@ -1,8 +1,8 @@
 # Which class for the Swarm-that-Walks duel build?
 
-**No, the Sword Saint is not the strongest class for the Swarm path in a solo duel. A Divination Wizard 20 beats it.** Against the current Sword Saint the margin is clear (every simulated duel). Against a Sword Saint with every improvement found here it is still clear with sensible timing (94 to 100%) and shrinks to about 58 to 83% with poor timing. The Sword Saint stays the easiest strong Swarm build by a wide margin.
+**No, the Sword Saint is not the strongest class for the Swarm path in a solo duel. A Divination Wizard 20 beats it.** Against the current Sword Saint the margin is clear (every simulated duel). Against a Sword Saint with every improvement found here it is still clear with sensible timing (94 to 100%) and shrinks with poor timing: 58 to 83% in the first calculation, and 32% in the worst case with the numbers measured later in game ([rerun](#rerun-with-the-measured-numbers)). The Sword Saint stays the easiest strong Swarm build by a wide margin.
 
-These are paper results: read from the game files, then calculated. No duel between two Swarms has been played. The model decides more than the dice do, so read "100%" as "the model leaves the other side no way to win", not as certainty.
+**Built and tested on 2026-12-22:** the Diviner now exists in game as [Fan Diviner](swarm-diviner.md) and won the fight against the Vavakia group without losing a body. That was a fight against monsters. The duel results on this page stay paper results: read from the game files, then calculated. No duel between two Swarms has been played. The model decides more than the dice do, so read "100%" as "the model leaves the other side no way to win", not as certainty.
 
 Rules: [requirements and settings](requirements-and-settings.md), [duel rules](duel-rules-and-mechanics.md). Solo PvP, real time with pause, 10 metres, level 20 / MR10, one playthrough's items for all six bodies. This page keeps the Swarm path fixed and changes only the class. Builds without the Swarm path are not compared here.
 
@@ -36,7 +36,7 @@ All percentages are calculated: 400 to 500 simulated duels per pair, assumptions
 | What is not copied | Items, buffs, the content of prepared slots, custom metamagic versions | Read |
 | Prepared casters | Every clone must memorize its own spells and make its own Selective or Quickened versions, then rest | Read; the same as for the Magus clones |
 | Spontaneous casters | Slots are there after a rest, nothing to memorize | Read |
-| Level-9 spells, metamagic | Nothing in the path or in Swarm Form or Swarm Feast blocks casting | Read; not seen in game with a level-9 caster |
+| Level-9 spells, metamagic | Nothing in the path or in Swarm Form or Swarm Feast blocks casting | Read; **seen in game** on 2026-12-22 |
 | Do they cast on their own | No. Only one personal ability without variants can be automatic, so every area spell is an order by hand | Read |
 | Animal companions | Never multiplied: a clone counts as a pet itself, and the game gives a pet no pet | Read |
 | Last Stand | Each body has its own, once a day | Read in the save; **held in game** ([evidence](#new-evidence-from-the-combat-log)) |
@@ -133,7 +133,27 @@ Monte Carlo of six bodies against six, in steps of 0.05 seconds, 400 to 500 duel
 | **No Last Stand on either side** | 4% | **83%** | 14% |
 | No Last Stand, against the current Sword Saint | 100% | 0% | 0% |
 
-So the answer depends on three things: that Last Stand works on clones, which the log now supports, that the player times the second volley, and that the area spells reach most of the enemy bodies. Poor timing and poor reach together hand the win to the improved Sword Saint; the current Sword Saint loses in every tested case. Without Last Stand the improved Sword Saint wins because it acts first and opens with six Tsunami scrolls: again the caster's weapon, not the pick.
+### Rerun with the measured numbers
+
+On 2026-12-22 the simulation was run again with the HP, saves, initiative, spell DCs and level-9 slots of the real character, with Accord of Balance taken off (1,000 duels per row). The first calculation had assumed DC 43 for every body; the game shows 48 to 51 on the main and clones 1 to 3 and 43 on clones 4 and 5. DR was already handled the way the combat log shows it: save first, DR after.
+
+| Case, against the improved Sword Saint | Diviner | Sword Saint | Nobody |
+|---|---:|---:|---:|
+| Normal play, scrolls used first or saved | 100% | 0% | 0% |
+| Never waits for the Last Stands to end | 99% | 1% | 0% |
+| Only one plain spell per body per round | 100% | 0% | 0% |
+| Area spells reach 50% of the bodies | 89% | 2% | 9% |
+| Area spells reach 50% and the caster never waits | 76% | 13% | 11% |
+| No Last Stand on either side | 99% | 1% | 0% |
+| One plain spell, DC 8 lower, always acting last | 93% | 7% | 0% |
+| DR 20 instead of 10 on both sides | 100% | 0% | 0% |
+| **All casters fire when the first Last Stand ends** | **32%** | **68%** | 1% |
+
+Against the Sword Saint as built the Diviner wins 97 to 100% in every case that was run again.
+
+The ranking stands and most cases got better, but one got worse. With these numbers the enemy's Last Stands start about 1.4 seconds apart, not 0.1. A second volley fired as one block at the first one that ends hits bodies that are still protected, and is wasted. **So stagger the second volley**, or simply keep casting: even never waiting wins 99%.
+
+So the answer depends on three things: that Last Stand works on clones, which the log now supports, that the player times the second volley, and that the area spells reach most of the enemy bodies. Poor timing and poor reach together hand the win to the improved Sword Saint; the current Sword Saint loses in every tested case. Without Last Stand the improved Sword Saint won in the first calculation, because it acts first and opens with six Tsunami scrolls. With the measured numbers the Diviner wins that case too: it has more HP and better saves than assumed.
 
 ## Against the single builds
 
@@ -149,7 +169,7 @@ Every Swarm beats all three on paper. The Diviner is much better against the Aeo
 
 ## Divination Wizard Swarm: the build
 
-Picks and prerequisites are read from the game files; the exact character has not been created in game.
+The character was created in game on 2026-12-22. **Its real picks, gear, prepared spells, buffs and hotkeys are on [its own page](swarm-diviner.md), which wins where the two differ.** This section is the plan it was built from; the feat table is corrected.
 
 | Field | Choice |
 |---|---|
@@ -185,8 +205,8 @@ Total cost 25.
 | 9 | Great Fortitude | — |
 | 10 | — | **Greater Spell Focus: Conjuration** |
 | 11 | Combat Casting | — |
-| 13 | Spell Specialization: Greater Dispel Magic | — |
-| 15 | Extend Spell | **Quicken Spell** |
+| 13 | Spell Focus: Abjuration (needed for the next one) | — |
+| 15 | Spell Specialization: Dispel Magic, Greater | **Quicken Spell** |
 | 17 | Lightning Reflexes | — |
 | 19 | Iron Will | — |
 | 20 | — | Empower Spell |
@@ -225,7 +245,7 @@ Total cost 25.
 
 Initiative: 20 fixed (Wizard 20) + 10 Forewarned + 4 familiar + 2 Pickpocket + 4 Improved Initiative + 10 Improved Initiative (Mythic) + 17 DEX + 6 Inspirational Leader, and 4 from Wind Breath or the ring.
 
-### Prepared spells, each body
+### Prepared spells, each body (plan)
 
 | Level | Slots used |
 |---:|---|
@@ -237,7 +257,9 @@ Initiative: 20 fixed (Wizard 20) + 10 Forewarned + 4 familiar + 2 Pickpocket + 4
 
 About 4 level-9 area spells per body are used in one duel (22 for the whole side, calculated), so there is a reserve.
 
-### Gear
+### Gear (plan)
+
+The real gear is better than this plan: two Quarterstaffs of the War Mage, a Dagger of the Betrayer, three Robes of Determination and the Heartstone of the Night Hag Queen raise the DCs ([full table](swarm-diviner.md#gear)).
 
 | Item | Copies | Who |
 |---|---:|---|
@@ -256,7 +278,7 @@ Nothing here is above the counts in [item availability](item-availability.md). T
 ## How to play it
 
 1. **Preparation.** Create the clones first. Equip each one, make the Selective and Quickened versions in each spellbook, memorize, rest. Then buff: Fiery Body, Foresight, Mind Blank, Stoneskin, Protection from Energy, Communal and the short ones last. Swarm Feast on for all six.
-2. **Start.** Pause. Give every body Selective Tsunami towards the enemy group as its standard action. Clones 1 to 4 also cast a second one through the Quicken rod, the main casts one free through the mask. Main and clone 5 use the Grandmaster's Rod on the standard cast.
+2. **Start.** Pause. Give every body Selective Tsunami as its standard action, clicked on the **ground** at the enemy group (a click on an enemy does nothing). Clones 1 to 4 also cast a second one through the Quicken rod, the main casts one free through the mask. Main and clone 5 use the Grandmaster's Rod on the standard cast.
 3. **Second 6 to 8.** The first volley and the first Feast tick drop the enemy bodies to 1 HP. **Now stop casting damage**: Last Stand makes them unkillable for 12 seconds. Move out of their aura with Dimension Door, or dispel, or simply wait.
 4. **Second 16 to 18.** Start the second volley so that it lands just after the 12 seconds end. One caster aims at the first Last Stand that ends, the rest at the moment when three or more have ended.
 5. **Spread matters on both sides.** Own bodies standing together are all hit by an enemy Tsunami, and enemy bodies that spread out cost the most casts.
@@ -299,19 +321,19 @@ Read from the log of the lost Dominator fight and the later fights of 2026-12-22
 
 ## Not checked, and the test that settles it
 
+Settled by the [test fight](swarm-diviner.md#test-fight-the-vavakia-group) and the level-ups of 2026-12-22: Selective spares the own clones; a body with a Quicken rod casts more than one spell in a round; Meteor Swarm is on the level-up list. Tsunami also pushes its targets away, which can carry them out of Swarm Feast.
+
 | Open point | Effect if wrong | Test in game |
 |---|---|---|
-| Do Tsunami and Meteor Swarm with Selective spare the own clones? | The build needs careful aiming | Cast one next to the clones, read the log |
-| Do a standard, a quickened and the mask's free spell run at the same time? | If one after the other: Diviner still 98% | Give all three on one pause, compare the times in the log |
-| Can Meteor Swarm be learned at a level-up in Inevitable Excess? | Tsunami alone still wins | Look at the Wizard level-9 list at level 17 |
-| Does Last Stand end after 12 seconds on a clone, and does the clone then die? | Without Last Stand the improved Sword Saint wins | Let a clone take lethal damage twice in a hard fight and read the log |
+| Does the mask's free spell run at the same time as a standard and a quickened one? | If one after the other: Diviner still 98 to 100% | Give all three on one pause, compare the times in the log |
+| Does Last Stand end after 12 seconds on a clone, and does the clone then die? | The timing of the second volley depends on it | Let a clone take lethal damage twice in a hard fight and read the log |
 | Do the clones live on when the main dies? | Focusing the main would decide every mirror | No removal found in the code; needs a fight in which the main dies |
 | Does Dimension Door, Mass take all five clones? | Only the moving variant suffers | Cast it with the group close together |
 | Does the mask make a scroll free? | The Sword Saint loses one of seven opening scrolls | Read a scroll with the mask on |
 | How well can a player spread six bodies against area spells? | At 50% reach the Diviner drops to 80 to 86% | Only a real duel shows it |
 | Can Scroll of Tsunami be crafted? | More scrolls for the Sword Saint | Camp crafting list with a Wizard who has Scribe Scroll |
 
-The cheapest useful test is a new Diviner in Inevitable Excess at level 20 / MR10 against the same Vavakia group: it shows Selective, the three casts per round and the clones' spellbooks in one fight.
+The test proposed here, a new Diviner against the Vavakia group, was done on 2026-12-22 and won ([result](swarm-diviner.md#test-fight-the-vavakia-group)).
 
 ## Sources
 

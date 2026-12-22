@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Swarm Sword Saint](swarm-sword-saint.md) at 8.0-8.4 ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is a Swarm. By calculation the strongest class for it is the [Divination Wizard](swarm-diviner.md) ([comparison](swarm-class-comparison.md)); the [Swarm Sword Saint](swarm-sword-saint.md), 8.0-8.4 on the [score sheet](duel-score-sheet.md), is the one that is easy to play.
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
 - **Everything important is written down here, body by body:** gear, numbers, prepared spells, buffs, switched-on abilities and level picks of the main and of each clone.
@@ -25,9 +25,9 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The duel pages were first written for turn-based fights; their rules, turn plans and scores are being redone for real time on the branch `best-non-swarm-build`, and until that is merged their order is provisional.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). It is now **"Fan Swarm READY Auto Arcane Accuracy"**; when the setup changes, make a new one and say which save is the latest.
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint and **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its saves](swarm-diviner.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of this character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
-- **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)).
+- **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Mods:** keep the used ones up to date and remove those that are not needed.
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
@@ -66,6 +66,8 @@ After the update of Buff It 2 The Limit its files were compared with the downloa
 **Other mods:** none is needed. Two are useful but optional: **ModFinder**, a separate program that shows and installs updates for mods, and **Quick Cast**, a movable panel for casting spells from all bodies. Do not add Tabletop Tweaks or other rule and bug-fix mods to this character: they change feats, stacking and items, so the numbers here would no longer hold, and some can no longer be removed from a save.
 
 ## Character settings
+
+This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character).
 
 | Field | Value |
 |---|---|
