@@ -8,6 +8,8 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **The character in the test game:** [Swarm Sword Saint — how to play it](pathfinder-wrath/swarm-sword-saint-how-to-play.md) has the checklists for after a rest, before a fight and in a fight; [current setup](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) lists the gear, numbers and prepared spells of all six bodies, and [buff groups](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) what each buff button casts.
 
+**Strongest by calculation, and tested against monsters:** [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination Wizard 20 on the same Swarm path. It has its own page with the save, how to play it, and all gear, spells and buffs. Why it ranks above the Sword Saint Swarm: [class comparison](pathfinder-wrath/swarm-class-comparison.md). It is harder to play and not in the score table below yet.
+
 ## Solo duel builds
 
 | Place | Build | Core | Initiative with listed gear | Score | Guide |
