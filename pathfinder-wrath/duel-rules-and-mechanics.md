@@ -15,7 +15,7 @@ How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md
 
 ## Duel rules
 
-- All DLC. Character level 20 and MR10 (a Legend uses its level-40 progression).
+- All DLC. Character level 20 and MR10 (a [Legend](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter) uses its level-40 progression).
 - **Real time with pause, nothing else.** Both players may pause and give orders whenever they want. The two main characters start about 10 metres apart.
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
 - Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
@@ -102,7 +102,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 | Corrupt Magic, targeted Greater Dispel Magic, Absolute Death, Disintegrate, Hellfire Ray, power words, touch spells | Areas placed **on the ground**, cones and lines, bursts around the caster (Zero State, Dictum) |
 | Areas that were **clicked on the wearer** (seen in game with Glitterdust) | The same area clicked on the ground beside the wearer (seen in game) |
 | Breath weapons that were **clicked on the wearer** (seen in game: the breath of a Vavakia came back at it) | A breath weapon aimed at the ground beside the wearer |
-| Kinetic blasts, and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
+| Kinetic blasts, the Charged Ammunition of a Kinetic Sharpshooter included (by the code), and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
 | Sub-casts aimed at the wearer by a larger spell | Weapon attacks, auras such as Swarm Feast |
 
 - **Source:** a quest choice in the A Dance of Masks DLC; Razmir's Ring is the alternative reward.

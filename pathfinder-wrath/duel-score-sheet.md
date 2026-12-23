@@ -26,6 +26,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **What the first place rests on:** Deadly Magic. If it does not silence, the Angel is even with him (50%) and the Gold Dragon is ahead in 95% of the runs.
 - **Places 2 to 5 are close together.** The Wizard Lich, the Gold Dragon, the Angel and the Sword Saint Swarm lie within half a point of the 7; one or two duels judged differently change their order.
 - **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it turns the close duel with the Gold Dragon into a likely win and gives the Sword Saint 6.1 instead of 5.0. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Angel and the Azata.
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of six Legends scores 5.3 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 9.3 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
@@ -213,6 +214,53 @@ Each build was tried with and without it, one at a time, while the others kept t
 
 If the Swarm and the Aeon wore it too, no place would change. What it costs is in the numbers: about 7 AC for the Gold Dragon, 14 for the undead one and 4 for the Angel, a slower walk, and 35% failure on spells from an arcane class book. The command line takes the wearers as `armor=`, for example `node kill-clock.js 4000 armor=none`.
 
+### Legends and the Kinetic Sharpshooter
+
+Calculated on 2026-12-24 as guests: each meets all eight seats of the field, so their score is points ÷ 8 × 10, with 1,500 runs a pair. The check run is the same duel without the [Living Fortress](#living-fortress), which all of them except the Legend Sorcerer wear. **None of them is ahead of the Undead Sorcerer / Lich.** Their inputs are estimates, meant to be at the upper end of what the rules allow, not finished builds: no level-by-level route exists and nothing was tested in game. That makes a lost duel here a safe result and a won one a rough result.
+
+| Guest | Against the Sorcerer Lich | Against the Wizard Lich | Points in 8 duels | **Score** |
+|---|---|---|---:|---:|
+| Legend: Kinetic Sharpshooter 20 / Paladin 20 | 20%, 23 against 18 s | 6%, 24 against 15 s | 4.25 | **5.3** |
+| Legend: Sword Saint 20 / Paladin 20 | 0%, 46 against 19 s | 5%, 42 against 22 s | 3.75 | **4.7** |
+| Legend: Ranger 20 / Paladin 20, archer | 15%, 25 against 18 s | 2%, 30 against 15 s | 3.5 | **4.4** |
+| Legend: Bloodseeker / Cleric 20, undead in Carrion Form | 2%, 363 against 29 s | 67%, 66 against 134 s | 3.5 | **4.4** |
+| Legend: Undead-bloodline Sorcerer 20 / Bloodseeker, undead in Carrion Form, with Incorporeal Form | 0%, never against 124 s | 55%, 134 against 128 s | 2.5 | **3.1** |
+| Legend: Cleric 20 and 20 levels that raise the same book | 0%, 68 against 22 s | 0%, 43 against 15 s | 2.25 | **2.8** |
+| Kinetic Sharpshooter 20 / Aeon | 0%, 51 against 17 s | 0%, 46 against 14 s | 1.75 | **2.2** |
+
+The first number is how often the guest is ahead, then the seconds the guest needs against the seconds the Lich needs. Points against the whole field:
+
+| Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Legend Sharpshooter | 0.25 | 0.25 | 0.25 | 0.75 | 0 | 1 | 0.75 | 1 |
+| Legend Sword Saint | 0 | 0 | 0.25 | 0.5 | 0 | 1 | 1 | 1 |
+| Legend Archer | 0.25 | 0 | 0.25 | 0.75 | 0 | 1 | 0.25 | 1 |
+| Legend Bloodseeker / Cleric | 0 | 0.5 | 0 | 0 | 0 | 1 | 1 | 1 |
+| Legend Sorcerer | 0 | 0.5 | 0 | 0 | 0 | 0 | 1 | 1 |
+| Legend Cleric | 0 | 0 | 0 | 0.25 | 0 | 0 | 1 | 1 |
+| Kinetic Sharpshooter / Aeon | 0 | 0 | 0 | 0 | 0 | 0 | 0.75 | 1 |
+
+**What a Legend gets and gives up** (read from the files and the code):
+
+- Character level 40 instead of 20, at most 20 levels in one class, and +4 to all six ability scores. The spell tables go up to caster level 40 and give two slots of level 10 there. A main character still gets at most 3 extra attacks from the base attack bonus.
+- The path is offered right after Mythic Hero 2 and removes everything from MR3 on. What stays is 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no second life, no free full heal.
+- About 600 to 700 HP do not make up for that. Feast of Blood allows no save, and the Sorcerer Lich needs 18 to 22 seconds for a living Legend.
+- Caster level 40 does not help against a Lich. The spells without a damage cap (Destruction, Finger of Death, Wail of the Banshee: 400) are death effects, to which undead, the Swarm, the Azata and the Aeon are immune.
+- A Legend with ten Bloodseeker levels can turn undead and ignore Feast of Blood, but Deadly Magic silences him. If the silence failed, the Bloodseeker / Cleric would have 24% against the Sorcerer and 86% against the Wizard. The Bloodseeker / Sorcerer survives longest of all, 124 seconds, but cannot kill the Sorcerer Lich.
+
+**Why the Kinetic Sharpshooter fails:**
+
+- **His charged bolts come back.** Charged Ammunition is not a weapon attack but an ability cast at its target (`RuleCastSpell`), so [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) sends it back, and every main character in the field wears the mask. Only clones, pets and summons can be hit.
+- **It is one attack roll per use.** A round holds one blast, a second one with Quicken metakinesis, and a third with Greater Aeon's Bane, not a full attack.
+- **What does reach a mask wearer** is the Cloud infusion, placed on the ground: no save and no spell resistance, but half of the blast's damage, about 129 when empowered and maximized. The clock counts all of it as energy, although half is physical, in his favor. A Feast of Blood deals 313 to 456. Elemental Barrage does not add to it, because it only works with spells.
+- **Without any mask in the field** (`no-masks`) he would still lose to both Liches: 19% against the Sorcerer and 0% against the Wizard.
+- **On the Gold Dragon path** the breath (375) is stronger than any of his blasts, so the [Wizard](gold-dragon-wizard.md) uses that path better.
+- **His best use is as a Legend:** a full volley with Smite Evil and one quickened Cloud a round, which gives the best Legend of the six. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
+
+**Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Legend Sharpshooter is even with the Sorcerer Lich (50%), the archer has 42% and every other guest at most 13%.
+
+The commands are `node kill-clock.js 1500 guests` for all of them and, for one pair, for example `node kill-clock.js 1500 only=LegendSharpshooter-Sorcerer`. The guests do not change the main table.
+
 ### Inputs
 
 | Build | HP and recovery | Damage | Protection |
@@ -343,11 +391,10 @@ Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 | Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the areas of the first four; targeted spells come back from masks; no second life |
 | Dual-Cursed Oracle / Angel | Scored in the form of the [Angel Oracle](angel-oracle.md). War Sight rolls three dice for initiative and does not replace a fixed 20 |
 | Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the Azata's song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |
-| Sword Saint / Mutation Warrior through Trickster to Legend | Legend is offered only right after Mythic Hero 2 and removes the mythic levels; very high initiative, no second life |
 | Sword Saint / Gold Dragon | The same breath, but without the Wizard's 9th-level spells. Its best form, with ten Bloodseeker levels, is calculated as the [undead Gold Dragon](#the-undead-gold-dragon) |
 | Ghost Rider 14 (Cavalier) in front of any path | The only other regeneration a player can have. Spiritual Bond has no counter, but the mount pays for it: every hit that would take the rider below 1 HP comes out of the mount's 200 to 300 HP, and the same areas hit the mount. One more life for 14 class levels |
-| Kineticists | Blasts and the damage of a kinetic blade come back from masks |
+| Other Kineticists | Blasts and the damage of a kinetic blade come back from masks. The [Kinetic Sharpshooter](#legends-and-the-kinetic-sharpshooter) is calculated |
 | Devil, taken at MR8 on top of Azata or Aeon | Keeps the Azata's song but loses Incredible Might and the last superpower; its own powers are targeted or mind-affecting |
 | Other classes with the Azata's song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
 
-These verdicts come from reading path features, spell lists and item effects; none of these builds was put through the kill clock.
+These verdicts come from reading path features, spell lists and item effects; none of these builds was put through the kill clock. Six Legends and the Kinetic Sharpshooter were, on 2026-12-24 ([results](#legends-and-the-kinetic-sharpshooter)).

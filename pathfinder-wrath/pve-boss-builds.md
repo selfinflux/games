@@ -119,7 +119,7 @@ Let the party apply its communal buffs and place Guarded Hearth when available. 
 
 A ranged PvE boss-damage reference that expects allied buffs and a front line. Use post-racial **STR 9, DEX 19, CON 18, INT 10, WIS 10, CHA 7**. Pre-racial 9/17/18/10/10/7 costs -1+13+17+0+0-4 = 25; put Human's +2 in DEX. All five level increases go into DEX, reaching 24 before equipment. Choose Pickpocket. Prioritize Perception and Stealth; allocate other skills within the class's available ranks rather than promising four maxed skills with INT 10.
 
-Charged Ammunition uses the equipped ranged weapon's attack and critical profile. Select **Heavy Crossbow** for the weapon feat chain; Kinetic Blast versions do not replace those weapon selections. Budget one Charged Ammunition blast per round until an actual combat log demonstrates an additional blast. Blue Flame is the energy composite option that targets Touch AC and checks Spell Resistance; Air supplies a physical option against ordinary AC without that energy-blast SR check.
+Charged Ammunition uses the equipped ranged weapon's attack and critical profile. Select **Heavy Crossbow** for the weapon feat chain; Kinetic Blast versions do not replace those weapon selections. By the code Charged Ammunition is one attack roll per use, not a full attack: budget one blast per round, and a second one only with Quicken metakinesis (level 13). It is not a duel build: Razmir's Mask sends the bolts back ([calculation](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter)). Blue Flame is the energy composite option that targets Touch AC and checks Spell Resistance; Air supplies a physical option against ordinary AC without that energy-blast SR check.
 
 ### Natural feat, element and infusion progression
 

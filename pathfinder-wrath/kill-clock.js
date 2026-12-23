@@ -8,6 +8,8 @@
 //        armor=Angel,Dragon,Carrion is the default: who wears the Living Fortress (one copy a playthrough, so only the main character).
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
+//        guests prints the guests against the whole field instead of the table: six Legends (LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
+//        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
 //        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
@@ -44,6 +46,8 @@
 //                             no-rebirth        the Angel does not come back 1 round after her death
 //                             radiant-ground    the Angel stands in her own Radiant Ground from the start
 //                             no-zero-state     the Aeon casts no Zero State
+//         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
+//                             strong-guests     30% more HP and 25% more damage for every guest
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
 //         about everybody     favored-class     the 20 HP of the favored class for every build whose HP were added up by hand (the Swarms were read in game and have them)
 //                             no-boots          only the Azata and the Swarms can stop a knock-down (nobody else has Boots of Outbreak or Freedom of Movement):
@@ -97,6 +101,23 @@ const MAIN = {
   Diviner: () => diviner(DIVINERS[0]),
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
+// Guests: candidates without a seat in the field, with estimated inputs at the upper end of what the rules allow. One that loses here loses with an exact build too.
+// A Legend has 40 character levels, but 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no second life.
+const MORE_HP = CHECK.has('strong-guests') ? 1.3 : 1, MORE = CHECK.has('strong-guests') ? 1.25 : 1;
+const LEGEND = { temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, evasion: true, trueSeeing: true, drW: 5, drO: 5, potions: 6 };
+const GUESTS = {
+  LegendMelee: () => ({ ...LEGEND, init: 70, hp: 700, sv: { F: 50, R: 46, W: 46 }, ac: 62 }), // Sword Saint 20 / Paladin 20
+  LegendArcher: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60 }), // Ranger 20 / Paladin 20
+  LegendSharpshooter: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60 }), // Kinetic Sharpshooter 20 / Paladin 20
+  // Slayer (Bloodseeker) 10 and more / Cleric 20: undead against a Lich, through Carrion Form
+  LegendPriest: () => ({ ...LEGEND, init: 40 + d20(), hp: 640, images: 5, evil: true, drW: 0, drO: 0, sv: { F: 46, R: 40, W: 48 }, ac: 58, gm: GM, rods: QUICK, heals9: 8, concentration: [50, 9] }),
+  // Undead-bloodline Sorcerer 20 / Slayer (Bloodseeker) 10 and more: undead through Carrion Form as well, with Incorporeal Form, but no Feast of Blood, no Restore Undead and no Deadly Magic
+  LegendSorcerer: () => ({ ...LEGEND, init: 45 + d20(), hp: 605, temp: 40, evil: true, potions: 0, sv: { F: 44, R: 40, W: 40 }, ac: 60, incorporeal: true, formEnds: 112, spontaneous: true, restores: 0, deadly: 0, gm: GM, rods: QUICK, s7: 0, s8: 0, s9: 6, s10: 0, runes: 14, slows: 0, waveDC: 40, cl: 20 }),
+  // Cleric 20 / 20 levels that raise the same book: caster level 40, so Destruction deals 400 and the kill words slay
+  LegendCleric: () => ({ ...LEGEND, init: 45 + d20(), hp: 600, images: 5, drW: 0, drO: 0, sv: { F: 46, R: 40, W: 50 }, ac: 58, gm: GM, rods: QUICK, heals9: 8, destructions: 8, words: 10, concentration: [50, 9] }),
+  // Kinetic Sharpshooter 20 / Aeon: 3 blasts a round with Greater Aeon's Bane. A blast is no spell: silence, spell failure and concentration do not matter
+  Sharpshooter: () => ({ init: 35 + d20(), hp: 400, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 42, R: 34, W: 28 }, evasion: true, ac: 50, trueSeeing: true, novas: 3, zeroStates: CHECK.has('no-zero-state') ? 0 : 2, sevens: 2 }),
+};
 // Swarm clones: initiative, attacks per 6 s, damage per hit, Fortitude, Reflex, Will, Evasion, AC, fire immunity
 const CLONES = CHECK.has('small-kit')
   ? Array(5).fill([69, 4, 43, 30, 30, 28, false, 64, false])
@@ -114,8 +135,9 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4 };
-const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner'];
+const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
+const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
+const MELEE = ['Azata', 'Trickster', 'Swarm', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
 // The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone, 50 the aura of Swarm Feast (only counted between two Swarms).
@@ -133,6 +155,7 @@ const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
 // ac: Dexterity counts for 1 point at most, no Canny Defense, full plate instead of Bracers of Armor or Archmage Armor. saves: the Haramaki of Divine Guidance goes.
 // fails: 35% of the spells from an arcane class book are lost, slot and action included. Divine spells and those of a separate mythic book (Dragon, Aeon, Trickster) do not fail; neither does a breath.
 const WEARING = { Angel: { ac: -4 }, Dragon: { ac: -7, fails: true }, Carrion: { ac: -14 }, Swarm: { ac: -16, saves: -4 }, Diviner: { saves: -4, fails: true }, Aeon: { ac: -7, fails: true }, Trickster: { ac: -14 }, Sorcerer: { ac: -7, fails: true }, Lich: { ac: -7, fails: true } };
+const ARMORED_GUESTS = ['LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
 const fizzles = b => b.fails && rnd() < 0.35;
 
 // ---------- life, damage and saves ----------
@@ -204,7 +227,8 @@ function hurt(u, amount, how, t) {
 
 // ---------- one duel ----------
 function side(build) {
-  const main = { build, main: true, ...MAIN[build]() };
+  const main = { build, main: true, ...(MAIN[build] || GUESTS[build])() };
+  if (GUESTS[build]) { main.hp *= MORE_HP; main.fortress = ARMORED_GUESTS.includes(build) && !ARMOR.has('none'); }
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
   if (ARMOR.has(build) && WEARING[build]) {
     const { ac = 0, saves = 0, fails = false } = WEARING[build];
@@ -222,7 +246,7 @@ function side(build) {
     Object.assign(b, { lastStand: b.pet ? 'none' : 'ready', queue: [], round: 0, tick: 0, inPit: 0, edict: 0, trickFate: b.trickFate || 0, suppressed: 0, silenced: 0 });
   }
   for (const s in main.sv) main.sv[s] += Math.round(between(-3, 3));
-  return { build, main, bodies, power: spread(), kiting: rnd() * (main.fortress ? 2 / 3 : 1) }; // heavy armor: speed 20 instead of 30
+  return { build, main, bodies, power: spread() * (GUESTS[build] ? MORE : 1), kiting: rnd() * (main.fortress ? 2 / 3 : 1) }; // heavy armor: speed 20 instead of 30
 }
 
 const down = s => (CHECK.has('main-only') ? s.main.dead : s.bodies.every(b => b.dead));
@@ -236,7 +260,7 @@ function duel(first, second) {
     // Magic Nullification: immune to spells, but its own spell buffs (True Seeing, Death Ward) are gone
     if (me.build === 'Swarm' && !CHECK.has('no-nullification') && (foe.build === 'Angel' || (CHECK.has('nullification') && CASTERS.includes(foe.build)))) for (const b of me.bodies) Object.assign(b, { nullified: true, trueSeeing: false, images: 0, noNegative: false });
   }
-  for (const me of [X, Y]) if (me.build === 'Carrion' && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, potions: 0 });
+  for (const me of [X, Y]) if (['Carrion', 'LegendPriest', 'LegendSorcerer'].includes(me.build) && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, potions: 0 });
   // Start delay by place in the order: 1 + 5k / (N - 1) seconds
   order.sort((p, q) => q[0] - p[0]).forEach(([, b], k) => { if (b) { const s = 1 + 5 * k / (order.length - 1); Object.assign(b, { start: s, standard: s, swift: s, free: s, move: s }); } });
   const units = [...X.bodies, ...Y.bodies], supernovas = [], domains = [];
@@ -302,7 +326,7 @@ function duel(first, second) {
   function strike(b, number) {
     const me = b.side, foe = me.foe, target = focus(foe);
     if (target.inPit > t || target.dead) return;
-    if (CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
+    if (!['LegendArcher', 'LegendSharpshooter'].includes(me.build) && CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
     if (target.images > 0 && !b.trueSeeing && rnd() < target.images / (target.images + 1)) { target.images--; return; }
     if (target.displaced && !b.trueSeeing && rnd() < 0.5) return;
     const bracers = me.build === 'Azata' || me.build === 'Trickster' || (me.build === 'Swarm' && b.main); // Bracers of Slaughter
@@ -313,6 +337,11 @@ function duel(first, second) {
       const r = d20(), ac = SWARMS.includes(foe.build) && !target.main ? target.ac - 8 : target.ac; // Brilliant Energy against clones
       hit = r === 20 || (r !== 1 && r + bonus >= ac);
       damage = (smite ? 90 : 67) + ramp; type = b.joyOfLife > t ? 'holy' : 'physical'; critChance = 0.2; critTimes = 2;
+    } else if (GUESTS[me.build]) {
+      const smite = !['Dragon', 'Angel'].includes(foe.build);
+      hit = rnd() < (target.swarm && ['LegendArcher', 'LegendSharpshooter'].includes(me.build) ? 0.47 : 0.93); // Swarm That Walks: half of the shots miss
+      damage = (me.build === 'LegendPriest' ? 75 : smite ? 100 : 78) + ramp; critChance = 0.3; critTimes = 2.5; lawful = LAWFUL;
+      if (target.incorporeal) type = 'holy'; // ghost touch: full damage
     } else if (me.build === 'Trickster') {
       const fate = b.trickFate > t;
       hit = fate || rnd() < (SWARMS.includes(target.build) && !target.main ? 0.35 : 0.8);
@@ -338,7 +367,7 @@ function duel(first, second) {
     const dice = b.cl * 3.5, most = b.cl * 6, bolster = 2 * b.cl;
     // Deadly Magic: 1 round at a time, renewed when the silence runs out
     const silence = () => {
-      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
+      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
       if (b.deadly > 0 && !(b.deadlyUntil > t) && wanted) { b.deadly--; b.deadlyUntil = t + 6; }
     };
     // Feast of Blood: the strongest version this action allows. A spontaneous caster gets metamagic only into free and quickened casts.
@@ -358,7 +387,7 @@ function duel(first, second) {
       return true;
     };
     const feast = mode => {
-      if (foe.main.undead) return wave(mode);
+      if (foe.main.undead || b.build === 'LegendSorcerer') return wave(mode);
       const metamagic = !PLAIN && (mode !== 'standard' || !b.spontaneous);
       const gm = mode !== 'swift' && b.gm > 0 && !strip && (x.nullified || x.hp + (x.temp || 0) > bolster);
       const spend = levels => { const s = levels.find(k => b[k] > 0); if (s) b[s]--; return s; };
@@ -389,17 +418,49 @@ function duel(first, second) {
     finish(b, x);
     if (t >= b.free && !(finishing(x) && b.hp > 0.45 * b.max)) {
       const saveFree = b.phylactery && ['Dragon', 'Carrion'].includes(foe.build) && x.guardEnds - t < 6; // his Last Stand is about to end: the free cast is worth more as damage
-      if ((left ? left < 0.4 : b.hp < 0.45 * b.max) && !saveFree) { if (restore()) b.free = t + 6; }
+      if (b.build !== 'LegendSorcerer' && (left ? left < 0.4 : b.hp < 0.45 * b.max) && !saveFree) { if (restore()) b.free = t + 6; }
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
     }
-    if (LICHES.includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
+    if ([...LICHES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric'].includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
     if (t >= b.swift && b.rods > 0 && (isOpen(x) || (strip && b.rods > 3 && x.guardEnds - t > 5.8)) && !finishing(x) && feast('swift')) { b.rods--; b.swift = t + 6; }
     const beforeVolley = foe.build === 'Diviner' && left && left <= 2.4 && b.temp < 0.6 * b.max; // temporary HP for the moment his own Last Stand ends
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
   }
 
   const inAura = () => NEAR[50] === 1 || rnd() < NEAR[50];
+
+  // Zero State: a 30-foot dispel around the Aeon
+  const zeroState = b => {
+    b.zeroStates--;
+    for (const x of b.side.foe.bodies) {
+      if (x.dead) continue;
+      x.trickFate = 0; x.images = 0;
+      if (!x.lich) x.trueSeeing = false;
+      if (x.build === 'Azata') x.joyOfLife = 0;
+      if (x.build === 'Trickster' || (x.lich && rnd() < 0.7)) x.noCritical = false;
+      if (x.build === 'Sorcerer' && rnd() < 0.7) x.incorporeal = false;
+      if (x.build === 'Swarm') x.noNegative = false;
+      if (x.build === 'Angel') { if (x.incorporeal) for (const s in x.sv) x.sv[s] -= 12; Object.assign(x, { phoenix: false, incorporeal: false, displaced: false }); }
+    }
+  };
+  // Heal, Mass against the undead: 250, a Will save halves it; the rod maximizes and empowers
+  const healMass = (b, rod) => {
+    const gm = rod && b.gm > 0;
+    if (b.heals9 <= 0) { area(b.side, 60, 30, 'W', 40, 'holy', 30); return; }
+    b.heals9--; if (gm) b.gm--;
+    area(b.side, gm ? 375 : 250, gm ? 187 : 125, 'W', 42, 'holy', 30, { gm });
+  };
+  // Kinetic blasts, empowered and maximized. Cloud (Thunderstorm or Blizzard): 20 feet around a point on the ground, no save, no spell resistance; half of it
+  // is physical, but it is counted as energy, which favors the shooter. Elemental Barrage only works with spells.
+  const cloud = me => area(me, 129, 129, null, 0, 'electricity', 20);
+  // Charged Ammunition: Blue Flame on the bolt, with Pure-Flame and Ascendant Element. It is an ability cast at its target, so Razmir's Mask sends it back.
+  const chargedShot = (me, x) => {
+    if (x.dead || rnd() < 0.05) return;
+    let damage = 245 * between(0.95, 1.05) * me.power;
+    if (!x.noCritical && rnd() < 0.4 * (1 - (x.fortification || 0))) damage *= 3;
+    hurt(x, damage, { type: 'ascendant' }, t);
+  };
 
   const act = {
     Sorcerer: lich,
@@ -460,6 +521,74 @@ function duel(first, second) {
         b.prey = target;
         fullAttack(b, 6);
       }
+    },
+    LegendMelee(b) {
+      const target = focus(b.side.foe); drink(b);
+      if (t >= b.swift && (target.swarm || target.edict > t)) { b.baneOfSpirit = t + 6; b.hp -= 10; b.swift = t + 6; settle(b, t); }
+      if (t >= b.standard && t >= b.start + 0.5) fullAttack(b, 7);
+    },
+    // 8 shots within 2 seconds of a round
+    LegendArcher(b) {
+      drink(b);
+      if (t >= b.standard) { b.standard = t + 6; for (let i = 1; i <= 8; i++) b.queue.push([t + i * 0.25, i]); b.round++; }
+    },
+    LegendSharpshooter(b) {
+      act.LegendArcher(b);
+      if (t >= b.swift && isOpen(focus(b.side.foe))) { b.swift = t + 6; cloud(b.side); }
+    },
+    LegendPriest(b) {
+      const me = b.side, x = focus(me.foe);
+      if (!me.foe.main.undead) { drink(b); if (t >= b.standard && t >= b.start + 1) fullAttack(b, 5); return; }
+      if (b.silenced > t) { b.cast = 0; return; }
+      if (b.cast && t >= b.cast) { b.cast = 0; healMass(b, true); }
+      if (b.lost) { b.lost = false; if (b.heals9 > 0) b.heals9--; }
+      if (t >= b.free && isOpen(x)) { b.free = t + 6; healMass(b, true); }
+      if (t >= b.swift && b.rods > 0 && isOpen(x)) { b.rods--; b.swift = t + 6; healMass(b, false); }
+      if (t >= b.standard && !b.cast && (isOpen(x) || x.guardEnds - t <= 2)) { b.standard = t + 6; b.cast = t + 2; }
+    },
+    LegendSorcerer: lich,
+    LegendCleric(b) {
+      const me = b.side, foe = me.foe, x = focus(foe), noDeath = foe.main.undead || ['Azata', 'Aeon', ...SWARMS].includes(foe.build); // immune to death effects
+      const word = () => {
+        if (b.words <= 0) return false;
+        b.words--;
+        for (const u of foe.bodies) {
+          if (u.dead || u.nullified || rnd() > (SWARMS.includes(foe.build) ? NEAR[40] : 1)) continue;
+          if (save(u, 'W', 41, t)) hurt(u, 43 * me.power, { type: 'sonic', area: true }, t); else kill(u, t);
+        }
+        return true;
+      };
+      const strongest = rod => {
+        const gm = rod && b.gm > 0;
+        if (foe.main.undead && b.heals9 > 0) healMass(b, rod);
+        else if (!noDeath && b.destructions > 0) { b.destructions--; if (gm) b.gm--; area(me, gm ? 600 : 400, gm ? 90 : 35, 'F', 42, 'divine', 0, { gm }); }
+        else if (!word()) area(me, 60, 30, 'R', 40, 'holy', 20);
+      };
+      if (b.silenced > t) { b.cast = 0; drink(b); return; }
+      if (b.cast && t >= b.cast) { b.cast = 0; strongest(true); }
+      if (b.lost) { b.lost = false; b.words = Math.max(0, b.words - 1); }
+      drink(b);
+      if (t >= b.free && isOpen(x)) { b.free = t + 6; strongest(true); }
+      if (t >= b.swift && b.rods > 0 && isOpen(x)) { b.rods--; b.swift = t + 6; if (!word()) strongest(false); }
+      if (t >= b.standard && !b.cast && (isOpen(x) || x.guardEnds - t <= 2)) { b.standard = t + 6; b.cast = t + 2; }
+    },
+    Sharpshooter(b) {
+      const me = b.side, foe = me.foe, x = focus(foe), silent = b.silenced > t;
+      const blast = () => { if (CHECK.has('no-masks') || (SWARMS.includes(foe.build) && !x.main)) chargedShot(me, x); else cloud(me); }; // the clones of a Swarm wear no mask
+      if (b.cast && t >= b.cast) { b.cast = 0; blast(); }
+      finish(b, x);
+      if (finishing(x)) return;
+      if (t >= b.free && !silent) {
+        if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build))) { b.free = t + 6; zeroState(b); }
+        else if (b.novas > 0) { b.novas--; b.free = t + 6; supernovas.push({ me, damage: 34, next: t, stays: u => rnd() < (SWARMS.includes(foe.build) ? NEAR[20] / 2 : 0.4) }); }
+      }
+      if (t >= b.swift) {
+        if (!silent && (MELEE.includes(foe.build) || foe.build === 'Diviner') && b.sevens > 0 && b.edict <= t) { b.sevens--; b.edict = t + 30; b.swift = t + 6; }
+        else if (!b.bane) { b.bane = true; b.swift = t + 6; }
+        else if (isOpen(x)) { b.swift = t + 6; blast(); }
+      }
+      if (b.bane && t >= b.move && isOpen(x)) { b.move = t + 6; blast(); }
+      if (t >= b.standard && !b.cast && (isOpen(x) || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
     },
     Trickster(b) {
       const target = focus(b.side.foe);
@@ -524,7 +653,7 @@ function duel(first, second) {
       if (t >= b.standard && !b.cast && !allGuarded(me.foe, 2)) { b.standard = t + 6; b.cast = t + 2; }
     },
     Aeon(b) {
-      const me = b.side, foe = me.foe, target = focus(foe), melee = ['Azata', 'Trickster', 'Swarm'].includes(foe.build), physical = melee || foe.build === 'Diviner';
+      const me = b.side, foe = me.foe, target = focus(foe), melee = MELEE.includes(foe.build), physical = melee || foe.build === 'Diviner';
       if (b.summons === undefined) b.summons = b.start + 5;
       if (t >= b.summons) { b.summons += 6; hurt(target, SUMMON * between(40, 110), { type: 'physical', weapon: true, summon: true }, t); }
       if (b.silenced > t) { b.cast = 0; drink(b); return; }
@@ -532,19 +661,6 @@ function duel(first, second) {
       const holeWorks = target.sv.R < 31, rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
       const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < (SWARMS.includes(foe.build) ? NEAR[20] / 2 : 0.4) : rnd() < 0.4) }); };
       const tsunami = quickened => { if (b.tsunamis > 0 && !target.incorporeal) { b.tsunamis--; const gm = rod(quickened); if (!fizzles(b)) area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
-      const zeroState = () => {
-        b.zeroStates--;
-        for (const x of foe.bodies) {
-          if (x.dead) continue;
-          x.trickFate = 0; x.images = 0;
-          if (!x.lich) x.trueSeeing = false;
-          if (x.build === 'Azata') x.joyOfLife = 0;
-          if (x.build === 'Trickster' || (x.lich && rnd() < 0.7)) x.noCritical = false;
-          if (x.build === 'Sorcerer' && rnd() < 0.7) x.incorporeal = false;
-          if (x.build === 'Swarm') x.noNegative = false;
-          if (x.build === 'Angel') { if (x.incorporeal) for (const s in x.sv) x.sv[s] -= 12; Object.assign(x, { phoenix: false, incorporeal: false, displaced: false }); }
-        }
-      };
       if (b.cast && t >= b.cast) {
         const hole = b.hole; b.cast = 0; b.hole = false;
         if (!hole) tsunami(false);
@@ -556,7 +672,7 @@ function duel(first, second) {
       if (finishing(target)) return;
       if (t >= b.free) { if (b.novas > 0) { b.free = t + 6; supernova(); } else if (isOpen(target)) { b.free = t + 6; tsunami(false); } }
       if (b.bane && t >= b.move) {
-        if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build)) && (b.zeroStates > 1 || target.trickFate > t || target.phoenix)) { b.move = t + 6; zeroState(); }
+        if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build)) && (b.zeroStates > 1 || target.trickFate > t || target.phoenix)) { b.move = t + 6; zeroState(b); }
         else if (b.novas > 0) { b.move = t + 6; supernova(); }
         else if (isOpen(target)) { b.move = t + 6; tsunami(false); }
       }
@@ -591,19 +707,21 @@ function duel(first, second) {
 
 // ---------- table ----------
 const spreadOf = list => { list.sort((p, q) => p - q); return [0.1, 0.5, 0.9].map(q => list[Math.floor(list.length * q)]).map(x => (x >= 999 ? 'never' : x.toFixed(0))).join('/'); };
-const builds = Object.keys(MAIN);
+const builds = Object.keys(MAIN), pairs = [];
+if (CHECK.has('guests') || Object.keys(GUESTS).some(g => ONLY.split('-')[0] === g)) for (const g of Object.keys(GUESTS)) for (const b of builds) pairs.push([g, b]);
+else for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) pairs.push([builds[i], builds[j]]);
 console.log(`checks: ${[...CHECK].join(', ') || 'none'}; Living Fortress on: ${[...ARMOR].join(', ')}; Swarm bodies: ${STANCE}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
-console.log('pair'.padEnd(22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
-for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) {
-  if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY && `${builds[i]}-${builds[j]}` !== ONLY) continue;
+console.log('pair'.padEnd(CHECK.has('guests') ? 32 : 22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
+for (const [one, two] of pairs) {
+  if (ONLY && one !== ONLY && two !== ONLY && `${one}-${two}` !== ONLY) continue;
   const firstNeeds = [], secondNeeds = [];
   let ahead = 0;
-  seed(builds[i] + builds[j]);
+  seed(one + two);
   for (let n = 0; n < RUNS; n++) {
-    const swap = n % 2, result = swap ? duel(builds[j], builds[i]) : duel(builds[i], builds[j]);
+    const swap = n % 2, result = swap ? duel(two, one) : duel(one, two);
     const firstDown = result[swap], secondDown = result[1 - swap];
     firstNeeds.push(secondDown); secondNeeds.push(firstDown);
     ahead += secondDown < firstDown ? 1 : secondDown === firstDown ? 0.5 : 0;
   }
-  console.log(`${builds[i]} - ${builds[j]}`.padEnd(22), spreadOf(firstNeeds).padEnd(18), spreadOf(secondNeeds).padEnd(18), `${(100 * ahead / RUNS).toFixed(0)}%`);
+  console.log(`${one} - ${two}`.padEnd(CHECK.has('guests') ? 32 : 22), spreadOf(firstNeeds).padEnd(18), spreadOf(secondNeeds).padEnd(18), `${(100 * ahead / RUNS).toFixed(0)}%`);
 }
