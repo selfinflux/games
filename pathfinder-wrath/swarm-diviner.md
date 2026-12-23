@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
-The stronger of the two Swarm characters **by calculation**: it beats the [Sword Saint Swarm](swarm-sword-saint.md) in every run ([class comparison](swarm-class-comparison.md)). It is not the strongest duel build of this repo: both Lich builds and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
+It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 5.4 against 6.1, because it does worse against the Angel and the Azata. It is not the strongest duel build of this repo: both Lich builds and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.
 - **Not checked:** a duel against another player or another Swarm. That ranking is still a calculation.
@@ -19,7 +19,7 @@ It is the only save of this character. The six earlier ones (`Manual_29` to `Man
 2. After a rest only: click **Normal Buffs** once. Everything in it lasts 24 hours. The ready save already has it.
 3. Right before contact: click **Quick Buffs** (the clock). It lasts about 2 minutes.
 4. **Then** switch the Greater Quicken Metamagic Rod on for clones 1 to 4 (belt group "B" on the action bar). Not earlier: the buffs would use up its 3 charges.
-5. `Ctrl+A` and walk in, until **all six bodies are within 50 feet** of the enemy.
+5. Walk in, until **all six bodies are within 50 feet** of the enemy. Against monsters `Ctrl+A` is good enough. **Against a player** send each body to its own place, in a half circle with about 30 feet between neighbors, so that one area does not hit them all ([stances](duel-score-sheet.md#how-a-swarm-stands)).
 
 ### In the fight
 
@@ -223,19 +223,19 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 
 | Opponent | It needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 74 s | 21 s | Likely loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 219 s | 18 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | never | 17 s | Clear loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 22 s | 27 s | Likely win: ahead in 89% of the runs |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 79 s | 30 s | Likely loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 192 s | 25 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | never | 23 s | Clear loss |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 21 s | 40 s | Likely win: ahead in every run, side by side in 89% |
 | [Undying Azata](azata-paladin.md) | 24 s | 434 s | Likely win with a lawful weapon |
-| [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 35 s | Clear win |
+| [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 47 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 174 s | Clear win |
-| [Swarm Sword Saint](swarm-sword-saint.md) | 15 s | 30 s | Likely win, in every run |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 18 s | 45 s | Clear win |
 
 - **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 61% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
-- **Against a Lich,** one Feast of Blood hits most bodies for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies 30 to 40 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then the duel against the Wizard is even.
+- **Against a Lich,** one Feast of Blood hits every body within 20 feet for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies about 30 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then it beats the Wizard in 97% of the runs.
 - **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and if his silence fails too, he is still ahead in 99% of the runs.
-- **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body, he is ahead in 95% of the runs (he wears the [Living Fortress](duel-score-sheet.md#living-fortress)).
+- **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body the duel is even (he wears the [Living Fortress](duel-score-sheet.md#living-fortress)).
 
 ## Still open
 

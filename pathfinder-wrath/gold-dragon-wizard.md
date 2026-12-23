@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-Second of eight in the [duel score sheet](duel-score-sheet.md) with 7.1, level with the Wizard Lich, and **the only build that is ahead of the first place one on one**: he acts first and needs 29 seconds for the [Undead Sorcerer](undead-sorcerer-lich.md), who needs 34 for him (70% of the runs). A [version that turns undead](#the-undead-gold-dragon) is ahead of him in 95% and scores 7.5 in this field. Both owe it to one armor, the [Living Fortress](#living-fortress); without it this build had 5.7. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Second of eight in the [duel score sheet](duel-score-sheet.md) with 6.8, level with the Wizard Lich, and **the only build that is ahead of the first place one on one**: he acts first and needs 29 seconds for the [Undead Sorcerer](undead-sorcerer-lich.md), who needs 34 for him (70% of the runs). A [version that turns undead](#the-undead-gold-dragon) is ahead of him in 95% and scores 7.1 in this field. Both owe it to one armor, the [Living Fortress](#living-fortress); without it this build had 5.7. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -106,8 +106,8 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 29 s | 34 s | Close: he is ahead in 70% of the runs. Without Dragon Pride he loses every run |
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 29 s | 35 s | Close: ahead in 73%. Without Inspirational Leader this Lich silences him first and is ahead in 83% of the runs (22 against 32 s) |
 | [Angel Oracle](angel-oracle.md) | 74 s | 72 s | Close: ahead in 56%. Her saves are too high for his areas and she comes back twice, but his armor outlasts most of her strong spells |
-| [Swarm Sword Saint](swarm-sword-saint.md) | 23 s | 21 s | Close: the Swarm is ahead in 63% of the runs. His storms empty the bodies fast, but each has its own Last Stand |
-| [Divination Wizard Swarm](swarm-diviner.md) | 27 s | 22 s | Likely loss: six casters act before him, and the many hits use Dragon Pride up. If each casts only 1 plain spell a round, he is ahead in 95% of the runs |
+| [Swarm Sword Saint](swarm-sword-saint.md) | 30 s | 20 s | Likely loss: the Swarm is ahead in 97% of the runs. Its 28 swings a round use Dragon Pride up in about 5 seconds, and its bodies stand too far apart for one storm. If they stood together it would be close (63%) |
+| [Divination Wizard Swarm](swarm-diviner.md) | 40 s | 21 s | Likely loss: six casters act before him, and the many hits use Dragon Pride up. If each casts only 1 plain spell a round, the duel is even |
 | [Undying Azata](azata-paladin.md) | 24 s | 44 s | Clear win with the crossbow, likely loss without a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 94 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 54 s | Clear win |
@@ -126,8 +126,8 @@ A version made against the Lich builds. Feast of Blood does nothing to the undea
 | How he plays | Carrion Form and Dragon Pride just before contact, and only against a Lich. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting**, which counts double against undead |
 
 - **He beats both Lich builds:** the winner in 95% of the runs (24 against 41 seconds), the Wizard Lich in all of them (25 against 268). Without the armor it was 58% and 90%. Without the form he would still be ahead of the winner (69%) and even with the Wizard Lich.
-- **In the field of the score sheet he is the better Gold Dragon:** 7.5 instead of 7.1, because two of his seven opponents are Liches. Against the living he is a little worse: his win over the Azata is only likely.
-- **He does not take the first place,** because he is only even with the Angel (she is ahead in 58% of the runs) and the Sword Saint Swarm (70%), and the Diviner Swarm beats him (85%) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6.
+- **In the field of the score sheet he is the better Gold Dragon:** 7.1 instead of 6.8, because two of his seven opponents are Liches. Against the living he is a little worse: his win over the Azata is only likely.
+- **He does not take the first place,** because he is only even with the Angel (she is ahead in 58% of the runs) , and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6.
 - **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 70% of the runs.
 - Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 

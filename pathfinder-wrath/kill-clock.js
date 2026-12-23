@@ -6,6 +6,8 @@
 // Usage: node kill-clock.js [runs] [only=Build] [check ...]      e.g. node kill-clock.js 1000 no-regeneration
 //        only=Sorcerer-Angel runs a single pair with the same rolls as in the whole table, so pairs can run side by side.
 //        armor=Angel,Dragon,Carrion is the default: who wears the Living Fortress (one copy a playthrough, so only the main character).
+//        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
+//        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
 //        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
@@ -13,14 +15,13 @@
 //                             no-lawful-weapons nobody brought a lawful weapon
 //                             pet-first         melee builds go for the pet before the main character
 //         about the Swarm     small-kit         the equipment table of its guide instead of the measured kit
+//                             late-clones       the five clones of the Sword Saint Swarm need 3 seconds to take their places and attack that much later
 //                             no-death-ward     no Scrolls of Death Ward
 //                             nullification     Magic Nullification against every caster, not only against the Angel
 //                             no-nullification  never used
 //                             rods-blocked      Magic Nullification also stops spells under the Grandmaster's Rod
-//                             spread-swarm      half of the bodies attack, the others keep out of the areas
 //                             main-only         the duel ends when the main character is down, clones or not
 //                             one-spell         the Diviner Swarm casts 1 plain spell a body a round: no rods, no free spell
-//                             (with spread-swarm its six bodies all cast, but they stand far apart)
 //                             sunburst          every body of the Diviner Swarm has 5 Sunbursts prepared, for the undead
 //         about the Liches    no-restore        Restore Undead does not work
 //                             no-silence        Deadly Magic does not stop spells
@@ -53,8 +54,9 @@
 const args = process.argv.slice(2);
 const RUNS = +(args.find(a => /^\d+$/.test(a)) || 1000);
 const ONLY = (args.find(a => a.startsWith('only=')) || '').slice(5);
-const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor)=/.test(a)));
+const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor|swarm)=/.test(a)));
 const ARMOR = new Set((args.find(a => a.startsWith('armor=')) || 'armor=Angel,Dragon,Carrion').slice(6).split(','));
+const STANCE = (args.find(a => a.startsWith('swarm=')) || 'swarm=half').slice(6);
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
 
 // Seeded random numbers: the same command prints the same table, and every check of a pair starts from the same rolls
@@ -116,8 +118,13 @@ const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0
 const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner'];
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
-// The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone. All six have to stand next to their target to hit it.
-const NEAR = CHECK.has('spread-swarm') ? { 0: 0.25, 10: 0.2, 20: 0.35, 30: 0.4, 40: 0.5 } : { 0: 0.5, 10: 0.5, 20: 0.8, 30: 0.9, 40: 0.95 };
+// The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone, 50 the aura of Swarm Feast (only counted between two Swarms).
+// lost: swings lost to a caster who walks away. Bodies that keep their distance have to follow him, so they lose more of them.
+const NEAR = {
+  together: { 0: 0.5, 10: 0.5, 20: 0.8, 30: 0.9, 40: 0.95, 50: 1, lost: 0.12 },
+  half: { 0: 0.1, 10: 0, 20: 0.2, 30: 0.4, 40: 0.5, 50: 0.7, lost: 0.25 },
+  full: { 0: 0, 10: 0, 20: 0, 30: 0.2, 40: 0.4, 50: 0.4, lost: 0.35 },
+}[STANCE];
 
 // The chance that Domain of the Hungry Flesh trips (d20 + 46 against the target's combat maneuver defense, estimated)
 const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
@@ -295,7 +302,7 @@ function duel(first, second) {
   function strike(b, number) {
     const me = b.side, foe = me.foe, target = focus(foe);
     if (target.inPit > t || target.dead) return;
-    if (CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? 0.12 : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
+    if (CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
     if (target.images > 0 && !b.trueSeeing && rnd() < target.images / (target.images + 1)) { target.images--; return; }
     if (target.displaced && !b.trueSeeing && rnd() < 0.5) return;
     const bracers = me.build === 'Azata' || me.build === 'Trickster' || (me.build === 'Swarm' && b.main); // Bracers of Slaughter
@@ -392,6 +399,8 @@ function duel(first, second) {
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
   }
 
+  const inAura = () => NEAR[50] === 1 || rnd() < NEAR[50];
+
   const act = {
     Sorcerer: lich,
     Lich: lich,
@@ -460,17 +469,17 @@ function duel(first, second) {
     },
     Swarm(b) {
       const me = b.side, target = me.foe.main;
-      const resting = CHECK.has('spread-swarm') && me.bodies.filter(x => !x.dead).indexOf(b) >= Math.ceil(me.bodies.filter(x => !x.dead).length / 2);
       if (b.main && t >= b.swift && (target.incorporeal || target.swarm || target.edict > t)) { b.baneOfSpirit = t + 6; b.swift = t + 6; }
-      if (t >= b.standard && !resting) fullAttack(b, b.attacks);
+      if (CHECK.has('late-clones') && !b.main && !b.placed) { b.placed = true; b.standard = Math.max(b.standard, b.start + 3); }
+      if (t >= b.standard) fullAttack(b, b.attacks);
       if (b.feast === undefined) b.feast = 6;
-      if (t >= b.feast) { b.feast += 6; if (!resting) for (const u of me.foe.build === 'Diviner' ? me.foe.bodies : [target]) hurt(u, 66 * between(0.85, 1.15), { type: 'physical' }, t); }
+      if (t >= b.feast) { b.feast += 6; for (const u of me.foe.build === 'Diviner' ? me.foe.bodies : [target]) if (u === target || inAura()) hurt(u, 66 * between(0.85, 1.15), { type: 'physical' }, t); }
     },
     // Six casters with Swarm Feast on. They act first, cast only at a target that can be hurt, and start the next standard cast 2 seconds before a Last Stand ends
     Diviner(b) {
       const me = b.side, foe = me.foe, x = focus(foe), open = isOpen(x);
       if (b.feast === undefined) { b.feast = 6; b.sunbursts = CHECK.has('sunburst') ? 5 : 0; }
-      if (t >= b.feast) { b.feast += 6; for (const u of foe.build === 'Swarm' ? foe.bodies : [x]) hurt(u, 66 * between(0.85, 1.15), { type: 'physical' }, t); }
+      if (t >= b.feast) { b.feast += 6; for (const u of foe.build === 'Swarm' ? foe.bodies : [x]) if (u === x || inAura()) hurt(u, 66 * between(0.85, 1.15), { type: 'physical' }, t); }
       // Tsunami or Meteor Swarm, whichever should deal more to this target; lower spells when both are used up
       const spell = rod => {
         const gm = rod && b.gm > 0, twice = kind => x.rollTwice || (kind === 'R' && x.rollReflexTwice);
@@ -521,7 +530,7 @@ function duel(first, second) {
       if (b.silenced > t) { b.cast = 0; drink(b); return; }
       // 3 level-7 Aeon casts a day: Perfect Form before contact, the other 2 (sevens) are Edicts of Invulnerability or Black Holes
       const holeWorks = target.sv.R < 31, rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
-      const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < NEAR[20] / 2 : rnd() < 0.4) }); };
+      const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < (SWARMS.includes(foe.build) ? NEAR[20] / 2 : 0.4) : rnd() < 0.4) }); };
       const tsunami = quickened => { if (b.tsunamis > 0 && !target.incorporeal) { b.tsunamis--; const gm = rod(quickened); if (!fizzles(b)) area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
       const zeroState = () => {
         b.zeroStates--;
@@ -583,7 +592,7 @@ function duel(first, second) {
 // ---------- table ----------
 const spreadOf = list => { list.sort((p, q) => p - q); return [0.1, 0.5, 0.9].map(q => list[Math.floor(list.length * q)]).map(x => (x >= 999 ? 'never' : x.toFixed(0))).join('/'); };
 const builds = Object.keys(MAIN);
-console.log(`checks: ${[...CHECK].join(', ') || 'none'}; Living Fortress on: ${[...ARMOR].join(', ')}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
+console.log(`checks: ${[...CHECK].join(', ') || 'none'}; Living Fortress on: ${[...ARMOR].join(', ')}; Swarm bodies: ${STANCE}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
 console.log('pair'.padEnd(22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
 for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) {
   if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY && `${builds[i]}-${builds[j]}` !== ONLY) continue;

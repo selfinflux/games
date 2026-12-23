@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — solo duel build
 
-First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and, clicked on the ground, is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. Against everybody else he scores the same as the [Divination Wizard / Lich](lich-divination-wizard.md); he is first because he wins the duel between the two.
+First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and, clicked on the ground, is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. The [Divination Wizard / Lich](lich-divination-wizard.md) runs the same plan; the Sorcerer is first because he wins the duel between the two and does better against the Angel and the Sword Saint Swarm.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 
@@ -38,9 +38,10 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Start | d20 + 24, after the Wizard | Always 67 |
 | Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 30% of the runs | 27% |
 | Against the [Angel](angel-oracle.md) | 97% | 73% |
-| Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 85% without the silence |
+| Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 79% without the silence |
+| Against the [Swarm Sword Saint](swarm-sword-saint.md) | 100%, in every [stance](duel-score-sheet.md#how-a-swarm-stands) | 97%, and 87% if its bodies form a whole circle |
 
-Without their own duel the Sorcerer has 5.25 points in the [score sheet](duel-score-sheet.md#results) and the Wizard 5.0. The difference is the Angel in the Living Fortress, whom only the Sorcerer still beats most of the time.
+Without their own duel the Sorcerer has 5.25 points in the [score sheet](duel-score-sheet.md#results) and the Wizard 4.75. The difference is the Angel in the Living Fortress, whom only the Sorcerer still beats most of the time, and a Sword Saint Swarm whose bodies stand apart: Incorporeal Form halves its weapon damage.
 
 ### Geomancer or no archetype
 
@@ -293,7 +294,7 @@ Aim the area at a point on the ground so that it covers everybody; it hurts only
 |---|---|
 | Caster (Angel, Aeon, Trickster) | Silence decides: Deadly Magic with the first cast, and one Feast with it before every silence ends |
 | Angel Oracle | She has to be killed twice. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
-| Swarm-that-Walks | Center the area between the bodies. All of them reach Last Stand in the first seconds and lose it together 12 seconds later. In Incorporeal Form their auras do nothing to him, and only the force part of their attacks counts in full |
+| Swarm-that-Walks | Center each area on as many bodies as it can reach; if they keep apart, take them one after the other. One Feast brings a body to Last Stand, the next one after 12 seconds ends it. In Incorporeal Form their auras do nothing to him, and only the force part of their attacks counts in full |
 | [Divination Wizard Swarm](swarm-diviner.md) | They act first, but Tsunami does nothing to him in Incorporeal Form, and Meteor Swarm only half of its fire. Silence them all the same: Sunburst would hurt him in full |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
 | Gold Dragon | Dragon Pride takes half of 10 hits, three quarters if he wears the Living Fortress: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic stops his spells, not the breath, and the breath is holy: Incorporeal Form does not help. Keep 50 to 60 feet away if you can |
@@ -308,8 +309,8 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 66 s | never | Clear win: 100% of the runs, and 99% without Incorporeal Form |
 | [Angel Oracle](angel-oracle.md) | 38 s | 61 s | Likely win: 97% of the runs. She comes back once after her death. Without the silence the duel is even |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 34 s | 29 s | Close, and the dragon is the favorite: 70% of the runs. Until the [Living Fortress](duel-score-sheet.md#living-fortress) was found it was a likely win (18 against 24 s) |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 113 s | Clear win |
-| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 18 s | 219 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (99%) |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 112 s | Clear win, however its bodies stand (side by side 19 s) |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 25 s | 192 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (99%) |
 | [Undying Azata](azata-paladin.md) | 14 s | 117 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 162 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 120 s | Clear win: no save, so Trick Fate does not help |
@@ -319,7 +320,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 - **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one beats him in 95% of the runs.
 - **A Gold Dragon in the Living Fortress.** Dragon Pride and the armor together leave a quarter of the damage for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. **Pride is the weak point:** a Gold Dragon without it loses every run, so use it up with the cheap Feasts first.
-- **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.9 to 7.9.
+- **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.9 to 7.5.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Zero State** or another dispel strips Incorporeal Form, Bone Shield, Seamantle and True Seeing. It does not touch Feast of Blood, and the Aeon has no time to use the opening.

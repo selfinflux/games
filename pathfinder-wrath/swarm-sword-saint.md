@@ -2,7 +2,7 @@
 
 A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 5.0: it beats the Azata, the Aeon and the Trickster, is about even with the Gold Dragon, and loses to the two Lich builds and the Angel ([matchups](#matchups)).
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 6.1: it beats the Azata, the Aeon and the Trickster, most likely the Gold Dragon as well, and loses to the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it had 5.0.
 
 **To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
@@ -255,11 +255,27 @@ The short version for real play is [how to play](swarm-sword-saint-how-to-play.m
 - **Swarm Feast on**, Magic Nullification off, Spell Combat off, **Arcane Accuracy on automatic** on all six bodies.
 - Both buff groups, plus a Scroll of Death Ward on each body if a Lich is possible. The buttons do nothing once combat has started.
 - **One clone carries a lawful weapon in its second set:** Tidebringer (+5 trident) or the Axiomatic Holy Glaive +5. Without it an Azata cannot be killed ([lawful weapons](duel-score-sheet.md#lawful-weapons)).
-- **Stand apart.** Every body takes 1.5 times the damage of an area. Keep neighbors 30 to 40 feet apart: a 20-foot radius then covers two or three bodies instead of six, and with 50 feet of reach they can still attack the same target.
+- **Stand apart**, in a half circle about 45 feet from the enemy, neighbors about 30 feet from each other ([why and how](#where-the-bodies-stand)).
+
+### Where the bodies stand
+
+Every body takes 1.5 times the damage of an area, and every strong opponent fights with areas. The reach of about 50 feet is what lets the bodies avoid most of them:
+
+| Stance | One Feast of Blood (20 feet) also hits | One Storm of Justice (30 feet) also hits | Swings lost to a walking target |
+|---|---|---|---|
+| Side by side | About 4 of the 5 other bodies | Nearly all | Up to 12% |
+| **Half circle, 30 feet between neighbors** | 1 | 2 | Up to 25% |
+| Whole circle, 45 to 50 feet between neighbors | None | 1 | Up to 35% |
+
+These shares are estimates from the distances, not measured. The [score](duel-score-sheet.md#how-a-swarm-stands) uses the half circle: it is there with one short walk, while a whole circle breaks as soon as the enemy moves or a wall is in the way.
+
+- **Before contact** send each body to its own place, three on each side of the line to the enemy. Do not select all six and walk: they arrive side by side.
+- **In the fight** move only a body that stands next to another one, or that is out of reach. Walking costs swings.
+- **Late clones cost swings:** if they need 3 seconds to reach their places, the Swarm is ahead of a Gold Dragon in 85% of the runs instead of 97%.
 
 ### Opening, real time with pause
 
-1. **Pause at contact.** Select all bodies and click the enemy's main character once. The main acts after 1 second, the clones follow within about 4; each body casts Arcane Accuracy and then attacks. Nobody has to walk.
+1. **Pause at contact.** Select all bodies and click the enemy's main character once. The main acts after 1 second, the clones follow within about 4; each body casts Arcane Accuracy and then attacks. Nobody has to walk if the bodies were placed before.
 2. **When the main can act, pause again:** first the mask's free spell (Mirror Image, or a dispel against an unmasked target), then let the attack go on.
 3. **Every few seconds look at the target, not at the damage.** Do not click a new target in the middle of a round: bodies whose swift action is not ready then attack without the bonus.
 
@@ -283,18 +299,18 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | The Swarm needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 42 s | 19 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 113 s | 19 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 220 s | 17 s | Clear loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 21 s | 23 s | Close: ahead in 63% of the runs, with the smaller kit in 15%. He wears the [Living Fortress](duel-score-sheet.md#living-fortress); before that it was a likely win |
-| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 30 s | 15 s | Likely loss, in every run ([class comparison](swarm-class-comparison.md)) |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 54 s | 25 s | Likely loss: ahead in 3% of the runs, in a whole circle in 13% |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 112 s | 25 s | Clear loss, in every stance |
+| [Angel Oracle](angel-oracle.md) | 234 s | 23 s | Likely loss. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 73% of the runs |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 20 s | 30 s | Likely win: ahead in 97% of the runs, with the smaller kit in 68%, side by side in 63% |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
-| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 29 s | Clear win |
+| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 40 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 37 s | Clear win |
 
-- **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. All Last Stands start in the first seconds and end together. Spreading out gains seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
+- **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. In a half circle it catches one or two bodies, but one Feast empties a body and the next one after its Last Stand ends it, and he casts three in the first seconds. Spreading out gains 6 seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
 - **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells kill any body within 40 feet of her that fails a Will save, so attack from the full 50 feet.
-- **Gold Dragon.** The closest duel. His storms empty the bodies within 23 seconds, and with Inspirational Leader he acts before two or three of the clones, so the first full attacks decide: no walking, no split targets.
+- **Gold Dragon.** Dragon Pride takes 10 hits, and 28 swings a round use it up in about 5 seconds. Side by side his storms empty the bodies within 23 seconds and the duel is close; in a half circle he needs 30. With Inspirational Leader he acts before two or three of the clones, so place them before contact and do not split targets.
 - **Aeon.** Do not cluster inside one Zero State burst: it strips spell buffs, not class features, Swarm size or items. While Edict of Invulnerability is up, only force and energy damage counts.
 - **Trickster Sword Saint.** Trick Fate improves his rolls, not yours, and does not get him past your weapon protection; his Bane of Spirit or a Swarmbane Clasp would. The main's Cloth of Heavy Fortification negates 75% of his critical hits; there is only one copy, so the clones have none.
 

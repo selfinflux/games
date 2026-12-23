@@ -21,7 +21,7 @@ Played in **real time with pause**, always.
 
 1. **Save** to a new slot.
 2. Click **Normal Buffs** (first button at the lower left). Before a hard fight click **Important Buffs** (the star) first.
-3. Walk in at once: the short buffs last 2 minutes. **Pause** (Space) when the fight starts.
+3. Walk in at once: the short buffs last 2 minutes. Against monsters the whole party can walk together. **Against a player do not walk in with `Ctrl+A`:** send each body to its own place, in a half circle about 45 feet from the enemy with 30 feet between neighbors, so that one area does not hit all six ([why](swarm-sword-saint.md#where-the-bodies-stand)). **Pause** (Space) when the fight starts.
 4. **Select everybody** (`Ctrl+A`) and click **one** enemy. Let time run 2 to 5 seconds, pause, look, give the next target.
 5. After the fight look at the portraits and the arcane pool, then **save** to a new slot.
 

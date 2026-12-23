@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build (outline)
 
-Fourth in the [duel score sheet](duel-score-sheet.md) with 6.8, close behind the Wizard Lich and the Gold Dragon, and the living opponent who takes the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
+Fourth in the [duel score sheet](duel-score-sheet.md) with 6.4, close behind the Wizard Lich and the Gold Dragon, and the living opponent who takes the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), the longest to put down. She has the best saves and the most lives of all builds and beats the Diviner Swarm, the Aeon and the Trickster clearly and the Sword Saint Swarm most likely. She acts late and depends on being able to cast.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: archetype, path choices, damage, gear, opening. The level-by-level order of feats and spells is not. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). Nothing on this page has been seen in game.
 
@@ -101,13 +101,13 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 57 s | 37 s | Close: the Lich is ahead in 73% of the runs. If Deadly Magic did not silence her: 40 against 45 s |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 61 s | 38 s | Likely loss. If Deadly Magic did not silence her, the duel would be even |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 72 s | 74 s | Close: he is ahead in 56% of the runs, because he wears the same armor and it does more for him |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 220 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
-| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 17 s | never | Clear win: in Sun Form she is incorporeal, so Tsunami does nothing to her, and her saves avoid every Meteor Swarm |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 23 s | 234 s | Likely win: ahead in every run, but only with the casts under the Grandmaster's Rod (below). Few of its attacks get through |
+| [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 23 s | never | Clear win: in Sun Form she is incorporeal, so Tsunami does nothing to her, and her saves avoid every Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 38 s | 196 s | Close: she is ahead in 73% of the runs; in the others her strong spells run out first |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 171 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 88 s | Clear win: no save, so Trick Fate does not help him |
 
-Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 97% of the runs.
+Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would be ahead in only 27% of the runs when the bodies stand apart (97% side by side): the six rod casts are what kills them. This is read from the code and worth a test in game.
 
 ## Limits and open questions
 
