@@ -5,6 +5,8 @@
 //
 // Usage: node kill-clock.js [runs] [only=Build] [check ...]      e.g. node kill-clock.js 1000 no-regeneration
 //        only=Sorcerer-Angel runs a single pair with the same rolls as in the whole table, so pairs can run side by side.
+//        armor=Angel,Dragon,Carrion is the default: who wears the Living Fortress (one copy a playthrough, so only the main character).
+//        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
 // Checks, about the Azata     no-regeneration   her song does not keep her alive
@@ -46,11 +48,13 @@
 //                             no-boots          only the Azata and the Swarms can stop a knock-down (nobody else has Boots of Outbreak or Freedom of Movement):
 //                                               Tsunami knocks down, and a Lich opens with Domain of the Hungry Flesh
 //                             half-summons      summoned creatures deal half the damage
+//         about the armor     armor-multiplies  its 25% multiplies with Dragon Pride (37.5% of the damage is left) instead of adding up (25%)
 'use strict';
 const args = process.argv.slice(2);
 const RUNS = +(args.find(a => /^\d+$/.test(a)) || 1000);
 const ONLY = (args.find(a => a.startsWith('only=')) || '').slice(5);
-const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !a.startsWith('only=')));
+const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor)=/.test(a)));
+const ARMOR = new Set((args.find(a => a.startsWith('armor=')) || 'armor=Angel,Dragon,Carrion').slice(6).split(','));
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
 
 // Seeded random numbers: the same command prints the same table, and every check of a pair starts from the same rolls
@@ -118,6 +122,12 @@ const NEAR = CHECK.has('spread-swarm') ? { 0: 0.25, 10: 0.2, 20: 0.35, 30: 0.4, 
 // The chance that Domain of the Hungry Flesh trips (d20 + 46 against the target's combat maneuver defense, estimated)
 const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
 
+// Living Fortress, +5 full plate: 25% less damage of every kind, DR 10/— on top of other DR, heavy fortification. What it costs each wearer:
+// ac: Dexterity counts for 1 point at most, no Canny Defense, full plate instead of Bracers of Armor or Archmage Armor. saves: the Haramaki of Divine Guidance goes.
+// fails: 35% of the spells from an arcane class book are lost, slot and action included. Divine spells and those of a separate mythic book (Dragon, Aeon, Trickster) do not fail; neither does a breath.
+const WEARING = { Angel: { ac: -4 }, Dragon: { ac: -7, fails: true }, Carrion: { ac: -14 }, Swarm: { ac: -16, saves: -4 }, Diviner: { saves: -4, fails: true }, Aeon: { ac: -7, fails: true }, Trickster: { ac: -14 }, Sorcerer: { ac: -7, fails: true }, Lich: { ac: -7, fails: true } };
+const fizzles = b => b.fails && rnd() < 0.35;
+
 // ---------- life, damage and saves ----------
 const guarded = (u, t) => (u.lastStand === 'active' || u.away) && u.guardEnds > t;
 
@@ -172,7 +182,9 @@ function hurt(u, amount, how, t) {
   if (u.incorporeal && ORDINARY.has(how.type)) amount /= 2; // holy, unholy, divine and force damage count in full
   if (u.resist) amount -= u.resist[how.type] || 0;
   if (how.area) amount *= u.areaTaken || 1;
-  if (u.pride > 0) { amount *= 0.5; u.pride--; }
+  const armored = u.fortress ? 0.25 : 0; // the game adds the percentages up, then takes damage reduction off
+  if (u.pride > 0) { amount *= CHECK.has('armor-multiplies') ? 0.5 * (1 - armored) : 0.5 - armored; u.pride--; } else amount *= 1 - armored;
+  if (u.fortress && how.type === 'physical' && !how.ignoresDR) amount -= 10;
   if (amount < 1) return 0;
   if (how.lawful && u.regeneration) u.suppressed = t + 9;
   const dealt = amount;
@@ -187,6 +199,11 @@ function hurt(u, amount, how, t) {
 function side(build) {
   const main = { build, main: true, ...MAIN[build]() };
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
+  if (ARMOR.has(build) && WEARING[build]) {
+    const { ac = 0, saves = 0, fails = false } = WEARING[build];
+    Object.assign(main, { fortress: true, fails, ac: main.ac + ac });
+    for (const s in main.sv) main.sv[s] += saves;
+  }
   const bodies = [main];
   if (build === 'Swarm') {
     for (const [init, attacks, damage, F, R, W, evasion, ac, noFire] of CLONES) bodies.push({ build, init, hp: CHECK.has('small-kit') ? 368 : 415, heal: 20, swarm: true, evil: true, areaTaken: 1.5, noNegative: main.noNegative, sv: { F, R, W }, evasion, attacks, damage, ac, noFire, trueSeeing: true });
@@ -198,7 +215,7 @@ function side(build) {
     Object.assign(b, { lastStand: b.pet ? 'none' : 'ready', queue: [], round: 0, tick: 0, inPit: 0, edict: 0, trickFate: b.trickFate || 0, suppressed: 0, silenced: 0 });
   }
   for (const s in main.sv) main.sv[s] += Math.round(between(-3, 3));
-  return { build, main, bodies, power: spread(), kiting: rnd() };
+  return { build, main, bodies, power: spread(), kiting: rnd() * (main.fortress ? 2 / 3 : 1) }; // heavy armor: speed 20 instead of 30
 }
 
 const down = s => (CHECK.has('main-only') ? s.main.dead : s.bodies.every(b => b.dead));
@@ -326,8 +343,9 @@ function duel(first, second) {
       const slot = b.spontaneous ? (mode === 'free' && HEIGHTEN ? ['s10', 's9'] : ['s9']).find(k => b[k] > 0) : b.waves > 0 && 'waves', fails = Math.min(0.95, Math.max(0.05, (b.waveDC - 1 - x.sv.F) / 20));
       const water = slot && !x.incorporeal ? Math.max(0, tsunami * (0.5 + fails / 2) - (x.drO || 0)) : 0;
       if (!water && b.runes <= 0) return false;
-      silence();
       if (gm) b.gm--;
+      if (fizzles(b)) { if (water) b[slot]--; else b.runes--; return true; }
+      silence();
       if (water && (water >= rune * RUNES || b.runes <= 0)) { b[slot]--; area(me, tsunami, tsunami / 2, 'F', b.waveDC, 'physical', 30, { gm, wave: true }); }
       else { b.runes--; if (rnd() < RUNES) area(me, rune, rune, null, 0, 'force', 10, { gm }); }
       return true;
@@ -343,15 +361,17 @@ function duel(first, second) {
       else if (spend(b.spontaneous ? ['s7'] : ['s7', 's8', 's9'])) damage = metamagic ? dice + bolster : dice;
       else return false;
       if (gm) b.gm--;
+      if (fizzles(b)) return true;
       silence();
       const dealt = area(me, damage, damage, null, 0, 'unholy', 20, { gm, living: true });
       if (dealt > 0 && !CHECK.has('no-temp')) b.temp = dealt;
       return true;
     };
     const restore = () => { if (!canRestore) return false; if (b.restores !== undefined) { if (b.restores <= 0) return false; b.restores--; } else if (b.s7 > 0) b.s7--; else { const s = HEIGHTEN && ['s8', 's9', 's10'].find(k => b[k] > 0); if (!s) return false; b[s]--; } // prepared copies, or a slot of the Sorcerer: level 7, or a higher one with Heighten Spell
+      if (fizzles(b)) return true;
       for (const u of me.bodies) if (!u.dead) u.hp = u.max; return true; };
     // Deadly Magic has to be off for it: the silence would land on himself (seen in game)
-    const eruption = () => { if (!b.spontaneous || b.s9 <= 0) return false; b.s9--; area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
+    const eruption = () => { if (!b.spontaneous || b.s9 <= 0) return false; b.s9--; if (fizzles(b)) return true; area(me, 10 * b.cl, 5 * b.cl, 'W', 36, 'negative', 30, {}); b.hp = Math.min(b.max, b.hp + 10 * b.cl); b.temp = Math.max(b.temp, 2 * b.cl); return true; };
     const worthIt = isOpen(x) || (b.temp < 0.2 * b.max && b.hp < 0.8 * b.max); // against a guarded target only for the temporary HP
 
     if (b.summons === undefined) b.summons = b.start + 6;
@@ -366,7 +386,7 @@ function duel(first, second) {
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
     }
-    if (LICHES.includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; silence(); area(me, 0, 0, null, 0, 'none', 30); }
+    if (LICHES.includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
     if (t >= b.swift && b.rods > 0 && (isOpen(x) || (strip && b.rods > 3 && x.guardEnds - t > 5.8)) && !finishing(x) && feast('swift')) { b.rods--; b.swift = t + 6; }
     const beforeVolley = foe.build === 'Diviner' && left && left <= 2.4 && b.temp < 0.6 * b.max; // temporary HP for the moment his own Last Stand ends
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
@@ -459,6 +479,7 @@ function duel(first, second) {
         const wave = gm ? 216 : 84, fire = gm ? 216 : 84, meteor = share => fire * share + rock((gm ? 72 : 28) * share);
         const best = fails('F') * rock(wave) + (1 - fails('F')) * rock(wave / 2) >= fails('R') * meteor(1) + (x.evasion ? 0 : (1 - fails('R')) * meteor(0.5));
         if (gm) b.gm--;
+        if (fizzles(b)) { if (b.tsunamis > 0 && !x.incorporeal && (best || b.meteors <= 0)) b.tsunamis--; else if (b.meteors > 0) b.meteors--; return; }
         // Sunburst: 25d6 divine damage to the undead, half after a Reflex save
         if (b.sunbursts > 0 && x.undead) { b.sunbursts--; area(me, gm ? 225 : 87.5, gm ? 112.5 : 43.75, 'R', b.dc - 1, 'divine', 40, { gm }); }
         else if (b.tsunamis > 0 && !x.incorporeal && (best || b.meteors <= 0)) { b.tsunamis--; area(me, wave, wave / 2, 'F', b.dc, 'physical', 30, { gm, wave: true }); }
@@ -487,8 +508,8 @@ function duel(first, second) {
         b.free = t + 6;
         if (renew) { b.prides--; b.pride = 10; } // Dragon Pride again before it is used up
         else if (b.storms > 0) { b.storms--; b.stormBlessing = t + 60; area(me, 900, 450, 'R', 33, 'holy', 40, { gm }); }
-        else if (b.meteors > 0) { b.meteors--; area(me, 480, 240, 'R', 39, 'holy', 40, { gm }); }
-        else if (b.caustics > 0) { b.caustics--; area(me, 255, 127, 'R', 37, 'holy', 20, { gm }); }
+        else if (b.meteors > 0) { b.meteors--; if (!fizzles(b)) area(me, 480, 240, 'R', 39, 'holy', 40, { gm }); }
+        else if (b.caustics > 0) { b.caustics--; if (!fizzles(b)) area(me, 255, 127, 'R', 37, 'holy', 20, { gm }); }
       }
       if (t >= b.swift && !(b.silenced > t)) { b.swift = t + 6; b.might = t + 6; } // Dragon Might is a spell
       if (t >= b.standard && !b.cast && !allGuarded(me.foe, 2)) { b.standard = t + 6; b.cast = t + 2; }
@@ -501,7 +522,7 @@ function duel(first, second) {
       // 3 level-7 Aeon casts a day: Perfect Form before contact, the other 2 (sevens) are Edicts of Invulnerability or Black Holes
       const holeWorks = target.sv.R < 31, rod = quickened => { const gm = !quickened && b.gm > 0; if (gm) b.gm--; return gm; };
       const supernova = () => { b.novas--; const damage = rod(false) ? 57 : 34; supernovas.push({ me, damage, next: t, stays: x => (melee ? x === focus(foe) || rnd() < NEAR[20] / 2 : rnd() < 0.4) }); };
-      const tsunami = quickened => { if (b.tsunamis > 0 && !target.incorporeal) { b.tsunamis--; const gm = rod(quickened); area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
+      const tsunami = quickened => { if (b.tsunamis > 0 && !target.incorporeal) { b.tsunamis--; const gm = rod(quickened); if (!fizzles(b)) area(me, gm ? 216 : 84, gm ? 108 : 42, 'F', 43, 'physical', 30, { gm, wave: true }); } else area(me, 50, 25, 'R', 40, 'divine', 20); };
       const zeroState = () => {
         b.zeroStates--;
         for (const x of foe.bodies) {
@@ -562,7 +583,7 @@ function duel(first, second) {
 // ---------- table ----------
 const spreadOf = list => { list.sort((p, q) => p - q); return [0.1, 0.5, 0.9].map(q => list[Math.floor(list.length * q)]).map(x => (x >= 999 ? 'never' : x.toFixed(0))).join('/'); };
 const builds = Object.keys(MAIN);
-console.log(`checks: ${[...CHECK].join(', ') || 'none'}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
+console.log(`checks: ${[...CHECK].join(', ') || 'none'}; Living Fortress on: ${[...ARMOR].join(', ')}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
 console.log('pair'.padEnd(22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
 for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) {
   if (ONLY && builds[i] !== ONLY && builds[j] !== ONLY && `${builds[i]}-${builds[j]}` !== ONLY) continue;

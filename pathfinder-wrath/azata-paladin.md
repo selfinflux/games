@@ -157,7 +157,7 @@ One copy of each item is enough, and every item is within the copies one playthr
 
 | Slot | Item | What it gives this build |
 |---|---|---|
-| Armor | **Indomitable Life** (+3 banded mail) | Permanent Ferocity. The relic can become this armor or Plague of Madness: choose the armor. |
+| Armor | **Indomitable Life** (+3 banded mail) | Permanent Ferocity. The relic can become this armor or Plague of Madness: choose the armor. The [Living Fortress](duel-score-sheet.md#living-fortress) would need the same slot, and without Ferocity the song does not keep her up |
 | Glasses | **Razmir's Mask** | Spell Turning; +8 CHA; the first spell every 6 seconds is free, which carries Second Breath, Joy of Life and Freedom of Movement |
 | Head | **Flawless Headband of Mental Perfection +8** | Immunity to mind-affecting effects (its +8 does not add to the mask) |
 | Cloak | **Flawless Cloak of Resistance +7** | +7 saves; immunity to level drain and ability damage |
@@ -226,8 +226,8 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 |---|---:|---:|---|---|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 117 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
-| [Angel Oracle](angel-oracle.md) | 258 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 49 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
+| [Angel Oracle](angel-oracle.md) | 196 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 44 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 434 s | 24 s | Likely loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 61% of the runs |
 | [Aeon Wizard](aeon-divination-wizard.md) | 28 s | 43 s | Likely win | Likely win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |

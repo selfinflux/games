@@ -133,6 +133,10 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a
 - Natural 20s, automatic confirmation (Sword Saint Weapon Mastery), Dimension Strike and critical feats do not override it. Ordinary weapon damage still lands.
 - **Cloth of Heavy Fortification** (body slot, the default for every build here once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity.
 
+## Damage reduced by a percentage
+
+Two effects a duel build can use lower every kind of damage by a percentage: **Dragon Pride** (50%, 10 hits) and the armor **[Living Fortress](duel-score-sheet.md#living-fortress)** (25%, always). By the code (`IncomingDamageAndHealingModifier`, `RuleCalculateDamage`) the percentages are added up, so both together leave 25% of the damage, not 37.5%. Ordinary damage reduction such as DR 10/— comes off afterwards and only from physical damage. Not seen in game.
+
 ## Last Stand and death effects
 
 - **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds (12 seconds) of immunity to damage that would knock you out.

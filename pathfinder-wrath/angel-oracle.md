@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build (outline)
 
-Third in the [duel score sheet](duel-score-sheet.md), and the living opponent who takes the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
+Fourth in the [duel score sheet](duel-score-sheet.md) with 6.8, close behind the Wizard Lich and the Gold Dragon, and the living opponent who takes the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), the longest to put down. She has the best saves and the most lives of all builds and beats both Swarms, the Aeon and the Trickster clearly. She acts late and depends on being able to cast.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: archetype, path choices, damage, gear, opening. The level-by-level order of feats and spells is not. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). Nothing on this page has been seen in game.
 
@@ -11,7 +11,7 @@ This page is an outline. What decides a duel is worked out and was read from the
 | Class | Oracle 20, **Enlightened Philosopher** archetype, Nature mystery |
 | Mythic | Angel at MR3, merged into the Oracle spellbook |
 | Race and alignment | Aasimar, Idyllkin heritage (+2 CON, +2 CHA); Lawful Good |
-| Key numbers, calculated | HP 353; saves 49/46/51; AC about 57; caster level 33; initiative d20 + 9 |
+| Key numbers, calculated | HP 353; saves 49/46/51; AC about 53; caster level 33; initiative d20 + 9 |
 | Damage | Storm of Justice: 201 to an undead, 164 to an evil and 127 to any other enemy on average; 525, 420 and 315 with a Grandmaster's Rod. No save |
 | Opening plan | Phoenix Gift and Sun Form before contact; then a free Storm, a quickened Storm and a standard Storm in the first pause |
 | Main weakness | Deadly Magic: a silenced Angel cannot cast, renew Phoenix Gift or heal except with potions |
@@ -42,7 +42,7 @@ Total cost 25. All five increases go to CHA: 25 at level 20, 33 with the mask.
 
 - **Mystery and revelation:** Nature, with **Nature's Whispers**: Charisma instead of Dexterity for AC and CMD.
 - **Curse:** Wasting (immunity to sickened, disease and, at level 15, nausea) or Lame.
-- **Feats that count:** Toughness, Spell Focus and Greater Spell Focus (Evocation), Persistent Spell, Bolster Spell, Improved Initiative, Great Fortitude, Lightning Reflexes, Iron Will. The order is free.
+- **Feats that count:** Toughness, Spell Focus and Greater Spell Focus (Evocation), Persistent Spell, Bolster Spell, Improved Initiative, Great Fortitude, Lightning Reflexes, Iron Will, **Heavy Armor Proficiency** (for the armor; Oracles have light and medium). The order is free.
 
 | MR | Mythic ability or feat | Angel choice |
 |---:|---|---|
@@ -75,7 +75,8 @@ Total cost 25. All five increases go to CHA: 25 at level 20, 33 with the mask.
 | Main hand | **Sin Mage's Staff**: +3 caster level, +1 DC. Second set: Axiomatic Bleed Heavy Crossbow +5, the lawful weapon against an Azata |
 | Neck | **Heartstone of the Night Hag Queen**: +3 DC, spell resistance 38, +7 natural armor |
 | Cloak | **Cape of Morta**: grows with her level; saves, DR 5/—, +1 DC, freedom of movement (which does not stop Tsunami) |
-| Body, wrists, gloves | Cloth of Heavy Fortification; Bracers of Armor +8; Embroidered Gloves |
+| Armor | **[Living Fortress](gold-dragon-wizard.md#living-fortress)**: 25% less damage of every kind, DR 10/— on top of the cape's. Her spells are divine, so none of them fail in it. It costs about 4 AC, because Nature's Whispers counts for 1 point only in full plate |
+| Body, gloves | Cloth of Heavy Fortification; Embroidered Gloves. The wrists are free: Bracers of Armor do not stack with the armor |
 | Belt, head, boots | Flawless Belt of Physical Perfection +8; Flawless Headband of Mental Perfection +8; **Boots of Outbreak** (immunity to prone, against the Lich's Domain of the Hungry Flesh) |
 | Rings | **Ring of Evasion** + Ring of Protection +6 |
 | Rods and potions | 2 Grandmaster's Rods, 2 Greater Quicken rods, 6 Potions of Heal |
@@ -97,16 +98,16 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | She needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 57 s | 31 s | Likely loss. If Deadly Magic did not silence her: 42 against 38 s |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 58 s | 32 s | Likely loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 28 s | 68 s | Likely win. Without Phoenix Gift 30 against 38 s |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 167 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 57 s | 37 s | Close: the Lich is ahead in 73% of the runs. If Deadly Magic did not silence her: 40 against 45 s |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 61 s | 38 s | Likely loss. If Deadly Magic did not silence her, the duel would be even |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 72 s | 74 s | Close: he is ahead in 56% of the runs, because he wears the same armor and it does more for him |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 17 s | 220 s | Clear win: one Storm hits most bodies, and few of its attacks get through |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 17 s | never | Clear win: in Sun Form she is incorporeal, so Tsunami does nothing to her, and her saves avoid every Meteor Swarm |
-| [Undying Azata](azata-paladin.md) | 38 s | 258 s | Close: she is ahead in 74% of the runs; in the others her strong spells run out first |
-| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 139 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 77 s | Clear win: no save, so Trick Fate does not help him |
+| [Undying Azata](azata-paladin.md) | 38 s | 196 s | Close: she is ahead in 73% of the runs; in the others her strong spells run out first |
+| [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 171 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 88 s | Clear win: no save, so Trick Fate does not help him |
 
-Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 96% of the runs.
+Magic Nullification of the Swarm blocks her Storms and Words, but not those cast with the Grandmaster's Rod, which ignores spell immunity. If it stopped the rods too, she would still be ahead in 97% of the runs.
 
 ## Limits and open questions
 

@@ -14,9 +14,9 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Race | Aasimar, Emberkin (Peri-Blooded) heritage |
 | Key numbers with the listed gear | HP 412; initiative 67; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,225 damage in 2 seconds to every living enemy in the area |
-| Main weakness | The undead: Feast of Blood does nothing to them. The Undead Sorcerer and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) beat him for that reason. The closest living opponent is the Gold Dragon; the Angel and the Divination Wizard Swarm come close if the silence fails |
+| Main weakness | The undead: Feast of Blood does nothing to them. The Undead Sorcerer and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) beat him for that reason. In the armor [Living Fortress](duel-score-sheet.md#living-fortress) the living Gold Dragon is ahead of him too (73% of the runs) and the Angel is close |
 
-The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan and is the stronger of the two: he turns an open slot into the spell he needs, and in Incorporeal Form the Wizard has almost nothing that hurts him. The Wizard acts earlier, puts metamagic on every cast without losing time and does a little better against the Gold Dragon (90% against 87% of the runs). Take him if no other Lich can be the opponent, or if you like a prepared caster more.
+The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan and is the stronger of the two: he turns an open slot into the spell he needs, and in Incorporeal Form the Wizard has almost nothing that hurts him. The Wizard acts earlier and puts metamagic on every cast without losing time. Take him if no other Lich can be the opponent, or if you like a prepared caster more.
 
 ## Why he wins duels
 
@@ -55,7 +55,7 @@ Preparing a spell from an opposition school uses two slots of that level. Abjura
 
 Total cost 25. After the five increases CHA is 24, 34 with the mask and the cloak. **Charisma comes first** because an undead Lich gets his HP and Fortitude from it, and the damage of Feast of Blood depends on caster level, not on Intelligence. Intelligence only has to reach 10 + spell level: 16 plus any headband covers every spell level on time.
 
-The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It wins the same match-ups with less room: 76% instead of 90% of the runs against the Gold Dragon.
+The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It has more slots and fewer HP: against the Angel it does better (91% instead of 73% of the runs), against the Gold Dragon worse (5% instead of 27%). The score is the same.
 
 Before the Lich transformation he is an ordinary fragile Wizard with CON 10. Stay behind the party and use summons.
 
@@ -76,7 +76,7 @@ Skills: Knowledge (Arcana), Use Magic Device and Perception every level; remaini
 | Inspirational Leader at MR10 | +6 |
 | **Total** | **67** |
 
-Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts after both Swarms, after a Gold Dragon who has Inspirational Leader too (72) and most of the time after the undead Gold Dragon (d20 + 60), and before everybody else. A Gold Dragon without that pick acts after him and loses 100% of the runs of the [kill clock](duel-score-sheet.md#other-checks) instead of 90%.
+Forewarned needs Wizard level 20; a dip or a split class does not get it. In real time only the order counts, and the whole order takes at most 5 seconds ([initiative comparison](duel-rules-and-mechanics.md#initiative-comparison)). He starts after both Swarms, after a Gold Dragon who has Inspirational Leader too (72) and most of the time after the undead Gold Dragon (d20 + 60), and before everybody else. A Gold Dragon without that pick acts after him and loses 83% of the runs of the [kill clock](duel-score-sheet.md#other-checks) instead of 27%.
 
 ## Feats
 
@@ -287,8 +287,8 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | never | 66 s | Clear loss ([why](duel-score-sheet.md#the-duel-of-the-two-liches)) |
-| [Angel Oracle](angel-oracle.md) | 31 s | 57 s | Likely win. She comes back once after her death. Without the silence it is 38 against 42 seconds |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: ahead in 90% of the runs |
+| [Angel Oracle](angel-oracle.md) | 37 s | 57 s | Close: he is ahead in 73% of the runs. She comes back once after her death. Without the silence it is 45 against 40 seconds |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 35 s | 29 s | Close, and the dragon is the favorite: 73% of the runs. Without the dragon's [armor](duel-score-sheet.md#living-fortress) it was a likely win |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 42 s | Clear win |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 21 s | 74 s | Likely win. Without the silence he is ahead in 85% of the runs; without an answer to Tsunami's knock-down the duel is even |
 | [Undying Azata](azata-paladin.md) | 14 s | 45 s | Clear win with a lawful weapon, likely loss without one |
@@ -298,15 +298,15 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 ## What beats him
 
 - **The Undead Sorcerer / Lich,** in 100% of the runs. The Wizard acts first and silences him, but he has too few spells for an undead opponent: 1 prepared Tsunami, which does nothing to an incorporeal target, and about 10 Explosive Runes.
-- **An [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in 90% of the runs.
+- **An [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in every run.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
 - **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins 15% of the runs; if he can be knocked down, 59%; if both happen, 91%. Wear the boots and read the scroll.
-- **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.
+- **A Gold Dragon in the Living Fortress.** With Dragon Pride only a quarter of the damage gets through for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Undead and constructs** in general: his best spell does nothing to them.
 - **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
-If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 84% of the runs against every living opponent except the Angel, who would then win 67%, and the Divination Wizard Swarm, which would win 84% ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 96% of the runs against the Azata, the Aeon, the Trickster and the Sword Saint Swarm. The Gold Dragon (95%), the Angel (85%) and the Divination Wizard Swarm (83%) would win ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
 
 ## Solo bosses on Unfair
 
@@ -316,13 +316,13 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 The [Sorcerer in the test game](undead-sorcerer-fan-lich.md#test-results) uses the same spells. With him the first and the third point and the free Restore Undead were confirmed on 2026-12-22. Not seen: the same during a Last Stand, and the length of the silence.
 
-1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (35% and 20%) and the one against the Azata gets closer (81%).
+1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon and the Angel are lost (7% and 5%) and the one against the Azata gets closer (81%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
 3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel needs it, the one against the Divination Wizard Swarm gets closer without it (85%), the others hardly change.
 
 Other limits:
 
-- **Fear:** mythic monsters ignore an undead's immunity to mind-affecting effects, so against a Vavakia he needs **Heroism, Greater**: immunity to fear, +4 on saves and attacks, 35 temporary HP. In this game it is not mind-affecting and works on undead. Enchantment is an opposition school, so it takes 2 slots of level 6; a potion does the same for about 11 minutes. In the duel calculation it changes no verdict (at most 72% instead of 65% in the check run against the Angel), so the tables leave it out.
+- **Fear:** mythic monsters ignore an undead's immunity to mind-affecting effects, so against a Vavakia he needs **Heroism, Greater**: immunity to fear, +4 on saves and attacks, 35 temporary HP. In this game it is not mind-affecting and works on undead. Enchantment is an opposition school, so it takes 2 slots of level 6; a potion does the same for about 11 minutes. In the duel calculation it changed no verdict, so the tables leave it out.
 - The 20 HP of the favored class are missing in his 412; with them no verdict changes.
 - The number of Feast and Restore Undead copies is fixed before the fight. The spontaneous Sorcerer does not have this problem.
 - The skeleton's numbers (about 260 HP, +39 to hit, 15 damage an arrow) are estimates. Without him the verdicts stay the same.

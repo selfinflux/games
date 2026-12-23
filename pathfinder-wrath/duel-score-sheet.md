@@ -8,34 +8,35 @@ A score answers one question: of the 7 duels against the other builds, how many 
 
 | Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon | With the Diviner Swarm in the field | With the undead Gold Dragon in the field |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 6.5 | **9.3** | 8.2 | 9.3 | 8.9 |
-| 2 | [Divination Wizard / Lich](lich-divination-wizard.md) | 5.5 | **7.9** | 6.8 | 7.5 | 7.1 |
-| 3 | [Angel Oracle](angel-oracle.md) (outline) | 4.75 | **6.8** | 6.8 | 6.8 | 6.8 |
-| 4 | [Gold Dragon Wizard](gold-dragon-wizard.md) (outline) | 4.0 | **5.7** | 4.6 | 5.7 | 6.4 (undead version) |
-| 5 | [Swarm Sword Saint](swarm-sword-saint.md), for comparison | 3.75 | **5.4** | 4.3 | — | 5.4 |
+| 1 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 6.25 | **8.9** | 7.9 | 8.9 | 8.6 |
+| 2 | [Divination Wizard / Lich](lich-divination-wizard.md) | 5.0 | **7.1** | 6.1 | 6.8 | 6.8 |
+| 2 | [Gold Dragon Wizard](gold-dragon-wizard.md) (outline) | 5.0 | **7.1** | 6.1 | 6.8 | 7.5 (undead version) |
+| 4 | [Angel Oracle](angel-oracle.md) (outline) | 4.75 | **6.8** | 6.8 | 6.8 | 6.8 |
 | 5 | [Swarm Diviner](swarm-diviner.md), for comparison | 3.75 | **5.4** | — | 5.4 | — |
+| 5 | [Swarm Sword Saint](swarm-sword-saint.md), for comparison | 3.5 | **5.0** | 3.9 | — | 5.0 |
 | 6 | [Undying Azata](azata-paladin.md) (Paladin) | 1.5 | **2.1** | 7.1 | 2.5 | 2.5 |
 | 7 | [Aeon Wizard](aeon-divination-wizard.md) | 1.0 | **1.4** | 1.4 | 1.4 | 1.4 |
 | 7 | [Trickster Sword Saint](trickster-sword-saint.md) | 1.0 | **1.4** | 0.7 | 1.4 | 1.4 |
 
-The field has eight seats, and one of them belongs to a Swarm. The main score puts the Sword Saint there, the next-to-last column the [Diviner](#the-divination-wizard-swarm). Each Swarm is scored against the same seven opponents. The last column gives the Gold Dragon's seat to his [undead version](#the-undead-gold-dragon), who was made to beat a Lich.
+The field has eight seats, and one of them belongs to a Swarm. The main score puts the Sword Saint there, the next-to-last column the [Diviner](#the-divination-wizard-swarm). Each Swarm is scored against the same seven opponents. The last column gives the Gold Dragon's seat to his [undead version](#the-undead-gold-dragon), who was made to beat a Lich. The Gold Dragon and the Angel wear the [Living Fortress](#living-fortress) (since 2026-12-23).
 
-- **The strongest build is a Lich, and the best Lich is the Undead Sorcerer**, whichever Swarm is in the field. Both Lich builds are ahead of every living opponent. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and, clicked on the ground, is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
-- **Only one duel separates the two Lich builds: the one against each other.** Against everybody else both have 5.5 points. The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. If that duel did not count, they would be level.
-- **His two closest duels in this field:** the Gold Dragon, 18 against 24 seconds, where he loses about 1 run in 8; and the Angel, 32 against 58 seconds, which gets much closer if Deadly Magic does not silence her (72%).
-- **Only the undead can meet him as equals.** A Gold Dragon who turns undead for the fight is ahead of him in 58% of the runs and of the Wizard in 90%, but he loses to the Angel and to both Swarms. In the field he comes to 6.4, behind the Angel.
-- **Neither Swarm is first any more.** Six bodies take one and a half times the damage of every area, all at the same moment, and the four builds above them fight with areas. The Diviner beats the Sword Saint in every run, but both end up with the same points.
+- **The strongest build is a Lich, and the best Lich is the Undead Sorcerer**, whichever Swarm and whichever Gold Dragon is in the field. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and, clicked on the ground, is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
+- **First over the field does not mean first in every duel.** Since the [Living Fortress](#living-fortress) was found (2026-12-23) the Gold Dragon is ahead of the Sorcerer in 70% of the runs, 29 against 34 seconds, and of the Wizard in 73%. That counts as close, because without Dragon Pride he loses every run. The [Gold Dragon who turns undead](#the-undead-gold-dragon) beats the Sorcerer in 95% and the Wizard in every run. Neither takes the first place: they are only even with the Angel and the Sword Saint Swarm, and the Diviner Swarm beats them.
+- **Two duels separate the two Lich builds.** The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. And he still beats the Angel in her new armor in 97%, the Wizard in only 73%.
+- **What the first place rests on:** Deadly Magic. If it does not silence, the Angel is even with him (50%) and the Gold Dragon is ahead in 95% of the runs.
+- **Places 2 to 4 are nearly level.** The Wizard Lich, the Gold Dragon and the Angel lie within a quarter of a point; one duel judged differently changes their order.
+- **Neither Swarm is first any more.** Six bodies take one and a half times the damage of every area, all at the same moment, and the four builds above them fight with areas. The Diviner beats the Sword Saint in every run and still beats the Gold Dragon most of the time (89%).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 9.3 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
 
 | | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster | Sum |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sorcerer Lich | — | 1 | 0.75 | 0.75 | 1 | 1 | 1 | 1 | **6.5** |
-| Wizard Lich | 0 | — | 0.75 | 0.75 | 1 | 1 | 1 | 1 | **5.5** |
-| Angel | 0.25 | 0.25 | — | 0.75 | 1 | 0.5 | 1 | 1 | **4.75** |
-| Gold Dragon | 0.25 | 0.25 | 0.25 | — | 0.25 | 1 | 1 | 1 | **4.0** |
-| Swarm | 0 | 0 | 0 | 0.75 | — | 1 | 1 | 1 | **3.75** |
+| Sorcerer Lich | — | 1 | 0.75 | 0.5 | 1 | 1 | 1 | 1 | **6.25** |
+| Wizard Lich | 0 | — | 0.5 | 0.5 | 1 | 1 | 1 | 1 | **5.0** |
+| Angel | 0.25 | 0.5 | — | 0.5 | 1 | 0.5 | 1 | 1 | **4.75** |
+| Gold Dragon | 0.5 | 0.5 | 0.5 | — | 0.5 | 1 | 1 | 1 | **5.0** |
+| Swarm | 0 | 0 | 0 | 0.5 | — | 1 | 1 | 1 | **3.5** |
 | Azata | 0 | 0 | 0.5 | 0 | 0 | — | 0.75 | 0.25 | **1.5** |
 | Aeon | 0 | 0 | 0 | 0 | 0 | 0.25 | — | 0.75 | **1.0** |
 | Trickster | 0 | 0 | 0 | 0 | 0 | 0.75 | 0.25 | — | **1.0** |
@@ -61,27 +62,27 @@ Seconds until the other side is down: main character, clones and pets, each with
 | Pair | First needs | Second needs | First is ahead | Check run | Result of the check | Verdict |
 |---|---:|---:|---:|---|---|---|
 | Sorcerer Lich – Wizard Lich | 66 (34–160) | never (never–never) | 100% | Incorporeal Form does not work | 99%, 72 against never s | Clear |
-| Sorcerer Lich – Angel | 32 (26–43) | 58 (51–73) | 100% | Deadly Magic does not silence her | 72%, 39 against 45 s | Likely |
-| Sorcerer Lich – Gold Dragon | 18 (16–29) | 24 (23–35) | 87% | The phylactery does not restore him | 53%, 18 against 18 s | Likely |
+| Sorcerer Lich – Angel | 38 (31–56) | 61 (51–75) | 97% | Deadly Magic does not silence her | 50%, 50 against 44 s | Likely |
+| Gold Dragon – Sorcerer Lich | 29 (23–41) | 34 (28–38) | 70% | No Dragon Pride | 0%, 24 against 17 s | Close |
 | Sorcerer Lich – Swarm | 19 (17–23) | 113 (52–130) | 100% | Restore Undead does not work | 100%, 19 against 39 s | Clear |
 | Sorcerer Lich – Azata | 14 (13–16) | 117 (63–144) | 100% | The skeleton does nothing | 100%, 23 against 117 s | Clear |
 | Sorcerer Lich – Aeon | 17 (16–17) | 162 (127–195) | 100% | Restore Undead does not work | 100%, 16 against 75 s | Clear |
 | Sorcerer Lich – Trickster | 16 (16–17) | 120 (54–144) | 100% | Restore Undead does not work | 100%, 16 against 51 s | Clear |
-| Wizard Lich – Angel | 31 (25–38) | 57 (49–68) | 96% | Deadly Magic does not silence her | 65%, 38 against 42 s | Likely |
-| Wizard Lich – Gold Dragon | 18 (16–28) | 24 (23–35) | 90% | The phylactery does not restore him | 54%, 18 against 18 s | Likely |
+| Wizard Lich – Angel | 37 (26–578) | 57 (49–68) | 73% | Deadly Magic does not silence her | 34%, 45 against 40 s | Close |
+| Gold Dragon – Wizard Lich | 29 (23–41) | 35 (28–42) | 73% | No Dragon Pride | 0%, 24 against 16 s | Close |
 | Wizard Lich – Swarm | 19 (16–23) | 42 (36–55) | 100% | Restore Undead does not work | 100%, 19 against 34 s | Clear |
 | Wizard Lich – Azata | 14 (13–16) | 45 (38–56) | 100% | The skeleton does nothing | 98%, 18 against 40 s | Clear |
 | Wizard Lich – Aeon | 14 (13–14) | 87 (70–113) | 100% | Restore Undead does not work | 100%, 14 against 67 s | Clear |
 | Wizard Lich – Trickster | 14 (13–14) | 66 (51–86) | 100% | Restore Undead does not work | 100%, 14 against 50 s | Clear |
-| Angel – Gold Dragon | 28 (17–64) | 68 (50–99) | 88% | Phoenix Gift does not work | 65%, 30 against 38 s | Likely |
-| Angel – Swarm | 17 (16–22) | 167 (128–215) | 100% | Magic Nullification stops her rods too | 96%, 29 against 168 s | Clear |
-| Angel – Azata | 38 (26–never) | 258 (167–418) | 74% | Phoenix Gift does not work | 72%, 38 against 166 s | Close |
-| Angel – Aeon | 18 (16–25) | 139 (86–199) | 100% | Phoenix Gift does not work | 100%, 16 against 116 s | Clear |
-| Angel – Trickster | 16 (16–18) | 77 (50–110) | 100% | Phoenix Gift does not work | 100%, 16 against 42 s | Clear |
-| Swarm – Gold Dragon | 19 (18–19) | 23 (17–30) | 81% | The smaller kit of the Swarm guide | 29%, 21 against 17 s | Likely |
-| Gold Dragon – Azata | 24 (23–30) | 49 (36–63) | 100% | No Dragon Pride | 98%, 24 against 42 s | Clear |
-| Gold Dragon – Aeon | 18 (16–23) | 70 (58–82) | 100% | No Dragon Pride | 100%, 17 against 51 s | Clear |
-| Gold Dragon – Trickster | 15 (13–16) | 47 (37–58) | 100% | No Dragon Pride | 100%, 14 against 41 s | Clear |
+| Gold Dragon – Angel | 74 (53–118) | 72 (40–never) | 56% | No Dragon Pride | 1%, 75 against 17 s | Close |
+| Angel – Swarm | 17 (16–20) | 220 (168–291) | 100% | Magic Nullification stops her rods too | 97%, 29 against 220 s | Clear |
+| Angel – Azata | 38 (26–never) | 196 (136–284) | 73% | Phoenix Gift does not work | 71%, 38 against 129 s | Close |
+| Angel – Aeon | 18 (16–25) | 171 (119–234) | 100% | Phoenix Gift does not work | 100%, 16 against 152 s | Clear |
+| Angel – Trickster | 16 (16–18) | 88 (61–123) | 100% | Phoenix Gift does not work | 100%, 16 against 46 s | Clear |
+| Swarm – Gold Dragon | 21 (19–24) | 23 (17–30) | 63% | The smaller kit of the Swarm guide | 15%, 24 against 17 s | Close |
+| Gold Dragon – Azata | 24 (22–29) | 44 (33–53) | 99% | No Dragon Pride | 98%, 24 against 40 s | Clear |
+| Gold Dragon – Aeon | 18 (15–23) | 94 (82–109) | 100% | No Dragon Pride | 100%, 17 against 71 s | Clear |
+| Gold Dragon – Trickster | 14 (13–16) | 54 (46–64) | 100% | No Dragon Pride | 100%, 14 against 47 s | Clear |
 | Swarm – Azata | 17 (16–18) | 105 (81–141) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 52 s | Clear |
 | Swarm – Aeon | 18 (16–20) | 29 (24–31) | 100% | The smaller kit of the Swarm guide | 99%, 18 against 28 s | Clear |
 | Swarm – Trickster | 16 (16–17) | 37 (30–44) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 33 s | Clear |
@@ -102,13 +103,13 @@ The [Diviner](swarm-diviner.md) in the seat of the Sword Saint. Its HP, saves, s
 | Wizard Lich – Diviner Swarm | 21 (17–23) | 74 (54–96) | 100% | Deadly Magic does not silence it | 85%, 21 against 66 s | Likely |
 | Sorcerer Lich – Diviner Swarm | 18 (17–23) | 219 (172–270) | 100% | Deadly Magic does not silence it | 100%, 19 against 207 s | Clear |
 | Angel – Diviner Swarm | 17 (16–19) | never (never–never) | 100% | Phoenix Gift does not work | 100%, 17 against never s | Clear |
-| Diviner Swarm – Gold Dragon | 16 (15–18) | 29 (25–39) | 100% | Only 1 plain spell a round from each body | 40%, 29 against 27 s | Likely |
+| Diviner Swarm – Gold Dragon | 22 (18–27) | 27 (25–37) | 89% | Only 1 plain spell a round from each body | 5%, 54 against 27 s | Likely |
 | Diviner Swarm – Azata | 24 (23–456) | 434 (238–never) | 81% | Only 1 plain spell a round from each body | 75%, 24 against 426 s | Likely |
 | Diviner Swarm – Aeon | 15 (14–15) | 35 (29–47) | 100% | Only 1 plain spell a round from each body | 97%, 18 against 35 s | Clear |
 | Diviner Swarm – Trickster | 15 (15–16) | 174 (116–269) | 100% | Only 1 plain spell a round from each body | 100%, 18 against 173 s | Clear |
 | Diviner Swarm – Sword Saint Swarm | 15 (15–16) | 30 (28–30) | 100% | Only 1 plain spell a round from each body | 100%, 22 against 30 s | Likely |
 
-- **Points:** 0.25 + 0 + 0 + 0.75 + 0.75 + 1 + 1 = 3.75 of 7, the same 5.4 as the Sword Saint. It wins more easily against the Gold Dragon and the Aeon and less surely against the Azata. The duel of the two Swarms is not in any score.
+- **Points:** 0.25 + 0 + 0 + 0.75 + 0.75 + 1 + 1 = 3.75 of 7, a score of 5.4 against 5.0 for the Sword Saint. It wins more easily against the Gold Dragon and the Aeon and less surely against the Azata. The duel of the two Swarms is not in any score.
 - **The Wizard Lich depends on two things here.** If Deadly Magic does not silence the bodies, he is ahead in 85% of the runs. If nothing keeps him on his feet when Tsunami hits, the duel is about even (41%), so his kit has Boots of Outbreak and a Scroll of Freedom of Movement. If both go wrong, he loses (9%).
 - **The Sorcerer does not:** in Incorporeal Form Tsunami does nothing to him, and Meteor Swarm only half of its fire. The Swarm's best answer is **Sunburst**, 87 divine damage to an undead, 225 with the Grandmaster's Rod. The character in the save has not learned it. With 5 on every body he is still ahead in 100% of the runs, and in 99% if the silence fails too.
 - **The character in the test game has no lawful weapon.** The table gives the main the Axiomatic Bleed Heavy Crossbow +5 in the second set. Without it the Azata is ahead in 61% of the runs.
@@ -146,33 +147,53 @@ Every failure counts for both sides. One alone changes nothing. With the worst t
 
 ### The undead Gold Dragon
 
-A [Gold Dragon with ten Bloodseeker levels](gold-dragon-wizard.md#the-undead-gold-dragon) can be undead for a whole fight. He was made to refute the first place: Feast of Blood does nothing to him, and his breath counts double against a Lich. This table puts him in the seat of the ordinary Gold Dragon.
+A [Gold Dragon with ten Bloodseeker levels](gold-dragon-wizard.md#the-undead-gold-dragon) can be undead for a whole fight. He was made to refute the first place: Feast of Blood does nothing to him, and his breath counts double against a Lich. This table puts him in the seat of the ordinary Gold Dragon. Both wear the Living Fortress.
 
 | Pair | First needs | Second needs | First is ahead | Check run | Result of the check | Verdict |
 |---|---:|---:|---:|---|---|---|
-| Undead Gold Dragon – Sorcerer Lich | 24 (23–30) | 26 (22–34) | 58% | The Lich's Explosive Runes always hit | 57%, 24 against 25 s | Close |
-| Undead Gold Dragon – Wizard Lich | 25 (23–32) | 46 (29–100) | 90% | The Lich's Explosive Runes always hit | 63%, 25 against 29 s | Likely |
-| Angel – Undead Gold Dragon | 18 (16–30) | 73 (55–104) | 97% | Phoenix Gift does not work | 85%, 19 against 38 s | Likely |
-| Gold Dragon – Undead Gold Dragon | 36 (23–54) | 38 (23–56) | 53% | No Dragon Pride | 55%, 20 against 20 s | Close |
-| Swarm – Undead Gold Dragon | 18 (17–21) | 25 (16–32) | 82% | The smaller kit of the Swarm guide | 54%, 19 against 19 s | Likely |
-| Undead Gold Dragon – Azata | 24 (22–29) | 31 (27–40) | 93% | No Dragon Pride | 70%, 23 against 27 s | Likely |
-| Undead Gold Dragon – Aeon | 18 (16–24) | 70 (57–82) | 100% | No Dragon Pride | 99%, 18 against 48 s | Clear |
-| Undead Gold Dragon – Trickster | 14 (13–16) | 33 (26–44) | 100% | No Dragon Pride | 100%, 14 against 26 s | Clear |
-| Diviner Swarm – Undead Gold Dragon | 16 (15–19) | 32 (25–40) | 96% | Only 1 plain spell a round from each body | 62%, 24 against 30 s | Likely |
+| Undead Gold Dragon – Sorcerer Lich | 24 (23–30) | 41 (33–142) | 95% | No Dragon Pride | 30%, 24 against 23 s | Likely |
+| Undead Gold Dragon – Wizard Lich | 25 (23–32) | 268 (58–445) | 100% | No Dragon Pride | 75%, 25 against 36 s | Likely |
+| Angel – Undead Gold Dragon | 57 (34–never) | 79 (55–123) | 58% | Phoenix Gift does not work | 25%, 59 against 39 s | Close |
+| Gold Dragon – Undead Gold Dragon | 68 (51–90) | 69 (53–92) | 54% | No Dragon Pride | 53%, 23 against 23 s | Close |
+| Swarm – Undead Gold Dragon | 20 (18–24) | 25 (16–32) | 70% | The smaller kit of the Swarm guide | 37%, 21 against 19 s | Close |
+| Undead Gold Dragon – Azata | 24 (22–29) | 32 (29–41) | 95% | No Dragon Pride | 84%, 23 against 29 s | Likely |
+| Undead Gold Dragon – Aeon | 18 (16–24) | 94 (82–110) | 100% | No Dragon Pride | 100%, 18 against 70 s | Clear |
+| Undead Gold Dragon – Trickster | 14 (13–16) | 36 (29–48) | 100% | No Dragon Pride | 100%, 14 against 29 s | Clear |
+| Diviner Swarm – Undead Gold Dragon | 22 (18–30) | 33 (27–39) | 85% | Only 1 plain spell a round from each body | 23%, 42 against 31 s | Likely |
 
-- **Points in that seat:** 0.5 + 0.75 + 0.25 + 0.25 + 0.75 + 1 + 1 = 4.5 of 7, a score of 6.4. That is more than the 5.7 of the ordinary Gold Dragon, because two of the seven opponents are Liches.
-- **The first three places stay:** Sorcerer 8.9, Wizard Lich 7.1, Angel 6.8, then he.
-- **His edge is thin.** Without Dragon Pride the Sorcerer is ahead in 97% of the runs. Without Carrion Form both Liches beat him (88% and 92%). On the other side, without his phylactery the Sorcerer has only 8%.
+- **Points in that seat:** 0.75 + 0.75 + 0.5 + 0.5 + 0.75 + 1 + 1 = 5.25 of 7, a score of 7.5. That is more than the 7.1 of the ordinary Gold Dragon, because two of the seven opponents are Liches.
+- **The first place stays:** Sorcerer 8.6, then he, then the Wizard Lich and the Angel with 6.8 each. With the Diviner Swarm in the field as well: Sorcerer 8.6, he 7.1, Angel 6.8, Wizard Lich 6.4.
+- **It rests on Dragon Pride and the armor together.** Without Pride the Sorcerer is ahead in 70% of the runs; without the armor he had 42%, with it 5%. Without Carrion Form the dragon would still be ahead of the Sorcerer (69%) and even with the Wizard (53%).
 - The numbers of this build are estimates from the feat and item lists; its level-by-level route is not worked out.
+
+### Living Fortress
+
+Found on 2026-12-23, when every item and spell was searched for something that beats the Lich. A +5 full plate: **25% less damage of every kind**, spells included, DR 10/— on top of other damage reduction, and heavy fortification. One playthrough gives 1 copy, from the carnival vendor of A Dance of Masks ([source](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)). Read from the files and the code, not seen in game.
+
+Each build was tried with and without it, one at a time, while the others kept their kit:
+
+| Build | Score without | Score with | Worn in the tables? |
+|---|---:|---:|---|
+| Gold Dragon | 5.7 | **7.1** | Yes. The 25% adds up with the 50% of Dragon Pride, so a quarter of the damage is left. Only his Wizard spells risk spell failure |
+| Undead Gold Dragon | 6.4 | **7.5** | Yes, for the same reason |
+| Angel | 6.4 | **6.8** | Yes. Divine spells do not fail in armor |
+| Swarm Sword Saint (main) | 5.0 | 5.4 | No. It loses the same duels; the quarter point comes from one check run. It costs 2 feats, Canny Defense and the haramaki |
+| Aeon | 1.4 | 1.8 | No. The same: one duel lost a little less clearly, for 3 feats |
+| Diviner Swarm (main), Trickster | 5.4, 1.4 | 5.4, 1.4 | No, it changes nothing |
+| Undead Sorcerer / Lich | **8.9** | 7.9 | No. 35% of his spells fail |
+| Wizard Lich | **7.1** | 6.4 | No, for the same reason |
+| Azata | 2.1 | — | Cannot. Her song needs Indomitable Life in the same slot |
+
+If the Swarm and the Aeon wore it too, no place would change. What it costs is in the numbers: about 7 AC for the Gold Dragon, 14 for the undead one and 4 for the Angel, a slower walk, and 35% failure on spells from an arcane class book. The command line takes the wearers as `armor=`, for example `node kill-clock.js 4000 armor=none`.
 
 ### Inputs
 
 | Build | HP and recovery | Damage | Protection |
 |---|---|---|---|
 | Both Lich builds | 412 + 76 (Sorcerer 79); Restore Undead to full (Wizard 2, Sorcerer any slot of level 7, or higher with Heighten Spell); temporary HP equal to the damage of the hit, replaced by every new one; phylactery once | Feast of Blood on every living enemy: 456 with the Grandmaster's Rod (6 a day; 342 for the Sorcerer's standard cast), 313 Bolstered and Empowered, 133 plain. Against undead Tsunami up to 288 and Explosive Runes up to 72. Skeleton 7 arrows of about 15; summons 20-60 a round | Damage reduction 10; no critical hits, fire or negative energy; 8 images; Deadly Magic 5 rounds; the Sorcerer in Incorporeal Form (the first 2 minutes) takes nothing from Tsunami, auras and summons and half from enchanted weapons and ordinary energy |
-| Angel | 353; Phoenix Gift and 2 renewals; 6 quickened heals of 160, 6 Potions of Heal; comes back once after her death with full HP and without buffs (1 round dead, 1 round out of reach) | Storm of Justice ×8: 127 to 201 by target, 315 to 525 with the rod; Word spells ×13: a failed Will save against DC 39, with −3 on the save, kills | Incorporeal in Sun Form (33 rounds, can be cast again), 50% miss chance without True Seeing; saves 49/46/51; resistance 10 to unholy and holy |
+| Angel | 353; Phoenix Gift and 2 renewals; 6 quickened heals of 160, 6 Potions of Heal; comes back once after her death with full HP and without buffs (1 round dead, 1 round out of reach) | Storm of Justice ×8: 127 to 201 by target, 315 to 525 with the rod; Word spells ×13: a failed Will save against DC 39, with −3 on the save, kills | Incorporeal in Sun Form (33 rounds, can be cast again), 50% miss chance without True Seeing; saves 49/46/51; resistance 10 to unholy and holy; Living Fortress |
 | Diviner Swarm (measured in game) | 487 and five clones of 467 to 487; 20 a round each | 1 standard spell a round from each body, 1 free one from the main, 3 quickened ones from each of clones 1 to 4: Tsunami ×30 for 84/42, Meteor Swarm ×12 for 112/56 that burns through fire immunity, 6 of these spells with a Grandmaster's Rod for 216/108 and 288/144; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; no critical hits, fire or negative energy; damage reduction 20 |
-| Gold Dragon | 395 + 20; 6 Potions of Heal | Dragon Storm 900/450 twice, Meteor Swarm 480/240 ×4, breath 375/187 a round, half as much again with Dragon Might | Dragon Pride: 10 hits halved, renewed twice; no critical hits |
+| Gold Dragon | 395 + 20; 6 Potions of Heal | Dragon Storm 900/450 twice, Meteor Swarm 480/240 ×4, breath 375/187 a round, half as much again with Dragon Might | Dragon Pride: 10 hits, renewed twice; with the Living Fortress a quarter of the damage is left, without charges three quarters; no critical hits |
 | Swarm (measured in game, plus the Bracers of Slaughter on the main) | 428 and five clones of about 415; 20 a round each | 28 weapon attacks a round, about 45 + 2d6 force each; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; Scroll of Death Ward on every body; Magic Nullification against the Angel |
 | Azata | 314; 45 a round, Lay On Hands 60 as the swift action | 6 attacks a round, +54/+54/+54/+49/+44/+39, about 90 + 3d10 force each; without smite (Gold Dragon, Angel) +43 and about 67 | Regeneration until a lawful hit; area damage halved; damage reduction 5 to 15; Death Ward; saves rolled twice |
 | Aeon | 352 with Perfect Form, + 20; 6 Potions of Heal | Supernova ×3 for 34 a round each (57 with the rod), Tsunami 84/42 (216/108 with the rod), summons 40-110 a round; a second standard cast a round once Aeon's Bane runs, which takes his first or second swift action | 2 casts that are Edicts of Invulnerability (30 s each) or Black Holes; Zero State twice; no critical hits |
@@ -188,20 +209,21 @@ Left out: terrain and exact positions, the 40-foot push of Tsunami, renewed mirr
 
 | Question | Answer |
 |---|---|
-| What if only the main body counted, not the clones? | Both Lich builds and the Angel still beat the Swarm in every run. The Azata needs 22 s against it instead of 105, still behind its 17. The Gold Dragon would pull ahead of the Sword Saint (63%) |
+| What if only the main body counted, not the clones? | Both Lich builds and the Angel still beat the Swarm in every run. The Azata needs 22 s against it instead of 105, still behind its 17. The Gold Dragon would pull ahead of the Sword Saint (71%) |
 | What if the Swarm spreads out and only half of the bodies attack? | The Sorcerer Lich needs 23 instead of 19 s, the Swarm 113 as before. Same verdict |
-| What if the Swarm uses Magic Nullification against every caster? | It gains nothing: rods and Deadly Magic pass through it, and the Swarm loses its own spell buffs. Gold Dragon 56% instead of 81%, Aeon 98% instead of 100%; the Diviner still wins every run with the six spells of its Grandmaster's Rods, 18 against 30 s |
-| What if a Lich has 1 rod of each kind instead of 2? | Against the Gold Dragon the Sorcerer is ahead in 85% of the runs and the Wizard in 88%, against all other living opponents in at least 95% and 93% |
-| What if the Wizard Lich follows his old guide, INT first with 252 HP? | 76% against the Gold Dragon, at least 93% against the other living opponents |
-| What if the Angel does not come back after her death? | The Sorcerer Lich needs 14 seconds for her instead of 32, and the Gold Dragon 54 instead of 68. If Phoenix Gift fails as well, her duel with him is even (48%) |
+| What if the Swarm uses Magic Nullification against every caster? | It gains nothing: rods and Deadly Magic pass through it, and the Swarm loses its own spell buffs. Gold Dragon 27% instead of 63%, Aeon 98% instead of 100%; the Diviner still wins every run with the six spells of its Grandmaster's Rods, 18 against 30 s |
+| What if a Lich has 1 rod of each kind instead of 2? | Against the Gold Dragon the Sorcerer is ahead in 21% of the runs instead of 30% and the Wizard in 22% instead of 27%, against the Angel in 73% instead of 97% and 64% instead of 73%, against the five others in all |
+| What if the Wizard Lich follows his old guide, INT first with 252 HP? | More slots and fewer HP: 91% instead of 73% against the Angel, but 5% instead of 27% against the Gold Dragon. At least 94% against the five others |
+| What if the Angel does not come back after her death? | The Sorcerer Lich needs 19 seconds for her instead of 38, and the Gold Dragon 59 instead of 74. If Phoenix Gift fails as well, the Gold Dragon is ahead of her in 93% of the runs |
 | Does it matter by how much a build wins initiative? | No, only the order does. Being first is worth up to 5 seconds, once |
-| What if the Gold Dragon has no Inspirational Leader (66 instead of 72)? | Then the Wizard Lich (67) silences him before his first storm and is ahead in 100% of the runs, 15 against 27 s, and in 97% without the phylactery. The Sword Saint Swarm is ahead in 98%. Nothing changes for the Sorcerer, who acts later in both cases |
-| What if a knock-down cannot be stopped, except by the Azata and the Swarms? | The Wizard Lich drops to 41% against the Diviner Swarm; the Sorcerer stays at 100%, because Tsunami cannot touch him. The undead Gold Dragon would lose his edge: the Sorcerer has 98% against him, the Wizard 40%. No other pair changes sides or verdict |
+| What if the Gold Dragon has no Inspirational Leader (66 instead of 72)? | Then the Wizard Lich (67) silences him before his first storm and is ahead in 83% of the runs, 22 against 32 s, and about even without the phylactery (46%). The Sword Saint Swarm is ahead in 89%. Nothing changes for the Sorcerer, who acts later in both cases |
+| What if a knock-down cannot be stopped, except by the Azata and the Swarms? | The Wizard Lich drops to 41% against the Diviner Swarm; the Sorcerer stays at 100%, because Tsunami cannot touch him. **Both Gold Dragons would lose their edge:** the Sorcerer has 70% against the living one and 93% against the undead one, the Wizard 68% and 9%. So Boots of Outbreak are part of the dragon's kit. No other pair changes sides |
 | What if summons deal half the damage? | Every verdict stays the same |
-| What if the Sorcerer's Incorporeal Form does not work at all? | 99% against the Wizard, 87% against the Gold Dragon, 100% against the others. Every verdict in the main table stays the same |
-| What if the Sorcerer has no Heighten Spell, like the character in the test game? | His slots of levels 9 and 10 then hold no Feast and no Restore Undead. 94% against the Angel, 87% against the Gold Dragon, 100% against the others, the Wizard Lich included; the undead Gold Dragon gets to 65%. Every verdict stays the same |
-| What if the favored class counts, 20 HP more for every build added up by hand? | It is missing in all of them; only the two Swarms were read in game. With it (1,000 runs a pair) no verdict changes: the Sorcerer has 84% against the Gold Dragon and 40% against the undead one |
-| Which verdicts sit on the line? | Angel – Swarm (96% in the check run, 95% is needed), Swarm – Aeon (in the check run the Aeon needs 28 s, and 27 is the limit), Swarm – Gold Dragon (81%), Angel – Azata (74%) and Trickster – Azata (77%): 75% is needed there. However they fall, the first three places stay, the Swarm can at most draw level with the Gold Dragon, and the last three stay the last three |
+| What if the Sorcerer's Incorporeal Form does not work at all? | 99% against the Wizard, and the same as before against everybody else. Every verdict in the main table stays the same |
+| What if the Sorcerer has no Heighten Spell, like the character in the test game? | His slots of levels 9 and 10 then hold no Feast and no Restore Undead. 66% instead of 97% against the Angel, which makes that duel close and his score 8.6; still 100% against the Wizard Lich and 30% against the Gold Dragon; 1% against the undead one |
+| What if the favored class counts, 20 HP more for every build added up by hand? | It is missing in all of them; only the two Swarms were read in game. With it (2,000 runs a pair) no verdict changes: the Sorcerer has 34% against the Gold Dragon and 5% against the undead one |
+| Which verdicts sit on the line? | Gold Dragon – Wizard Lich, Wizard Lich – Angel and Angel – Azata (73% each) and Gold Dragon – Sorcerer Lich (70%): 75% would make them likely. Trickster – Azata (77%), Angel – Swarm (97% in the check run, 95% is needed) and Swarm – Aeon (in the check run the Aeon needs 28 s, and 27 is the limit) could fall the other way. However they fall, the Sorcerer stays first and the last three stay the last three; places 2 to 4 can change order |
+| What if the 25% of the Living Fortress multiplies with Dragon Pride instead of adding up? | By the code it adds up. If not, the Gold Dragon is even with both Lich builds (50% and 44%) and the Angel is ahead of him (75%); the undead one still beats the Sorcerer in 86% of the runs |
 
 ## Lawful weapons
 
@@ -210,8 +232,8 @@ The [duel rules](duel-rules-and-mechanics.md#duel-rules) fix each kit before the
 | Build | What it carries | Against the Azata with it | Without it |
 |---|---|---|---|
 | Both Lich builds | Deadeye for the skeleton; Axiomatic Bleed Heavy Crossbow +5 for True Strike and 1 shot | Clear win: 14 against 117 s (Sorcerer), 14 against 45 s (Wizard) | Likely loss: 193 against 105 s and 185 against 49 s |
-| Angel | The same crossbow | Close: 38 against 258 s, but ahead in only 74% of the runs | Close, 36%: her Word spells kill through regeneration |
-| Gold Dragon | The same crossbow | Clear win: 24 against 49 s | Likely loss |
+| Angel | The same crossbow | Close: 38 against 196 s, but ahead in only 73% of the runs | Close, 35%: her Word spells kill through regeneration |
+| Gold Dragon | The same crossbow | Clear win: 24 against 44 s | Likely loss |
 | Swarm | One clone with Tidebringer (+5 axiomatic trident) or the Axiomatic Holy Glaive +5 | Clear win: 17 against 105 s | Likely loss |
 | Aeon | The same crossbow | Likely loss: 43 against 28 s | Likely loss |
 | Trickster | Tidebringer in the second set, for the last hit | Likely win: 20 against 21 s, ahead in 77% of the runs | Likely loss |
@@ -225,19 +247,21 @@ Checked against the code, the data and the clock on 2026-12-22, none of it in ga
 | Attempt | Result |
 |---|---|
 | Resist unholy damage | Only the Angel path does, by 10 a hit, and one Midnight Isles artifact in the glasses slot, by 20 a hit. One Feast deals 313 to 456: holds |
+| Take less of every kind of damage | Found on 2026-12-23: the [Living Fortress](#living-fortress), 25% less. Together with Dragon Pride the Gold Dragon takes a quarter and is ahead of the Sorcerer in 70% of the runs, the undead one in 95%: **refuted one on one**. He keeps the first place over the field, because these two do worse against the others |
+| Control, silence or kill him with an item or a spell | About 3,500 items, 670 spells and 1,800 class abilities were scanned on 2026-12-23. What is aimed at him comes back from the mask (Shackled Jewel, Stinky Bomb); item effects with a save have DCs up to about 35 against his +33; paralysis, stun, nausea and death effects do nothing to an undead: holds |
 | Save, spell resistance, spell immunity, Spell Turning | No save against the damage; spell resistance is not asked; the area is placed on the ground, because [a click on a mask wearer is turned back](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning); rods and Deadly Magic pass Magic Nullification: holds |
-| Interrupt him | The Sorcerer's casts cannot be stopped (Arcane Apotheosis, +100 on the check), the Wizard's only in the standard cast (d20 + 47). Without Arcane Apotheosis the Sorcerer has at least 99%, and 83% against the Gold Dragon: holds |
+| Interrupt him | The Sorcerer's casts cannot be stopped (Arcane Apotheosis, +100 on the check), the Wizard's only in the standard cast (d20 + 47). Without Arcane Apotheosis the Sorcerer has 24% instead of 30% against the Gold Dragon and nothing changes against the others: holds |
 | Dispel him with Zero State | It takes images, critical immunity, True Seeing and Incorporeal Form, not the damage or the healing: holds |
-| The silence of Deadly Magic fails | The Angel becomes nearly an even match (72% for the Sorcerer, 65% for the Wizard). Against the other living opponents the Sorcerer stays at 83% or more, the Wizard at 85%: **real dependence** |
+| The silence of Deadly Magic fails | The Angel is even with the Sorcerer (50%) and ahead of the Wizard (66%), and the Gold Dragon is ahead of both (95%). Against the five others the Sorcerer stays at 100%, the Wizard at 85% or more: **real dependence** |
 | Knock him down (Tsunami, another Lich's Domain of the Hungry Flesh) | Without an answer the Wizard has 41% against the Diviner Swarm. Boots of Outbreak and a Scroll of Freedom of Movement are the answer: **the kit needs them** |
-| Restore Undead fails | The Sorcerer stays at 86% or more against every living opponent, the Wizard at 88%: holds |
-| Silence, Restore Undead and temporary HP all fail | The Angel wins (the Sorcerer has 31%, the Wizard 33%), and the Wizard loses to the Diviner Swarm as well (16%, the Sorcerer 100%). Against the others at least 83% and 84%: holds except against these two |
-| The phylactery fails | The Gold Dragon becomes an even match (53% for the Sorcerer, 54% for the Wizard), the other living opponents stay at 93% or more: **real dependence** |
-| No Bolster Spell and no Empower Spell, and Restore Undead fails | The Sorcerer has 39% against the Angel and 34% against the Gold Dragon, the Wizard 20% and 29%: **the metamagic feats are needed** |
+| Restore Undead fails | 92% for the Sorcerer and 73% for the Wizard against the Angel, 18% for both against the Gold Dragon; at least 99% against the five others: holds |
+| Silence, Restore Undead and temporary HP all fail | The Gold Dragon wins (95%), the Angel too (the Sorcerer has 14%, the Wizard 15%), and the Wizard loses to the Diviner Swarm as well (17%, the Sorcerer 100%). Against the others at least 96%: holds except against these three |
+| The phylactery fails | The Gold Dragon wins (the Sorcerer has 14%, the Wizard 10%). Against the Angel 85% and 71%, against the five others at least 96%: **real dependence** |
+| No Bolster Spell and no Empower Spell, and Restore Undead fails | The Sorcerer has 10% against the Angel and 5% against the Gold Dragon, the Wizard 5% and 4%; 84% against the Azata: **the metamagic feats are needed** |
 | Damage that an incorporeal undead takes in full: holy, divine, force | The Angel and the Gold Dragon have it and are his two closest duels. Sunburst gives it to every Wizard and Sorcerer: the best user, the [Diviner Swarm](#the-divination-wizard-swarm), gets to 1% if the silence fails too: holds |
-| An opponent who is undead too | Feast of Blood does nothing. Two kinds exist: another Lich, whom the Sorcerer beats, and a Bloodseeker in Carrion Form. As a [Gold Dragon](#the-undead-gold-dragon) he is slightly ahead of the Sorcerer (58%) and beats the Wizard (90%): **real gap**, but it does not cost the first place |
+| An opponent who is undead too | Feast of Blood does nothing. Two kinds exist: another Lich, whom the Sorcerer beats, and a Bloodseeker in Carrion Form. As a [Gold Dragon](#the-undead-gold-dragon) in the Living Fortress he beats the Sorcerer (95%) and the Wizard (100%): **real gap**, but it does not cost the first place |
 
-Not refuted. The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). A whole duel has not been played. What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
+The first place over the field is not refuted; the claim that no living opponent is ahead of him is. The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). A whole duel has not been played. What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
 
 ## The Lich against the two Swarms
 
@@ -257,6 +281,7 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **Aeon: from second to last, level with the Trickster.** The targeted spells that carried it come back from masks, little damage is left, and its extra cast a round starts only after the first or second swift action.
 - **Trickster: still last.** Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll.
 - **New:** the second Lich, the Angel, the Gold Dragon and the Azata were not scored before.
+- **2026-12-23, the Living Fortress:** Gold Dragon from 5.7 to 7.1 (undead version from 6.4 to 7.5), Sorcerer from 9.3 to 8.9, Wizard Lich from 7.9 to 7.1, Swarm Sword Saint from 5.4 to 5.0. The Angel keeps 6.8. `node kill-clock.js 4000 armor=none` still prints the table before that.
 
 Among the old four alone the scores would be Lich 10.0, Swarm 6.7, Aeon 2.5 and Trickster 0.8.
 
@@ -285,7 +310,7 @@ Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 | Candidate | Why it is behind |
 |---|---|
 | Other Lich merges: Arcanist, Witch, Exploiter Wizard, Crossblooded Sorcerer, Overwhelming Mage | The same two spells decide, so they land close behind. Only an Undead-bloodline Sorcerer with all 20 levels has Incorporeal Form, open slots and a second full bloodline together. The Arcanist has flexible slots and metamagic at normal speed, but no Incorporeal Form, and he needs INT and CHA. The Crossblooded Sorcerer gets 1 power of the two bloodlines at each level, knows fewer spells and has −2 on Will saves. The Overwhelming Mage only adds spell penetration, which Feast of Blood does not need |
-| Geomancer (Undead bloodline) / Lich | Not behind but about equal: extra damage with every spell in 4 of 6 terrains, 3 feats less. Ahead of the undead Gold Dragon in 66% instead of 43% of the runs, and no verdict changes ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)) |
+| Geomancer (Undead bloodline) / Lich | Not behind but about equal: extra damage with every spell in 4 of 6 terrains, 3 feats less. There he is ahead of the Gold Dragon in 56% instead of 31% of the runs, and no verdict changes ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)) |
 | Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the areas of the first four; targeted spells come back from masks; no second life |
 | Dual-Cursed Oracle / Angel | Scored in the form of the [Angel Oracle](angel-oracle.md). War Sight rolls three dice for initiative and does not replace a fixed 20 |
 | Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the Azata's song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |

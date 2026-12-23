@@ -15,7 +15,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
 | Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,110 damage in 2 seconds to every living enemy in the area |
-| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), is slightly ahead of him (58% of the runs) |
+| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) in the armor Living Fortress, beats him in 95% of the runs. The living Gold Dragon in the same armor is ahead in 70% |
 
 ## Why he wins duels
 
@@ -36,14 +36,15 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Metamagic feats on the standard cast | 6 seconds instead of 2, so the standard Feast goes without them: 342 with the Grandmaster's Rod | 2 seconds, 456 with the rod |
 | Metamagic feats on the free and the quickened cast | No extra time | No extra time |
 | Start | d20 + 24, after the Wizard | Always 67 |
-| Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 87% of the runs | 90% |
+| Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 30% of the runs | 27% |
+| Against the [Angel](angel-oracle.md) | 97% | 73% |
 | Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 85% without the silence |
 
-Without their own duel both have 5.5 points in the [score sheet](duel-score-sheet.md#results). The Wizard is a little better against the Gold Dragon, the Sorcerer against the Divination Wizard Swarm and the [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon).
+Without their own duel the Sorcerer has 5.25 points in the [score sheet](duel-score-sheet.md#results) and the Wizard 5.0. The difference is the Angel in the Living Fortress, whom only the Sorcerer still beats most of the time.
 
 ### Geomancer or no archetype
 
-Compared on 2026-12-23. **Geomancer is the only archetype that could be better than the plain Sorcerer**, and only in the right terrain. It keeps the whole Undead bloodline, the Sorcerer spellbook and the Lich merge. It was not built or seen in game.
+Compared on 2026-12-23, with the opponents' [Living Fortress](duel-score-sheet.md#living-fortress) included. **Geomancer is the only archetype that could be better than the plain Sorcerer**, and only in the right terrain. It keeps the whole Undead bloodline, the Sorcerer spellbook and the Lich merge. It was not built or seen in game.
 
 | | Geomancer |
 |---|---|
@@ -68,12 +69,12 @@ Kill clock with these changes, 2,000 runs a pair, all enemies in reach of the bu
 
 | Opponent | No archetype is ahead | Geomancer in a terrain with damage | Geomancer elsewhere |
 |---|---:|---:|---:|
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 43% | **66%** | 43% |
-| Gold Dragon | 86% | **94%** | 86% |
-| The seven others | 100% | 100%, up to a quarter faster | 100% |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 5% | **22%** | 5% |
+| Gold Dragon | 31% | **56%** | 31% |
+| The seven others (before the Angel had the armor) | 100% | 100%, up to a quarter faster | 100% |
 
-- **The damage does it.** With only the initiative and no damage the results stay at 42% and 86%.
-- **No verdict changes:** 66% is still a close duel and 94% still a likely one, so his score and his place stay the same.
+- **The damage does it.** With only the initiative and no damage nothing changes.
+- **No verdict changes,** so his score and his place stay the same: the duel with the Gold Dragon is close either way, and the undead one still wins. But in the right terrain it is Geomancer who is ahead of the Gold Dragon.
 - **Not worth rebuilding a finished character.** The archetype is fixed at level 1. For a new character who will fight in the Abyss, in a desert, in a city or underground it is the better pick.
 
 The other archetypes are behind: a Seeker with the Undead bloodline has no Incorporeal Form; Sage, Empyreal and Sylvan Sorcerers have a fixed bloodline of their own; a Nine-Tailed Heir learns no bloodline spells. Crossblooded and Overwhelming Mage are in the [score sheet](duel-score-sheet.md#not-scored).
@@ -295,7 +296,7 @@ Aim the area at a point on the ground so that it covers everybody; it hurts only
 | Swarm-that-Walks | Center the area between the bodies. All of them reach Last Stand in the first seconds and lose it together 12 seconds later. In Incorporeal Form their auras do nothing to him, and only the force part of their attacks counts in full |
 | [Divination Wizard Swarm](swarm-diviner.md) | They act first, but Tsunami does nothing to him in Incorporeal Form, and Meteor Swarm only half of its fire. Silence them all the same: Sunburst would hurt him in full |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
-| Gold Dragon | Dragon Pride halves 10 hits: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic stops his spells, not the breath, and the breath is holy: Incorporeal Form does not help. Keep 50 to 60 feet away if you can |
+| Gold Dragon | Dragon Pride takes half of 10 hits, three quarters if he wears the Living Fortress: spend cheap Feasts during his Last Stand to use it up, then burst. Deadly Magic stops his spells, not the breath, and the breath is holy: Incorporeal Form does not help. Keep 50 to 60 feet away if you can |
 | **Another Lich, or an undead Gold Dragon** | Feast of Blood does nothing. **Silence him first**, with a quickened Slow under Deadly Magic if nothing better is ready: a silenced Lich cannot restore himself. Free Tsunami with the Grandmaster's Rod (288), quickened Tsunami, standard Tsunami with the rod. When the slots of levels 9 and 10 are empty, Explosive Runes from levels 3 and 4 (with Heighten Spell also 5 and 6), aimed at the point he is walking to. Keep Restore Undead for the free cast when HP fall below half |
 
 ## Match-ups
@@ -305,19 +306,20 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 66 s | never | Clear win: 100% of the runs, and 99% without Incorporeal Form |
-| [Angel Oracle](angel-oracle.md) | 32 s | 58 s | Likely win. She comes back once after her death. Without the silence it is 39 against 45 seconds |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 18 s | 24 s | Likely win, the closest one: 87% of the runs |
+| [Angel Oracle](angel-oracle.md) | 38 s | 61 s | Likely win: 97% of the runs. She comes back once after her death. Without the silence the duel is even |
+| [Gold Dragon Wizard](gold-dragon-wizard.md) | 34 s | 29 s | Close, and the dragon is the favorite: 70% of the runs. Until the [Living Fortress](duel-score-sheet.md#living-fortress) was found it was a likely win (18 against 24 s) |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 19 s | 113 s | Clear win |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 18 s | 219 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (99%) |
 | [Undying Azata](azata-paladin.md) | 14 s | 117 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 162 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 120 s | Clear win: no save, so Trick Fate does not help |
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 26 s | 24 s | Close: he is ahead in 42% of the runs |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 41 s | 24 s | Likely loss: he is ahead in only 5% of the runs |
 
 ## What beats him
 
-- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one is slightly ahead of him (58% of the runs). It is the only duel in which he is not the favorite.
-- **A Gold Dragon whose Pride lasts.** His breath needs no spell, deals double damage to the undead, and two of them empty him from full HP.
+- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one beats him in 95% of the runs.
+- **A Gold Dragon in the Living Fortress.** Dragon Pride and the armor together leave a quarter of the damage for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. **Pride is the weak point:** a Gold Dragon without it loses every run, so use it up with the cheap Feasts first.
+- **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.9 to 7.9.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Zero State** or another dispel strips Incorporeal Form, Bone Shield, Seamantle and True Seeing. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
