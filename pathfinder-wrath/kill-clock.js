@@ -8,7 +8,8 @@
 //        armor=Angel,Dragon,Carrion is the default: who wears the Living Fortress (one copy a playthrough, so only the main character).
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
-//        guests prints the guests against the whole field instead of the table: six Legends (LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
+//        guests prints the guests against the whole field instead of the table: nine Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleSaint,
+//        LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
 //        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
 //        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
@@ -43,10 +44,11 @@
 //                             no-form           the undead Gold Dragon stays out of Carrion Form
 //                             no-kill-words     the Angel's Word spells do not kill
 //                             no-phoenix        the Angel's Phoenix Gift does not work
-//                             no-rebirth        the Angel does not come back 1 round after her death
+//                             no-rebirth        the Angel, and a Legend with Oracle 20, does not come back 1 round after the death
 //                             radiant-ground    the Angel stands in her own Radiant Ground from the start
 //                             no-zero-state     the Aeon casts no Zero State
 //         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
+//                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound
 //                             strong-guests     30% more HP and 25% more damage for every guest
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
 //         about everybody     favored-class     the 20 HP of the favored class for every build whose HP were added up by hand (the Swarms were read in game and have them)
@@ -102,13 +104,17 @@ const MAIN = {
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
 // Guests: candidates without a seat in the field, with estimated inputs at the upper end of what the rules allow. One that loses here loses with an exact build too.
-// A Legend has 40 character levels, but 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no second life.
+// A Legend has 40 character levels, but 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells and no
+// second life, except the Final Revelation of an Enlightened Philosopher (Oracle 20), a class feature: back once, 1 round after the death, with full HP and without buffs.
 const MORE_HP = CHECK.has('strong-guests') ? 1.3 : 1, MORE = CHECK.has('strong-guests') ? 1.25 : 1;
 const LEGEND = { temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, evasion: true, trueSeeing: true, drW: 5, drO: 5, potions: 6 };
 const GUESTS = {
   LegendMelee: () => ({ ...LEGEND, init: 70, hp: 700, sv: { F: 50, R: 46, W: 46 }, ac: 62 }), // Sword Saint 20 / Paladin 20
   LegendArcher: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60 }), // Ranger 20 / Paladin 20
   LegendSharpshooter: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60 }), // Kinetic Sharpshooter 20 / Paladin 20
+  LegendOracleSharpshooter: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK }), // Kinetic Sharpshooter 20 / Oracle 20: no smite
+  LegendOraclePaladin: () => ({ ...LEGEND, init: 26 + d20(), hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK, smites: true }), // Oracle 20 / Paladin 20, archer
+  LegendOracleSaint: () => ({ ...LEGEND, init: 70, hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK }), // Sword Saint 20 / Oracle 20: no smite
   // Slayer (Bloodseeker) 10 and more / Cleric 20: undead against a Lich, through Carrion Form
   LegendPriest: () => ({ ...LEGEND, init: 40 + d20(), hp: 640, images: 5, evil: true, drW: 0, drO: 0, sv: { F: 46, R: 40, W: 48 }, ac: 58, gm: GM, rods: QUICK, heals9: 8, concentration: [50, 9] }),
   // Undead-bloodline Sorcerer 20 / Slayer (Bloodseeker) 10 and more: undead through Carrion Form as well, with Incorporeal Form, but no Feast of Blood, no Restore Undead and no Deadly Magic
@@ -135,9 +141,11 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
+const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
 const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
-const MELEE = ['Azata', 'Trickster', 'Swarm', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
+const ORACLES = ['LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint'];
+const ARCHERS = ['LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin'];
+const MELEE = ['Azata', 'Trickster', 'Swarm', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
 // The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone, 50 the aura of Swarm Feast (only counted between two Swarms).
@@ -155,7 +163,7 @@ const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
 // ac: Dexterity counts for 1 point at most, no Canny Defense, full plate instead of Bracers of Armor or Archmage Armor. saves: the Haramaki of Divine Guidance goes.
 // fails: 35% of the spells from an arcane class book are lost, slot and action included. Divine spells and those of a separate mythic book (Dragon, Aeon, Trickster) do not fail; neither does a breath.
 const WEARING = { Angel: { ac: -4 }, Dragon: { ac: -7, fails: true }, Carrion: { ac: -14 }, Swarm: { ac: -16, saves: -4 }, Diviner: { saves: -4, fails: true }, Aeon: { ac: -7, fails: true }, Trickster: { ac: -14 }, Sorcerer: { ac: -7, fails: true }, Lich: { ac: -7, fails: true } };
-const ARMORED_GUESTS = ['LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
+const ARMORED_GUESTS = ['LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
 const fizzles = b => b.fails && rnd() < 0.35;
 
 // ---------- life, damage and saves ----------
@@ -173,6 +181,8 @@ function die(u, t) {
   if (!u.rebirth) { u.dead = true; return; }
   Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, phoenix: false, incorporeal: false, displaced: false });
   for (const s in u.sv) u.sv[s] -= 11; // Bestow Grace of the Champion
+  // A Legend loses his spell and potion effects as well; a quarter of the damage is an estimate
+  if (u.oracle && !CHECK.has('keeps-buffs')) { Object.assign(u, { images: 0, trueSeeing: false, noNegative: false, evasion: false, ac: u.ac - 14 }); u.side.power *= 0.75; }
 }
 
 function settle(u, t) {
@@ -326,7 +336,7 @@ function duel(first, second) {
   function strike(b, number) {
     const me = b.side, foe = me.foe, target = focus(foe);
     if (target.inPit > t || target.dead) return;
-    if (!['LegendArcher', 'LegendSharpshooter'].includes(me.build) && CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
+    if (!ARCHERS.includes(me.build) && CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
     if (target.images > 0 && !b.trueSeeing && rnd() < target.images / (target.images + 1)) { target.images--; return; }
     if (target.displaced && !b.trueSeeing && rnd() < 0.5) return;
     const bracers = me.build === 'Azata' || me.build === 'Trickster' || (me.build === 'Swarm' && b.main); // Bracers of Slaughter
@@ -338,8 +348,8 @@ function duel(first, second) {
       hit = r === 20 || (r !== 1 && r + bonus >= ac);
       damage = (smite ? 90 : 67) + ramp; type = b.joyOfLife > t ? 'holy' : 'physical'; critChance = 0.2; critTimes = 2;
     } else if (GUESTS[me.build]) {
-      const smite = !['Dragon', 'Angel'].includes(foe.build);
-      hit = rnd() < (target.swarm && ['LegendArcher', 'LegendSharpshooter'].includes(me.build) ? 0.47 : 0.93); // Swarm That Walks: half of the shots miss
+      const smite = !['Dragon', 'Angel'].includes(foe.build) && (!me.main.oracle || me.main.smites);
+      hit = rnd() < (target.swarm && ARCHERS.includes(me.build) ? 0.47 : 0.93); // Swarm That Walks: half of the shots miss
       damage = (me.build === 'LegendPriest' ? 75 : smite ? 100 : 78) + ramp; critChance = 0.3; critTimes = 2.5; lawful = LAWFUL;
       if (target.incorporeal) type = 'holy'; // ghost touch: full damage
     } else if (me.build === 'Trickster') {
@@ -367,7 +377,7 @@ function duel(first, second) {
     const dice = b.cl * 3.5, most = b.cl * 6, bolster = 2 * b.cl;
     // Deadly Magic: 1 round at a time, renewed when the silence runs out
     const silence = () => {
-      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
+      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
       if (b.deadly > 0 && !(b.deadlyUntil > t) && wanted) { b.deadly--; b.deadlyUntil = t + 6; }
     };
     // Feast of Blood: the strongest version this action allows. A spontaneous caster gets metamagic only into free and quickened casts.
@@ -422,7 +432,7 @@ function duel(first, second) {
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
     }
-    if ([...LICHES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric'].includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
+    if ([...LICHES, ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric'].includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
     if (t >= b.swift && b.rods > 0 && (isOpen(x) || (strip && b.rods > 3 && x.guardEnds - t > 5.8)) && !finishing(x) && feast('swift')) { b.rods--; b.swift = t + 6; }
     const beforeVolley = foe.build === 'Diviner' && left && left <= 2.4 && b.temp < 0.6 * b.max; // temporary HP for the moment his own Last Stand ends
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
@@ -532,6 +542,19 @@ function duel(first, second) {
       drink(b);
       if (t >= b.standard) { b.standard = t + 6; for (let i = 1; i <= 8; i++) b.queue.push([t + i * 0.25, i]); b.round++; }
     },
+    // Oracle 20 beside the weapon: Heal, Mass at caster level 20 as the free spell, which also burns an undead; with `rod` a quickened Heal
+    oracle(b, rod) {
+      if (b.silenced > t) return;
+      const foe = b.side.foe;
+      if (t >= b.free && b.masses > 0 && (b.hp < b.max - 150 || foe.main.undead)) {
+        b.masses--; b.free = t + 6; b.hp = Math.min(b.max, b.hp + 200);
+        if (foe.main.undead) area(b.side, 200, 100, 'W', 40, 'holy', 30);
+      }
+      if (rod && t >= b.swift && b.quickHeals > 0 && b.hp < b.max - 200) { b.quickHeals--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 150); }
+    },
+    LegendOracleSharpshooter(b) { act.oracle(b, false); act.LegendSharpshooter(b); },
+    LegendOraclePaladin(b) { act.oracle(b, true); act.LegendArcher(b); },
+    LegendOracleSaint(b) { act.oracle(b, false); act.LegendMelee(b); },
     LegendSharpshooter(b) {
       act.LegendArcher(b);
       if (t >= b.swift && isOpen(focus(b.side.foe))) { b.swift = t + 6; cloud(b.side); }

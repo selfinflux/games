@@ -26,7 +26,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **What the first place rests on:** Deadly Magic. If it does not silence, the Angel is even with him (50%) and the Gold Dragon is ahead in 95% of the runs.
 - **Places 2 to 5 are close together.** The Wizard Lich, the Gold Dragon, the Angel and the Sword Saint Swarm lie within half a point of the 7; one or two duels judged differently change their order.
 - **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it turns the close duel with the Gold Dragon into a likely win and gives the Sword Saint 6.1 instead of 5.0. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Angel and the Azata.
-- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of six Legends scores 5.3 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)).
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of nine Legends, who takes Oracle 20 for a second life, scores 6.6 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 9.3 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
@@ -216,10 +216,13 @@ If the Swarm and the Aeon wore it too, no place would change. What it costs is i
 
 ### Legends and the Kinetic Sharpshooter
 
-Calculated on 2026-12-24 as guests: each meets all eight seats of the field, so their score is points ÷ 8 × 10, with 1,500 runs a pair. The check run is the same duel without the [Living Fortress](#living-fortress), which all of them except the Legend Sorcerer wear. **None of them is ahead of the Undead Sorcerer / Lich.** Their inputs are estimates, meant to be at the upper end of what the rules allow, not finished builds: no level-by-level route exists and nothing was tested in game. That makes a lost duel here a safe result and a won one a rough result.
+Calculated on 2026-12-24 as guests: each meets all eight seats of the field, so their score is points ÷ 8 × 10, with 1,500 runs a pair (8,000 where a result was on the edge of a verdict). The check run is the same duel without the [Living Fortress](#living-fortress), which all of them except the Legend Sorcerer wear. **None of them is ahead of the Undead Sorcerer / Lich.** The three with Oracle 20 were added later the same day; the first version of this section had missed that a Legend can have a second life, and gave 5.3 as the best score. Their inputs are estimates, meant to be at the upper end of what the rules allow, not finished builds: no level-by-level route exists and nothing was tested in game. That makes a lost duel here a safe result and a won one a rough result.
 
 | Guest | Against the Sorcerer Lich | Against the Wizard Lich | Points in 8 duels | **Score** |
 |---|---|---|---:|---:|
+| Legend: Kinetic Sharpshooter 20 / Oracle 20 | 17%, 48 against 36 s | 16%, 51 against 34 s | 5.25 | **6.6** |
+| Legend: Oracle 20 / Paladin 20, archer | 22%, 45 against 36 s | 11%, 47 against 33 s | 5 | **6.3** |
+| Legend: Sword Saint 20 / Oracle 20 | 1%, 82 against 40 s | 19%, 78 against 40 s | 4.75 | **5.9** |
 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | 20%, 23 against 18 s | 6%, 24 against 15 s | 4.25 | **5.3** |
 | Legend: Sword Saint 20 / Paladin 20 | 0%, 46 against 19 s | 5%, 42 against 22 s | 3.75 | **4.7** |
 | Legend: Ranger 20 / Paladin 20, archer | 15%, 25 against 18 s | 2%, 30 against 15 s | 3.5 | **4.4** |
@@ -232,8 +235,11 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 
 | Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Legend Sharpshooter | 0.25 | 0.25 | 0.25 | 0.75 | 0 | 1 | 0.75 | 1 |
-| Legend Sword Saint | 0 | 0 | 0.25 | 0.5 | 0 | 1 | 1 | 1 |
+| Legend Sharpshooter / Oracle | 0.25 | 0.25 | 0.75 | 1 | 0 | 1 | 1 | 1 |
+| Legend Oracle / Paladin | 0.25 | 0.25 | 0.75 | 1 | 0 | 1 | 0.75 | 1 |
+| Legend Sword Saint / Oracle | 0 | 0.25 | 0.5 | 0.75 | 0.25 | 1 | 1 | 1 |
+| Legend Sharpshooter / Paladin | 0.25 | 0.25 | 0.25 | 0.75 | 0 | 1 | 0.75 | 1 |
+| Legend Sword Saint / Paladin | 0 | 0 | 0.25 | 0.5 | 0 | 1 | 1 | 1 |
 | Legend Archer | 0.25 | 0 | 0.25 | 0.75 | 0 | 1 | 0.25 | 1 |
 | Legend Bloodseeker / Cleric | 0 | 0.5 | 0 | 0 | 0 | 1 | 1 | 1 |
 | Legend Sorcerer | 0 | 0.5 | 0 | 0 | 0 | 0 | 1 | 1 |
@@ -243,23 +249,41 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 **What a Legend gets and gives up** (read from the files and the code):
 
 - Character level 40 instead of 20, at most 20 levels in one class, and +4 to all six ability scores. The spell tables go up to caster level 40 and give two slots of level 10 there. A main character still gets at most 3 extra attacks from the base attack bonus.
-- The path is offered right after Mythic Hero 2 and removes everything from MR3 on. What stays is 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no second life, no free full heal.
-- About 600 to 700 HP do not make up for that. Feast of Blood allows no save, and the Sorcerer Lich needs 18 to 22 seconds for a living Legend.
+- The path is offered right after Mythic Hero 2 and removes everything from MR3 on. What stays is 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no phylactery, no free full heal.
+- About 600 to 700 HP do not make up for that. Feast of Blood allows no save, and the Sorcerer Lich needs 18 to 22 seconds for a living Legend, 36 to 40 for one who comes back.
 - Caster level 40 does not help against a Lich. The spells without a damage cap (Destruction, Finger of Death, Wail of the Banshee: 400) are death effects, to which undead, the Swarm, the Azata and the Aeon are immune.
 - A Legend with ten Bloodseeker levels can turn undead and ignore Feast of Blood, but Deadly Magic silences him. If the silence failed, the Bloodseeker / Cleric would have 24% against the Sorcerer and 86% against the Wizard. The Bloodseeker / Sorcerer survives longest of all, 124 seconds, but cannot kill the Sorcerer Lich.
 
-**Why the Kinetic Sharpshooter fails:**
+**The second life of a Legend.** At Oracle 20 the Enlightened Philosopher, the archetype of the [Angel Oracle](angel-oracle.md), comes back once a day, 1 round after the death, with full HP. That is a class feature, so the Legend path does not remove it.
+
+- He comes back without his buffs. The clock takes away images, True Seeing, evasion, 14 AC and 11 on saves, and a quarter of his damage; the last number is an estimate. If he lost none of it except the saves (`keeps-buffs`, the upper bound), the three would score 7.2, 6.9 and 6.9, and Oracle / Paladin would be even with the Sorcerer Lich (54%, 26% in the check run).
+- He is clearly behind the Swarm Sword Saint as an archer (0%) and has 25% as a Sword Saint.
+- The Flamewarden (Ranger 20) comes back as well, with half his HP, but the two do not add up: by the code (`DeathActions`) one death triggers and spends both.
+
+**Why a Legend without it loses to the Sorcerer Lich,** on the example of the Kinetic Sharpshooter / Paladin, median times:
+
+| Second | Legend | Sorcerer Lich |
+|---:|---|---|
+| 3.8 | Shooting | Last Stand begins |
+| 6 | About 700 HP are gone, Last Stand begins | Goes on casting Feast of Blood |
+| 17.6 | Last Stand is about to end | Dies for the first time; the phylactery brings him back to full HP |
+| 18 | Dead | Alive |
+| 23 | | Would be dead now |
+
+So damage is not what he lacks but a life. Without the phylactery he would have 52%, without phylactery and Restore Undead 68%.
+
+**Why the Kinetic Sharpshooter fails on his own path:**
 
 - **His charged bolts come back.** Charged Ammunition is not a weapon attack but an ability cast at its target (`RuleCastSpell`), so [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) sends it back, and every main character in the field wears the mask. Only clones, pets and summons can be hit.
 - **It is one attack roll per use.** A round holds one blast, a second one with Quicken metakinesis, and a third with Greater Aeon's Bane, not a full attack.
 - **What does reach a mask wearer** is the Cloud infusion, placed on the ground: no save and no spell resistance, but half of the blast's damage, about 129 when empowered and maximized. The clock counts all of it as energy, although half is physical, in his favor. A Feast of Blood deals 313 to 456. Elemental Barrage does not add to it, because it only works with spells.
 - **Without any mask in the field** (`no-masks`) he would still lose to both Liches: 19% against the Sorcerer and 0% against the Wizard.
 - **On the Gold Dragon path** the breath (375) is stronger than any of his blasts, so the [Wizard](gold-dragon-wizard.md) uses that path better.
-- **His best use is as a Legend:** a full volley with Smite Evil and one quickened Cloud a round, which gives the best Legend of the six. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
+- **His best use is as a Legend:** a full volley and one quickened Cloud a round. With Oracle 20 beside him he is the best Legend of the nine, with Paladin 20 the best one without a second life. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
 
-**Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Legend Sharpshooter is even with the Sorcerer Lich (50%), the archer has 42% and every other guest at most 13%.
+**Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Oracle / Paladin has 59% against the Sorcerer Lich, the Sharpshooter 52% with Oracle 20 and 50% with Paladin 20, the archer 42% and every other guest at most 13%.
 
-The commands are `node kill-clock.js 1500 guests` for all of them and, for one pair, for example `node kill-clock.js 1500 only=LegendSharpshooter-Sorcerer`. The guests do not change the main table.
+The commands are `node kill-clock.js 1500 guests` for all of them and, for one pair, for example `node kill-clock.js 1500 only=LegendOracleSharpshooter-Sorcerer`. The guests do not change the main table.
 
 ### Inputs
 
@@ -336,6 +360,7 @@ Checked against the code, the data and the clock on 2026-12-22, none of it in ga
 | No Bolster Spell and no Empower Spell, and Restore Undead fails | The Sorcerer has 10% against the Angel and 5% against the Gold Dragon, the Wizard 5% and 4%; 84% against the Azata. Against the two Swarms the Sorcerer has 71% and 90%, the Wizard 39% and 29%: **the metamagic feats are needed** |
 | Damage that an incorporeal undead takes in full: holy, divine, force | The Angel and the Gold Dragon have it and are his two closest duels. Sunburst gives it to every Wizard and Sorcerer: the best user, the [Diviner Swarm](#the-divination-wizard-swarm), gets to 1% if the silence fails too: holds |
 | An opponent who is undead too | Feast of Blood does nothing. Two kinds exist: another Lich, whom the Sorcerer beats, and a Bloodseeker in Carrion Form. As a [Gold Dragon](#the-undead-gold-dragon) in the Living Fortress he beats the Sorcerer (95%) and the Wizard (100%): **real gap**, but it does not cost the first place |
+| A Legend with a second life (Oracle 20) | Added on 2026-12-24. At most 22% one on one, 54% if he came back with all his buffs, and 0% to 25% against the Swarm: [behind him](#legends-and-the-kinetic-sharpshooter), holds |
 
 The first place over the field is not refuted; the claim that no living opponent is ahead of him is. The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). A whole duel has not been played. What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
 
@@ -397,4 +422,4 @@ Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 | Devil, taken at MR8 on top of Azata or Aeon | Keeps the Azata's song but loses Incredible Might and the last superpower; its own powers are targeted or mind-affecting |
 | Other classes with the Azata's song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
 
-These verdicts come from reading path features, spell lists and item effects; none of these builds was put through the kill clock. Six Legends and the Kinetic Sharpshooter were, on 2026-12-24 ([results](#legends-and-the-kinetic-sharpshooter)).
+These verdicts come from reading path features, spell lists and item effects; none of these builds was put through the kill clock. Nine Legends and the Kinetic Sharpshooter were, on 2026-12-24 ([results](#legends-and-the-kinetic-sharpshooter)).
