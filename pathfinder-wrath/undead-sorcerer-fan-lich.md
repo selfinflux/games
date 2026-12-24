@@ -7,22 +7,22 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 ## Which save to load
 
-**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
+**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY Wrath Tactics" (`Manual_48`, [party page](lich-party.md#which-save-to-load)).
 
 ## How to play it
 
 ### Automatic play
 
-**The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami.
+**The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami, and Stormbolts when the slots of level 9 are gone. Another Lich is silenced first.
 
 1. Load `Manual_47`, save to a new slot.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
 4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
-5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved. Do the same if a companion stands between him and a skeleton or golem, because Tsunami hits allies too.
-6. **Against another Lich** press `5` and silence him by hand first; the rules only cast Tsunami at undead ([limits](mod-setup.md#the-rules)).
+5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved. With companions the rules never cast Tsunami, because it hits allies too.
+6. **Against another Lich nothing has to be pressed either.** The rules switch Deadly Magic on, silence him with a quickened Slow every round and cast Tsunami ([rules](mod-setup.md#the-rules-of-fan-lich)). In three tests 1, 2 and 3 Liches of CR 25 died without casting a spell. If he turns incorporeal, take over: Tsunami does not hurt him then.
 
-In three test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 16 to 25 seconds of game time, without one spell ordered by hand. In a fourth a Skeletal Champion and an Adamantine Golem came first: all six died in 25 seconds. The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
+In three test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 16 to 25 seconds of game time, without one spell ordered by hand. In a fourth a Skeletal Champion and an Adamantine Golem came first: all six died in 25 seconds. On 2026-12-24 the companions got rules too ([party page](lich-party.md#in-a-fight)). The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
 
 The rest of this chapter is the play by hand. In a duel it is still useful for what the rules cannot judge, such as the moment for Incorporeal Form.
 
@@ -130,7 +130,7 @@ The numbers in bold are the three casts of the opening. They follow from the tab
 2. Press `4`: **Restore Undead**, without a click. It brings him and the skeleton to full HP.
 3. Press `5`: Deadly Magic on again, before the next Feast.
 
-The [rules](mod-setup.md#the-rules) do these three steps alone below 50% HP (tested: from 134 to 452 HP).
+The [rules](mod-setup.md#the-rules-of-fan-lich) do these three steps alone below 50% HP (tested: from 134 to 452 HP).
 
 The heal takes the place of one of the three casts. As the first spell of a round it is the free cast and works at once. Later in the round switch a Greater Quicken rod on before step 2: it uses a charge and makes the heal the swift cast, also at once (by the game files). Without that it takes 2 seconds. A Grandmaster's Rod that is on loses no charge to it.
 

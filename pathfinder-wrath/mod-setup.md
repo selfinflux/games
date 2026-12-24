@@ -7,58 +7,102 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Unity Mod Manager | 0.32.4 | Loads the other mods | Nothing set |
 | ToyBox | 1.7.36 | Adding items up to the [cap](item-availability.md), and "Change Party" | [Below](#toybox) |
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
-| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) in a fight by rules | [Below](#wrath-tactics) |
+| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md) in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell.** A new or updated mod takes effect after a restart of the game.
 
 ## Wrath Tactics
 
-It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead.
+It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. **Another Lich is silenced first, by the rules.** The five companions have rules too.
 
 ### Playing with it
 
-1. Load **"Fan Lich READY Wrath Tactics"** (`Manual_47`).
+1. Load **"Fan Lich READY Wrath Tactics"** (`Manual_47`) to play alone, or **"Fan Lich Party READY Wrath Tactics"** (`Manual_48`) with the companions.
 2. Out of combat click **Important Buffs**, and right before contact **Normal Buffs**, as before.
 3. Walk up to the enemy. The rules start with the fight; nothing has to be pressed.
 4. **To take over**, give any order by hand. The rules wait until it is finished.
-5. **To switch the rules off**, click the small `T` on his portrait. Do that against weak enemies: the rules spend the same slots and rods on them.
+5. **To switch the rules off**, click the small `T` on a portrait; each character has one. Do that with his against weak enemies: the rules spend the same slots and rods on them.
 6. `Ctrl+T` opens the rule window.
 
 Pausing with Space works as always.
 
 ### Two settings that matter
 
-- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off in `Manual_47`, still **on** in "Fan Lich Party READY" (`Manual_44`).
-- **The rules belong to the playthrough, not to the save.** So they also run in the party save, for him only. Switch his Artificial Intelligence off there too, or switch the rules off with the `T`.
+- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_47` and `Manual_48`, still **on** in the older "Fan Lich Party READY" (`Manual_44`). For the companions it stays on.
+- **The rules belong to the playthrough, not to the save.** Every save of Fan Lich uses the same rules, alone and with the party.
 
-### The rules
+### The rules of Fan Lich
 
-Checked from top to bottom twice a second of game time. Every rule but the last works only in combat. **"Living enemy"** means the nearest enemy within Medium range (20 m) that is neither undead nor a construct; a nearer skeleton or golem is passed over.
+Checked from top to bottom twice a second of game time. Every rule but the last works only in combat. The words used:
+
+- **Living enemy:** the nearest enemy within Medium range (20 m) that is neither undead nor a construct; a nearer skeleton or golem is passed over.
+- **Undead caster:** an undead enemy with a spellbook within 20 m, such as another Lich.
+- **Close:** within Short range (10 m).
+- **Alone / party:** without or with at least one companion. The skeleton does not count.
+- **Free / used:** the free spell of Razmir's Mask is ready, or was used less than 6 seconds ago.
+- **GM rod:** a Grandmaster's Rod. **Quicken rod:** Draven's Hat, then a Greater Quicken rod.
 
 | # | Rule | Only if | Does | Cooldown |
 |---:|---|---|---|---|
-| 1 | Low HP: Deadly Magic off | HP below 50%, Deadly Magic on, 1 slot of level 7 left | Switches Deadly Magic off, because the heal would silence him | None |
-| 2 | Low HP: Restore Undead | HP below 50%, Deadly Magic off, 1 slot of level 7 left | Restore Undead on himself, with a Greater Quicken rod | 1 round |
-| 3 | Deadly Magic on | First 5 rounds of the fight, HP 50% or more, a use left, living enemy | Switches Deadly Magic on | 1 round |
-| 4 | Free cast | The mask's free spell is ready, 3 slots of level 7 left, living enemy | Bolstered Feast of Blood (key `3`) with a Grandmaster's Rod | None |
-| 5 | Free cast, level 7 low | The mask's free spell is ready, 1 slot of level 8 left, living enemy | Bolstered and Empowered Feast (key `2`), with a Grandmaster's Rod if one has charges left | None |
-| 6 | Swift cast | The free spell is used, 1 slot of level 8 left, living enemy | Bolstered and Empowered Feast (key `2`) with a Greater Quicken rod | 1 round |
-| 7 | Standard cast | The free spell is used, 2 slots of level 7 left, living enemy | Plain Feast (key `1`) with a Grandmaster's Rod | 1 round |
-| 8 | Living enemy near: no Tsunami | Living enemy | Nothing: rules 9 to 11 are not reached | None |
-| 9 | Free cast: Tsunami | The mask's free spell is ready, 1 slot of level 9 left, undead or construct within Short range (10 m) | Bolstered Tsunami with a Grandmaster's Rod | None |
-| 10 | Swift cast: Tsunami | The free spell is used, otherwise as in 9 | Bolstered Tsunami with a Greater Quicken rod | 1 round |
-| 11 | Standard cast: Tsunami | The free spell is used, otherwise as in 9 | Bolstered Tsunami with a Grandmaster's Rod | None |
-| 12 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
+| 1 | Low HP: Deadly Magic off | His HP below 50%, or an undead companion (or Arueshalae under Blessing of Unlife) within 30 m below 40%; Deadly Magic on; 1 slot of level 7 left | Switches Deadly Magic off, because the heal would silence him and his friends | None |
+| 2 | Low HP: Restore Undead | As in 1, Deadly Magic off | Restore Undead with a Quicken rod. It heals him and the whole undead party | 1 round |
+| 3 | Deadly Magic on | Rule 1 does not apply, a use is left, first 5 rounds, living enemy or undead caster. Also in any round against a close construct: in a party at once, alone when level 9 is used up | Switches Deadly Magic on | 1 round |
+| 4 | **Undead caster: silence with Slow** | Deadly Magic on, undead caster, 1 slot of level 3. While the free spell is ready and he is close, Slow waits for it | Slow, quickened by Draven's Hat without a charge, on the ground beside him: nobody hit can cast for 1 to 3 rounds. Again every round | 1 round |
+| 5 | Party, two undead close | Party, 2 undead close, 1 slot of level 8 | Stormbolts with a GM rod, before any Feast. It hits every enemy around him, no friend | None |
+| 6 | Free cast: Feast 3 | Free, 3 slots of level 7, living enemy | Bolstered Feast of Blood (key `3`) with a GM rod | None |
+| 7 | Free cast: Feast 2 | Free, 1 slot of level 8, living enemy | Bolstered and Empowered Feast (key `2`), with a GM rod if one has charges left | None |
+| 8 | Alone, swift cast: Feast 2 | Alone, used, 1 slot of level 8, living enemy | The same with a Quicken rod | 1 round |
+| 9 | Standard cast: Feast 1 | Used, 2 slots of level 7, living enemy | Plain Feast (key `1`) with a GM rod | None |
+| 10 | Party, swift cast: Feast 2 | As in 8, but in a party | As in 8 | 1 round |
+| 11 | Living enemy near: stop here | Living enemy, slots for a Feast left | Nothing: the rules below are not reached | None |
+| 12 | Alone, free cast: Tsunami | Alone, free, 1 slot of level 9, undead or construct close but more than 2 m away | Bolstered Tsunami with a GM rod | None |
+| 13 | Alone, swift cast: Tsunami | Used, otherwise as in 12; not while the swift action belongs to rule 4 | Bolstered Tsunami with a Quicken rod | 1 round |
+| 14 | Alone, standard cast: Tsunami | Used, otherwise as in 12 | Bolstered Tsunami with a GM rod | None |
+| 15 | Alone, construct in reach | Alone, construct within 2 m, 1 slot of level 9 | The same, aimed at the construct itself | None |
+| 16 | Alone, undead caster too far | Alone, Deadly Magic on, undead caster between 10 and 20 m | Walks until he is close | None |
+| 17 | Free cast: Stormbolts | Free, 1 slot of level 8, close undead; or close construct under Deadly Magic | Stormbolts with a GM rod | None |
+| 18 | Alone, swift cast: Stormbolts | Alone, used, otherwise as in 17; not while the swift action belongs to rule 4 | Stormbolts with a Quicken rod | 1 round |
+| 19 | Standard cast: Stormbolts | Used, otherwise as in 17 | Stormbolts with a GM rod | None |
+| 20 | Party, swift cast: Stormbolts | As in 18, but in a party | As in 18 | 1 round |
+| 21 to 24 | Chain Lightning | The same four casts with level 6, undead within 20 m. Alone never at an undead caster, whose Razmir's Mask could turn it back | Chain Lightning with a GM rod or a Quicken rod | As in 17 to 20 |
+| 25 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
 
-- **Every Feast is aimed at the ground** under the nearest living enemy (target "point at condition target"), so Spell Turning cannot send it back.
-- **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. The rules cannot see where they stand: with companions in front click the `T`.
-- **Tsunami waits until the last living enemy near him is dead.** Feast of Blood does more, and Tsunami would cost its turn.
-- **Another Lich is undead too.** The rules then cast only Tsunami. Deadly Magic and the silence, which come first in [that duel](undead-sorcerer-lich.md), stay an order by hand; so does the answer to Incorporeal Form, which Tsunami does not hurt.
+- **Feast, Slow and Tsunami are aimed at the ground** (target "point at condition target"), and Stormbolts has no target, so Spell Turning cannot send them back.
+- **That point lies 1.5 m from the enemy toward him.** With an enemy in reach it would lie behind him, and the wave would run the wrong way. This happened in a test and killed his own skeleton; therefore the 2 m in rule 12.
+- **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. **With companions the rules never cast it.** Stormbolts and Chain Lightning, which only hit enemies, take its place.
+- **Constructs are immune to most spells.** Stormbolts hurts them only because Deadly Magic ignores that immunity: 240 to the Adamantine Golem.
+- **In a party the standard cast comes before the swift one.** The swift action is often spent on Restore Undead, and a swift rule would then become a standard cast without a rod.
+- **The answer to another Lich's Incorporeal Form stays with you.** Tsunami does not hurt an incorporeal body; Stormbolts deals half.
 - **One slot of level 7 is always kept** for the heal.
 - **A rod with no charges left is skipped.** The spell is then cast without it.
-- **When the slots are used up he stands still.** The same happens with an undead or a construct farther than 10 m away. Take over by hand then.
+- **When the slots of levels 6 to 9 are used up he stands still.** Take over by hand then.
 - General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
+
+### The rules of the companions
+
+Their own Artificial Intelligence stays **on**: it makes the normal attacks. The rules add what it does not do. The skeleton has no rules. **Margin** is the companion's best attack bonus minus the enemy's AC; at -13 only a roll of 13 or more hits.
+
+| Who | # | Rule | Only if |
+|---|---:|---|---|
+| **Kestoglyr** | 1, 2 | Power Attack off, or on | Margin below -13, or -5 and better, against his target |
+| | 3 | Attack the lowest AC | Within 20 m |
+| **Staunton** | 1 | Harm heals an undead companion (150 HP) | Below 30% HP, close |
+| | 2 | Dispel Magic, Greater on the highest-level enemy | The enemy has one of 20 big buffs (Foresight, Displacement, Mirror Image, Winds of Vengeance and so on) and 30% HP or more |
+| | 3 | Dispel Magic, when level 6 is used up | As in 2, and his margin is below -10 |
+| | 4 | Aspect of War, once per fight | An enemy is close |
+| | 5 | Fervor on himself | Below 75% HP |
+| | 6, 7, 8 | Power Attack off or on; attack the lowest AC | As for Kestoglyr |
+| **Queen Galfrey** | 1 | Inspire Courage on | It is off |
+| | 2 | Haste | It is missing |
+| | 3 | Slow | 2 enemies would need a 9 or more on the die to save |
+| | 4 | Brilliant Inspiration on Kestoglyr, Delamere, Arueshalae, Staunton, in this order | The buff is missing, within 20 m |
+| | 5 | Attack the lowest AC | Within 40 m |
+| **Delamere** | 1 | Studied Target | Her target has not got it |
+| | 2 | Hunter's Surprise, once per fight | Margin -12 or better |
+| | 3, 4, 5 | Deadly Aim off or on; attack the lowest AC | As for Kestoglyr, within 40 m |
+| **Arueshalae** | 1 | Instant Enemy | Her target is no outsider, undead or humanoid, has 60% HP or more and is within 20 m |
+| | 2, 3, 4 | Deadly Aim off or on; attack the lowest AC | As for Delamere |
 
 ### Putting the rules back
 
@@ -67,13 +111,13 @@ The file is in this repo: [mods/wrath-tactics-fan-lich.json](mods/wrath-tactics-
 1. Copy it to `Mods\WrathTactics\UserSettings\tactics-5630ca76f8d642d0ae185d55b0ff4207.json`.
 2. Load a save. The mod reads the file at every load of an area.
 
-- **For a new playthrough** two ids change: the long number in the file name (`GameId` in the save's `header.json`) and the character's id `cb3a486d-9a35-400a-ab64-9fa6705d22c9` inside the file.
-- **Rules 4, 5, 7, 9 and 11 cannot be made in the window.** Their rod setting is `"MetamagicRod": 3` (Empower 1 + Maximize 2), which finds any Grandmaster's Rod with charges. The window's list only knows single metamagic, shows "none" for these rules, and would remove the rod if something else is chosen there. A rule that toggles the rod itself finds only the first of the two rods.
+- **For a new playthrough** two ids change: the long number in the file name (`GameId` in the save's `header.json`) and the character's id `cb3a486d-9a35-400a-ab64-9fa6705d22c9` inside the file. The companions have ids of their own there.
+- **Every rule with a Grandmaster's Rod cannot be made in the window.** Their rod setting is `"MetamagicRod": 3` (Empower 1 + Maximize 2), which finds any Grandmaster's Rod with charges. The window's list only knows single metamagic, shows "none" for these rules, and would remove the rod if something else is chosen there. A rule that toggles the rod itself finds only the first of the two rods.
 - After a change in the window the mod writes the file again: copy it back to this repo.
 
-### Tests on 2026-12-24
+### Tests of the first version on 2026-12-24
 
-Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. The numbers come from the combat log and the mod's log.
+Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. These fights ran with the 12 rules of the first version. The numbers come from the combat log and the mod's log.
 
 | Fight | Enemies | Artificial Intelligence | Result |
 |---:|---|---|---|
@@ -82,7 +126,7 @@ Unfair, real time with pause, Threshold, solo with the skeleton, both buff group
 | 3 | 2 Malignant Succubus Deadeyes, Kalavakus Marauder, with 1 slot of level 7 and 2 of level 8 left | On | Healed from 130 to 452 HP by the rules, then out of slots and down to 29 HP. Broken off: he should not start a fight that empty |
 | 4 | The same as in fight 1 | **Off** | All dead after 11 Feasts, 23 seconds, no HP lost, no staff attack, no warning in the log |
 | 5 | The same as in fight 1 | **Off** | All dead after 8 Feasts, 25 seconds. The heal below was tested here |
-| 6 | The same as in fight 1, with the 12 rules of now | **Off** | All dead after 6 Feasts, 16 seconds, no HP lost, no Tsunami |
+| 6 | The same as in fight 1, with all 12 rules | **Off** | All dead after 6 Feasts, 16 seconds, no HP lost, no Tsunami |
 | 7 | 2 Skeletal Champion Executors, Adamantine Golem Vanguard, Kalavakus Marauder; then the Vavakia of the map joined | **Off** | Both Feasts passed over the nearer undead and killed the Kalavakus, then Tsunami. Four strong attackers at once brought him to 1 HP twice; the heal worked. Broken off |
 | 8 | Skeletal Champion Executor, Adamantine Golem Vanguard | **Off** | Only Tsunami, no Feast. The standard cast stood before the swift one, and the swift one never came. The order was changed, and the fight broken off |
 | 9 | The same as in fight 8; then the 4 of fight 1 joined | **Off** | All 6 dead in 25 seconds: 5 Tsunamis and 5 Feasts, no HP lost, no warning in the log |
@@ -91,6 +135,32 @@ Unfair, real time with pause, Threshold, solo with the skeleton, both buff group
 - **Tsunami against undead and constructs:** 134 to a Skeletal Champion (save made) and 243 to the golem with a Grandmaster's Rod, each cast. The undead and the golems of fights 7 to 9 were placed with ToyBox for the test and are in no save.
 - **When the swift action is already used, a swift rule becomes a standard cast without a rod.** That happened twice in fight 9: a Tsunami right after a swift Feast, and a Feast right after a swift Tsunami, which also broke off a Tsunami that had just begun. It costs some damage.
 - **For about 5 seconds of fight 5 he was out of control.** That was Consciousness Malfunction, an effect of the Threshold map after a failed Will save: the victim attacks the nearest target. No rule can stop it.
+
+### Tests of the silence and the party on 2026-12-24
+
+The final rules came out of these fights; the faults found were fixed. Unfair, real time with pause, no spell ordered by hand. Except for the group of the Vavakia (2 Coloxus Dominators, a Kalavakus Marauder and the Keketars they call) the enemies were placed with ToyBox and are in no save. "CR 25 Lich" is the unit `DLC3_CR25_Lich`, "Champion" a Skeletal Champion Executor, "Golem" an Adamantine Golem Vanguard. Times are from the clock of the mod's log and include short pauses.
+
+| Fight | Who | Enemies | Result |
+|---:|---|---|---|
+| 10 | Alone | 1 CR 25 Lich | Dead in 30 seconds, no HP lost, no spell from it |
+| 11 | Alone | 2 CR 25 Liches | Both dead in 60 seconds, no HP lost, no spell from them. Found: the wave that ran the wrong way |
+| 12 | Alone | 3 CR 25 Liches | All dead in 34 seconds, no HP lost, no spell from them |
+| 13 | Party | Group of the Vavakia | Won in 52 seconds, Fan Lich at full HP. Arueshalae and Staunton fell |
+| 14 | Party | 2 CR 25 Liches, 3 Champions, 1 Golem | All dead in 26 seconds, **nobody fell** |
+| 15 | Party | 2 CR 25 Liches, 3 Champions | Won in 48 seconds, but **all five companions fell** and Fan Lich was down to 31 HP before a heal. Found: Stormbolts without a rod after a quickened heal |
+| 16 | Party, **his rules off** | 2 Frost Giants, then 3 with 1 Champion; the group of the Vavakia joined | The companions beat the giants and the Champion, then lost |
+| 17 | Party | 1 CR 25 Lich, 2 Champions, 2 zombie lords; the group of the Vavakia joined | **Lost.** He cast Feasts at the demons while the Champions beside him went on killing. Rule 5 is the answer |
+| 18 | Party, final rules | The same without the group of the Vavakia | All dead in 31 seconds. Only Fan Lich (lowest 330 HP) and Staunton stood at the end |
+| 19 | Alone, final rules | 3 Golems | All dead in 35 seconds, no HP lost: Tsunami, then Stormbolts. With the rules before, the third Golem had lived and he had been down to 32 HP |
+| 20 | Alone, final rules | Group of the Vavakia | All dead in 44 seconds, lowest 320 HP |
+
+- **The mix of fight 17 was not repeated** with the final rules: many demons and strong undead at once. Until then count it as a fight the party can lose.
+- **Rules that never came up:** Fan Lich 15 and the free cast of Chain Lightning, and Delamere's Studied Target, which her own Artificial Intelligence casts. Rule 16 was tested with a shorter distance, the rules against constructs only alone. Every other rule of the companions ran at least once.
+- **Who does the damage depends on the enemy.** Against the demons of fight 13 Fan Lich dealt 10,404 and the five companions together 862. Against the undead of fight 18, where he has no Feast, they dealt 2,258 (Kestoglyr alone 1,656) and he 613.
+- **The companions die easily on Unfair.** A Champion hits with +62 for about 190 a blow.
+- **Restore Undead heals Arueshalae under Blessing of Unlife:** 321 HP in one cast. The other side: a Keketar's Heal then hurts her like an undead, 300 HP at once.
+- **His mask can silence friends.** It turned the Vavakia's breath back while Deadly Magic was on; Staunton stood in the way and could not cast for about 15 seconds. Deadly Magic works on everything that counts as his ability.
+- **A real opponent plays better than these Liches.** The silence is proven, a duel against another player is not.
 
 ### Four Feasts in the first round
 
@@ -101,7 +171,7 @@ In fights 4 and 5 he cast four Feasts within 4 seconds of game time: 456 + 456 +
 
 ### Why not another mod or the game's own automatic
 
-- **AI Control** decides by itself what to cast. It cannot be told this fixed order of casts, rods and the heal, so it is not installed. It would suit companions better; never run it together with Wrath Tactics.
+- **AI Control** decides by itself what to cast. It cannot be told this fixed order of casts, rods and the heal, so it is not installed. The companions have rules in Wrath Tactics; never run both mods together.
 - **The game's right-click automatic** repeats one ability before each attack. It cannot switch rods or alternate three versions of a spell ([rules](duel-rules-and-mechanics.md#extra-and-faster-spells)).
 - **The Swarm characters do not need it:** six bodies get one target by hand, and Arcane Accuracy runs on the right-click automatic.
 

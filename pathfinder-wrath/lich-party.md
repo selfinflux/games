@@ -1,17 +1,17 @@
 # Party for the Undead Sorcerer / Lich
 
-Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen, set up in the test game and tested in one fight on 2026-12-22; a second fight on 2026-12-23 shows [what happens without the opening](#second-fight-what-went-wrong).
+Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and in Inevitable Excess: who, why, with which gear, spells and buffs, and when each one joins. Chosen, set up in the test game and tested in one fight on 2026-12-22; a second fight on 2026-12-23 shows [what happens without the opening](#second-fight-what-went-wrong). **Since 2026-12-24 the whole party [fights by rules](#in-a-fight).**
 
 **This page is for party play only.** A solo duel counts the main character and his skeleton, nobody else, so nothing here changes the [duel ranking](duel-score-sheet.md).
 
 - **Checked in the game files:** who joins and leaves a Lich, the prebuilt levels and gear, which buffs work on undead, which spells hit allies, the item counts.
 - **Checked in game:** all gear, the prepared spells, both buff buttons, a rest, and one fight against four Unfair demons, which the party won without a loss ([test](#test-results)).
 - **Calculated:** the damage table.
-- **Not checked:** whether Restore Undead heals Arueshalae under Blessing of Unlife (she took no damage in the test), and any fight against other enemies.
+- **Checked on 2026-12-24:** five fights played by the rules, four won and one lost, and one with only the rules of the companions ([results](mod-setup.md#tests-of-the-silence-and-the-party-on-2026-12-24)). Restore Undead does heal Arueshalae under Blessing of Unlife.
 
 ## Which save to load
 
-**"Fan Lich Party READY"** (`Manual_44`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running. Press **Important Buffs** first.
+**"Fan Lich Party READY Wrath Tactics"** (`Manual_48`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. Press **Important Buffs** first. The older "Fan Lich Party READY" (`Manual_44`) is the same party with his Artificial Intelligence still on.
 
 For a solo duel load "Fan Lich READY Wrath Tactics" (`Manual_47`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
@@ -248,9 +248,31 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 ### In a fight
 
-**The main character can play alone here too.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) belong to the playthrough and run in this save for him only. Select him alone and switch his Artificial Intelligence off first, because it is on in `Manual_44`; or click the `T` on his portrait to play him by hand. The rules heal only by **his** HP, so Restore Undead for a companion is still an order by hand. **Against undead and constructs they cast Tsunami, which hits companions too:** keep them behind him, or click the `T`. Not tested with the party.
+**The party fights by itself.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) play all six characters:
 
-Pause (Space) as soon as somebody can act.
+1. Load `Manual_48` and save to a new slot.
+2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
+3. Nothing has to be pressed in the fight. An order by hand always comes first, and the rules go on after it.
+4. To play one character by hand, click the `T` on that portrait.
+
+| Who | What the rules do |
+|---|---|
+| Main character | Feast of Blood at the living; Stormbolts and Chain Lightning at undead and constructs, **never Tsunami**, because it hits companions; Slow under Deadly Magic to silence an undead caster; Restore Undead when he is below 50% or an undead companion or Arueshalae below 40% |
+| Staunton | Dispel Magic, Greater on the strongest buffed enemy, Harm to heal an undead companion below 30%, Aspect of War, Fervor on himself |
+| Galfrey | Inspire Courage, Haste, Slow, Brilliant Inspiration on the attackers |
+| Delamere | Hunter's Surprise, Studied Target |
+| Arueshalae | Instant Enemy |
+| All but the main character | Attack the enemy with the lowest AC; Power Attack and Deadly Aim off when the AC is too high, on again when it is not |
+
+[Every rule with its condition](mod-setup.md#the-rules-of-the-companions) is on the page of the mods.
+
+- **Expect losses on Unfair.** Of five party fights with all the rules four were won. In only one of them nobody fell, and in one of the four all five companions did.
+- **Do not meet strong undead and a group of demons at the same time.** That was the fight that was lost.
+- **Where to stand still counts.** The rules do not move the companions out of the way of a breath weapon that his mask turns back.
+
+**By hand**, for a fight that the rules lose:
+
+Pause (Space) as soon as somebody can act. Click the `T` on every portrait you want to play yourself.
 
 | Who | First action | Then |
 |---|---|---|
@@ -282,6 +304,8 @@ Orders 1 to 4 deal about 1,110 to every living enemy within 20 feet of the point
 - **Healing:** Deadly Magic off, Restore Undead, Deadly Magic on. One cast healed the whole undead party at once.
 
 ## Test results
+
+The fights played by the rules are on the [page of the mods](mod-setup.md#tests-of-the-silence-and-the-party-on-2026-12-24). This one was played by hand.
 
 One fight on 2026-12-22, Unfair, real time with pause: a Vavakia, two Coloxus Dominators and a Kalavakus Marauder in their Inevitable Excess versions. **All four died, nobody of the party fell.** The numbers come from the combat log.
 
