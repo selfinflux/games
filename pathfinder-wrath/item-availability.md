@@ -155,6 +155,12 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 | Light of Valor, Lawbringer, Ring of Circumstances | **0** | **0** | Not counted. Their only entries are in vendor lists that nothing in the game uses (corrected on 2026-12-22; Light of Valor was listed with 1 before) |
 | **Grand Festival Cloak** (+7 on saves, +2 circumstance bonus to CHA) | 1 | 1 | A Dance of Masks, carnival vendor, the same stock as the Dagger of the Betrayer and the Robe of Magma |
 | **Living Fortress** (+5 full plate: 25% less damage, DR 10/—) | 1 | 1 | A Dance of Masks, carnival vendor (`DLC6_CarnivalVendorTable`), the same stock. Added on 2026-12-23 for the [Gold Dragon](gold-dragon-wizard.md#living-fortress) and the Angel; needs Heavy Armor Proficiency |
+| **Robe of Runes** (gives back 1 spent slot of any level, twice a day; each time +2 on spell DCs for 2 rounds) | 1 | 1 | A Dance of Masks: the elf mage merchant with the petrified guard in festive Kenabres gives it once the guard is sent away (Intimidate DC 25, Diplomacy DC 37, 1,000 gold, or the bribe accusation). Added on 2026-12-24 for the [Angel](angel-oracle.md) |
+| **Wind Master Helmet** (+4 initiative) | 1 | 1 | Arueshalae's Redoubt, Act 3 (container `PF2_OldCrusaders_Loot#1`) |
+| **Night Flash** (estoc, +5 initiative while in hand) | 1 | 1 | Virlong's stock (Act 4). Needs Exotic Weapon Proficiency (Estoc) |
+| **Destroyer of Planes** (estoc, +2 on the DCs of Evocation spells) | 1 | 2 | Act 5 vendor of exotic weapons (`RE_Chapter5VendorTableExotic`); Inevitable Excess weapon vendor. Needs the same proficiency |
+| **Dagger of the Betrayer** (+2 on spell DCs) | 1 | 1 | [Counted above](#items-for-fan-diviner): A Dance of Masks, carnival vendor |
+| **Scorching Bracers** (+2 on the DCs of Evocation spells) | 1 | 1 | The Last Sarkorians, vendor `DLC4_NegociantTable`; how many he sells was not read, so 1 is counted |
 | Cape of Morta | 1 | 1 | Children of Morta content of the main campaign: Lucy's dialog or the container `PF2_Sarkoris_LootEnd`, counted once |
 | Potion of Heal | at least 6 | at least 6 | Containers: the Worldwound camps 2, Alushinyrra 2, Sarkoris 2. It can also be crafted, which is not counted |
 | The Bound of Possibility | 1 | 1 | Forged by the Storyteller in Act 5; its form follows the mythic path |

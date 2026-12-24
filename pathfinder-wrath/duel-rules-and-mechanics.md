@@ -3,8 +3,8 @@
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
 - [Undead Sorcerer / Lich](undead-sorcerer-lich.md), first place
-- [Divination Wizard / Lich](lich-divination-wizard.md), second place
-- [Oracle / Angel](angel-oracle.md) (outline)
+- [Oracle / Angel](angel-oracle.md), second place
+- [Divination Wizard / Lich](lich-divination-wizard.md), third place
 - [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
 - [Paladin / Azata](azata-paladin.md)
@@ -143,7 +143,7 @@ Two effects a duel build can use lower every kind of damage by a percentage: **D
 - Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code. In game the guard held on two clones of a Swarm against lethal Tsunamis ([log](swarm-class-comparison.md#new-evidence-from-the-combat-log)); the end of the 12 seconds has not been seen.
 - **A kill effect uses Last Stand up:** the guard discards the death mark, HP goes to 1, and the 12 seconds start.
 - **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full. **Phoenix Gift** (Angel, level 10) does the same for 1 minute per caster level and can be cast again.
-- **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
+- **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters; the separate Angel spellbook of a class that cannot merge stops at caster level 20 and does not. Even after a successful save the target is blinded or staggered. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
 - **Full heals.** Restore Undead (Lich, level 7) brings every allied undead within 100 feet to full HP. A Potion of Heal gives a living creature 110 HP as a move-type action (swift with the mythic feat Emergency Potion) and harms the undead.
 
 ### Silence
@@ -151,6 +151,7 @@ Two effects a duel build can use lower every kind of damage by a percentage: **D
 A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. **The caster can silence himself:** with Deadly Magic on, a spell that also touches the Lich or his allies (Restore Undead, Negative Eruption, a buff) silences them; seen in game, about 10 seconds. Switch it off before such a cast. It works on characters with player classes as well: Arueshalae passed her save, got the effect for 3 rounds, and the game answered "Spellcasting forbidden" (2026-12-23). Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
 - **Every new hit rolls again, and the new roll replaces the old one, even if it is shorter** (the buff's stacking rule is Replace). Deadly Magic is a switch without a cost: turn it off after the hit and on again shortly before the silence ends.
+- **It outlasts death.** The buff has the flag `StayOnDeath`, so an [Angel](angel-oracle.md) who comes back while it runs is still silenced (by the code, 2026-12-24). Against her a Lich does best to renew it while 12 seconds or less are left.
 - **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
 
 ### Undead opponents
@@ -200,9 +201,9 @@ A prone unit cannot act for at least 3 seconds and loses its cast, its queued at
 - **Same type, no stacking:** enhancement (mask +8 with headband +8), luck (Foretell +2 with Engraved Lucky Bracers +1), morale (Greater Heroism with Heroic Invocation), armor (Mage Armor and Archmage Armor with Bracers of Armor), shield (Shield with Bone Shield).
 - **Stacking:** untyped (Sin Mage's Staff +6 INT, the Swarm's +19, Unrelenting Assault), dodge, and racial bonuses with each other (the game's default stacking list includes Racial). Different types add together: the mask's +8 enhancement, the staff's +6 untyped and Draven's Hat's +2 profane give INT +16.
 - **Damage reduction** does not add: Indestructible Bones' DR 10/— with Stoneskin's DR 10 is still DR 10. The exception is the mythic feat Mythic Armor Focus (Heavy Armor) — Endurance, whose DR stacks with everything.
-- Temporary HP from different sources do not add.
+- Temporary HP from different buffs add up by the code (read on 2026-12-24, not seen in game; an earlier version of this page said that they do not). A new Feast of Blood still replaces the temporary HP of the last one, because it is the same buff.
 - **Ring of Triumphant Advance** doubles morale bonuses only on the stats it lists (saves, attack, AC, damage, skills, ability scores, temporary HP, BAB). Initiative is not listed, so Wind Breath stays +4. Untyped bonuses are not doubled. The ring has no counted copy, so no build uses it now.
-- Two "initiative roll is a natural 20" features give one 20, not 40.
+- Two "initiative roll is a natural 20" features give one 20, not 40. Extra initiative dice from different sources do add up, and the best die counts (`RuleRollDice.AddReroll`).
 - Fiery Body and Frightful Aspect are alternative body changes, not a pair.
 
 ## Seeing through illusions
@@ -236,13 +237,13 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | — | **63** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | — | **62** |
 | Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | — | **57** |
+| [Angel Oracle](angel-oracle.md) | best of 3 d20 | +8 (curse 4, Hasty 2, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 46**, 51 with Night Flash in hand |
 | Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | — | **d20 + 24** |
-| Angel Oracle | d20 | — | — | — | +5 | — | +4 | — | — | **d20 + 9** |
 | Azata Paladin | d20 | — | — | — | +4 | — | — | — | — | **d20 + 4** |
 
 Measured in game on 2026-12-22 with the better kits and the Accord of Balance: Swarm Sword Saint 78, clones 73, 73, 72, 71 and 71; Swarm Diviner 78, clones 78, 78, 78, 81 and 81.
 
-**Inspirational Leader** is a mythic ability that anybody can take: +6 initiative and concentration at MR10 for allies within 50 feet, the owner included. It decides who acts first between the Lich and the Gold Dragon, so both guides have it. The Ring of Guiding Star (+4, two copies) stacks with Wind Breath.
+**Inspirational Leader** is a mythic ability that anybody can take: +6 initiative and concentration at MR10 for allies within 50 feet, the owner included. It decides who acts first between the Lich and the Gold Dragon, so both guides have it, and the Angel's too. The Ring of Guiding Star (+4, two copies) stacks with Wind Breath.
 
 The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 
@@ -261,7 +262,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
 11. The length of Deadly Magic's silence, Restore Undead during a Last Stand, and Heighten Spell for a Sorcerer's higher slots ([open questions of the winner](undead-sorcerer-lich.md#limits-and-open-questions)).
-12. The kill words of a merged Angel, and her return 1 round after death ([Angel page](angel-oracle.md#limits-and-open-questions)).
+12. The kill words of a merged Angel, Phoenix Gift, her return 1 round after death, a silence that stays on her through it, and the slots the Robe of Runes gives back ([Angel page](angel-oracle.md#limits-and-open-questions)).
 13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
 14. What an incorporeal unit takes from Tsunami and from summons ([rule](#physical-immunity-and-force-damage)): by the code, nothing.
 15. Carrion Form against Feast of Blood ([undead opponents](#undead-opponents)): by the data, no damage and no silence.

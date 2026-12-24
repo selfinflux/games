@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — solo duel build
 
-First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and, clicked on the ground, is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. The [Divination Wizard / Lich](lich-divination-wizard.md) runs the same plan; the Sorcerer is first because he wins the duel between the two and does better against the Angel and the Sword Saint Swarm.
+First place in the [duel score sheet](duel-score-sheet.md). He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and, clicked on the ground, is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds. The [Divination Wizard / Lich](lich-divination-wizard.md) runs the same plan; the Sorcerer is first because he wins the duel between the two and does better against the Sword Saint Swarm. His closest rival is the [Angel Oracle](angel-oracle.md), who is even with him one on one.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 
@@ -15,7 +15,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
 | Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,110 damage in 2 seconds to every living enemy in the area |
-| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) in the armor Living Fortress, beats him in 95% of the runs. The living Gold Dragon in the same armor is ahead in 70% |
+| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) in the armor Living Fortress, beats him in 95% of the runs. The living Gold Dragon in the same armor is ahead in 70%, the [Angel](angel-oracle.md) in 57% |
 
 ## Why he wins duels
 
@@ -37,11 +37,11 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Metamagic feats on the free and the quickened cast | No extra time | No extra time |
 | Start | d20 + 24, after the Wizard | Always 67 |
 | Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 30% of the runs | 27% |
-| Against the [Angel](angel-oracle.md) | 97% | 73% |
+| Against the [Angel](angel-oracle.md) | 43% | 61%, because he can silence her earlier |
 | Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 79% without the silence |
 | Against the [Swarm Sword Saint](swarm-sword-saint.md) | 100%, in every [stance](duel-score-sheet.md#how-a-swarm-stands) | 97%, and 87% if its bodies form a whole circle |
 
-Without their own duel the Sorcerer has 5.25 points in the [score sheet](duel-score-sheet.md#results) and the Wizard 4.75. The difference is the Angel in the Living Fortress, whom only the Sorcerer still beats most of the time, and a Sword Saint Swarm whose bodies stand apart: Incorporeal Form halves its weapon damage.
+Without their own duel the Sorcerer has 5 points in the [score sheet](duel-score-sheet.md#results) and the Wizard 4.75. The difference is a Sword Saint Swarm whose bodies stand apart: Incorporeal Form halves its weapon damage.
 
 ### Geomancer or no archetype
 
@@ -72,7 +72,7 @@ Kill clock with these changes, 2,000 runs a pair, all enemies in reach of the bu
 |---|---:|---:|---:|
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 5% | **22%** | 5% |
 | Gold Dragon | 31% | **56%** | 31% |
-| The seven others (before the Angel had the armor) | 100% | 100%, up to a quarter faster | 100% |
+| The six others (the [Angel](angel-oracle.md) of 2026-12-24 was not calculated with Geomancer) | 100% | 100%, up to a quarter faster | 100% |
 
 - **The damage does it.** With only the initiative and no damage nothing changes.
 - **No verdict changes,** so his score and his place stay the same: the duel with the Gold Dragon is close either way, and the undead one still wins. But in the right terrain it is Geomancer who is ahead of the Gold Dragon.
@@ -111,7 +111,7 @@ Before the Lich transformation he is an ordinary fragile Sorcerer. Stay behind t
 
 ### Initiative
 
-d20 + 24: Improved Initiative 4, Improved Initiative (Mythic) 10, DEX 26 (18 + belt 8) +8, Pickpocket 2. He starts after every build with a fixed 20 on the die and before the Angel and the Azata most of the time. In real time only the order counts, and his summons shorten the wait: he can act about 2 to 4 seconds after contact ([start of the fight](duel-rules-and-mechanics.md#start-of-the-fight)).
+d20 + 24: Improved Initiative 4, Improved Initiative (Mythic) 10, DEX 26 (18 + belt 8) +8, Pickpocket 2. He starts after every build with a fixed 20 on the die, after the Angel (best of three d20 + 46), and before the Azata most of the time. In real time only the order counts, and his summons shorten the wait: he can act about 2 to 4 seconds after contact ([start of the fight](duel-rules-and-mechanics.md#start-of-the-fight)).
 
 ## Feats
 
@@ -293,7 +293,7 @@ Aim the area at a point on the ground so that it covers everybody; it hurts only
 | Opponent | What changes |
 |---|---|
 | Caster (Angel, Aeon, Trickster) | Silence decides: Deadly Magic with the first cast, and one Feast with it before every silence ends |
-| Angel Oracle | She has to be killed twice. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
+| [Angel Oracle](angel-oracle.md) | She acts first and has to be killed twice. **Renew the silence as soon as 12 seconds or less of it are left,** not in the last second: that costs nothing and brings him from 18% to 43%. After her death she is gone for 1 round and out of reach for 1 more, then back with full HP and without her buffs; by the code a silence stays on her. Use these 12 seconds for Restore Undead, silence her with the first Feast after it, and burst again |
 | Swarm-that-Walks | Center each area on as many bodies as it can reach; if they keep apart, take them one after the other. One Feast brings a body to Last Stand, the next one after 12 seconds ends it. In Incorporeal Form their auras do nothing to him, and only the force part of their attacks counts in full |
 | [Divination Wizard Swarm](swarm-diviner.md) | They act first, but Tsunami does nothing to him in Incorporeal Form, and Meteor Swarm only half of its fire. Silence them all the same: Sunburst would hurt him in full |
 | Azata with Song of Defiance | Burst her far below 0 HP. When her Last Stand is over, one lawful hit kills her: Deadeye, or True Strike (free) and 1 shot with the crossbow |
@@ -307,7 +307,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 66 s | never | Clear win: 100% of the runs, and 99% without Incorporeal Form |
-| [Angel Oracle](angel-oracle.md) | 38 s | 61 s | Likely win: 97% of the runs. She comes back once after her death. Without the silence the duel is even |
+| [Angel Oracle](angel-oracle.md) | 37 s | 35 s | Close: she is ahead in 57% of the runs. She acts first and comes back once after her death. Without the silence she is ahead in 95% |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 34 s | 29 s | Close, and the dragon is the favorite: 70% of the runs. Until the [Living Fortress](duel-score-sheet.md#living-fortress) was found it was a likely win (18 against 24 s) |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 112 s | Clear win, however its bodies stand (side by side 19 s) |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 25 s | 192 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (99%) |
@@ -320,8 +320,9 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 - **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one beats him in 95% of the runs.
 - **A Gold Dragon in the Living Fortress.** Dragon Pride and the armor together leave a quarter of the damage for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. **Pride is the weak point:** a Gold Dragon without it loses every run, so use it up with the cheap Feasts first.
-- **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.9 to 7.5.
-- **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
+- **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.6 to 7.5.
+- **An Angel who acts first,** in 57% of the runs. Her Storms of Justice deal extra damage to undead, three of them land before he can silence her, and she comes back once. What makes her fast is mostly open to him as well: with the Ring of Guiding Star, the Wind Master Helmet, Wind Breath, Night Flash and Inspirational Leader he would roll d20 + 47 and be ahead in 57%. That number leaves out what it costs him: Draven's Hat, the Heartstone, the staff and a mythic ability.
+- **An [Angel who turns undead](angel-oracle.md#the-undead-angel),** in 98%.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Zero State** or another dispel strips Incorporeal Form, Bone Shield, Seamantle and True Seeing. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
