@@ -11,7 +11,7 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 
 ## Which save to load
 
-**"Fan Lich Party READY Wrath Tactics"** (`Manual_48`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. Press **Important Buffs** first. The older "Fan Lich Party READY" (`Manual_44`) is the same party with his Artificial Intelligence still on.
+**"Fan Lich Party READY Wrath Tactics"** (`Manual_48`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. Press **Important Buffs** first.
 
 For a solo duel load "Fan Lich READY Wrath Tactics" (`Manual_47`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
@@ -389,4 +389,4 @@ No rule makes Ember, Lann, Wenduag, Daeran, Regill, Nenio, Woljif, Greybor, Came
 
 ## Sources
 
-Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the save `Manual_44` was made after it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).
+Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the first party save was made after it; `Manual_48` has replaced it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).

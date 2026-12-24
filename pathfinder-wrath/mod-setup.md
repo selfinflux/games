@@ -29,7 +29,7 @@ Pausing with Space works as always.
 
 ### Two settings that matter
 
-- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_47` and `Manual_48`, still **on** in the older "Fan Lich Party READY" (`Manual_44`). For the companions it stays on.
+- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_47` and `Manual_48`. For the companions it stays on.
 - **The rules belong to the playthrough, not to the save.** Every save of Fan Lich uses the same rules, alone and with the party.
 
 ### The rules of Fan Lich

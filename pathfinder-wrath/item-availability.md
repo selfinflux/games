@@ -194,7 +194,7 @@ Counted for the [five companions](lich-party.md#gear). "Copies" is what the clea
 | Scroll of Freedom of Movement | more than 6 | [Counted above](#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22) | 5, now 6 |
 | Greater Quicken Metamagic Rod | 4 | Counted above | 1, now 4 |
 
-The Flawless items, rings, cloaks and boots in the [table of the party page](lich-party.md#gear) were added up to the numbers there. Checked in the save `Manual_44`: no item is above its cap. The companions who stay in the camp hold their own starting gear, which is not counted.
+The Flawless items, rings, cloaks and boots in the [table of the party page](lich-party.md#gear) were added up to the numbers there. Checked in the first party save of 2026-12-22, which `Manual_48` has replaced: no item is above its cap. The companions who stay in the camp hold their own starting gear, which is not counted.
 
 The gear the DLC gives each companion at the start is not in these numbers. Elemental Punisher has no usable source and Disfigured Angel only one unclear container, so neither is used.
 
