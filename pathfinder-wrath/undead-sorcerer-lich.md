@@ -15,7 +15,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
 | Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,110 damage in 2 seconds to every living enemy in the area |
-| Main weakness | Undead opponents: Feast of Blood does nothing to them. The best build found that uses this, an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) in the armor Living Fortress, beats him in 95% of the runs. The living Gold Dragon in the same armor is ahead in 70%, the [Angel](angel-oracle.md) in 57% |
+| Main weakness | Undead opponents: Feast of Blood does nothing to them. The build that uses this best, an [Angel who turns undead](angel-oracle.md#the-undead-angel), beats him in 98% of the runs, but scores only 6.8 over the field. Of the living the Gold Dragon in the armor Living Fortress is ahead in 70%, the [Angel](angel-oracle.md) in 57% |
 
 ## Why he wins duels
 
@@ -66,16 +66,17 @@ What Geomancy does depends on the terrain of the area:
 | Highlands | No damage: damage reduction of twice the spell level for 1 round | 16 |
 | None | Nothing | 72 |
 
-Kill clock with these changes, 2,000 runs a pair, all enemies in reach of the burst:
+Kill clock with these changes, 2,000 runs a pair (4,000 for the Angel and the undead Gold Dragon, calculated again on 2026-12-24), all enemies in reach of the burst:
 
 | Opponent | No archetype is ahead | Geomancer in a terrain with damage | Geomancer elsewhere |
 |---|---:|---:|---:|
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 5% | **22%** | 5% |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 44% | **70%** | 44% |
 | Gold Dragon | 31% | **56%** | 31% |
-| The six others (the [Angel](angel-oracle.md) of 2026-12-24 was not calculated with Geomancer) | 100% | 100%, up to a quarter faster | 100% |
+| [Angel](angel-oracle.md) | 43% | 43% | 43% |
+| The five others | 100% | 100%, up to a quarter faster | 100% |
 
 - **The damage does it.** With only the initiative and no damage nothing changes.
-- **No verdict changes,** so his score and his place stay the same: the duel with the Gold Dragon is close either way, and the undead one still wins. But in the right terrain it is Geomancer who is ahead of the Gold Dragon.
+- **No verdict changes,** so his score and his place stay the same: the duels with both Gold Dragons and with the Angel are close either way. But in the right terrain it is Geomancer who is ahead of the two dragons.
 - **Not worth rebuilding a finished character.** The archetype is fixed at level 1. For a new character who will fight in the Abyss, in a desert, in a city or underground it is the better pick.
 
 The other archetypes are behind: a Seeker with the Undead bloodline has no Incorporeal Form; Sage, Empyreal and Sylvan Sorcerers have a fixed bloodline of their own; a Nine-Tailed Heir learns no bloodline spells. Crossblooded and Overwhelming Mage are in the [score sheet](duel-score-sheet.md#not-scored).
@@ -314,15 +315,15 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Undying Azata](azata-paladin.md) | 14 s | 117 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 162 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 120 s | Clear win: no save, so Trick Fate does not help |
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 41 s | 24 s | Likely loss: he is ahead in only 5% of the runs |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 25 s | 24 s | Close: he is ahead in 44% of the runs, in 30% if the dragon stays alive in his armor |
+| [Undead Angel](angel-oracle.md#the-undead-angel), another one | 532 s | 46 s | Likely loss: he is ahead in only 2% of the runs |
 
 ## What beats him
 
-- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Gold Dragon path the second one beats him in 95% of the runs.
+- **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Angel path the second one [beats him in 98% of the runs](angel-oracle.md#the-undead-angel), because Sun Form protects her from Tsunami as well. On the Gold Dragon path the duel is close (56%).
 - **A Gold Dragon in the Living Fortress.** Dragon Pride and the armor together leave a quarter of the damage for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. **Pride is the weak point:** a Gold Dragon without it loses every run, so use it up with the cheap Feasts first.
 - **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.6 to 7.5.
 - **An Angel who acts first,** in 57% of the runs. Her Storms of Justice deal extra damage to undead, three of them land before he can silence her, and she comes back once. What makes her fast is mostly open to him as well: with the Ring of Guiding Star, the Wind Master Helmet, Wind Breath, Night Flash and Inspirational Leader he would roll d20 + 47 and be ahead in 57%. That number leaves out what it costs him: Draven's Hat, the Heartstone, the staff and a mythic ability.
-- **An [Angel who turns undead](angel-oracle.md#the-undead-angel),** in 98%.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Zero State** or another dispel strips Incorporeal Form, Bone Shield, Seamantle and True Seeing. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 

@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Gold Dragon MR10 — solo duel build (outline)
 
-Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 6.4, and **the living build that does best against the first place one on one**: he acts first and needs 29 seconds for the [Undead Sorcerer](undead-sorcerer-lich.md), who needs 34 for him (70% of the runs). A [version that turns undead](#the-undead-gold-dragon) is ahead of him in 95% and scores 6.8 in this field. Both owe it to one armor, the [Living Fortress](#living-fortress); without it this build had 5.4. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
+Fourth of eight in the [duel score sheet](duel-score-sheet.md) with 6.4, and **the living build that does best against the first place one on one**: he acts first and needs 29 seconds for the [Undead Sorcerer](undead-sorcerer-lich.md), who needs 34 for him (70% of the runs). He owes it to one armor, the [Living Fortress](#living-fortress); without it he has 5.4. A [version that turns undead](#the-undead-gold-dragon) does better against the Wizard Lich, not against the Sorcerer, and scores the same. He fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them.
 
 This page is an outline. What decides a duel is worked out and was read from the game files: path features, damage, gear, opening. The level-by-level spell route is not; the Wizard half of the [Aeon guide](aeon-divination-wizard.md) is a good base for it. Duel rules are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md), the ranking is in the [duel score sheet](duel-score-sheet.md). Nothing on this page has been seen in game.
 
@@ -121,14 +121,14 @@ A version made against the Lich builds. Feast of Blood does nothing to the undea
 | Class | Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3; evil, because the Bloodseeker has to be |
 | What the classes give | Slayer 10: **Carrion Form**, undead for 1 round per character level ([rules](duel-rules-and-mechanics.md#undead-opponents)). Sword Saint 7: Lightning Draw, INT to initiative. Wizard 3: Hare familiar and low buffs |
 | Initiative | d20 + 60, before the Sorcerer always and before the Wizard Lich most of the time |
-| Armor | **Living Fortress**. Slayers have light and medium armor already, so it takes 1 feat (Heavy Armor Proficiency). In Carrion Form the slots are locked but the armor keeps working, and there is no spell failure in it, by the code |
-| What it costs | Meteor Swarm and every other Wizard spell above level 2, Forewarned's fixed 20. In the form also the staff, potions, and one and a half times the damage from areas |
-| How he plays | Carrion Form and Dragon Pride just before contact, and only against a Lich. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting**, which counts double against undead |
+| Armor | **Living Fortress**, for the living opponents. Slayers have light and medium armor already, so it takes 1 feat (Heavy Armor Proficiency). **In Carrion Form it does nothing:** the game switches the armor slot off, the other slots go on working ([rule](duel-rules-and-mechanics.md#undead-opponents)) |
+| What it costs | Meteor Swarm and every other Wizard spell above level 2, Forewarned's fixed 20. In the form also the armor, the staff, potions, and one and a half times the damage from areas |
+| How he plays | Against the Wizard Lich Carrion Form and Dragon Pride just before contact. Against the Undead Sorcerer he does better alive in the armor. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting**, which counts double against undead |
 
-- **He beats both Lich builds:** the winner in 95% of the runs (24 against 41 seconds), the Wizard Lich in all of them (25 against 268). Without the armor it was 58% and 90%. Without the form he would still be ahead of the winner (69%) and even with the Wizard Lich.
-- **In the field of the score sheet he is the better Gold Dragon:** 6.8 instead of 6.4, because two of his seven opponents are Liches. Against the living he is a little worse: his win over the Azata is only likely.
-- **He does not take the first place,** because the Angel and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.2.
-- **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 70% of the runs.
+- **He beats one Lich, not both:** the Wizard Lich in 87% of the runs (25 against 43 seconds). The duel with the winner is close: he is ahead in 56% in the form (24 against 25 seconds) and in 70% alive in the armor. Until 2026-12-24 this page counted the armor in the form as well and had 95% and 100%.
+- **In the field of the score sheet he is as good as the other Gold Dragon:** 6.4. What he gains against the Wizard Lich he loses against the Azata, where his win is only likely.
+- **He does not take the first place,** because the Angel and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6.
+- **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 97% of the runs and the Wizard Lich in 60%.
 - Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 
 ## Limits and open questions
@@ -150,4 +150,5 @@ Read on 2026-12-22 and 2026-12-23 from Steam build 20212986 ([verification](duel
 | [Perfect Mind](https://wrath.bubbleprints.dev/bp/get/d1f01519ffbe9144dac703b579a0c073?strings=true), [Perfect Soul](https://wrath.bubbleprints.dev/bp/get/f1631a20b6f14e58924a32c81da95840?strings=true) | SR, immunities, score minimum; empowered and maximized abilities, damage dice |
 | `Equipment/DLC6BonusItems/LivingFortress*.jbp`, `DLC6_CarnivalVendorTable`, `IncomingDamageAndHealingModifier`, `RuleCalculateDamage`, `DragonLevel2FeatSelection.jbp` | The armor, its 1 copy, how the percentages add up, the feat without prerequisites |
 | `Classes/Slayer/Archetypes/Bloodseeker/`, `Classes/Magus/Archetypes/SwordSaint/` | Carrion Form, alignment, blood pool; Lightning Draw |
+| `UnitBody.GeneratePolymorphEquipment`, `ItemEntity.OnWillUnequip`, `PolymorphEnchantment` | No armor in Carrion Form (read on 2026-12-24) |
 | `Mythic/GoldenDragon/GoldenDragonProgression.jbp`, `GoldDragonSpellsPerDay.jbp`, `RuleCalculateAbilityParams` | Menus by rank, 2 level-10 casts a day, DC 10 + spell level + MR for a separate mythic book |

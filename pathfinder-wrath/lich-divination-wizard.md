@@ -298,7 +298,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 ## What beats him
 
 - **The Undead Sorcerer / Lich,** in 100% of the runs. The Wizard acts first and silences him, but he has too few spells for an undead opponent: 1 prepared Tsunami, which does nothing to an incorporeal target, and about 10 Explosive Runes.
-- **An [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in every run.
+- **An [undead Angel](angel-oracle.md#the-undead-angel),** in 98% of the runs, **and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in 87%.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, her Word spells can kill him on a failed Will save, and she comes back once.
 - **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins 21% of the runs; if he can be knocked down, 97%. Wear the boots and read the scroll.
 - **A Gold Dragon in the Living Fortress.** With Dragon Pride only a quarter of the damage gets through for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP.

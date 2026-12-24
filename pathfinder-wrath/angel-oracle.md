@@ -367,7 +367,7 @@ Not calculated one by one, because a stronger relative is in the table:
 
 ## The undead Angel
 
-The runner-up worth its own section, because she does what the best Angel cannot. She and the [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) are the only two builds that beat both Liches. **Feast of Blood does nothing to an undead.**
+The runner-up worth its own section, because she does what the best Angel cannot, and what no other build in the score sheet can: **she beats both Liches.** Feast of Blood does nothing to an undead. The [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) uses the same trick, but beats only the Wizard Lich (87%) and is even with the Sorcerer (56%).
 
 | | |
 |---|---|
@@ -449,5 +449,6 @@ Read on 2026-12-22 and 2026-12-24 from Steam build 20212986 ([verification](duel
 | `AbilityData.get_CanBeCastByCaster`, `get_RequireFullRoundAction`, `AutoMetamagic.ShouldApplyTo`, `RazmirMaskBuff` | What a staggered character may cast; which spells Speed of Light quickens; the free cast |
 | `RobeOfRunes`, `ScorchingBracersWristItem`, `DestroyerOfPlanesItem`, `DaggerOfTheBetrayerFeature`, `CloakOfMorta`, `LivingFortress*` | Gear |
 | `EncumbranceHelper` | Load limits by Strength |
+| `UnitBody.GeneratePolymorphEquipment`, `ItemEntity.OnWillUnequip` | In Carrion Form the armor slot is off, the other slots are only locked |
 | `GameOverController`, `CombatRoot.m_TbmRoundDelayAfterDeath` | In combat a defeat counts only after 2 rounds |
 | `Classes/Slayer/Archetypes/Bloodseeker/`, `Classes/Magus/Archetypes/SwordSaint/`, `AngelStates`, `PlayerIsAngel` | The undead Angel: Carrion Form, Lightning Draw, alignment on the path |

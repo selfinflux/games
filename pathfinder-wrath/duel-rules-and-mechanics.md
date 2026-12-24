@@ -158,7 +158,7 @@ A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 
 
 Two kinds of player characters count as undead: a **Lich**, and a **Bloodseeker** (a Slayer archetype of the A Dance of Masks DLC, evil only) with 10 Slayer levels while his **Carrion Form** runs, 1 round per character level for 1 point of his blood pool. The spell Blessing of Unlife gives an ally the immunities of the undead, not the type. Nothing was found that makes a player character a construct.
 
-- **Carrion Form** is also a swarm of Tiny creatures: no spell can be aimed at it, slashing and piercing weapons do half, there are no critical hits, and areas do one and a half times the damage. He can cast in it, but not use weapons, a hand-held staff, potions or scrolls. It is not a spell effect, so ordinary dispels leave it alone.
+- **Carrion Form** is also a swarm of Tiny creatures: no spell can be aimed at it, slashing and piercing weapons do half, there are no critical hits, and areas do one and a half times the damage. He can cast in it, but not use weapons, a hand-held staff, potions or scrolls. **Worn armor does nothing in it:** the game switches the armor slot off, enchantments included, for every polymorph that does not keep the slots (read from the code on 2026-12-24; the only exception is an enchantment with the mark `PolymorphEnchantment`, which the Living Fortress does not have). The other slots are only locked: what is in them goes on working and cannot be changed. The form is not a spell effect, so ordinary dispels leave it alone.
 
 What a caster can still do to an undead (average damage, in brackets with a Grandmaster's Rod; the first four are Wizard and Sorcerer spells):
 
@@ -285,7 +285,7 @@ No live duel or round robin has been played, so there are no win rates.
 | Razmir's Mask | [item](https://wrath.bubbleprints.dev/bp/get/9338510a8d5c4b43b1284470b706128d?strings=true), [feature](https://wrath.bubbleprints.dev/bp/get/13d5818737694021b001641437a4ba29?strings=true), [free-cast marker](https://wrath.bubbleprints.dev/bp/get/40d4548a8b1f42ba92f70fcc1c50b491?strings=true) |
 | Corrupt Magic | [spell](https://wrath.bubbleprints.dev/bp/get/6fd7bdd6dfa9dd943b36d65faf97ac41?strings=true) |
 | Absolute Death and Last Stand | [Absolute Death](https://wrath.bubbleprints.dev/bp/get/7d721be6d74f07f4d952ee8d6f8f44a0?strings=true), [Last Stand standby](https://wrath.bubbleprints.dev/bp/get/c5455f88975e16648b4abc47a28fa120?strings=true) |
-| Explosive Runes, Carrion Form | `Spells/DLC6NewSpells/ExplosiveRunes.jbp`, `Classes/Slayer/Archetypes/Bloodseeker/CarrionFormBuff.jbp` in `blueprints.zip` |
+| Explosive Runes, Carrion Form | `Spells/DLC6NewSpells/ExplosiveRunes.jbp`, `Classes/Slayer/Archetypes/Bloodseeker/CarrionFormBuff.jbp` in `blueprints.zip`; `UnitBody.GeneratePolymorphEquipment` and `ItemEntity.OnWillUnequip` in the code |
 | Trick Fate | [buff](https://wrath.bubbleprints.dev/bp/get/29d646e16e2539e45964f708f4c4f000?strings=true) |
 | Wind Breath | [initiative enchantment](https://wrath.bubbleprints.dev/bp/get/de1d3eee66d7cff478b55384dcbd735d?strings=true) |
 | Summon Monster VIII and IX | [VIII](https://wrath.bubbleprints.dev/bp/get/d3ac756a229830243a72e84f3ab050d0?strings=true), [IX](https://wrath.bubbleprints.dev/bp/get/52b5df2a97df18242aec67610616ded0?strings=true) |
