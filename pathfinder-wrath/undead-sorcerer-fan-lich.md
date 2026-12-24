@@ -151,7 +151,7 @@ Everything here comes back with a rest.
 | Grasp of the Dead | 3 |
 | Slots of levels 7 / 8 / 9 / 10 | 8 / 8 / 8 / 3 with the Accord of Balance |
 
-Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It still uses up its spell slot.
+Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It still uses up its spell slot. **Do not start the standard cast of round 2 just before the free one is ready:** a cast that is running then uses the free one up ([rule](duel-rules-and-mechanics.md#extra-and-faster-spells)).
 
 **Do not rest outdoors in Threshold for nothing.** Each rest there adds 30 Abyssal Corruption. The first penalty (stage I) comes at 90 and the solo save has 60, so the next rest reaches it. With companions Protective Rituals cut the growth by a third ([rest](lich-party.md#rest)).
 

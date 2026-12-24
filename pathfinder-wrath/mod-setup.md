@@ -14,7 +14,7 @@ All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **No
 
 ## Wrath Tactics
 
-It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. **Another Lich is silenced first, by the rules.** The five companions have rules too.
+It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. When the slots for Feast of Blood are gone, Negative Eruption takes over. **Another Lich is silenced first, by the rules.** The five companions have rules too.
 
 ### Playing with it
 
@@ -45,38 +45,45 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 
 | # | Rule | Only if | Does | Cooldown |
 |---:|---|---|---|---|
-| 1 | Low HP: Deadly Magic off | His HP below 50%, or an undead companion (or Arueshalae under Blessing of Unlife) within 30 m below 40%; Deadly Magic on; 1 slot of level 7 left | Switches Deadly Magic off, because the heal would silence him and his friends | None |
-| 2 | Low HP: Restore Undead | As in 1, Deadly Magic off | Restore Undead with a Quicken rod. It heals him and the whole undead party | 1 round |
-| 3 | Deadly Magic on | Rule 1 does not apply, a use is left, first 5 rounds, living enemy or undead caster. Also in any round against a close construct: in a party at once, alone when level 9 is used up | Switches Deadly Magic on | 1 round |
-| 4 | **Undead caster: silence with Slow** | Deadly Magic on, undead caster, 1 slot of level 3. While the free spell is ready and he is close, Slow waits for it | Slow, quickened by Draven's Hat without a charge, on the ground beside him: nobody hit can cast for 1 to 3 rounds. Again every round | 1 round |
-| 5 | Party, two undead close | Party, 2 undead close, 1 slot of level 8 | Stormbolts with a GM rod, before any Feast. It hits every enemy around him, no friend | None |
-| 6 | Free cast: Feast 3 | Free, 3 slots of level 7, living enemy | Bolstered Feast of Blood (key `3`) with a GM rod | None |
-| 7 | Free cast: Feast 2 | Free, 1 slot of level 8, living enemy | Bolstered and Empowered Feast (key `2`), with a GM rod if one has charges left | None |
-| 8 | Alone, swift cast: Feast 2 | Alone, used, 1 slot of level 8, living enemy | The same with a Quicken rod | 1 round |
-| 9 | Standard cast: Feast 1 | Used, 2 slots of level 7, living enemy | Plain Feast (key `1`) with a GM rod | None |
-| 10 | Party, swift cast: Feast 2 | As in 8, but in a party | As in 8 | 1 round |
-| 11 | Living enemy near: stop here | Living enemy, slots for a Feast left | Nothing: the rules below are not reached | None |
-| 12 | Alone, free cast: Tsunami | Alone, free, 1 slot of level 9, undead or construct close but more than 2 m away | Bolstered Tsunami with a GM rod | None |
-| 13 | Alone, swift cast: Tsunami | Used, otherwise as in 12; not while the swift action belongs to rule 4 | Bolstered Tsunami with a Quicken rod | 1 round |
-| 14 | Alone, standard cast: Tsunami | Used, otherwise as in 12 | Bolstered Tsunami with a GM rod | None |
-| 15 | Alone, construct in reach | Alone, construct within 2 m, 1 slot of level 9 | The same, aimed at the construct itself | None |
-| 16 | Alone, undead caster too far | Alone, Deadly Magic on, undead caster between 10 and 20 m | Walks until he is close | None |
-| 17 | Free cast: Stormbolts | Free, 1 slot of level 8, close undead; or close construct under Deadly Magic | Stormbolts with a GM rod | None |
-| 18 | Alone, swift cast: Stormbolts | Alone, used, otherwise as in 17; not while the swift action belongs to rule 4 | Stormbolts with a Quicken rod | 1 round |
-| 19 | Standard cast: Stormbolts | Used, otherwise as in 17 | Stormbolts with a GM rod | None |
-| 20 | Party, swift cast: Stormbolts | As in 18, but in a party | As in 18 | 1 round |
-| 21 to 24 | Chain Lightning | The same four casts with level 6, undead within 20 m. Alone never at an undead caster, whose Razmir's Mask could turn it back | Chain Lightning with a GM rod or a Quicken rod | As in 17 to 20 |
-| 25 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
+| 1 | Deadly Magic off | Deadly Magic on, and rule 2, 3 or 30 would apply | Switches Deadly Magic off, because those spells would silence him and his friends | None |
+| 2 | Low HP: Restore Undead | His HP below 50%, or an undead companion (or Arueshalae under Blessing of Unlife) within 30 m below 40%; Deadly Magic off; 1 slot of level 7 left | Restore Undead with a Quicken rod. It heals him and the whole undead party | 1 round |
+| 3 | Low HP, level 7 used up | As in 2, but the companion close; no slot of level 7, 1 of level 9 | Negative Eruption with a Quicken rod: heals the undead close to him and hurts the living | 1 round |
+| 4 | After a heal: Feast 1 | Deadly Magic could be switched on again, used, 2 slots of level 7, living enemy | Plain Feast with a GM rod, before Deadly Magic goes on again | None |
+| 5 | Deadly Magic on | Nobody needs a heal, a use is left, first 5 rounds, living enemy with a slot for a Feast left, or undead caster. Also in any round against a close construct: in a party at once, alone when level 9 is used up | Switches Deadly Magic on | 1 round |
+| 6 | **Undead caster: silence with Slow** | Deadly Magic on, undead caster, 1 slot of level 3. While the free spell is ready and he is close, Slow waits for it | Slow, quickened by Draven's Hat without a charge, on the ground beside him: nobody hit can cast for 1 to 3 rounds. Again every round | 1 round |
+| 7 | Free cast: Feast 3 | Free, 3 slots of level 7, living enemy | Bolstered Feast of Blood (key `3`) with a GM rod | None |
+| 8 | Free cast: Feast 2 | Free, 1 slot of level 8, living enemy | Bolstered and Empowered Feast (key `2`), with a GM rod if one has charges left | None |
+| 9 | Swift cast: Feast 2 | Used, 1 slot of level 8, living enemy; not while the swift action belongs to rule 6 | The same with a Quicken rod | 1 round |
+| 10 | Opening, standard cast: Feast 1 | Used, 2 slots of level 7, living enemy | Plain Feast (key `1`) with a GM rod | Once per fight |
+| 11 to 28 | Second round: free cast first | As in 10 | Nothing, for half a second each: the next standard cast waits until the free spell is ready again | Once per fight each |
+| 29 | Standard cast: Feast 1 | As in 10 | As in 10 | None |
+| 30 | Feast slots used up | Deadly Magic off, 1 slot of level 7 or none, none of level 8, 1 of level 9, living enemy close | Negative Eruption with a GM rod, on every action he has | None |
+| 31 | Living enemy near: stop here | Living enemy, slots for a Feast left | Nothing: the rules below are not reached | None |
+| 32 | Alone, free cast: Tsunami | Alone, free, 1 slot of level 9, undead or construct close but more than 2 m away | Bolstered Tsunami with a GM rod | None |
+| 33 | Alone, swift cast: Tsunami | Used, otherwise as in 32; not while the swift action belongs to rule 6 | Bolstered Tsunami with a Quicken rod | 1 round |
+| 34 | Alone, opening, standard cast: Tsunami | Used, otherwise as in 32 | Bolstered Tsunami with a GM rod | Once per fight |
+| 35 to 52 | Second round: free cast first | As in 34 | Nothing, as in 11 to 28 | Once per fight each |
+| 53 | Alone, standard cast: Tsunami | As in 34 | As in 34 | None |
+| 54 | Alone, construct in reach | Alone, construct within 2 m, 1 slot of level 9 | The same, aimed at the construct itself | None |
+| 55 | Alone, undead caster too far | Alone, Deadly Magic on, undead caster between 10 and 20 m | Walks until he is close | None |
+| 56 | Free cast: Stormbolts | Free, 1 slot of level 8, close undead; or close construct under Deadly Magic | Stormbolts with a GM rod | None |
+| 57 | Swift cast: Stormbolts | Used, otherwise as in 56; not while the swift action belongs to rule 6 | Stormbolts with a Quicken rod | 1 round |
+| 58 | Standard cast: Stormbolts | Used, otherwise as in 56 | Stormbolts with a GM rod | None |
+| 59 to 61 | Chain Lightning | The same three casts with level 6, undead within 20 m. Alone never at an undead caster, whose Razmir's Mask could turn it back | Chain Lightning with a GM rod or a Quicken rod | As in 56 to 58 |
+| 62 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
 
 - **Feast, Slow and Tsunami are aimed at the ground** (target "point at condition target"), and Stormbolts has no target, so Spell Turning cannot send them back.
-- **That point lies 1.5 m from the enemy toward him.** With an enemy in reach it would lie behind him, and the wave would run the wrong way. This happened in a test and killed his own skeleton; therefore the 2 m in rule 12.
+- **That point lies 1.5 m from the enemy toward him.** With an enemy in reach it would lie behind him, and the wave would run the wrong way. This happened in a test and killed his own skeleton; therefore the 2 m in rule 32.
 - **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. **With companions the rules never cast it.** Stormbolts and Chain Lightning, which only hit enemies, take its place.
 - **Constructs are immune to most spells.** Stormbolts hurts them only because Deadly Magic ignores that immunity: 240 to the Adamantine Golem.
-- **In a party the standard cast comes before the swift one.** The swift action is often spent on Restore Undead, and a swift rule would then become a standard cast without a rod.
+- **The swift rules stand before the standard ones.** The mod judges a rule before it switches the rod on, so it takes a swift rule for a standard cast and skips it once the standard action is spent. With the other order, used in a party until fight 21, he cast almost no swift Feast.
+- **The one wait in the second round (rules 11 to 28 and 35 to 52)** saves the free spell of every later round. The marker of Razmir's Mask comes every 6 seconds, and his standard cast is ready every 6 seconds too. A standard cast that is running when the marker comes uses it up, and then this repeats every round. After one wait the order is right for the rest of the fight.
+- **Stormbolts is no answer to demons.** They are immune to electricity: 0 damage. So a living enemy always comes first, also with undead beside him.
+- **After a heal the swift Feast has no rod.** The heal has spent the swift action, and the mod has no condition for that. If rule 4 does not get its cast out, rule 9 becomes a Feast without a rod that takes 6 seconds.
 - **The answer to another Lich's Incorporeal Form stays with you.** Tsunami does not hurt an incorporeal body; Stormbolts deals half.
 - **One slot of level 7 is always kept** for the heal.
 - **A rod with no charges left is skipped.** The spell is then cast without it.
-- **When the slots of levels 6 to 9 are used up he stands still.** Take over by hand then.
+- **When the slots of levels 6 to 9 are used up he stands still.** So he does with only level 9 left and the last living enemy more than 10 m away. Take over by hand then.
 - General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
 
 ### The rules of the companions
@@ -149,13 +156,21 @@ The final rules came out of these fights; the faults found were fixed. Unfair, r
 | 14 | Party | 2 CR 25 Liches, 3 Champions, 1 Golem | All dead in 26 seconds, **nobody fell** |
 | 15 | Party | 2 CR 25 Liches, 3 Champions | Won in 48 seconds, but **all five companions fell** and Fan Lich was down to 31 HP before a heal. Found: Stormbolts without a rod after a quickened heal |
 | 16 | Party, **his rules off** | 2 Frost Giants, then 3 with 1 Champion; the group of the Vavakia joined | The companions beat the giants and the Champion, then lost |
-| 17 | Party | 1 CR 25 Lich, 2 Champions, 2 zombie lords; the group of the Vavakia joined | **Lost.** He cast Feasts at the demons while the Champions beside him went on killing. Rule 5 is the answer |
-| 18 | Party, final rules | The same without the group of the Vavakia | All dead in 31 seconds. Only Fan Lich (lowest 330 HP) and Staunton stood at the end |
-| 19 | Alone, final rules | 3 Golems | All dead in 35 seconds, no HP lost: Tsunami, then Stormbolts. With the rules before, the third Golem had lived and he had been down to 32 HP |
-| 20 | Alone, final rules | Group of the Vavakia | All dead in 44 seconds, lowest 320 HP |
+| 17 | Party | 1 CR 25 Lich, 2 Champions, 2 zombie lords; the group of the Vavakia joined | **Lost.** He cast Feasts at the demons while the Champions beside him went on killing |
+| 18 | Party | The same without the group of the Vavakia | All dead in 31 seconds. Only Fan Lich (lowest 330 HP) and Staunton stood at the end |
+| 19 | Alone | 3 Golems | All dead in 35 seconds, no HP lost: Tsunami, then Stormbolts. With the rules before, the third Golem had lived and he had been down to 32 HP |
+| 20 | Alone | Group of the Vavakia | All dead in 44 seconds, lowest 320 HP |
+| 21 | Party | The mix of fight 17 again | **Lost** after 40 seconds. All 5 undead died, then the demons killed him. Found: Stormbolts first and the standard cast before the swift one were mistakes; both changed |
+| 22 | Alone, new order | Group of the Vavakia | All dead in 30 seconds, lowest 258 HP. Found: the free cast was lost every round after the first |
+| 23 | Alone, with the wait | Group of the Vavakia | All dead in 29 seconds, lowest 362 HP |
+| 24 | Party, with the wait | Group of the Vavakia | All dead in 32 seconds, **nobody fell**, Fan Lich lost no HP |
+| 25 | Party, with the wait | The mix of fight 17 again | The undead died in 20 seconds, only Galfrey fell. The demons came 15 seconds later: **lost.** Only the Kalavakus died. His slots of levels 7 and 8 were used up, and he stood still. Found: level 9 was never used in a party; Negative Eruption added |
+| 26 | Party, final rules | The mix of fight 17 again | The undead died in 17 seconds, nobody fell. The demons came 10 seconds later: **lost, with 1 Coloxus Dominator left.** The Vavakia, the Kalavakus and the other Coloxus died. All his slots of levels 7, 8 and 9 were used up |
+| 27 | Alone, final rules | 1 CR 25 Lich | Dead in 12 seconds, no HP lost, no spell from it |
+| 28 | Alone, final rules | 3 Golems | All dead in 15 seconds, no HP lost |
 
-- **The mix of fight 17 was not repeated** with the final rules: many demons and strong undead at once. Until then count it as a fight the party can lose.
-- **Rules that never came up:** Fan Lich 15 and the free cast of Chain Lightning, and Delamere's Studied Target, which her own Artificial Intelligence casts. Rule 16 was tested with a shorter distance, the rules against constructs only alone. Every other rule of the companions ran at least once.
+- **The mix of fight 17 is still lost** (fights 17, 21, 25 and 26): 1 CR 25 Lich, 2 Champions and 2 zombie lords, and seconds later the group of the Vavakia. Each half alone is won (fights 18 and 24). In fight 26 the slots ran out one Coloxus too early; a Destructive Dispel had also kept him from acting for about 7 seconds. **Fight one half, rest, then the other.**
+- **Rules that never came up:** Fan Lich 3, 54 and the free cast of Chain Lightning, and Delamere's Studied Target, which her own Artificial Intelligence casts. Rule 55 was tested with a shorter distance, the rules against constructs only alone. Every other rule of the companions ran at least once.
 - **Who does the damage depends on the enemy.** Against the demons of fight 13 Fan Lich dealt 10,404 and the five companions together 862. Against the undead of fight 18, where he has no Feast, they dealt 2,258 (Kestoglyr alone 1,656) and he 613.
 - **The companions die easily on Unfair.** A Champion hits with +62 for about 190 a blow.
 - **Restore Undead heals Arueshalae under Blessing of Unlife:** 321 HP in one cast. The other side: a Keketar's Heal then hurts her like an undead, 300 HP at once.
@@ -166,7 +181,7 @@ The final rules came out of these fights; the faults found were fixed. Unfair, r
 
 In fights 4 and 5 he cast four Feasts within 4 seconds of game time: 456 + 456 + 456 + 342 = **1,710** to the Vavakia. By hand the opening is three and 1,111. Two things come together:
 
-1. **Two free casts close together.** Razmir's Mask gives a free spell every 6 seconds by its own clock, which does not start with the fight. A free spell that is ready is kept until it is used. He first had to walk into range, so the stored one was cast late, and the next one came half a second later. **It is not one more cast per round:** the following free casts are 6 seconds apart again. Without that luck it is three casts, as in fight 1.
+1. **Two free casts close together.** Razmir's Mask gives a free spell every 6 seconds by its own clock, which does not start with the fight. A free spell that is ready is kept until it is used. He first had to walk into range, so the stored one was cast late, and the next one came half a second later. When the next one comes differs from fight to fight. **It is not one more cast per round:** the following free casts are 6 seconds apart again. Without that luck it is three casts, as in fight 1.
 2. **The swift cast deals 456 instead of 313 in round 1.** The mod quickens it with **Draven's Hat** first. The hat is not in the group of the rods, so it does not switch the Grandmaster's Rod off, and both work on the same spell. By hand it would be `-` instead of `8` for the first swift cast (not tried by hand). It uses one more charge of the Grandmaster's Rod, so all 6 are gone earlier: after the free cast of round 3 in fight 1, after round 2 in fight 4. More damage at once, a little less in total.
 
 ### Why not another mod or the game's own automatic

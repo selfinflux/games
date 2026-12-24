@@ -7,7 +7,7 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 - **Checked in the game files:** who joins and leaves a Lich, the prebuilt levels and gear, which buffs work on undead, which spells hit allies, the item counts.
 - **Checked in game:** all gear, the prepared spells, both buff buttons, a rest, and one fight against four Unfair demons, which the party won without a loss ([test](#test-results)).
 - **Calculated:** the damage table.
-- **Checked on 2026-12-24:** five fights played by the rules, four won and one lost, and one with only the rules of the companions ([results](mod-setup.md#tests-of-the-silence-and-the-party-on-2026-12-24)). Restore Undead does heal Arueshalae under Blessing of Unlife.
+- **Checked on 2026-12-24:** nine fights played by the rules, five won and four lost, and one with only the rules of the companions ([results](mod-setup.md#tests-of-the-silence-and-the-party-on-2026-12-24)). Restore Undead does heal Arueshalae under Blessing of Unlife.
 
 ## Which save to load
 
@@ -257,7 +257,7 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 | Who | What the rules do |
 |---|---|
-| Main character | Feast of Blood at the living; Stormbolts and Chain Lightning at undead and constructs, **never Tsunami**, because it hits companions; Slow under Deadly Magic to silence an undead caster; Restore Undead when he is below 50% or an undead companion or Arueshalae below 40% |
+| Main character | Feast of Blood at the living; Stormbolts and Chain Lightning at undead and constructs, **never Tsunami**, because it hits companions; Slow under Deadly Magic to silence an undead caster; Negative Eruption when the slots for Feast of Blood are used up; Restore Undead when he is below 50% or an undead companion or Arueshalae below 40% |
 | Staunton | Dispel Magic, Greater on the strongest buffed enemy, Harm to heal an undead companion below 30%, Aspect of War, Fervor on himself |
 | Galfrey | Inspire Courage, Haste, Slow, Brilliant Inspiration on the attackers |
 | Delamere | Hunter's Surprise, Studied Target |
@@ -266,8 +266,8 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 [Every rule with its condition](mod-setup.md#the-rules-of-the-companions) is on the page of the mods.
 
-- **Expect losses on Unfair.** Of five party fights with all the rules four were won. In only one of them nobody fell, and in one of the four all five companions did.
-- **Do not meet strong undead and a group of demons at the same time.** That was the fight that was lost.
+- **Expect losses on Unfair.** Of nine party fights with the rules of all six five were won. In two of them nobody fell, and in one all five companions did. All four losses were the same mix of enemies (next point).
+- **Do not meet strong undead and a group of demons without a rest between.** That mix was tried four times and lost four times, the last time with one Coloxus Dominator left: his slots of levels 7, 8 and 9 were used up. Each half alone was won. Pull one group, rest, then the other.
 - **Where to stand still counts.** The rules do not move the companions out of the way of a breath weapon that his mask turns back.
 
 **By hand**, for a fight that the rules lose:
