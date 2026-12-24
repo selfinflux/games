@@ -3,7 +3,7 @@
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
 - [Undead Sorcerer / Lich](undead-sorcerer-lich.md), first place
-- [Oracle / Angel](angel-oracle.md), second place
+- [Oracle / Angel](angel-oracle.md), second place, and [her character in the test game](angel-oracle-fan-angel.md)
 - [Divination Wizard / Lich](lich-divination-wizard.md), third place
 - [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
@@ -18,8 +18,8 @@ How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md
 - All DLC. Character level 20 and MR10 (a [Legend](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter) uses its level-40 progression).
 - **Real time with pause, nothing else.** Both players may pause and give orders whenever they want. The two main characters start about 10 metres apart.
 - Both sides use the same player-character numbers and difficulty; no one-sided "Unfair" enemy bonuses.
-- Normal self-preparation is allowed. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
-- **A side has lost when its main character, its pets and its clones are all down.** That is the game's own rule (`GameOverController` counts the party and its pets). Summoned creatures with a timer do not count. In combat the game waits 2 rounds before it ends a lost fight, so a unit that comes back within that time, such as the [Angel Oracle](angel-oracle.md), has not lost.
+- Normal self-preparation is allowed, saving with the buffs up and loading that save before contact included. Every duration keeps running during preparation and combat, so the shortest buffs must still be up when they matter. The buff buttons of the mod do nothing once combat has started (seen in game on 2026-12-22), so everything long is cast before contact.
+- **A side has lost when its main character, its pets and its clones are all down.** That is the game's own rule (`GameOverController` counts the party and its pets). Summoned creatures with a timer do not count. **A unit that returns by itself after its death has not lost yet** (owner's decision of 2026-12-24). This concerns the Final Revelation of the [Angel](angel-oracle.md) and of the Legends with Oracle 20: 1 round dead, 1 round untargetable, then back with full HP. It is a rule of the duel, not of the game: for a player who fights alone in real time the group leaves combat 3 seconds after its last unit is down (`UnitCombatLeaveController`), and then the defeat comes at once (seen twice in game on 2026-12-24, [Angel test](angel-oracle-fan-angel.md#what-did-not-work-as-calculated)). By the code the return works if a companion or a pet still stands, or if the character is not in the player's own party. The [score sheet](duel-score-sheet.md#other-checks) says what changes without it.
 - **No order that targets an enemy before contact.** A side that already has such an order running acts without its start delay ([start of the fight](#start-of-the-fight)), which would decide the duel before it begins.
 - **The kit is fixed before the opponent is known:** gear, prepared spells and feats are chosen for any opponent, not for this one. The [score sheet](duel-score-sheet.md) says separately what changes when an opponent prepares for exactly one build.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before contact with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts with its own cooldowns. A summon does not automatically interrupt a cast, hit or block a teleport.
@@ -140,10 +140,19 @@ Two effects a duel build can use lower every kind of damage by a percentage: **D
 ## Last Stand and death effects
 
 - **Last Stand** (mythic ability): once per day, when HP drops low, 2 rounds (12 seconds) of immunity to damage that would knock you out.
-- Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code. In game the guard held on two clones of a Swarm against lethal Tsunamis ([log](swarm-class-comparison.md#new-evidence-from-the-combat-log)); the end of the 12 seconds has not been seen.
+- Its standby feature already carries the health guard (`UnitHealthGuard`) before it visibly triggers. While the guard holds, HP cannot fall below 1 and a death mark does nothing; below 5% HP the guard turns into the 12-second window. No ability a player can take gets past it, Absolute Death included. A kill therefore needs the HP emptied, 12 seconds of waiting, and damage again. Read from the code. In game the guard held on two clones of a Swarm against lethal Tsunamis ([log](swarm-class-comparison.md#new-evidence-from-the-combat-log)), and the Angel stood under 21 hits before it ended and she died ([test](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand)).
 - **A kill effect uses Last Stand up:** the guard discards the death mark, HP goes to 1, and the 12 seconds start.
-- **Your Phylactery** (Lich only): once per day, when HP falls below 0, it is restored to full. **Phoenix Gift** (Angel, level 10) does the same for 1 minute per caster level and can be cast again.
-- **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters; the separate Angel spellbook of a class that cannot merge stops at caster level 20 and does not. Even after a successful save the target is blinded or staggered. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
+- **Your Phylactery** (Lich only): once per day, when damage takes HP below 0, it is restored to full. **Phoenix Gift** (Angel, level 10) does the same for 1 minute per caster level and can be cast again. **Only damage sets them off.** A kill effect deals none, so it goes past both (by the code).
+- **The order of the lives decides whether one is wasted.** Last Stand's guard and these two answer to the same hit, in the order in which they were switched on:
+
+| Life | When it goes off | Source |
+|---|---|---|
+| **Your Phylactery** | At the first hit that would kill, **before** Last Stand. The item is worn all the time, while a rest switches Last Stand on anew, behind it | Seen in the fights of the [Fan Lich](undead-sorcerer-fan-lich.md) |
+| **Phoenix Gift, cast before the fight** | During Last Stand, at the next hit, and mostly wasted | Seen in 4 fights |
+| The same, but **saved with all buffs up and loaded again** | Before Last Stand: two full lives. Loading sorts all effects anew | Seen on 2026-12-24 ([how](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand)) |
+| **Phoenix Gift, cast during Last Stand** | After its end | Seen on 2026-12-24 |
+
+- **Kill words.** Holy Word, Dictum, Blasphemy and Word of Chaos kill a target with at least 10 hit dice less than the caster level if it fails a Will save. A merged Angel at caster level 30 or more therefore kills level-20 characters (seen in game on 2026-12-24); the separate Angel spellbook of a class that cannot merge stops at caster level 20 and does not. Even after a successful save the target is blinded or staggered. The four spells carry no death descriptor, so immunity to death effects does not help; they are bursts around the caster, so a mask does not turn them.
 - **Full heals.** Restore Undead (Lich, level 7) brings every allied undead within 100 feet to full HP. A Potion of Heal gives a living creature 110 HP as a move-type action (swift with the mythic feat Emergency Potion) and harms the undead.
 
 ### Silence
@@ -151,7 +160,7 @@ Two effects a duel build can use lower every kind of damage by a percentage: **D
 A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 rounds; there is no save. **The caster can silence himself:** with Deadly Magic on, a spell that also touches the Lich or his allies (Restore Undead, Negative Eruption, a buff) silences them; seen in game, about 10 seconds. Switch it off before such a cast. It works on characters with player classes as well: Arueshalae passed her save, got the effect for 3 rounds, and the game answered "Spellcasting forbidden" (2026-12-23). Silence stops spells, scrolls and spell-like abilities. It does not stop breath weapons, supernatural abilities, potions, attacks, or effects that already run. A silenced Azata cannot refill her song, and a silenced Lich cannot restore himself.
 
 - **Every new hit rolls again, and the new roll replaces the old one, even if it is shorter** (the buff's stacking rule is Replace). Deadly Magic is a switch without a cost: turn it off after the hit and on again shortly before the silence ends.
-- **It outlasts death.** The buff has the flag `StayOnDeath`, so an [Angel](angel-oracle.md) who comes back while it runs is still silenced (by the code, 2026-12-24). Against her a Lich does best to renew it while 12 seconds or less are left.
+- **It outlasts death.** The buff has the flag `StayOnDeath`, so somebody who comes back while it runs is still silenced (by the code, 2026-12-24). Against an [Angel](angel-oracle.md) a Lich does best to renew it while 12 seconds or less are left.
 - **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
 
 ### Undead opponents
@@ -252,7 +261,7 @@ The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes 
 These need an in-game combat log of a fight in real time. "By the code" means the decompiled game answers the question, but nobody has seen it happen.
 
 1. Spell Turning works in game on single targets and on areas clicked on the wearer; areas clicked on the ground are not turned. By the code, bursts around the caster are not turned and a second mask does not turn a spell again ([table](#razmirs-mask-and-spell-turning)).
-2. Last Stand held against a lethal hit in game. By the code, Absolute Death does not get past it. The end of the 12 seconds has not been seen.
+2. Last Stand held against a lethal hit in game. By the code, Absolute Death does not get past it.
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
@@ -262,7 +271,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
 11. The length of Deadly Magic's silence, Restore Undead during a Last Stand, and Heighten Spell for a Sorcerer's higher slots ([open questions of the winner](undead-sorcerer-lich.md#limits-and-open-questions)).
-12. The kill words of a merged Angel, Phoenix Gift, her return 1 round after death, a silence that stays on her through it, and the slots the Robe of Runes gives back ([Angel page](angel-oracle.md#limits-and-open-questions)).
+12. The Angel's Potions of Heal under a silence, and her rods against Magic Nullification ([Angel page](angel-oracle.md#limits-and-open-questions)). Her kill words, Phoenix Gift and the Robe of Runes were seen working on 2026-12-24. Her return after death comes too late when she fights alone; with a pet or a companion still standing it has not been tried.
 13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
 14. What an incorporeal unit takes from Tsunami and from summons ([rule](#physical-immunity-and-force-damage)): by the code, nothing.
 15. Carrion Form against Feast of Blood ([undead opponents](#undead-opponents)): by the data, no damage and no silence.

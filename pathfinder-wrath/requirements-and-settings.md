@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.6 of 10. The score is calculated; his spells were tested in game with the character [Fan Lich](undead-sorcerer-fan-lich.md), a duel was not. The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 6.1 and 5.4 ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2 of 10, a quarter of a duel ahead of the [Angel](angel-oracle.md), who is ahead of him one on one. The score is calculated; his spells were tested in game with the character [Fan Lich](undead-sorcerer-fan-lich.md), a duel was not. The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 6.4 and 5.4. The third, the [Angel](angel-oracle-fan-angel.md), has 7.9 ([scores](duel-score-sheet.md)).
 - **Companions come after the build.** A solo duel counts no companions, so they never change the ranking. For the campaign the five for Fan Lich are on the [party page](lich-party.md).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
@@ -26,10 +26,11 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)) **"Fan Lich READY Wrath Tactics"** for the Lich alone ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)) and **"Fan Lich Party READY Wrath Tactics"** for the Lich with five companions ([its save](lich-party.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)), **"Fan Lich READY Wrath Tactics"** for the Lich alone ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)), **"Fan Lich Party READY Wrath Tactics"** for the Lich with five companions ([its save](lich-party.md#which-save-to-load)) and **"Fan Angel READY"** for the Angel ([its save](angel-oracle-fan-angel.md#which-save-to-load)), with a second one, "Fan Angel buffed test", that has her buffs up; when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-24 the two test saves of Wrath Tactics and "Fan Lich READY Final" went there, because `Manual_47` replaces them, and later that day the older "Fan Lich Party READY", which `Manual_48` replaces, with three quick saves of the same party. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of each character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
+- **Every tested character gets the whole setup:** gear, buff buttons, rules for automatic play, and a ready save (asked for the Angel on 2026-12-24).
 - **Mods:** keep the used ones up to date and remove those that are not needed. Their exact settings are written down in [mods and their settings](mod-setup.md), with copies of the settings files (asked on 2026-12-24).
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
 
@@ -58,7 +59,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 |---|---|---|---|
 | ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
 | Buff It 2 The Limit | **1.22.3** (updated from 1.21.1). On 2026-12-24 the mod window offered a newer one; not installed | Enabled | The buff buttons before a fight |
-| Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) and his [companions](lich-party.md#in-a-fight) by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
+| Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) and his [companions](lich-party.md#in-a-fight), and [Fan Angel](angel-oracle-fan-angel.md#automatic-rules), by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
@@ -69,7 +70,7 @@ After the update of Buff It 2 The Limit its files were compared with the downloa
 
 ## Character settings
 
-This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so is the third, [Fan Lich](undead-sorcerer-fan-lich.md).
+This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so are the third, [Fan Lich](undead-sorcerer-fan-lich.md), and the fourth, [Fan Angel](angel-oracle-fan-angel.md).
 
 | Field | Value |
 |---|---|

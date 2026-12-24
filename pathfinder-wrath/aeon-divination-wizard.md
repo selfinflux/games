@@ -342,13 +342,13 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 87 s | 14 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 162 s | 17 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 162 s | 16 s | Clear loss |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 82 s | 14 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 154 s | 17 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 149 s | 16 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 94 s | 18 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 40 s | 18 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 47 s | 15 s | Clear loss: Edict of Invulnerability stops Tsunami and Swarm Feast, not the fire of Meteor Swarm |
-| [Undying Azata](azata-paladin.md) | 43 s | 28 s | Likely loss |
+| [Undying Azata](azata-paladin.md) | 44 s | 28 s | Likely loss |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 20 s | 40 s | Likely win |
 
 - **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing, Mirror Image and the Sorcerer's Incorporeal Form, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.

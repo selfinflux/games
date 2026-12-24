@@ -15,7 +15,7 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 **The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami, and Stormbolts when the slots of level 9 are gone. Another Lich is silenced first.
 
-1. Load `Manual_47`, save to a new slot.
+1. Load `Manual_47`, save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
 4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
@@ -182,7 +182,7 @@ The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and th
 ### Still open
 
 - Tsunami against Incorporeal Form: by the code no damage.
-- Restore Undead while Last Stand runs, and Your Phylactery when HP fall below 0.
+- Restore Undead while Last Stand runs. (Your Phylactery was seen in later fights: the first hit that would have killed him filled him up to 452 HP, and Last Stand came only after that.)
 - Heighten Spell, which this character does not have ([below](#what-to-do-differently)).
 
 ## Numbers

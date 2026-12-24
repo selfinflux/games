@@ -31,6 +31,8 @@
 //         about the Liches    no-restore        Restore Undead does not work
 //                             no-silence        Deadly Magic does not stop spells
 //                             no-phylactery     the phylactery does not work
+//                             late-phylactery   the phylactery waits until Last Stand is used up and also stops a kill effect, as this clock counted until 2026-12-24.
+//                                               In the game it goes off first, at the first hit that would kill (seen in 4 fights), and only damage sets it off
 //                             no-temp           Feast of Blood gives no temporary HP
 //                             no-incorporeal    the Sorcerer has no Incorporeal Form
 //                             plain-feasts      no Bolster Spell and no Empower Spell: every Feast of Blood is a plain level-7 spell
@@ -49,14 +51,17 @@
 //                             no-form           the undead Gold Dragon and the undead Angels stay out of Carrion Form
 //                             no-kill-words     the Angel's Word spells do not kill
 //                             no-phoenix        the Angel's Phoenix Gift does not work
-//                             no-rebirth        the Angel, and a Legend with Oracle 20, does not come back 1 round after the death
+//                             no-rebirth        the Angel, and a Legend with Oracle 20, does not come back 1 round after the death. The duel rules count the return (decided by the owner on 2026-12-24).
+//                                               In the game a player who fights alone in real time has lost 3 seconds after the last unit falls (seen twice), before the return
+//                             no-reload         her Phoenix Gift goes off during her own Last Stand and is mostly wasted. That happens when it is cast before the fight and the game is not loaded again:
+//                                               buffs up, save, load that save puts the Phoenix Gift first, so that both lives count (seen in game on 2026-12-24)
 //                             no-war-sight      the Angel rolls one die for initiative instead of the best of three
 //                             no-robe           an Angel without the Robe of Runes (+2 DC for 2 rounds and 1 slot back, twice)
 //                             no-night-flash    the Angel holds the Word weapons from the start against the Wizard Lich too
 //                             wind-breath       the Angel wears Wind Breath instead of the Heartstone of the Night Hag Queen: 4 more initiative, 3 less on spell DCs, 7 less AC
 //                             no-zero-state     the Aeon casts no Zero State
 //         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
-//                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound
+//                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound (the upper bound of the second life)
 //                             strong-guests     30% more HP and 25% more damage for every guest
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
 //         about everybody     favored-class     the 20 HP of the favored class for every build whose HP were added up by hand (the Swarms were read in game and have them)
@@ -99,10 +104,11 @@ const ONE = CHECK.has('one-spell'), PLAIN = CHECK.has('plain-feasts'), LAWFUL = 
 const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: true, noCritical: true, evasion: true, trueSeeing: true, drW: 10, drO: 10, images: 8, phylactery: !CHECK.has('no-phylactery'), gm: GM, rods: QUICK + 1, deadly: CHECK.has('no-silence') ? 0 : 5 };
 // An Angel. dice: Storm of Justice, plus 2 maximized dice from the Sword of Heaven and, against undead, half of the whole hit again (Abolish Undeath).
 // s8: slots for Bolstered Storms, s9: for Bolstered and Empowered Storms or Persistent Words, words: Word spells in slots of level 7.
-// wordDC: Will DC 42 plus the 5 points that Piercing Rays and the aura of the halo take off the enemy's save. kills: caster level 30 or more.
+// wordDC: Will DC 42 plus the 4 points that Piercing Rays and the aura of the halo take off the enemy's save. kills: caster level 30 or more.
+// HP, initiative, saves, DC, healing and concentration were read in game on 2026-12-24, less the Accord of Balance (and the favored class). The halo adds 6 on AC and saves against evil, see duel().
 // As an Aasimar (Musetouched). Initiative 44 + the best of three d20 (War Sight); nightFlash: against the Wizard Lich she opens with the estoc Night Flash (+5) and changes to the Word weapons, a move action of 2 seconds.
-const HOLY = { noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, trueSeeing: true, gm: GM, rods: QUICK, healing: 160 };
-const angel = changes => ({ ...HOLY, init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), nightFlash: !CHECK.has('no-night-flash'), hp: 343, temp: 11, sv: { F: 49, R: 50, W: 52 }, ac: 56, spontaneous: true, dice: 33, s8: 7, s9: 6, words: 7, wordDC: 47, robe: 2, kills: true, heals: 6, potions: 6, phoenix: true, renewals: 2, rebirth: true, concentration: [41, 8], ...changes });
+const HOLY = { noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, trueSeeing: true, gm: GM, rods: QUICK, healing: 151 };
+const angel = changes => ({ ...HOLY, init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), nightFlash: !CHECK.has('no-night-flash'), hp: 343, temp: 11, sv: { F: 50, R: 51, W: 53 }, ac: 56, spontaneous: true, dice: 33, s8: 7, s9: 6, words: 7, wordDC: 46, robe: 2, kills: true, heals: 6, potions: 6, phoenix: true, renewals: 2, rebirth: !CHECK.has('no-rebirth'), concentration: [47, 8], ...changes });
 // The same path from a class whose spellbook does not merge: a book of its own, caster level 20, 4 slots of each level and 2 of level 10, no Word that kills
 const ownBook = changes => angel({ ac: 57, nightFlash: false, spontaneous: false, dice: 23, s8: 4, s9: 3, words: 4, wordDC: 34, kills: false, heals: 4, renewals: 1, rebirth: false, concentration: [28, 8], ...changes });
 const MAIN = {
@@ -139,7 +145,7 @@ const ANGELS = ['Angel', ...Object.keys(OTHER_ANGELS)];
 const lawfulGood = foe => foe.build === 'Dragon' || (ANGELS.includes(foe.build) && !foe.main.evil); // no smite against them
 // Guests: candidates without a seat in the field, with estimated inputs at the upper end of what the rules allow. One that loses here loses with an exact build too.
 // A Legend has 40 character levels, but 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells and no
-// second life, except the Final Revelation of an Enlightened Philosopher (Oracle 20), a class feature: back once, 1 round after the death, with full HP and without buffs.
+// second life. The Final Revelation of an Enlightened Philosopher (Oracle 20), a class feature, brings him back 1 round after the death with full HP and without buffs.
 const MORE_HP = CHECK.has('strong-guests') ? 1.3 : 1, MORE = CHECK.has('strong-guests') ? 1.25 : 1;
 const LEGEND = { temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, evasion: true, trueSeeing: true, drW: 5, drO: 5, potions: 6 };
 const GUESTS = {
@@ -219,24 +225,48 @@ function die(u, t) {
   if (u.oracle && !CHECK.has('keeps-buffs')) { Object.assign(u, { images: 0, trueSeeing: false, noNegative: false, evasion: false, ac: u.ac - 14 }); u.side.power *= 0.75; }
 }
 
+// Last Stand, Phoenix Gift and the phylactery react to the same damage in the order in which they were switched on (seen in game).
+// The phylactery and a Phoenix Gift that was up when the save was loaded come before Last Stand: they restore a full life at the first hit that would kill.
+// If Last Stand has begun before that, because less than 5% of the HP were left, they go off during it. A Phoenix Gift that is cast during Last Stand waits for its end.
+function lastStand(u, t) { Object.assign(u, { lastStand: 'active', guardEnds: t + 12, early: u.phoenix }); }
+const FIRST_PHOENIX = !CHECK.has('no-reload'), FIRST_PHYLACTERY = !CHECK.has('late-phylactery');
+function refill(u, t, phoenixCounts) {
+  if (u.phylactery && FIRST_PHYLACTERY) { u.phylactery = false; u.hp = u.max; return true; }
+  if (u.phoenix && phoenixCounts) { phoenix(u, t); return true; }
+  return false;
+}
+
+// Full HP, and 1d6 fire damage per caster level (holy with the Sword of Heaven) to every enemy within 20 feet: melee attackers and pets, not a caster at a distance
+function phoenix(u, t) {
+  u.phoenix = u.early = false; u.hp = u.max;
+  for (const x of u.side.foe.bodies) {
+    if (x.dead || (x.main && (CASTERS.includes(x.build) || ARCHERS.includes(x.build))) || (SWARMS.includes(x.build) && rnd() > NEAR[20])) continue;
+    hurt(x, 3.5 * (u.kills ? 30 : 20) * (x.undead ? 1.5 : 1), { type: 'holy', area: true }, t);
+  }
+}
+
 function settle(u, t) {
   if (u.dead) return;
   if (u.away) { if (t < u.guardEnds) return; u.away = false; u.hp = u.max; if (CHECK.has('silence-ends')) u.silenced = 0; return; } // the silence is a buff that stays on the dead and runs on
-  if (u.lastStand === 'ready' && u.hp < 0.05 * u.max) { u.lastStand = 'active'; u.guardEnds = t + 12; u.hp = Math.max(u.hp, 1); return; }
-  if (u.lastStand === 'active') { if (t < u.guardEnds) { u.hp = Math.max(u.hp, 1); return; } u.lastStand = 'used'; }
-  if (u.hp <= 0 && u.phoenix) { u.phoenix = false; u.hp = u.max; return; }
+  if (u.lastStand === 'ready' && u.hp <= 0 && refill(u, t, FIRST_PHOENIX)) return;
+  if (u.lastStand === 'ready' && u.hp < 0.05 * u.max) { lastStand(u, t); u.hp = Math.max(u.hp, 1); return; }
+  if (u.lastStand === 'active') {
+    if (t < u.guardEnds) { if (u.hp <= 0 && !refill(u, t, u.early)) u.hp = 1; return; }
+    u.lastStand = 'used';
+  }
+  if (u.hp <= 0 && u.phoenix) { phoenix(u, t); return; }
   const sings = u.regeneration && u.songEnds > t;
   if (sings && !(u.suppressed > t)) return;
   if (u.hp <= 0 && u.phylactery) { u.phylactery = false; u.hp = u.max; return; }
   if (u.hp <= (u.regeneration ? -44 : 0)) die(u, t);
 }
 
-// A kill effect: uses up Last Stand first (1 HP and its 12 s), then kills through regeneration and Phoenix Gift
+// A kill effect: uses up Last Stand first (1 HP and its 12 s), then kills through regeneration, Phoenix Gift and the phylactery, because no damage is dealt
 function kill(u, t) {
   settle(u, t);
   if (u.dead || guarded(u, t)) return;
-  if (u.lastStand === 'ready') { u.lastStand = 'active'; u.guardEnds = t + 12; u.hp = 1; return; }
-  if (u.phylactery) { u.phylactery = false; u.hp = u.max; return; }
+  if (u.lastStand === 'ready') { lastStand(u, t); u.hp = 1; return; }
+  if (u.phylactery && !FIRST_PHYLACTERY) { u.phylactery = false; u.hp = u.max; return; }
   die(u, t);
 }
 
@@ -272,7 +302,7 @@ function hurt(u, amount, how, t) {
 // ---------- one duel ----------
 function side(build) {
   const main = { build, main: true, ...(MAIN[build] || OTHER_ANGELS[build] || GUESTS[build])() };
-  if (ANGELS.includes(build)) { if (CHECK.has('no-phoenix')) Object.assign(main, { phoenix: false, renewals: 0 }); if (CHECK.has('no-rebirth')) main.rebirth = false; if (CHECK.has('no-robe')) main.robe = 0; }
+  if (ANGELS.includes(build)) { if (CHECK.has('no-phoenix')) Object.assign(main, { phoenix: false, renewals: 0 }); if (CHECK.has('no-robe')) main.robe = 0; }
   if (build === 'Angel' && CHECK.has('wind-breath')) Object.assign(main, { init: main.init + 4, wordDC: main.wordDC - 3, ac: main.ac - 7 });
   if (GUESTS[build]) { main.hp *= MORE_HP; main.fortress = ARMORED_GUESTS.includes(build) && !ARMOR.has('none'); }
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
@@ -309,6 +339,8 @@ function duel(first, second) {
   for (const me of [X, Y]) if (['Carrion', 'LegendPriest', 'LegendSorcerer'].includes(me.build) && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, fortress: false, potions: 0 });
   for (const me of [X, Y]) {
     const m = me.main;
+    // The inputs count the armor class of an Angel without the Sacred +2 of Eaglesoul and the Dodge +3 of her Wings (an evil one goes without Eaglesoul). Against evil the halo adds 6 on AC and saves
+    if (ANGELS.includes(me.build)) { const evil = me.foe.main.evil ? 6 : 0; m.ac += (m.evil ? 1 : 3) + evil; for (const s in m.sv) m.sv[s] += evil; }
     // Carrion Form of an undead Angel: undead and a swarm. Armor, weapon and staff do nothing in it; Sun Form goes on. HP from Charisma instead of Constitution
     if (m.carrion && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) { const more = (m.build === 'AngelUndeadOracle' ? 434 : 310) / m.hp0; m.hp *= more; m.max = m.hp; Object.assign(m, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, fortress: false, potions: 0, carrionEnds: 112, formEnds: 130 }); }
     if (m.nightFlash && me.foe.build === 'Lich') { m.init += 5; m.changes = true; for (const o of order) if (o[1] === m || (!o[1] && o[2] === me)) o[0] += 5; }
@@ -475,7 +507,7 @@ function duel(first, second) {
     if (b.lost) { b.lost = false; if (b.s7 > 0) b.s7--; }
     finish(b, x);
     if (t >= b.free && !(finishing(x) && b.hp > 0.45 * b.max)) {
-      const saveFree = b.phylactery && ['Dragon', 'Carrion'].includes(foe.build) && x.guardEnds - t < 6; // his Last Stand is about to end: the free cast is worth more as damage
+      const saveFree = b.phylactery && ['Dragon', 'Carrion', ...SWARMS].includes(foe.build); // it restores his HP by itself, so against the ones who kill fast the free cast is worth more as damage
       if (b.build !== 'LegendSorcerer' && (left ? left < 0.4 : b.hp < 0.45 * b.max) && !saveFree) { if (restore()) b.free = t + 6; }
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
@@ -580,7 +612,7 @@ function duel(first, second) {
     if (b.carrion && LICHES.includes(foe.build) && !CHECK.has('no-form') && b.carrionEnds < t + 14 && t >= b.standard && !b.cast) { b.standard = t + 6; b.cast = t + 2; b.casting = true; }
     if (t >= b.free) {
       if (b.formEnds && b.formEnds < t + 8 && (b.s9 > 0 || b.forms > 0)) { if (b.forms > 0) b.forms--; else b.s9--; b.free = t + 6; if (!b.incorporeal) b.ac += 6; b.incorporeal = true; b.formEnds = t + 130; } // Sun Form again
-      else if (!b.phoenix && b.renewals > 0 && left < 6 && !isOpen(target)) { b.renewals--; b.phoenix = true; b.free = t + 6; }
+      else if (!b.phoenix && b.renewals > 0 && left < 6 && !(LICHES.includes(foe.build) && (isOpen(target) || !CHECK.has('no-silence')))) { b.renewals--; b.phoenix = true; b.free = t + 6; } // against a Lich who can silence her the free cast is worth more as a Storm
       else if (isOpen(target) && attack('free')) b.free = t + 6;
     }
     if (t >= b.swift) {

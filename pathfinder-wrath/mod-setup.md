@@ -7,14 +7,14 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Unity Mod Manager | 0.32.4 | Loads the other mods | Nothing set |
 | ToyBox | 1.7.36 | Adding items up to the [cap](item-availability.md), and "Change Party" | [Below](#toybox) |
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
-| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md) in a fight by rules | [Below](#wrath-tactics) |
+| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), and [Fan Angel](angel-oracle-fan-angel.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell.** A new or updated mod takes effect after a restart of the game.
 
 ## Wrath Tactics
 
-It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. When the slots for Feast of Blood are gone, Negative Eruption takes over. **Another Lich is silenced first, by the rules.** The five companions have rules too.
+It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. When the slots for Feast of Blood are gone, Negative Eruption takes over. **Another Lich is silenced first, by the rules.** The five companions have rules too, and so has [Fan Angel](#fan-angel).
 
 ### Playing with it
 
@@ -122,6 +122,18 @@ The file is in this repo: [mods/wrath-tactics-fan-lich.json](mods/wrath-tactics-
 - **Every rule with a Grandmaster's Rod cannot be made in the window.** Their rod setting is `"MetamagicRod": 3` (Empower 1 + Maximize 2), which finds any Grandmaster's Rod with charges. The window's list only knows single metamagic, shows "none" for these rules, and would remove the rod if something else is chosen there. A rule that toggles the rod itself finds only the first of the two rods.
 - After a change in the window the mod writes the file again: copy it back to this repo.
 
+### Fan Angel
+
+She has 38 rules of her own; the table with all of them is on [her page](angel-oracle-fan-angel.md#automatic-rules), and so are the [test fights](angel-oracle-fan-angel.md#automatic-fights). The file is [mods/wrath-tactics-fan-angel.json](mods/wrath-tactics-fan-angel.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-c5de300cb4ac42acbed715f7899fc231.json` and load a save of hers. Her character id inside the file is `dd909f7a-b308-4b16-8b23-175f9c31762f`. The notes above on a new playthrough and on the Grandmaster's Rod count for this file too.
+
+What the mod turned out not to be able to do, seen in its log while her rules were made:
+
+- **The condition "DC minus save" does not work for Holy Word and Blasphemy:** the mod finds no save on them. The rules compare the Will save of the enemy with a fixed number instead.
+- **The Robe of Runes cannot be used by a rule** (`engine-unavailable`): the game wants to know which slot to give back.
+- **A quickening rod is not needed for spells of level 7 or lower** while the Sword of Heaven burns: Speed of Light makes them swift actions, and the mod counts them as swift.
+- **After the buffs save to a new slot and load that save.** Then Phoenix Gift goes off before Last Stand and not during it ([test](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand)). The rules and the buffs come back with the save.
+- **The mod does not know Last Stand.** A condition on its buff does the work: no healing while it runs and a Phoenix Gift is up.
+
 ### Tests of the first version on 2026-12-24
 
 Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. These fights ran with the 12 rules of the first version. The numbers come from the combat log and the mod's log.
@@ -207,6 +219,7 @@ The lists belong to the playthrough and are on the pages of the characters:
 | Character | Buttons in use | List | Settings file in this repo | Name in `Mods\BuffIt2TheLimit\UserSettings` |
 |---|---|---|---|---|
 | Fan Lich, alone and with the party | Important, Normal | [Alone](undead-sorcerer-fan-lich.md#buffs), [party](lich-party.md#buff-buttons) | [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json) | `bi2tl-5630ca76f8d642d0ae185d55b0ff4207.json` |
+| Fan Angel | Important, Normal | [Groups](angel-oracle-fan-angel.md#buffs) | [buff-it-2-fan-angel.json](mods/buff-it-2-fan-angel.json) | `bi2tl-c5de300cb4ac42acbed715f7899fc231.json` |
 | Fan, Swarm Sword Saint | Normal, Important | [Groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-sword-saint.json](mods/buff-it-2-swarm-sword-saint.json) | `bi2tl-79780339970444538bda1f8381a34737.json` |
 | Fan Diviner | Normal, Quick | [Groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-diviner.json](mods/buff-it-2-swarm-diviner.json) | `bi2tl-f80c6ef369c14edf95b9d1d5ac2eea01.json` |
 

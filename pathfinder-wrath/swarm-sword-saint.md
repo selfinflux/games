@@ -2,7 +2,7 @@
 
 A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 6.1: it beats the Azata, the Aeon and the Trickster, most likely the Gold Dragon as well, and loses to the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it had 5.0.
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fourth with 6.4, level with the Gold Dragon: it beats the Azata, the Aeon and the Trickster, most likely the Gold Dragon as well, and loses to the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it had 5.0.
 
 **To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
@@ -299,9 +299,9 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 
 | Opponent | The Swarm needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 54 s | 25 s | Likely loss: ahead in 3% of the runs, in a whole circle in 13% |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 112 s | 25 s | Clear loss, in every stance |
-| [Angel Oracle](angel-oracle.md) | 229 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 18% of the runs |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 46 s | 25 s | Likely loss: ahead in 5% of the runs, in a whole circle in 13%, and in 25% if his Restore Undead failed |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 91 s | 25 s | Likely loss: it never wins a run, but would win 13% if Incorporeal Form did not halve its weapon damage (16% in a whole circle, 1% side by side) |
+| [Angel Oracle](angel-oracle.md) | 216 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 23% of the runs |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 20 s | 30 s | Likely win: ahead in 97% of the runs, with the smaller kit in 68%, side by side in 63% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
