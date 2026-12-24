@@ -240,7 +240,7 @@ AC and saves were read again on 2026-12-25 with the [haramaki](#gear) on. Before
 | On top of every hit, not shown on the sheet | — | **3d10 force and 2d6 holy** | the same |
 | HP | 341 | 341 | 341 and 59 temporary |
 
-20 of the HP are the favored class bonus, which the first version of the guide had left out.
+20 of the main character's HP are the favored class bonus, which the first version of the guide had left out.
 
 ## Buffs
 
