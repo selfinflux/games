@@ -1,0 +1,3203 @@
+{
+  "GlobalRules": [],
+  "CharacterRules": {
+    "dd909f7a-b308-4b16-8b23-175f9c31762f": [
+      {
+        "Id": "6662430d-0129-d64c-af12-76a0c685614e",
+        "Name": "Angelic Halo on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5612f298280bb64498a553cb7d56d215",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5612f298280bb64498a553cb7d56d215",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "ToggleActivatable",
+          "AbilityId": "53201d91b07275a4cb843a360642cf49",
+          "ToggleMode": "On"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000001",
+        "Name": "Lich without Last Stand, before any heal: Free cast: Storm Bolstered + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "3"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000002",
+        "Name": "Lich without Last Stand, before any heal: Free cast: Storm Bolstered and Empowered when level 8 is low",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L9#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000003",
+        "Name": "Lich without Last Stand, before any heal: Free cast: Storm Bolstered, last slots",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000004",
+        "Name": "Lich without Last Stand, before any heal: Swift cast: Storm Bolstered and Empowered + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L9#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 4
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "2f37a388-552b-4556-6c9d-c7ea1c95e72d",
+        "Name": "Free cast: Phoenix Gift again, only after Last Stand has gone off",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "af92783492851f445abb2c01d346c376@L10",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b1bd6255-5078-1f2d-817c-b00100eeabec",
+        "Name": "Low HP and silenced, or no Heal left: Potion of Heal",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "UseItem",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": []
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000005",
+        "Name": "Silenced: Potion of Heal from the pack",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": [],
+          "Sources": "Potion",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "7373af3a-89e0-56e1-f393-4364664ee4aa",
+        "Name": "Low HP: Heal, quickened by Speed of Light",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3@L6",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": true
+      },
+      {
+        "Id": "b89dbfc4-81d7-a80d-8bff-f257a02b93c7",
+        "Name": "Low HP without Sword of Heaven: Heal + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3@L6",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 4
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": true
+      },
+      {
+        "Id": "ea04200c-9eac-6d6e-203a-b278923588a7",
+        "Name": "Free cast: Sun Form when it has run out",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Combat",
+                "Property": "CombatRounds",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Combat",
+                "Property": "CombatRounds",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "568084843e133374bb03fb5e6cb6f22f@L9",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "014cbc38-4459-b437-1aaf-4343e78db08e",
+        "Name": "Free cast: Holy Word, Persistent",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HitDice",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "300",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "Alignment",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "evil",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SaveWill",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "30",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SpellResistMargin",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "-5",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "4737294a66c91b844842caee8cf505c8@L9#128",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1c262ca2-956f-addc-c523-be6597b64433",
+        "Name": "Free cast: Blasphemy, Persistent",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HitDice",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "300",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "Alignment",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "evil",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SaveWill",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "30",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SpellResistMargin",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "-5",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "bd10c534a09f44f4ea632c8b8ae97145@L9#128",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1f2359b5-3ea3-ade5-035f-e6ac282a90b5",
+        "Name": "Free cast: Storm Bolstered + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "3"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c3fb21b3-4f16-0948-3ce5-921184e94aa1",
+        "Name": "Free cast: Storm Bolstered and Empowered when level 8 is low",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L9#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "9e079745-e8d7-d5ba-b77d-573eb8d3bc8f",
+        "Name": "Free cast: Storm Bolstered, last slots",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "fbfa73bb-bbbe-590a-7487-f00cffafa964",
+        "Name": "Swift cast: Holy Word",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "7",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HitDice",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "300",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "Alignment",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "evil",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SaveWill",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "26",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SpellResistMargin",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "-5",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "4737294a66c91b844842caee8cf505c8@L7",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "dd034795-98f2-1f52-0492-ea68d681338b",
+        "Name": "Swift cast: Blasphemy",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "7",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HitDice",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "300",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "Alignment",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "evil",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SaveWill",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "26",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "SpellResistMargin",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "-5",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "bd10c534a09f44f4ea632c8b8ae97145@L7",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1b5f36b0-70c6-a6c5-ddb3-e3a7577fbe08",
+        "Name": "Swift cast: Storm Bolstered and Empowered + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L9#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 4
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b17ff3a6-f484-97f6-34e4-c3cdf1db70a7",
+        "Name": "Swift cast: Bolt of Justice, quickened by Speed of Light",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "c82168800b665324f8b4807b531fea46@L6",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "715fa4db-fd51-6cbb-5fc8-2ad9a568c99e",
+        "Name": "Swift: Sun Form ray",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "d0d8811bf5a8e2942b6b7d77d9691eb9",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "53cbfcd6-935d-6809-5829-85bb4708a61d",
+        "Name": "Opening, standard cast: Storm + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "09f0b057-8e7a-80cb-745c-514101a0e6b5",
+        "Name": "Second round, Storm: free cast first (1 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1776d5b6-ee9a-402e-34b3-35a581142d8a",
+        "Name": "Second round, Storm: free cast first (2 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d31e01fa-8d5e-8185-fc05-3cb6fd81f0d6",
+        "Name": "Second round, Storm: free cast first (3 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "405dbeef-7b36-24b5-10c5-5e403c1880e7",
+        "Name": "Second round, Storm: free cast first (4 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "e34ac751-1faf-b336-bbad-6f02fc27aab7",
+        "Name": "Second round, Storm: free cast first (5 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "9dbc97dc-61d8-c05c-cb04-7908bec3f4b4",
+        "Name": "Second round, Storm: free cast first (6 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "171e148d-6582-7ac7-4ebe-d0fb2b86fe57",
+        "Name": "Second round, Storm: free cast first (7 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "7162aa5a-9059-4bb5-71f2-7cf3df64bd21",
+        "Name": "Second round, Storm: free cast first (8 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "8d048797-77e5-e91e-2282-7cbd61ce4317",
+        "Name": "Second round, Storm: free cast first (9 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "847d4832-5160-8653-4562-f0818df9201e",
+        "Name": "Second round, Storm: free cast first (10 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "8673a952-acb3-a0fe-4105-0d3563152b79",
+        "Name": "Second round, Storm: free cast first (11 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "77df74e5-7267-84c3-f6c8-0673bbed3281",
+        "Name": "Second round, Storm: free cast first (12 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "67ce1333-ee6f-e0f3-9775-375be0acc3ea",
+        "Name": "Second round, Storm: free cast first (13 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "362c4a84-4a80-9009-52da-3ac4e18ace90",
+        "Name": "Second round, Storm: free cast first (14 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "fb08be41-1584-0678-eb76-c449dd2a220f",
+        "Name": "Second round, Storm: free cast first (15 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "6103ca43-9a19-8625-9f06-e88f088fefa1",
+        "Name": "Second round, Storm: free cast first (16 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "4913f49c-0767-a14e-e2df-e1901ed663a8",
+        "Name": "Second round, Storm: free cast first (17 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "306a28de-7a5f-34b8-0c4d-d34105bd46e3",
+        "Name": "Second round, Storm: free cast first (18 of 18)",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": true,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "0ba32daa-b886-8813-1396-d61a95aa30ff",
+        "Name": "Standard cast: Storm + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "34ca3a19-fe77-d063-6765-e3e16e2ea757",
+        "Name": "Level 8 used up: Eye of the Sun + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "a948e10ecf1fa674dbae5eaae7f25a7f@L10",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "90504156-01f2-e7ad-c45a-002d4e2c7d0c",
+        "Name": "Levels 8 and 10 used up: Bolt of Justice",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "c82168800b665324f8b4807b531fea46@L6",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ]
+  },
+  "TacticsEnabled": {
+    "dd909f7a-b308-4b16-8b23-175f9c31762f": true
+  },
+  "ShowPortraitToggles": true,
+  "TickIntervalSeconds": 0.5,
+  "OutOfCombatTickIntervalSeconds": 2,
+  "DebugLogging": false,
+  "RecentBuffGuids": []
+}

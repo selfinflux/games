@@ -1,0 +1,47 @@
+{
+  "TeleportMain": {
+    "ID": "TeleportMain",
+    "Key": 44,
+    "Ctrl": false,
+    "Alt": false,
+    "Cmd": false,
+    "Shift": false,
+    "IsModifierOnly": false
+  },
+  "TeleportSelected": {
+    "ID": "TeleportSelected",
+    "Key": 46,
+    "Ctrl": false,
+    "Alt": false,
+    "Cmd": false,
+    "Shift": false,
+    "IsModifierOnly": false
+  },
+  "TeleportParty": {
+    "ID": "TeleportParty",
+    "Key": 47,
+    "Ctrl": false,
+    "Alt": false,
+    "Cmd": false,
+    "Shift": false,
+    "IsModifierOnly": false
+  },
+  "InventoryUseModifier": {
+    "ID": "InventoryUseModifier",
+    "Key": 308,
+    "Ctrl": false,
+    "Alt": false,
+    "Cmd": false,
+    "Shift": false,
+    "IsModifierOnly": true
+  },
+  "ClickToTransferModifier": {
+    "ID": "ClickToTransferModifier",
+    "Key": 304,
+    "Ctrl": false,
+    "Alt": false,
+    "Cmd": false,
+    "Shift": false,
+    "IsModifierOnly": true
+  }
+}

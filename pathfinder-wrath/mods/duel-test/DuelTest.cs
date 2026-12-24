@@ -1,0 +1,554 @@
+// Duel Test: lets the main characters of 2 saves fight each other, both driven by their own Wrath Tactics rules.
+// The guest is taken out of his save file as he is (spells, items, buffs) and put into the host's game as an enemy.
+// The mod never writes a save: saving is blocked while a duel runs.
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Reflection.Emit;
+using System.Text.RegularExpressions;
+using HarmonyLib;
+using Kingmaker;
+using Kingmaker.Blueprints;
+using Kingmaker.Blueprints.Root;
+using Kingmaker.Controllers.Combat;
+using Kingmaker.EntitySystem;
+using Kingmaker.EntitySystem.Entities;
+using Kingmaker.EntitySystem.Persistence;
+using Kingmaker.EntitySystem.Persistence.JsonUtility;
+using Kingmaker.Controllers.Units;
+using Kingmaker.Items;
+using Kingmaker.Items.Slots;
+using Kingmaker.PubSubSystem;
+using Kingmaker.RuleSystem;
+using Kingmaker.RuleSystem.Rules;
+using Kingmaker.RuleSystem.Rules.Abilities;
+using Kingmaker.RuleSystem.Rules.Damage;
+using Kingmaker.UnitLogic;
+using Kingmaker.UnitLogic.Abilities.Components;
+using Kingmaker.UnitLogic.ActivatableAbilities;
+using Kingmaker.UnitLogic.Buffs;
+using Kingmaker.UnitLogic.Parts;
+using Kingmaker.View;
+using Newtonsoft.Json;
+using Owlcat.Runtime.Visual.RenderPipeline.RendererFeatures.FogOfWar;
+using UnityEngine;
+using UnityModManagerNet;
+
+namespace DuelTest {
+    public class Side { public string Name; public string Save; public string UnitId; public string GameId; }
+
+    // The same fight with other rules for A, B or both. RulesA and RulesB are rules files in this mod's folder, used in memory only. Builds and gear are never changed.
+    public class Trial { public string Name; public string RulesA, RulesB; public int Pairs = 1; }
+
+    public class Config {
+        public Side A, B;
+        public string AfterSeries;          // save to load when the series is over
+        public int Pairs = 1;               // fights with A as host and with B as host
+        public float[] Arena;               // x, y, z where the host stands: an empty place, the same for every fight
+        public float DistanceMeters = 10f;
+        public float MaxGameSeconds = 300f;
+        public float DeadSeconds = 18f;     // a fighter who stays dead this long has lost
+        public bool BringPets = true;
+        public List<Trial> Trials = new List<Trial>();
+    }
+
+    [EnableReloading]
+    public static class Main {
+        public static UnityModManager.ModEntry Entry;
+        static Harmony harmony;
+        static IEnumerator job;
+        static string status = "idle";
+
+        public static bool Load(UnityModManager.ModEntry entry) {
+            Entry = entry;
+            harmony = new Harmony(entry.Info.Id);
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
+            entry.OnGUI = OnGUI;
+            entry.OnUpdate = OnUpdate;
+            entry.OnUnload = e => { Stop("unloaded"); harmony.UnpatchAll(e.Info.Id); return true; };
+            return true;
+        }
+
+        static Config ReadConfig() =>
+            JsonConvert.DeserializeObject<Config>(File.ReadAllText(Path.Combine(Entry.Path, "duel.json")));
+
+        static void OnGUI(UnityModManager.ModEntry e) {
+            GUILayout.Label("Status: " + status);
+            GUILayout.BeginHorizontal();
+            if (job == null) {
+                if (GUILayout.Button("A hosts B (1 fight)", GUILayout.Width(220))) Start(1, 0);
+                if (GUILayout.Button("B hosts A (1 fight)", GUILayout.Width(220))) Start(0, 1);
+                if (GUILayout.Button("Series (duel.json: Pairs)", GUILayout.Width(260))) { var n = ReadConfig().Pairs; Start(n, n); }
+                if (GUILayout.Button("Trials (duel.json)", GUILayout.Width(220))) Start(0, 0);
+            } else if (GUILayout.Button("Stop", GUILayout.Width(220))) Stop("stopped by the user");
+            GUILayout.EndHorizontal();
+        }
+
+        static void Start(int aHosts, int bHosts) {
+            try {
+                WrathTacticsBridge.Install(harmony);
+                job = aHosts + bHosts > 0 ? Duel.Series(ReadConfig(), aHosts, bHosts) : Duel.AllTrials(ReadConfig());
+                UnityModManager.UI.Instance?.ToggleWindow(false);
+            } catch (Exception ex) { Duel.Log("start failed: " + ex); status = "start failed, see duels.log"; }
+        }
+
+        static void Stop(string why) {
+            if (job != null) Duel.Log("series " + why);
+            job = null; Duel.End(); Duel.CurrentTrial = null; status = why;
+        }
+
+        static void OnUpdate(UnityModManager.ModEntry e, float dt) {
+            if (job == null) return;
+            try {
+                if (!job.MoveNext()) { job = null; Duel.End(); status = "series finished"; return; }
+                if (job.Current is string s) status = s;
+            } catch (Exception ex) { Duel.Log("ERROR " + ex); Stop("error, see duels.log"); }
+        }
+    }
+
+    public static class Duel {
+        public static bool Active;                                     // a guest is in the game or on the way
+        public static readonly List<UnitEntityData> Guests = new List<UnitEntityData>();
+        public static UnitEntityData Host, Guest;
+        static Recorder recorder;
+
+        static string LogPath => Path.Combine(Main.Entry.Path, "duels.log");
+        public static void Log(string line) {
+            File.AppendAllText(LogPath, DateTime.Now.ToString("HH:mm:ss ") + line + "\n");
+        }
+        public static float Now => (float)Game.Instance.Player.GameTime.TotalSeconds;
+        public static bool IsDuelist(UnitEntityData u) => Active && u != null && (Guests.Contains(u) || u == Host);
+
+        public static void End() {
+            if (recorder != null) { EventBus.Unsubscribe(recorder); recorder = null; }
+            Active = false; Guests.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
+        }
+
+        static SaveInfo FindSave(string name) {
+            Game.Instance.SaveManager.UpdateSaveListIfNeeded();
+            foreach (var s in Game.Instance.SaveManager)
+                if (Path.GetFileNameWithoutExtension(s.FolderName) == name) return s;
+            throw new Exception("save not found: " + name);
+        }
+
+        static IEnumerable Load(SaveInfo save, string unitId) {
+            Game.Instance.LoadGame(save);
+            yield return null;
+            int calm = 0; float start = Time.realtimeSinceStartup;
+            while (calm < 90) {
+                if (Time.realtimeSinceStartup - start > 240) throw new Exception("loading took more than 4 minutes: " + save.Name);
+                bool ready = !LoadingProcess.Instance.IsLoadingInProcess && Game.Instance.CurrentlyLoadedArea != null
+                    && (unitId == null || Game.Instance.Player?.MainCharacter.Value?.UniqueId == unitId)
+                    && Game.Instance.Player?.MainCharacter.Value?.View != null;
+                calm = ready ? calm + 1 : 0;
+                yield return null;
+            }
+        }
+
+        public static Trial CurrentTrial;                              // the trial being played, null in a normal fight
+
+        public static IEnumerator AllTrials(Config c) {
+            var last = c.AfterSeries; c.AfterSeries = null;
+            foreach (var trial in c.Trials) {
+                CurrentTrial = trial;
+                Log($"=== trial \"{trial.Name}\": rules of {c.A.Name} from {trial.RulesA ?? "the game"}, of {c.B.Name} from {trial.RulesB ?? "the game"}");
+                var run = Series(c, trial.Pairs, trial.Pairs);
+                while (run.MoveNext()) yield return trial.Name + ": " + run.Current;
+            }
+            CurrentTrial = null; Log("=== trials over");
+            if (!string.IsNullOrEmpty(last)) foreach (var step in Load(FindSave(last), null)) yield return "trials over, loading " + last;
+        }
+
+        public static IEnumerator Series(Config c, int aHosts, int bHosts) {
+            Log($"=== series: {aHosts} x {c.A.Name} as host, {bHosts} x {c.B.Name} as host, {c.DistanceMeters} m");
+            int total = aHosts + bHosts, n = 0;
+            var score = new Dictionary<string, int>();
+            while (aHosts + bHosts > 0) {
+                bool a = aHosts >= bHosts && aHosts > 0;
+                if (a) aHosts--; else bHosts--;
+                n++;
+                foreach (var step in Fight(c, a ? c.A : c.B, a ? c.B : c.A, n, total, score)) yield return step;
+                End();
+            }
+            Log("=== score: " + string.Join(", ", score.Select(k => k.Key + " " + k.Value)));
+            if (!string.IsNullOrEmpty(c.AfterSeries))
+                foreach (var step in Load(FindSave(c.AfterSeries), null)) yield return "series over, loading " + c.AfterSeries;
+        }
+
+        static IEnumerable Fight(Config c, Side host, Side guest, int n, int total, Dictionary<string, int> score) {
+            string title = $"fight {n}/{total}: {host.Name} (host) v {guest.Name}";
+            Log("--- " + title);
+            foreach (var x in Load(FindSave(host.Save), host.UnitId)) yield return title + " - loading";
+            Active = true;
+            Host = Game.Instance.Player.MainCharacter.Value;
+            Game.Instance.IsPaused = true;
+            Log($"host at {Host.Position}, orientation {Host.Orientation:F0}");
+            if (c.Arena != null) {
+                var spot = ObstacleAnalyzer.GetNearestNode(new Vector3(c.Arena[0], c.Arena[1], c.Arena[2])).position;
+                Host.Translocate(spot, 180f);
+                foreach (var pet in Game.Instance.Player.PartyAndPets.Where(u => u != Host).ToList())
+                    if (c.BringPets) pet.Translocate(ObstacleAnalyzer.GetNearestNode(spot + Vector3.right * 2f).position, 180f); else pet.IsInGame = false;
+                Game.Instance.UI.GetCameraRig()?.ScrollTo(spot);
+            }
+            yield return title + " - bringing the guest in";
+            Import(FindSave(guest.Save), guest.UnitId, c);
+            for (int i = 0; i < 60; i++) yield return title + " - settling";
+            WrathTacticsBridge.AddRules(guest);
+            if (CurrentTrial?.RulesA != null) WrathTacticsBridge.AddRules(c.A, Path.Combine(Main.Entry.Path, CurrentTrial.RulesA));
+            if (CurrentTrial?.RulesB != null) WrathTacticsBridge.AddRules(c.B, Path.Combine(Main.Entry.Path, CurrentTrial.RulesB));
+            LastStandAfterTheRest(Host); LastStandAfterTheRest(Guest);
+            // One second for the auras of both, still without a fight, and up to a round until the free spell of Razmir's Mask is ready for both.
+            Guest.Passive.Retain(); float calm = Now; Game.Instance.IsPaused = false;
+            while (Now - calm < 1.2f || (Now - calm < 7f && !(MaskReady(Host) && MaskReady(Guest)))) yield return title + " - auras";
+            Log($"free spell of the mask after {Now - calm:F1} s: host {MaskReady(Host)}, guest {MaskReady(Guest)}");
+            Game.Instance.IsPaused = true; Guest.Passive.Release();
+            recorder = new Recorder();
+            EventBus.Subscribe(recorder); Recorder.T0 = Now;
+            Recorder.State("start", Host); foreach (var g in Guests) Recorder.State("start", g);
+            float t0 = Now; Recorder.T0 = t0;
+            Game.Instance.IsPaused = false;
+            float hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; bool looked = false;
+            string result = null;
+            while (result == null) {
+                yield return title + $" - {Now - t0:F0} s";
+                if (Game.Instance.IsPaused) {                          // auto-pause options would stop the series
+                    if (pausedAt < 0) pausedAt = Time.realtimeSinceStartup;
+                    if (Time.realtimeSinceStartup - pausedAt > 1) { Game.Instance.IsPaused = false; pausedAt = -1; }
+                }
+                float t = Now;
+                if (!looked && t - t0 > 1.5f) {
+                    looked = true;
+                    Log($"after 1.5 s: host sees guest={Host.HasLOS(Guest)} knows={Host.Group.Memory.Contains(Guest)} combat={Host.IsInCombat}; "
+                        + $"guest sees host={Guest.HasLOS(Host)} knows={Guest.Group.Memory.Contains(Host)} combat={Guest.IsInCombat} awake={Guest.IsAwake} fog={Guest.IsInFogOfWar} "
+                        + $"stealth={Guest.Descriptor.State.IsInStealth}/{Host.Descriptor.State.IsInStealth} peaceful={(bool)Game.Instance.LoadedAreaState.Settings.Peaceful}");
+                }
+                hostDead = !Host.Descriptor.State.IsConscious ? (hostDead < 0 ? t : hostDead) : -1;
+                guestDead = !Guest.Descriptor.State.IsConscious ? (guestDead < 0 ? t : guestDead) : -1;
+                if (t >= nextState) { nextState = t + 6; Recorder.State("round", Host); Recorder.State("round", Guest); }
+                bool h = hostDead >= 0 && t - hostDead >= c.DeadSeconds, g = guestDead >= 0 && t - guestDead >= c.DeadSeconds;
+                if (h && guestDead < 0) result = guest.Name;
+                else if (g && hostDead < 0) result = host.Name;
+                else if (h && g) result = "draw";
+                else if (t - t0 > c.MaxGameSeconds) result = "time limit";
+            }
+            Recorder.State("end", Host); Recorder.State("end", Guest);
+            score[result] = score.TryGetValue(result, out var k) ? k + 1 : 1;
+            float len = (hostDead >= 0 ? hostDead : guestDead >= 0 ? guestDead : Now) - t0;
+            Log($"--- RESULT fight {n}: winner {result} after {len:F1} s (host {host.Name}, guest {guest.Name})");
+            File.AppendAllText(Path.Combine(Main.Entry.Path, "results.csv"),
+                string.Join(",", DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"), host.Name, guest.Name, result, len.ToString("F1", CultureInfo.InvariantCulture),
+                    Host.HPLeft, Guest.HPLeft) + "\n");
+        }
+
+        // Without the mask there is nothing to wait for.
+        static bool MaskReady(UnitEntityData u) => !Has(u, "RazmirMaskFeature") || Has(u, "RazmirMaskBuff");
+        static bool Has(UnitEntityData u, string name) => u.Facts.List.Any(f => f.Blueprint.name == name);
+
+        // Last Stand and a "return at 0 HP" effect (Phoenix Gift, Your Phylactery) answer to the same hit in the order in which they were
+        // switched on, and loading a save shuffles that order. Both guides put the buffs up so that Last Stand comes second: same here.
+        static void LastStandAfterTheRest(UnitEntityData u) {
+            var fact = u.Facts.List.FirstOrDefault(f => f.Blueprint.AssetGuid.ToString() == "c5455f88975e16648b4abc47a28fa120");
+            if (fact != null && fact.IsTurnedOn) { fact.TurnOff(); fact.TurnOn(); }
+            Log($"{u.CharacterName}: Last Stand {(fact == null ? "MISSING" : fact.IsTurnedOn ? "ready, second in line" : "OFF")}");
+        }
+
+        // ---- the guest ----
+
+        static void Import(SaveInfo save, string unitId, Config c) {
+            string json;
+            using (var saver = save.Saver.Clone()) json = saver.ReadJson("party");
+            // Pets have short ids such as "2738" which can exist in the host's game too: rename them ($id and $ref are the serializer's own numbers).
+            var head = OwlcatJsonConvert.DeserializeObject<SceneEntitiesState>(json);
+            var petIds = head.AllEntityData.OfType<UnitEntityData>().Where(u => PetMasterId(u) == unitId).Select(u => u.UniqueId).ToList();
+            foreach (var id in petIds)
+                json = Regex.Replace(json, "(?<!\"\\$id\":\\s*)(?<!\"\\$ref\":\\s*)\"" + Regex.Escape(id) + "\"", "\"duel_" + id + "\"");
+            var scene = petIds.Count == 0 ? head : OwlcatJsonConvert.DeserializeObject<SceneEntitiesState>(json);
+            var units = scene.AllEntityData.OfType<UnitEntityData>()
+                .Where(u => u.UniqueId == unitId || c.BringPets && petIds.Contains(u.UniqueId.Replace("duel_", ""))).ToList();
+            var main = units.First(u => u.UniqueId == unitId);
+            var state = Game.Instance.State.LoadedAreaState.MainState;
+            var shift = Game.Instance.Player.GameTime - save.GameSaveTime;
+            var mobs = ResourcesLibrary.TryGetBlueprint<BlueprintFaction>("0f539babafb47fe4586b719d02aff7c4");
+            string group = Guid.NewGuid().ToString();
+            var front = FreeSpot(Host.Position, c.DistanceMeters);
+            Host.Orientation = Quaternion.LookRotation(new Vector3(front.x - Host.Position.x, 0, front.z - Host.Position.z)).eulerAngles.y;
+
+            foreach (var u in units) {
+                if (EntityService.Instance.GetEntity(u.UniqueId) != null) throw new Exception("id already in the game: " + u.UniqueId);
+                u.GroupId = group;
+                u.VisionRangeMetersOverride = 11.7f;               // enemies see 8.5 m, the player 11.7 m: the same for both
+                AccessTools.Field(typeof(UnitDescriptor), "m_Faction").SetValue(u.Descriptor, mobs);
+                var enemies = (HashSet<BlueprintFaction>)AccessTools.Field(typeof(UnitAttackFactions), "m_Factions").GetValue(u.Descriptor.AttackFactions);
+                enemies.Clear(); enemies.Add(BlueprintRoot.Instance.PlayerFaction);
+                foreach (var b in u.Facts.List.OfType<Buff>()) Shift(b, shift);
+                // Rods and other toggles: the one switched on last stays on, by the clock of real time played, which differs between two games.
+                var turnedOn = AccessTools.Field(typeof(ActivatableAbility), "m_TurnOnTime");
+                foreach (var a in u.Facts.List.OfType<ActivatableAbility>()) turnedOn.SetValue(a, TimeSpan.Zero);
+                foreach (var i in u.Descriptor.m_Inventory?.Items ?? Enumerable.Empty<ItemEntity>()) if (i.ActivatableAbility != null) turnedOn.SetValue(i.ActivatableAbility, TimeSpan.Zero);
+                foreach (var tired in Parts(u).OfType<UnitPartWeariness>()) tired.LastStackTime += shift;
+                AccessTools.Property(typeof(UnitDescriptor), "LastRestTime")?.SetValue(u.Descriptor, u.Descriptor.LastRestTime + shift);
+                AccessTools.Method(typeof(UnitBody), "CollectAllSlots").Invoke(u.Body, null);
+                state.AddEntityData(u);                            // also tells the game's lists of active units
+                // His own bag: what he wears and his usable items (potions, scrolls, wands), not the rest of the stash of the other save.
+                // A slot finds its item by id in the game's register, so the items have to be registered before the unit.
+                var slots = new HashSet<ItemSlot>(u.Body.AllSlots);
+                var mine = (u.Descriptor.m_Inventory?.Items ?? Enumerable.Empty<ItemEntity>())
+                    .Where(i => i.HoldingSlot != null ? slots.Contains(i.HoldingSlot) : i is ItemEntityUsable && u.UniqueId == unitId).ToList();
+                foreach (var item in mine) item.PrePostLoad();
+                u.PrePostLoad();
+                var bag = new ItemsCollection(u);
+                foreach (var item in mine) { bag.Items.Add(item); item.Collection = bag; }
+                u.Descriptor.m_Inventory = bag;
+                AccessTools.Property(typeof(UnitDescriptor), "HasOwnInventory").SetValue(u.Descriptor, true);
+            }
+            foreach (var u in units) u.PostLoad();
+            foreach (var u in units) foreach (var i in u.Descriptor.m_Inventory.Items.Where(i => !i.IsPostLoadExecuted).ToList()) i.PostLoad();
+            foreach (var u in units) {
+                u.ApplyPostLoadFixes();
+                foreach (var i in u.Inventory.Items.ToList()) i.ApplyPostLoadFixes();
+            }
+            int k = 0;
+            foreach (var u in units) {
+                var at = front + (u == main ? Vector3.zero : Quaternion.Euler(0, Host.Orientation, 0) * Vector3.right * 2f * ++k);
+                u.Position = ObstacleAnalyzer.GetNearestNode(at).position;
+                u.Orientation = Host.Orientation + 180f;
+                u.AttachToViewOnLoad(null);
+                if (u.View != null) Game.Instance.DynamicRoot.Add(u.View.transform);
+            }
+            foreach (var u in units) if (!u.IsTurnedOn) u.TurnOn();
+            foreach (var u in units) {
+                Guests.Add(u);
+                // Buffs given by an aura entity of the old area: the aura comes back below and gives them again.
+                foreach (var b in u.Buffs.RawFacts.Where(b => !string.IsNullOrEmpty(b.SourceAreaEffectId)).ToList()) b.Remove();
+                EventBus.RaiseEvent<IUnitHandler>(h => h.HandleUnitSpawned(u));
+                EventBus.RaiseEvent<IUnitSpawnHandler>(h => h.HandleUnitSpawned(u));
+            }
+            Guest = main;
+            Log($"guest in: {main.CharacterName}, enemy={main.IsPlayersEnemy}, view={main.View != null}, items={main.Inventory.Items.Count}, "
+                + $"buffs={main.Buffs.RawFacts.Count}, spellbooks={main.Descriptor.Spellbooks.Count()}, time shift={shift}, pets={units.Count - 1}, distance={main.DistanceTo(Host):F1} m");
+        }
+
+        // A place at the wanted distance that can be seen and walked to in a straight line.
+        static Vector3 FreeSpot(Vector3 from, float distance) {
+            for (int a = 0; a < 360; a += 15) {
+                var want = from + Quaternion.Euler(0, 180 + a, 0) * Vector3.forward * distance;
+                var p = ObstacleAnalyzer.GetNearestNode(want).position;
+                if ((new Vector2(p.x - want.x, p.z - want.z)).magnitude > 0.5f || Mathf.Abs(p.y - from.y) > 2f) continue;
+                if (LineOfSightGeometry.Instance.HasObstacle(from + LineOfSightGeometry.EyeShift, p, 0f)) continue;
+                var end = ObstacleAnalyzer.TraceAlongNavmesh(from, p);
+                if ((new Vector2(p.x - end.x, p.z - end.z)).magnitude > 0.5f) continue;
+                Log($"guest's place: angle {180 + a}, {p}");
+                return p;
+            }
+            throw new Exception("no free place in sight at " + distance + " m");
+        }
+
+        static IEnumerable Parts(UnitEntityData u) => AccessTools.Field(typeof(EntityPartsManager), "m_Parts")?.GetValue(u.Parts) as IEnumerable ?? new object[0];
+
+        static string PetMasterId(UnitEntityData u) {
+            var pet = Parts(u).OfType<UnitPartPet>().FirstOrDefault();
+            if (pet == null) return null;
+            foreach (var f in typeof(UnitPartPet).GetFields(BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public)) {
+                var v = f.GetValue(pet); if (v == null || !f.Name.Contains("Master")) continue;
+                if (v is UnitReference r) return r.UniqueId;
+                if (v is EntityRef e) return e.Id;
+                var er = v.GetType().GetProperty("EntityRef")?.GetValue(v) ?? v.GetType().GetField("EntityRef")?.GetValue(v);
+                if (er is EntityRef e2) return e2.Id;
+                var id = v.GetType().GetProperty("Id")?.GetValue(v) ?? v.GetType().GetField("Id")?.GetValue(v);
+                if (id is string s) return s;
+            }
+            return null;
+        }
+
+        static readonly TimeSpan Far = TimeSpan.FromDays(100000);
+        static void Shift(Buff b, TimeSpan by) {
+            foreach (var name in new[] { "m_EndTime", "m_NextResourceSpendTime" }) {
+                var f = AccessTools.Field(typeof(Buff), name);
+                if (f.GetValue(b) is TimeSpan t && t < Far) f.SetValue(b, (TimeSpan?)(t + by));
+            }
+            foreach (var name in new[] { "NextTickTime", "AttachTime" }) {
+                var p = AccessTools.Property(typeof(Buff), name);
+                if (p != null && p.GetValue(b) is TimeSpan t && t < Far) p.GetSetMethod(true)?.Invoke(b, new object[] { t + by });
+            }
+        }
+    }
+
+    // ---- what happened ----
+
+    public class Recorder : IGlobalRulebookHandler<RuleDealDamage>, IGlobalRulebookHandler<RuleCastSpell>, IGlobalRulebookHandler<RuleHealDamage>,
+        IGlobalRulebookHandler<RuleSavingThrow>, IUnitBuffHandler, IUnitLifeStateChanged {
+        public static float T0;
+        static bool Mine(UnitEntityData u) => Duel.IsDuelist(u);
+        static void Line(string s) => Duel.Log($"t={(Duel.Now - T0).ToString("F1", CultureInfo.InvariantCulture)} {s}");
+        static string N(UnitEntityData u) => u == null ? "-" : u.CharacterName;
+        static string B(BlueprintScriptableObject b) => b == null ? "-" : b.name;
+
+        public static void State(string tag, UnitEntityData u) =>
+            Line($"[{tag}] {N(u)} HP {u.HPLeft}/{u.MaxHP} temp {u.Stats.TemporaryHitPoints.ModifiedValue} AC {u.Stats.AC.ModifiedValue} init {u.Stats.Initiative.ModifiedValue} "
+                + $"dead={u.Descriptor.State.IsDead} combat={u.IsInCombat} buffs({u.Buffs.RawFacts.Count})"
+                + (tag == "start" ? ": " + string.Join(", ", u.Buffs.RawFacts.Select(b => b.Blueprint.name)) : ""));
+
+        public void OnEventAboutToTrigger(RuleDealDamage e) { }
+        public void OnEventDidTrigger(RuleDealDamage e) { if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
+        public void OnEventAboutToTrigger(RuleHealDamage e) { }
+        public void OnEventDidTrigger(RuleHealDamage e) { if (Mine(e.Target) && e.Value > 0) Line($"{N(e.Target)} healed {e.Value} ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP {e.Target.HPLeft}"); }
+        public void OnEventAboutToTrigger(RuleCastSpell e) { }
+        public void OnEventDidTrigger(RuleCastSpell e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success}"); }
+        public void OnEventAboutToTrigger(RuleSavingThrow e) { }
+        public void OnEventDidTrigger(RuleSavingThrow e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} save {e.Type} {e.RollResult} v DC {e.DifficultyClass}: {(e.IsPassed ? "passed" : "FAILED")} ({B(e.Reason.Ability?.Blueprint)})"); }
+        public void HandleBuffDidAdded(Buff b) { if (Mine(b.Owner)) Line($"{N(b.Owner)} +buff {b.Blueprint.name}"); }
+        public void HandleBuffDidRemoved(Buff b) { if (Mine(b.Owner)) Line($"{N(b.Owner)} -buff {b.Blueprint.name}"); }
+        public void HandleUnitLifeStateChanged(UnitEntityData u, UnitLifeState prev) { if (Mine(u)) Line($"{N(u)} LIFE {prev} -> {u.Descriptor.State.LifeState}"); }
+    }
+
+    // ---- Wrath Tactics for both sides ----
+
+    public static class WrathTacticsBridge {
+        public static UnitEntityData Owner;                            // the unit whose rules are being evaluated
+        static bool installed;
+        static Type T(string n) => AccessTools.TypeByName("WrathTactics." + n) ?? throw new Exception("Wrath Tactics type missing: " + n);
+
+        static bool GuestSide => Owner != null && Duel.Guests.Contains(Owner);
+
+        public static List<UnitEntityData> Party(Player p) {
+            if (!Duel.Active) return p.PartyAndPets;
+            if (GuestSide) return Duel.Guests;
+            if (Owner != null) return p.PartyAndPets;
+            // The main loop: everybody gets a turn. Both sides think at the same moments, twice a second, so who comes first in the list is drawn by lot each time.
+            return (UnityEngine.Random.value < 0.5f ? p.PartyAndPets.Concat(Duel.Guests) : Duel.Guests.Concat(p.PartyAndPets)).ToList();
+        }
+        public static bool IsFoe(UnitEntityData u) => GuestSide ? u.Group.IsPlayerParty : u.IsPlayersEnemy;
+
+        public static ItemsCollection Bag(Player p) => GuestSide ? Owner.Inventory : p.Inventory;
+
+        public static void Install(Harmony h) {
+            if (installed) return;
+            var getBag = AccessTools.PropertyGetter(typeof(Player), "Inventory");
+            var getParty = AccessTools.PropertyGetter(typeof(Player), "PartyAndPets");
+            var getFoe = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayersEnemy");
+            var swap = new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Swap));
+            int n = 0;
+            foreach (var type in T("Engine.TacticsEvaluator").Assembly.GetTypes().Where(t => t.FullName.StartsWith("WrathTactics.Engine")))
+                foreach (var m in AccessTools.GetDeclaredMethods(type)) {
+                    if (m.IsAbstract || m.ContainsGenericParameters || m.GetMethodBody() == null) continue;
+                    bool hit = PatchProcessor.ReadMethodBody(m).Any(x => Equals(x.Value, getParty) || Equals(x.Value, getFoe) || Equals(x.Value, getBag));
+                    if (!hit) continue;
+                    h.Patch(m, transpiler: swap); n++;
+                    Duel.Log("bridge: " + type.Name + "." + m.Name);
+                }
+            h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "EvaluateUnit"),
+                prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Enter)), finalizer: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Leave)));
+            h.Patch(AccessTools.Method(T("Persistence.ConfigManager"), "Save"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NoSave)));
+            installed = true;
+            Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
+        }
+
+        static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> code) {
+            var getParty = AccessTools.PropertyGetter(typeof(Player), "PartyAndPets");
+            var getFoe = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayersEnemy");
+            var getBag = AccessTools.PropertyGetter(typeof(Player), "Inventory");
+            foreach (var c in code) {
+                if (Equals(c.operand, getBag)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(Bag)); }
+                else if (Equals(c.operand, getParty)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(Party)); }
+                else if (Equals(c.operand, getFoe)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(IsFoe)); }
+                yield return c;
+            }
+        }
+        static void Enter(UnitEntityData unit) => Owner = unit;
+        static void Leave() => Owner = null;
+        static bool NoSave() => !Duel.Active;
+
+        // The guest's rules come from his own game's rules file; they are added in memory only.
+        public static void AddRules(Side guest, string otherFile = null) {
+            var file = otherFile ?? Path.Combine((string)AccessTools.Property(T("Main"), "ModPath")?.GetValue(null) ?? (string)AccessTools.Field(T("Main"), "ModPath").GetValue(null),
+                "UserSettings", "tactics-" + guest.GameId + ".json");
+            var set = new JsonSerializerSettings();
+            set.Converters.Add((JsonConverter)Activator.CreateInstance(T("Persistence.SafeConditionConverter"), true));
+            var type = T("Models.TacticsConfig");
+            var his = JsonConvert.DeserializeObject(File.ReadAllText(file), type, set);
+            var mine = AccessTools.Property(T("Persistence.ConfigManager"), "Current").GetValue(null);
+            var rules = AccessTools.Property(type, "CharacterRules");
+            var from = (IDictionary)rules.GetValue(his); var to = (IDictionary)rules.GetValue(mine);
+            to[guest.UnitId] = from[guest.UnitId];
+            // When the host falls, the mod takes the fight for over and thinks only every 2 seconds, for the guest too. In memory, until the next save is loaded:
+            AccessTools.Property(type, "OutOfCombatTickIntervalSeconds").SetValue(mine, AccessTools.Property(type, "TickIntervalSeconds").GetValue(mine));
+            AccessTools.Method(T("Engine.TacticsEvaluator"), "Reset")?.Invoke(null, null);
+            Duel.Log($"rules: host {((IList)to[Duel.Host.UniqueId])?.Count ?? 0}, guest {((IList)to[guest.UnitId])?.Count ?? 0}{(otherFile == null ? "" : " from " + Path.GetFileName(otherFile))}");
+        }
+    }
+
+    // ---- fair conditions and safety ----
+
+    [HarmonyPatch(typeof(RuleInitiativeRoll), nameof(RuleInitiativeRoll.OnTrigger))]
+    static class LogInitiative {
+        static void Postfix(RuleInitiativeRoll __instance) {
+            if (Duel.Active) Duel.Log($"initiative {__instance.Initiator.CharacterName}: {__instance.Result}");
+        }
+    }
+
+    [HarmonyPatch(typeof(GameOverController), nameof(GameOverController.Tick))]
+    static class NoGameOver { static bool Prefix() => !Duel.Active; }
+
+    // Both characters have the game's own AI switched off (the rules play them), but the game forces it on for enemies.
+    [HarmonyPatch(typeof(UnitEntityData), nameof(UnitEntityData.IsAIEnabled), MethodType.Getter)]
+    static class GuestPlaysByRules { static void Postfix(UnitEntityData __instance, ref bool __result) { if (Duel.Active && __instance == Duel.Guest) __result = false; } }
+
+    // The monsters' faction counts nobody as an ally, not even the caster: his own "allies around" spells (Restore Undead) would miss him.
+    [HarmonyPatch(typeof(UnitEntityData), nameof(UnitEntityData.IsAlly))]
+    static class GuestIsHisOwnAlly {
+        static void Postfix(UnitEntityData __instance, UnitEntityData unit, ref bool __result) {
+            if (Duel.Active && !__result && Duel.Guests.Contains(__instance) && Duel.Guests.Contains(unit)) __result = true;
+        }
+    }
+
+    // The same for spells which may not be aimed at friends ("personal" range): the filter lets the player's side through, not the guest.
+    [HarmonyPatch]
+    static class GuestMayTargetHimself {
+        static IEnumerable<MethodBase> TargetMethods() =>
+            typeof(AbilityTargetsAround).GetNestedTypes(BindingFlags.NonPublic).SelectMany(t => AccessTools.GetDeclaredMethods(t)).Concat(AccessTools.GetDeclaredMethods(typeof(AbilityTargetsAround)))
+                .Where(m => !m.IsAbstract && !m.ContainsGenericParameters && m.GetMethodBody() != null && PatchProcessor.ReadMethodBody(m).Any(x => Equals(x.Value, Get)));
+        static readonly MethodInfo Get = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayerFaction");
+        public static bool OneOfUs(UnitEntityData u) => u.IsPlayerFaction || Duel.Active && Duel.Guests.Contains(u);
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> code) {
+            foreach (var c in code) {
+                if (Equals(c.operand, Get)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(GuestMayTargetHimself), nameof(OneOfUs)); }
+                yield return c;
+            }
+        }
+    }
+
+    // When a fight is over, the game lets every fallen character get up again after 9 seconds. That is no ability of the build: only a return of her or his own counts.
+    [HarmonyPatch(typeof(UnitReturnToConsciousController), nameof(UnitReturnToConsciousController.MakeUnitConscious))]
+    static class NoGiftOfLife { static bool Prefix(UnitEntityData unit) => !Duel.IsDuelist(unit); }
+
+    [HarmonyPatch(typeof(SaveManager), nameof(SaveManager.IsSaveAllowed))]
+    static class NoSaving { static void Postfix(ref bool __result) { if (Duel.Active) __result = false; } }
+
+    [HarmonyPatch(typeof(RuleDealDamage), "ApplyDifficultyModifiers")]
+    static class FairDamage {
+        static bool Prefix(RuleDealDamage __instance, int damage, ref int __result) {
+            if (!Duel.IsDuelist(__instance.Initiator)) return true;
+            __instance.DifficultyModifier = 1f; __result = Math.Max(0, damage); return false;
+        }
+    }
+
+    // Unfair gives enemies more ability damage and +4 on the DC of their spells: not in a duel.
+    [HarmonyPatch]
+    static class FairStatDamage {
+        static IEnumerable<MethodBase> TargetMethods() => new MethodBase[] {
+            AccessTools.Method(typeof(RuleDealStatDamage), nameof(RuleDealStatDamage.OnTrigger)),
+            AccessTools.Method(typeof(RuleCalculateAbilityParams), nameof(RuleCalculateAbilityParams.OnTrigger)) };
+        public static bool Raised(UnitEntityData u) => u.IsPlayersEnemy && !Duel.IsDuelist(u);
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> code) {
+            var get = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayersEnemy");
+            foreach (var c in code) {
+                if (Equals(c.operand, get)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(FairStatDamage), nameof(Raised)); }
+                yield return c;
+            }
+        }
+    }
+}

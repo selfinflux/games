@@ -1,12 +1,12 @@
 # Oracle 20 / Angel MR10 — solo duel build
 
-Second place in the [duel score sheet](duel-score-sheet.md) with 7.9, behind the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **Her duels with both Lich builds are close:** she is ahead of the Sorcerer in 64% of the runs and of the [Wizard](lich-divination-wizard.md) in 31%. She beats everybody else.
+Second place in the [duel score sheet](duel-score-sheet.md) with 7.5, behind the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.6. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 17 of 20, 3 were draws, she won none, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) it is close, 31%. She beats everybody else.
 
 **Built and tested in game on 2026-12-24** as the character [Fan Angel](angel-oracle-fan-angel.md): the save, automatic play, real numbers and test results are on that page. The numbers held, the words kill. The test also showed in which order the lives of both sides are used, and a way not to waste her Phoenix Gift ([what changed](#what-the-test-changed)).
 
 **She is an Aasimar of human height,** because the owner does not want a small character. The first version of this page was a Halfling with 2 more initiative and the same score ([race](#race)).
 
-**She does not take the first place,** although she is ahead of the winner one on one: he wins more against the others, by a quarter of a point of 7. Deadly Magic silences her, and nothing she can prepare before the fight prevents that ([answers to the Lich](#answers-to-the-lich)). One other Angel beats both Liches, in 98% and 97% of the runs: the [undead Angel](#the-undead-angel). But the undead one loses to both Gold Dragons and mostly to the Azata.
+**She does not take the first place.** Deadly Magic silences her, and nothing she can prepare before the fight prevents that ([answers to the Lich](#answers-to-the-lich)). One other Angel beats both Liches, in 98% and 97% of the runs: the [undead Angel](#the-undead-angel). But the undead one loses to both Gold Dragons and mostly to the Azata.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). The build is one natural progression from level 1 to 20: no class dips, no retraining, no mods. Rules and items were read from the game files and the game code, the character was tested against monsters, and the seconds of the duels are calculated: no duel has been played. What is still open is [listed at the end](#limits-and-open-questions).
 
@@ -69,7 +69,7 @@ What this build needs from a race is +2 DEX and +2 CHA. Changed from Halfling to
 
 | Race | What changes | Score |
 |---|---|---:|
-| **Aasimar, Musetouched** | This page | **7.9** |
+| **Aasimar, Musetouched** | This page | **7.9** calculated, 7.5 after the duels in the game |
 | Halfling, Hasty | +2 initiative, +1 on AC and on every save, −2 STR; a small character | 7.9 |
 | Kitsune; Tiefling, Spitespawn or Beastbrood; Half-Elf, Kindred-Raised with the free +2 in DEX | Medium size and the same +2 DEX and +2 CHA. The Kitsune loses 2 STR, the Spitespawn 2 INT, the Beastbrood 2 WIS and with it 1 on Will | 7.9, with the same inputs, not calculated on their own |
 | Aasimar, Idyllkin | +2 CON instead of DEX: 20 HP more, 1 initiative less | 7.5, on the line to 7.9 |
@@ -300,11 +300,11 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 
 ## Match-ups
 
-Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair with HP and damage 30% up and down. They are a calculation, not played duels: the middle value, and in brackets the fastest and the slowest 10%.
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair with HP and damage 30% up and down. They are a calculation; only the duel with the Undead Sorcerer has also been [played](duel-score-sheet.md#the-duel-in-the-game), and there the game counts. The middle value, and in brackets the fastest and the slowest 10%.
 
 | Opponent | She needs | The opponent needs | She is ahead | Check with her weakest assumption gone | Verdict |
 |---|---:|---:|---:|---|---|
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work: 58%; no return after death: 26% | Close |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work: 58%; no return after death: 26% | Close by the calculation; **in the game he won [17 of 20](duel-score-sheet.md#the-duel-in-the-game): a likely loss** |
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 (27–59) | 34 (27–41) | 31% | No return after death: 9%. Deadly Magic does not silence her: 99% | Close |
 | [Gold Dragon](gold-dragon-wizard.md) | 23 (16–47) | 117 (72–232) | 97% | Phoenix Gift does not work: 88%; no Robe of Runes: 90% | Likely win |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 23 (22–29) | 216 (160–290) | 100% | Magic Nullification stops the rods too: 77% | Likely win |
@@ -314,7 +314,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 | [Diviner Swarm](swarm-diviner.md), in the Swarm's seat | 23 (18–24) | never | 100% | The bodies form a whole circle: 100% | Clear win |
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), in the Gold Dragon's seat | 22 (16–35) | 528 (233–never) | 100% | No Robe of Runes: 97% | Clear win |
 
-**Points:** 0.5 + 0.5 + 0.75 + 0.75 + 1 + 1 + 1 = 5.5 of 7, a score of **7.9**. The Undead Sorcerer has 5.75 points, 8.2. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 8.2.
+**Points:** 0.25 + 0.5 + 0.75 + 0.75 + 1 + 1 + 1 = 5.25 of 7, a score of **7.5**. The Undead Sorcerer has 6 points, 8.6. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 7.9.
 
 ### What the test changed
 
@@ -332,7 +332,7 @@ The first one applies to every Enlightened Philosopher, also to the [Legends wit
 
 ## Answers to the Lich
 
-**The question behind this study was whether any preparation, any Angel spell or any item turns the duel with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) around.** The answer: it becomes a close duel with her as the favorite, not a sure win. The former build of this page is ahead in 9% of the runs, this one in 64%. What decides is the silence: without it she would be ahead in 100% against the Sorcerer and in 99% against the Wizard.
+**The question behind this study was whether any preparation, any Angel spell or any item turns the duel with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) around.** The answer: no. The former build of this page is ahead in 9% of the calculated runs, this one in 64%, but in the game he won [17 of 20](duel-score-sheet.md#the-duel-in-the-game). What decides is the silence: without it she would be ahead in 100% against the Sorcerer and in 99% against the Wizard.
 
 What was tried, and whether he can use it as well. The percentages say how often **he** is ahead (Sorcerer / Wizard Lich); with her full kit it is 36% / 69%.
 
@@ -377,7 +377,7 @@ Twelve ways to build an Angel, with the same rules and item counts and gear of t
 | Druid 20 or Shaman 20 | 24% | 0% | 68% | 93% | 94% | 100% | 100% | 4.25 | 6.1 |
 | Wizard (Divination) 20 | 20% | 19% | 0% | 89% | 47% | 100% | 100% | 3.75 | 5.4 |
 
-**The one of this page is the recommendation:** only she and her Halfling twin reach 7.9, and her numbers were read in game. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
+**The one of this page is the recommendation:** in this calculation only she and her Halfling twin reach 7.9, and her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 7.5; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
 
 The reason for each in one line:
 

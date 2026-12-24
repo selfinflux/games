@@ -270,7 +270,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.
-11. The length of Deadly Magic's silence, Restore Undead during a Last Stand, and Heighten Spell for a Sorcerer's higher slots ([open questions of the winner](undead-sorcerer-lich.md#limits-and-open-questions)).
+11. Heighten Spell for a Sorcerer's higher slots ([open questions of the winner](undead-sorcerer-lich.md#limits-and-open-questions)).
 12. The Angel's Potions of Heal under a silence, and her rods against Magic Nullification ([Angel page](angel-oracle.md#limits-and-open-questions)). Her kill words, Phoenix Gift and the Robe of Runes were seen working on 2026-12-24. Her return after death comes too late when she fights alone; with a pet or a companion still standing it has not been tried.
 13. What stops the push and the knock-down of Tsunami ([table](#knock-downs)): read from the data; the push itself was seen in game.
 14. What an incorporeal unit takes from Tsunami and from summons ([rule](#physical-immunity-and-force-damage)): by the code, nothing.

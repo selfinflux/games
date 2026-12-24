@@ -4,8 +4,9 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
-- **Her score is 7.9.** The return after death counts in it by the owner's decision, although the game ends a fight she fights alone before she comes back ([below](#what-did-not-work-as-calculated)).
-- **Not checked:** a duel against another player, and the rods against a Swarm with Magic Nullification.
+- **Duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** both played by automatic rules made for this duel: he won 17 of 20, 3 were draws, she won none ([what was seen](duel-score-sheet.md#the-duel-in-the-game)).
+- **Her score is 7.5.** The return after death counts in it by the owner's decision, although the game ends a fight she fights alone before she comes back ([below](#what-did-not-work-as-calculated)).
+- **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
 ## Which save to load
 

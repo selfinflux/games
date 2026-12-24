@@ -1,0 +1,33 @@
+{
+  "A": {
+    "Name": "Fan Angel",
+    "Save": "Manual_51_Fan_Angel_buffed_test",
+    "UnitId": "dd909f7a-b308-4b16-8b23-175f9c31762f",
+    "GameId": "c5de300cb4ac42acbed715f7899fc231"
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Save": "Manual_52_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207"
+  },
+  "AfterSeries": "Manual_50_Fan_Angel_READY",
+  "Pairs": 5,
+  "Arena": [
+    49.45,
+    39.21,
+    36.79
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "Trials": [
+    {
+      "Name": "Better rules for both",
+      "RulesA": "rules-angel-better.json",
+      "RulesB": "rules-lich-better.json",
+      "Pairs": 10
+    }
+  ]
+}

@@ -9,8 +9,9 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
 | Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), and [Fan Angel](angel-oracle-fan-angel.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
+| [Duel Test](mods/duel-test/README.md) | 0.1.0, written here on 2026-12-24 | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
 
-All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell.** A new or updated mod takes effect after a restart of the game.
+All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
 ## Wrath Tactics
 
@@ -85,6 +86,8 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 - **A rod with no charges left is skipped.** The spell is then cast without it.
 - **When the slots of levels 6 to 9 are used up he stands still.** So he does with only level 9 left and the last living enemy more than 10 m away. Take over by hand then.
 - General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
+
+**Against a living caster who hits as hard as [Fan Angel](angel-oracle-fan-angel.md)** rules 1 and 2 are not the best: they heal him while Last Stand still protects him, and her next spell takes the HP away again. The [better rules](mods/duel-test/README.md#the-better-rules) of the duels wait for the end of Last Stand. They were made for that one opponent and are not in use in the game.
 
 ### The rules of the companions
 
@@ -231,6 +234,21 @@ To put a list back, copy the file to that folder under the name in the last colu
 - **Only two things are used:** adding items up to the cap (Search and Pick), and "Change Party" (Bag of Tricks, Common). No scores, feats, resources or charges are changed.
 - **Time scale is 1** and the alternate time scale is off. No cheat for unlimited spells, charges or rests is on.
 - After an item was added: save to a new slot and count it in [item availability](item-availability.md).
+
+## All settings files
+
+Copies of every settings file of the test game, made on 2026-12-24. Close the game before putting one back, and keep the file it replaces.
+
+| File in this repo | Holds | Goes to |
+|---|---|---|
+| [general-settings.json](mods/general-settings.json) | Every option of the game: difficulty, automatic crusade, real time, auto-pause, graphics, key bindings ([what matters and why](requirements-and-settings.md)) | `general_settings.json` in `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous` |
+| [wrath-tactics-fan-lich.json](mods/wrath-tactics-fan-lich.json), [wrath-tactics-fan-angel.json](mods/wrath-tactics-fan-angel.json) | The automatic rules, the companions of the Lich included | [Above](#putting-the-rules-back) |
+| [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json), [fan-angel](mods/buff-it-2-fan-angel.json), [swarm-sword-saint](mods/buff-it-2-swarm-sword-saint.json), [swarm-diviner](mods/buff-it-2-swarm-diviner.json) | The buff buttons | [Above](#buff-it-2-the-limit) |
+| [toybox-settings.xml](mods/toybox-settings.xml) | ToyBox, no cheat switched on | `Mods\0ToyBox0\Settings.xml` |
+| [toybox-key-bindings.json](mods/toybox-key-bindings.json) | Its keys | `Mods\0ToyBox0\UserSettings\bindings.json` |
+| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json) | The duels and the better rules used in them | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
+
+Puzzle Skip has no settings, and Unity Mod Manager runs with its defaults.
 
 ## Not installed
 

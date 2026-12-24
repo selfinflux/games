@@ -1,0 +1,10 @@
+{
+  "Id": "DuelTest",
+  "DisplayName": "Duel Test",
+  "Author": "local",
+  "Version": "0.1.0",
+  "ManagerVersion": "0.23.0",
+  "EntryMethod": "DuelTest.Main.Load",
+  "AssemblyName": "DuelTest.dll",
+  "LoadAfter": ["WrathTactics"]
+}

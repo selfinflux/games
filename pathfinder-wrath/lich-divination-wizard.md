@@ -318,7 +318,7 @@ The [Sorcerer in the test game](undead-sorcerer-fan-lich.md#test-results) uses t
 
 1. **Feast of Blood with the Grandmaster's Rod:** about 456 damage to every enemy in the area, also after a successful save, and temporary HP equal to the largest hit. If the metamagic does not work on it, the duels against the Gold Dragon (11%) and the Angel (17%) are lost, and the one against the Azata gets closer (81%). Without the temporary HP both Swarms are ahead of him (90% and 85%).
 2. **Restore Undead and Feast of Blood as the mask's free spell**, once every 6 seconds, also while his own Last Stand runs.
-3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1. The match-up against the Angel is lost without it, the one against the Divination Wizard Swarm gets close (57%), and the Gold Dragon is ahead in 79%. The others hardly change.
+3. **Deadly Magic's silence** on an enemy character, no save, for 1d3 rounds. The game text says 1d3+1, but 1d3 was measured in game on 2026-12-24. The match-up against the Angel is lost without it, the one against the Divination Wizard Swarm gets close (57%), and the Gold Dragon is ahead in 79%. The others hardly change.
 
 Other limits:
 

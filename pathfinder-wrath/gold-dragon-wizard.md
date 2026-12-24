@@ -127,7 +127,7 @@ A version made against the Lich builds. Feast of Blood does nothing to the undea
 
 - **He beats one Lich, not both:** the Wizard Lich in 85% of the runs (25 against 39 seconds). The duel with the winner is close: he is ahead in 43% in the form (24 against 24 seconds) and in 55% alive in the armor. Until 2026-12-24 this page counted the armor in the form as well and had 95% and 100%.
 - **In the field of the score sheet he is a little behind the other Gold Dragon:** 6.1 against 6.4. He gains a quarter of a point against the Wizard Lich and loses one each against the Azata, where his win is only likely, and against the Angel.
-- **He does not take the first place,** because the Angel and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer and the Angel have 8.2 and he has 6.1.
+- **He does not take the first place,** because the Angel and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6, the Angel 7.9 and he 6.1.
 - **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 99% of the runs and the Wizard Lich in 62%.
 - Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 
