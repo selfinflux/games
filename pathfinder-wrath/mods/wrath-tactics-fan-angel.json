@@ -64,6 +64,73 @@
         "Uninterruptible": false
       },
       {
+        "Id": "2f37a388-552b-4556-6c9d-c7ea1c95e72d",
+        "Name": "Free cast: Phoenix Gift again, only after Last Stand has gone off",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "af92783492851f445abb2c01d346c376@L10",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "b1bd6255-5078-1f2d-817c-b00100eeabec",
         "Name": "Low HP and silenced, or no Heal left: Potion of Heal",
         "Enabled": true,
@@ -449,65 +516,6 @@
         "PresetId": null,
         "PackId": null,
         "Uninterruptible": true
-      },
-      {
-        "Id": "00de7f09-dfc1-a7d4-5c6d-ca12689a812e",
-        "Name": "Free cast: Phoenix Gift when it is gone",
-        "Enabled": true,
-        "CooldownRounds": 0,
-        "OncePerCombat": false,
-        "ConditionGroups": [
-          {
-            "Conditions": [
-              {
-                "Subject": "Self",
-                "Property": "HasBuff",
-                "Operator": "Equal",
-                "CountOperator": "GreaterOrEqual",
-                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
-                "Value2": ""
-              },
-              {
-                "Subject": "Self",
-                "Property": "HasBuff",
-                "Operator": "NotEqual",
-                "CountOperator": "GreaterOrEqual",
-                "Value": "9988e25ec217c0249a28213e7dc0017c",
-                "Value2": ""
-              },
-              {
-                "Subject": "Self",
-                "Property": "SpellSlotsAtLevel",
-                "Operator": "GreaterOrEqual",
-                "CountOperator": "GreaterOrEqual",
-                "Value": "10",
-                "Value2": "1"
-              },
-              {
-                "Subject": "EnemyNearest",
-                "Property": "WithinRange",
-                "Operator": "LessOrEqual",
-                "CountOperator": "GreaterOrEqual",
-                "Value": "Far",
-                "Value2": ""
-              }
-            ]
-          }
-        ],
-        "Action": {
-          "Type": "CastSpell",
-          "AbilityId": "af92783492851f445abb2c01d346c376@L10",
-          "FallbackAbilityIds": [],
-          "Sources": "Spell",
-          "MetamagicRod": null
-        },
-        "Target": {
-          "Type": "Self",
-          "Filter": ""
-        },
-        "PresetId": null,
-        "PackId": null,
-        "Uninterruptible": false
       },
       {
         "Id": "ea04200c-9eac-6d6e-203a-b278923588a7",

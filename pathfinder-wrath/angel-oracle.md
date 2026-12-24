@@ -293,7 +293,7 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 ### Every round after that
 
 - **Below about 45% HP:** key 8, Heal, as the swift action (Speed of Light makes it one).
-- **Phoenix Gift has gone off:** the next free spell is key 9 and a click on her portrait, unless a free Storm or Word ends the fight now. **Best is to renew it in the last 6 seconds of her own Last Stand:** cast then, it waits until Last Stand is over. Do not renew it before Last Stand is used: that one would go off during it.
+- **Phoenix Gift has gone off:** the next free spell is key 9 and a click on her portrait, unless a free Storm or Word ends the fight now. **Best is to renew it in the last 6 seconds of her own Last Stand:** cast then, it waits until Last Stand is over. Do not renew it before Last Stand is used: that one would go off during it. The [automatic rules](angel-oracle-fan-angel.md#automatic-rules) keep to this.
 - **Her own Last Stand runs:** keep attacking. Heal in its last half second.
 - **The enemy's Last Stand runs:** nothing hurts him. Save the rods, heal, renew what is missing, and start a standard spell 2 seconds before it ends.
 - **Sun Form has less than 8 seconds left** (3 minutes after the first cast): cast it again as the free spell, a level-9 slot.
@@ -457,7 +457,7 @@ A side note, because this page is about duels. In a party the duel build works w
 | Potions of Heal while Deadly Magic silences her | A fight against another Lich | Shorter fights against the Liches |
 | Sword of Heaven: the extra dice still there after a change of weapon sets | Combat log against an undead | Keep one weapon set in hand |
 | The return after death with a companion or a pet still standing | A fight with an ally | The score counts the return by decision, not by test. Without it 7.5 |
-| Phoenix Gift before Last Stand after loading, a second time | Buffs up, save, load, fight | She was tested once. If it fails, 57% and 27% against the Liches, the same score |
+| Phoenix Gift before Last Stand after loading, a second time | Buffs up, save, load, fight | It worked again in a [second fight](angel-oracle-fan-angel.md#the-renewal-of-phoenix-gift) from the same save. A newly made save was not tested. If it fails, 57% and 27% against the Liches, the same score |
 | Carrion Form together with Sun Form and with spells from the Angel book | The undead Angel only | The undead Angel is no better than the others |
 
 **Simplifications of the calculation:**

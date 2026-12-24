@@ -33,7 +33,7 @@ What the rules cannot do, and you can:
 - **The Robe of Runes.** Click the small arrow **above** a spell on the action bar, then the robe, not the icon of the robe itself. It gives back 1 spent slot of that level and +2 on all DCs for 2 rounds, twice a day. The best use is a slot of Phoenix Gift.
 - **Changing weapon sets.** Set 2 (Destroyer of Planes and Dagger of the Betrayer) gives the Words DC 43 instead of 39. Set 1 (Night Flash) gives 5 initiative. Change them in the inventory: the key `x` did nothing in the test.
 - **Choosing the enemy.** She aims at the nearest one.
-- **Keeping the free spell for a Storm against another Lich.** Rule 5 renews Phoenix Gift against everybody. Against the Undead Sorcerer, who silences her, that costs a Storm that is worth more ([calculation](angel-oracle.md#next-rounds-against-a-lich)): give key `1` by hand there as soon as the free spell is ready.
+- **Keeping the free spell for a Storm against another Lich.** Rule 2 renews Phoenix Gift against everybody, as soon as Last Stand has gone off. Against the Undead Sorcerer, who silences her, that costs a Storm that is worth more ([calculation](angel-oracle.md#next-rounds-against-a-lich)): give key `1` by hand there as soon as the free spell is ready.
 - **Refilling the quick slot.** After a Potion of Heal is drunk, the slot stays empty although 5 more are in the pack. The rules find those in the pack too.
 
 ### By hand
@@ -69,10 +69,10 @@ The order of spells for each opponent is in the [combat plan](angel-oracle.md#co
 | # | Rule | Only if | Does |
 |---:|---|---|---|
 | 1 | Angelic Halo on | It is off, in or out of combat | Switches it on |
-| 2 | Low HP: potion | HP below 50%, and silenced or no slot of level 6 left | Potion of Heal |
-| 3 | Low HP: Heal | HP below 50%, not silenced, Sword of Heaven up | Heal, swift through Speed of Light: 151 HP |
-| 4 | Low HP without Sword of Heaven | As in 3, but the sword has run out | Heal with a Greater Quicken rod |
-| 5 | Phoenix Gift again | Free, it is gone, 1 slot of level 10 | Phoenix Gift |
+| 2 | Phoenix Gift again | Free, it is gone, **Last Stand has gone off**, 1 slot of level 10 | Phoenix Gift |
+| 3 | Low HP: potion | HP below 50%, and silenced or no slot of level 6 left | Potion of Heal |
+| 4 | Low HP: Heal | HP below 50%, not silenced, Sword of Heaven up | Heal, swift through Speed of Light: 151 HP |
+| 5 | Low HP without Sword of Heaven | As in 4, but the sword has run out | Heal with a Greater Quicken rod |
 | 6 | Sun Form again | Free, it has run out, from round 2, 1 slot of level 9 | Sun Form |
 | 7 | Free cast: Holy Word | Free, a living **evil** enemy within 10 m, at most 20 hit dice, over 300 HP, Will save 30 or less, spell resistance no obstacle | Persistent Holy Word |
 | 8 | Free cast: Blasphemy | The same for an enemy who is **not evil** | Persistent Blasphemy |
@@ -89,7 +89,9 @@ The order of spells for each opponent is in the [combat plan](angel-oracle.md#co
 | 37 | Eye of the Sun | Level 8 spent, 2 slots of level 10 | Eye of the Sun with a Grandmaster's Rod; the last slot stays for Phoenix Gift |
 | 38 | Bolt of Justice | Levels 8 and 10 spent, 2 slots of level 6 | Bolt of Justice with a Grandmaster's Rod |
 
-- **Rules 2 to 4 wait while Last Stand runs and a Phoenix Gift is up.** Nothing can kill her then, and the Phoenix Gift fills her up afterwards.
+- **Rule 2 waits until Last Stand has gone off.** A Phoenix Gift renewed before that would go off during Last Stand and be wasted. Renewed during it, the spell waits for its end ([test](#phoenix-gift-before-last-stand)).
+- **Rule 2 stands before the healing rules** for a reason. If the free spell of the mask is ready, a Heal uses it up and nothing is left for Phoenix Gift. The other way round both go out in the same round, because Heal is a swift action as well.
+- **Rules 3 to 5 wait while Last Stand runs and a Phoenix Gift is up.** Nothing can kill her then, and the Phoenix Gift fills her up afterwards.
 - **The mod cannot work out the save against a Word.** Its condition "DC minus save" never holds for Holy Word and Blasphemy, so the rules look at the Will save itself.
 - **The mod cannot use the Robe of Runes**, because the game wants to know which slot it should give back.
 - A Swarm with Magic Nullification is not covered: play that one by hand.
@@ -166,7 +168,8 @@ All fights on 2026-12-24 on Unfair, solo, in real time with pause, with both buf
 - **Why it works (by the code).** Phoenix Gift and the guard of Last Stand answer to the same hit, in the order in which they were switched on. Last Stand is switched on by a rest, so a Phoenix Gift cast later always comes second. Loading a save sorts all effects of a character anew, with a sorting that does not keep the order of equal entries, and with her full set of buffs Phoenix Gift comes out before Last Stand.
 - **It depends on the number of effects on her.** With both buff buttons she has 258. By calculation it works from 245 to 277 and fails outside of that, so use both buttons and do not add a dozen other buffs.
 - **It is worth** 7 of 100 runs against the Undead Sorcerer and 4 against the Wizard Lich ([calculation](duel-score-sheet.md#other-checks)). Without it her score is the same.
-- **In the fight itself** the best moment to renew Phoenix Gift is while Last Stand runs, or after it (key `9` and a click on her portrait). Rule 5 does not wait for that: it renews as soon as the first one is gone, and a renewal cast before Last Stand goes off during it. She has 2 of them. Silenced she cannot renew.
+- **In the fight itself** the best moment to renew Phoenix Gift is while Last Stand runs, or after it (key `9` and a click on her portrait). Rule 2 does exactly that. She has 2 renewals. Silenced she cannot renew.
+- **Last Stand does not wait for a deadly hit.** It starts as soon as a hit leaves her with less than 5% of her HP, that is 19 or fewer. If that comes first, the Phoenix Gift from before the fight still goes off during Last Stand, and nothing can prevent it. The enemies of the test hit for about 60, and it happened in 4 of the 5 fights below; the harder the hits, the rarer it is. The [calculation](duel-score-sheet.md) of the duels includes it.
 
 ### Automatic fights
 
@@ -179,8 +182,23 @@ Nothing was ordered by hand.
 | Vavakia CR 28, 2 Coloxus Dominators CR 27, Kalavakus Marauder | All dead after 9.7 seconds, no HP lost |
 | 2 Raveneers, CR 36 | Both dead after 4 seconds |
 | 2 Skeletal Champions, only rules 1 to 6 on | 4 Heals and 2 renewed Phoenix Gifts by themselves; alive for 32 seconds without a single attack |
-| The same with rules 2 to 4 as they are now | No Heal wasted during Last Stand; the renewed Phoenix Gift filled her up at its end |
+| The same with the healing rules as they are now | No Heal wasted during Last Stand; the renewed Phoenix Gift filled her up at its end |
+| The same with rule 2 as it is now | All 3 Phoenix Gifts went off, 2 of them as full lives after Last Stand; alive for 37 seconds without a single attack |
 | The group of the Vavakia, only rules 1 to 6 on | 107 seconds without an attack: lowest 126 HP, 1 Heal, no Phoenix Gift used |
+
+### The renewal of Phoenix Gift
+
+Tested on 2026-12-24 in 5 fights against 2 Skeletal Champions, each after loading the save with the buffs up, with only rules 1 to 6 on. Times are seconds of the fight.
+
+| Fight | Rules | Last Stand began | Renewals | She fell after |
+|---:|---|---|---|---:|
+| 1 | New condition, still behind the healing rules | At 15 HP | During Last Stand, went off at its end; the second one gave another full life | 32 |
+| 2 | The same | At 4 HP | As in 1 | 31 |
+| 3 | The same | At 2 HP | **None:** twice a Heal took the free spell at the moment it was ready | 21 |
+| 4 | Moved in front of the healing rules | At 10 HP | Both, each a full life | **37** |
+| 5 | As in 4, healing rules off | By a deadly hit, 3.5 seconds after the first Phoenix Gift | **Waited these 3.5 seconds**, renewed at the moment Last Stand began, went off at its end 12 seconds later; the second one as well | 32 |
+
+After that all 38 rules ran against the same 2 enemies: both dead after 1 Storm, as before.
 
 ### Still open
 

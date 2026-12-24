@@ -132,7 +132,8 @@ What the mod turned out not to be able to do, seen in its log while her rules we
 - **The Robe of Runes cannot be used by a rule** (`engine-unavailable`): the game wants to know which slot to give back.
 - **A quickening rod is not needed for spells of level 7 or lower** while the Sword of Heaven burns: Speed of Light makes them swift actions, and the mod counts them as swift.
 - **After the buffs save to a new slot and load that save.** Then Phoenix Gift goes off before Last Stand and not during it ([test](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand)). The rules and the buffs come back with the save.
-- **The mod does not know Last Stand.** A condition on its buff does the work: no healing while it runs and a Phoenix Gift is up.
+- **The mod does not know Last Stand.** Conditions on its buffs do the work. `LastStandBuffEffect` (`f419534f15255be49a4f0117bc727cad`) is on her while it runs: no healing then if a Phoenix Gift is up. `LastStandBuff` (`c5455f88975e16648b4abc47a28fa120`) is hidden and stays on her until Last Stand goes off; a rest brings it back. As long as it is there, no new Phoenix Gift is cast.
+- **A Heal takes the free spell of Razmir's Mask if that is ready,** although Speed of Light would make it a swift action anyway. A rule that needs the free spell has to stand before the healing rules ([seen in fight 3](angel-oracle-fan-angel.md#the-renewal-of-phoenix-gift)).
 
 ### Tests of the first version on 2026-12-24
 
