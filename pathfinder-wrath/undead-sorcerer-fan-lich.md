@@ -7,21 +7,22 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 ## Which save to load
 
-**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. "Fan Lich READY Final" (`Manual_40`) is the same with the Artificial Intelligence on. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
+**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
 
 ## How to play it
 
 ### Automatic play
 
-**The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP.
+**The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami.
 
 1. Load `Manual_47`, save to a new slot.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
-4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest one.
-5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved.
+4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
+5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved. Do the same if a companion stands between him and a skeleton or golem, because Tsunami hits allies too.
+6. **Against another Lich** press `5` and silence him by hand first; the rules only cast Tsunami at undead ([limits](mod-setup.md#the-rules)).
 
-In two test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 23 and 25 seconds of game time, without one spell ordered by hand. The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
+In three test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 16 to 25 seconds of game time, without one spell ordered by hand. In a fourth a Skeletal Champion and an Adamantine Golem came first: all six died in 25 seconds. The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
 
 The rest of this chapter is the play by hand. In a duel it is still useful for what the rules cannot judge, such as the moment for Incorporeal Form.
 
@@ -335,4 +336,4 @@ If the character is built again, these picks are better:
 
 ## Sources
 
-Combat log and character sheets of 2026-12-22, the save file `Manual_40_Fan_Lich_READY_Final.zks`, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).
+Combat log and character sheets of 2026-12-22, the save file `Manual_47_Fan_Lich_READY_Wrath_Tactics.zks`, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).

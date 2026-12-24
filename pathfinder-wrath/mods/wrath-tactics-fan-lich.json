@@ -150,6 +150,22 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
               }
             ]
           }
@@ -198,6 +214,22 @@
                 "Operator": "LessOrEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
                 "Value2": ""
               }
             ]
@@ -250,6 +282,22 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
               }
             ]
           }
@@ -300,6 +348,22 @@
                 "Operator": "LessOrEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
                 "Value2": ""
               }
             ]
@@ -352,6 +416,22 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
               }
             ]
           }
@@ -359,6 +439,338 @@
         "Action": {
           "Type": "CastSpell",
           "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L7",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1597505d-ae27-1be5-ad5d-c37b3e7b5565",
+        "Name": "Living enemy near: no Tsunami",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "dd479786-836d-1966-4d80-7358ca497ab6",
+        "Name": "Free cast: Tsunami + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "d8144161e352ca846a73cf90e85bf9ac@L9#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "84762a9a-86ed-5acd-ba00-c7756de3f9ca",
+        "Name": "Swift cast: Tsunami + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "d8144161e352ca846a73cf90e85bf9ac@L9#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 4
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "51fd3f34-f358-284c-db17-5b6de0c28efb",
+        "Name": "Standard cast: Tsunami + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Construct",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "d8144161e352ca846a73cf90e85bf9ac@L9#512",
           "FallbackAbilityIds": [],
           "Sources": "Spell",
           "MetamagicRod": 3

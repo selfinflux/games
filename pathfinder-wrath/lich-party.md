@@ -248,7 +248,7 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 ### In a fight
 
-**The main character can play alone here too.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) belong to the playthrough and run in this save for him only. Select him alone and switch his Artificial Intelligence off first, because it is on in `Manual_44`; or click the `T` on his portrait to play him by hand. The rules heal only by **his** HP, so Restore Undead for a companion is still an order by hand. Not tested with the party.
+**The main character can play alone here too.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) belong to the playthrough and run in this save for him only. Select him alone and switch his Artificial Intelligence off first, because it is on in `Manual_44`; or click the `T` on his portrait to play him by hand. The rules heal only by **his** HP, so Restore Undead for a companion is still an order by hand. **Against undead and constructs they cast Tsunami, which hits companions too:** keep them behind him, or click the `T`. Not tested with the party.
 
 Pause (Space) as soon as somebody can act.
 

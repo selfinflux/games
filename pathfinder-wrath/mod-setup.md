@@ -14,7 +14,7 @@ All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **No
 
 ## Wrath Tactics
 
-It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal.
+It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead.
 
 ### Playing with it
 
@@ -29,28 +29,35 @@ Pausing with Space works as always.
 
 ### Two settings that matter
 
-- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off in `Manual_47`, still **on** in "Fan Lich READY Final" and "Fan Lich Party READY".
+- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off in `Manual_47`, still **on** in "Fan Lich Party READY" (`Manual_44`).
 - **The rules belong to the playthrough, not to the save.** So they also run in the party save, for him only. Switch his Artificial Intelligence off there too, or switch the rules off with the `T`.
 
 ### The rules
 
-Checked from top to bottom twice a second of game time. Every rule but the last works only in combat.
+Checked from top to bottom twice a second of game time. Every rule but the last works only in combat. **"Living enemy"** means the nearest enemy within Medium range (20 m) that is neither undead nor a construct; a nearer skeleton or golem is passed over.
 
 | # | Rule | Only if | Does | Cooldown |
 |---:|---|---|---|---|
 | 1 | Low HP: Deadly Magic off | HP below 50%, Deadly Magic on, 1 slot of level 7 left | Switches Deadly Magic off, because the heal would silence him | None |
 | 2 | Low HP: Restore Undead | HP below 50%, Deadly Magic off, 1 slot of level 7 left | Restore Undead on himself, with a Greater Quicken rod | 1 round |
-| 3 | Deadly Magic on | First 5 rounds of the fight, HP 50% or more, a use left, enemy within Medium range | Switches Deadly Magic on | 1 round |
-| 4 | Free cast | The mask's free spell is ready, 3 slots of level 7 left, enemy within Medium range | Bolstered Feast of Blood (key `3`) with a Grandmaster's Rod | None |
-| 5 | Free cast, level 7 low | The mask's free spell is ready, 1 slot of level 8 left, enemy within Medium range | Bolstered and Empowered Feast (key `2`), with a Grandmaster's Rod if one has charges left | None |
-| 6 | Swift cast | The free spell is used, 1 slot of level 8 left, enemy within Medium range | Bolstered and Empowered Feast (key `2`) with a Greater Quicken rod | 1 round |
-| 7 | Standard cast | The free spell is used, 2 slots of level 7 left, enemy within Medium range | Plain Feast (key `1`) with a Grandmaster's Rod | 1 round |
-| 8 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
+| 3 | Deadly Magic on | First 5 rounds of the fight, HP 50% or more, a use left, living enemy | Switches Deadly Magic on | 1 round |
+| 4 | Free cast | The mask's free spell is ready, 3 slots of level 7 left, living enemy | Bolstered Feast of Blood (key `3`) with a Grandmaster's Rod | None |
+| 5 | Free cast, level 7 low | The mask's free spell is ready, 1 slot of level 8 left, living enemy | Bolstered and Empowered Feast (key `2`), with a Grandmaster's Rod if one has charges left | None |
+| 6 | Swift cast | The free spell is used, 1 slot of level 8 left, living enemy | Bolstered and Empowered Feast (key `2`) with a Greater Quicken rod | 1 round |
+| 7 | Standard cast | The free spell is used, 2 slots of level 7 left, living enemy | Plain Feast (key `1`) with a Grandmaster's Rod | 1 round |
+| 8 | Living enemy near: no Tsunami | Living enemy | Nothing: rules 9 to 11 are not reached | None |
+| 9 | Free cast: Tsunami | The mask's free spell is ready, 1 slot of level 9 left, undead or construct within Short range (10 m) | Bolstered Tsunami with a Grandmaster's Rod | None |
+| 10 | Swift cast: Tsunami | The free spell is used, otherwise as in 9 | Bolstered Tsunami with a Greater Quicken rod | 1 round |
+| 11 | Standard cast: Tsunami | The free spell is used, otherwise as in 9 | Bolstered Tsunami with a Grandmaster's Rod | None |
+| 12 | After combat | Out of combat, Deadly Magic on | Switches Deadly Magic off | None |
 
-- **Every Feast is aimed at the ground** under the nearest enemy (target "point at condition target"), so Spell Turning cannot send it back.
+- **Every Feast is aimed at the ground** under the nearest living enemy (target "point at condition target"), so Spell Turning cannot send it back.
+- **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. The rules cannot see where they stand: with companions in front click the `T`.
+- **Tsunami waits until the last living enemy near him is dead.** Feast of Blood does more, and Tsunami would cost its turn.
+- **Another Lich is undead too.** The rules then cast only Tsunami. Deadly Magic and the silence, which come first in [that duel](undead-sorcerer-lich.md), stay an order by hand; so does the answer to Incorporeal Form, which Tsunami does not hurt.
 - **One slot of level 7 is always kept** for the heal.
 - **A rod with no charges left is skipped.** The spell is then cast without it.
-- **When the slots are used up he stands still.** Take over by hand then.
+- **When the slots are used up he stands still.** The same happens with an undead or a construct farther than 10 m away. Take over by hand then.
 - General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
 
 ### Putting the rules back
@@ -61,7 +68,7 @@ The file is in this repo: [mods/wrath-tactics-fan-lich.json](mods/wrath-tactics-
 2. Load a save. The mod reads the file at every load of an area.
 
 - **For a new playthrough** two ids change: the long number in the file name (`GameId` in the save's `header.json`) and the character's id `cb3a486d-9a35-400a-ab64-9fa6705d22c9` inside the file.
-- **Rules 4, 5 and 7 cannot be made in the window.** Their rod setting is `"MetamagicRod": 3` (Empower 1 + Maximize 2), which finds any Grandmaster's Rod with charges. The window's list only knows single metamagic, shows "none" for these rules, and would remove the rod if something else is chosen there. A rule that toggles the rod itself finds only the first of the two rods.
+- **Rules 4, 5, 7, 9 and 11 cannot be made in the window.** Their rod setting is `"MetamagicRod": 3` (Empower 1 + Maximize 2), which finds any Grandmaster's Rod with charges. The window's list only knows single metamagic, shows "none" for these rules, and would remove the rod if something else is chosen there. A rule that toggles the rod itself finds only the first of the two rods.
 - After a change in the window the mod writes the file again: copy it back to this repo.
 
 ### Tests on 2026-12-24
@@ -75,8 +82,14 @@ Unfair, real time with pause, Threshold, solo with the skeleton, both buff group
 | 3 | 2 Malignant Succubus Deadeyes, Kalavakus Marauder, with 1 slot of level 7 and 2 of level 8 left | On | Healed from 130 to 452 HP by the rules, then out of slots and down to 29 HP. Broken off: he should not start a fight that empty |
 | 4 | The same as in fight 1 | **Off** | All dead after 11 Feasts, 23 seconds, no HP lost, no staff attack, no warning in the log |
 | 5 | The same as in fight 1 | **Off** | All dead after 8 Feasts, 25 seconds. The heal below was tested here |
+| 6 | The same as in fight 1, with the 12 rules of now | **Off** | All dead after 6 Feasts, 16 seconds, no HP lost, no Tsunami |
+| 7 | 2 Skeletal Champion Executors, Adamantine Golem Vanguard, Kalavakus Marauder; then the Vavakia of the map joined | **Off** | Both Feasts passed over the nearer undead and killed the Kalavakus, then Tsunami. Four strong attackers at once brought him to 1 HP twice; the heal worked. Broken off |
+| 8 | Skeletal Champion Executor, Adamantine Golem Vanguard | **Off** | Only Tsunami, no Feast. The standard cast stood before the swift one, and the swift one never came. The order was changed, and the fight broken off |
+| 9 | The same as in fight 8; then the 4 of fight 1 joined | **Off** | All 6 dead in 25 seconds: 5 Tsunamis and 5 Feasts, no HP lost, no warning in the log |
 
 - **The heal while Deadly Magic is on works (fight 5).** Hit for the first time, he switched Deadly Magic off, was healed from 134 to 452 HP as soon as he could act, switched Deadly Magic on again and cast the next Feasts within half a second. For the test the limit was 99% HP instead of 50%; only that number was changed afterwards. It went from 40% to 50% because three enemies took over 300 HP from him in about a second.
+- **Tsunami against undead and constructs:** 134 to a Skeletal Champion (save made) and 243 to the golem with a Grandmaster's Rod, each cast. The undead and the golems of fights 7 to 9 were placed with ToyBox for the test and are in no save.
+- **When the swift action is already used, a swift rule becomes a standard cast without a rod.** That happened twice in fight 9: a Tsunami right after a swift Feast, and a Feast right after a swift Tsunami, which also broke off a Tsunami that had just begun. It costs some damage.
 - **For about 5 seconds of fight 5 he was out of control.** That was Consciousness Malfunction, an effect of the Threshold map after a failed Will save: the victim attacks the nearest target. No rule can stop it.
 
 ### Four Feasts in the first round
