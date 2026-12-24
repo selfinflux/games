@@ -15,7 +15,7 @@ This page is an outline. What decides a duel is worked out and was read from the
 | Key numbers, calculated | HP 395; initiative 72; Reflex 30; breath 375 holy damage every 6 seconds, Reflex DC 58; Dragon Storm 900 (Bolstered), twice a day |
 | Opening plan | Dragon Pride before contact; then Dragon Storm (free), Dragon Might (swift) and the breath (standard) in one pause |
 | Armor | **Living Fortress**: 25% less damage of every kind, which adds up with Dragon Pride to 75% |
-| Main weakness | No second life after Last Stand; without Dragon Pride he loses to both Lich builds; the [Angel](angel-oracle.md) beats him (98% of the runs); a silence stops everything but the breath; he can still be tripped and dazed |
+| Main weakness | No second life after Last Stand; without Dragon Pride he loses to both Lich builds; the [Angel](angel-oracle.md) beats him (97% of the runs); a silence stops everything but the breath; he can still be tripped and dazed |
 
 ## What the path gives
 
@@ -105,7 +105,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 29 s | 34 s | Close: he is ahead in 70% of the runs. Without Dragon Pride he loses every run |
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 29 s | 35 s | Close: ahead in 73%. Without Inspirational Leader this Lich silences him first and is ahead in 83% of the runs (22 against 32 s) |
-| [Angel Oracle](angel-oracle.md) | 123 s | 19 s | Likely loss: she is ahead in 98% of the runs. Her Word spells kill him on a failed Will save, whatever his HP and Dragon Pride, and her saves are too high for his areas. If the words do not kill, the duel is even (56%). A Will save above his 30 is what he lacks |
+| [Angel Oracle](angel-oracle.md) | 106 s | 21 s | Likely loss: she is ahead in 97% of the runs. Her Word spells kill him on a failed Will save, whatever his HP and Dragon Pride, and her saves are too high for his areas. If the words do not kill, the duel is even (53%). A Will save above his 30 is what he lacks |
 | [Swarm Sword Saint](swarm-sword-saint.md) | 30 s | 20 s | Likely loss: the Swarm is ahead in 97% of the runs. Its 28 swings a round use Dragon Pride up in about 5 seconds, and its bodies stand too far apart for one storm. If they stood together it would be close (63%) |
 | [Divination Wizard Swarm](swarm-diviner.md) | 40 s | 21 s | Likely loss: six casters act before him, and the many hits use Dragon Pride up. If each casts only 1 plain spell a round, the duel is even |
 | [Undying Azata](azata-paladin.md) | 24 s | 44 s | Clear win with the crossbow, likely loss without a lawful weapon |
@@ -127,7 +127,7 @@ A version made against the Lich builds. Feast of Blood does nothing to the undea
 
 - **He beats one Lich, not both:** the Wizard Lich in 87% of the runs (25 against 43 seconds). The duel with the winner is close: he is ahead in 56% in the form (24 against 25 seconds) and in 70% alive in the armor. Until 2026-12-24 this page counted the armor in the form as well and had 95% and 100%.
 - **In the field of the score sheet he is as good as the other Gold Dragon:** 6.4. What he gains against the Wizard Lich he loses against the Azata, where his win is only likely.
-- **He does not take the first place,** because the Angel and both Swarms beat him (in 99% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6.
+- **He does not take the first place,** because the Angel and both Swarms beat him (in 98% of the runs or more) ([table](duel-score-sheet.md#the-undead-gold-dragon)). In his field the Sorcerer has 8.6.
 - **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 97% of the runs and the Wizard Lich in 60%.
 - Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 

@@ -226,7 +226,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 |---|---:|---:|---|---|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 117 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
-| [Angel Oracle](angel-oracle.md) | 195 s | 24 s | Clear loss | Likely loss | No smite against a good Angel, who also acts first. The kill words are the danger; keep Last Stand and the refills |
+| [Angel Oracle](angel-oracle.md) | 177 s | 24 s | Clear loss | Likely loss | No smite against a good Angel, who also acts first. The kill words are the danger; keep Last Stand and the refills |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 44 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 434 s | 24 s | Likely loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 61% of the runs |

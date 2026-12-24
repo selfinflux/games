@@ -344,7 +344,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 87 s | 14 s | Clear loss |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 162 s | 17 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 157 s | 16 s | Clear loss |
+| [Angel Oracle](angel-oracle.md) | 162 s | 16 s | Clear loss |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 94 s | 18 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 40 s | 18 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 47 s | 15 s | Clear loss: Edict of Invulnerability stops Tsunami and Swarm Feast, not the fire of Meteor Swarm |
@@ -352,7 +352,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Trickster Sword Saint](trickster-sword-saint.md) | 20 s | 40 s | Likely win |
 
 - **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing, Mirror Image and the Sorcerer's Incorporeal Form, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.
-- **Angel:** Zero State takes her incorporeal form, Phoenix Gift and the bonus on her saves. By then two Storms of Justice have landed.
+- **Angel:** Zero State takes her incorporeal form, Phoenix Gift and the bonus on her saves, and you can cast it before she acts. It is not enough: her first Storm of Justice brings you to your Last Stand, and the next one after it kills you.
 - **Trickster Sword Saint:** while Trick Fate is up, his saves are a natural 20, so do not open with save-based control. Trick Fate does not affect your dispel rolls, so Zero State can remove it, and Black Hole follows. Fiery Body stops his critical hits; the Edict buys time against weapon damage but not against Bane of Spirit's force damage.
 - **Swarm Sword Saint:** the original and each clone are separate units with their own gear, and they start before you. Weapon attacks from summons do nothing to them. Zero State strips the clones' spell buffs but not their path features, and Summoner's Gaze may not count clones as summons. Magic Nullification stops every spell that covers a body except those under the Grandmaster's Rod, bursts around you such as Zero State, and lingering areas such as Supernova ([list](swarm-sword-saint.md#magic-nullification)).
 - **Azata:** Joy of Life gets past the Edict, so strip it with Zero State. Aim Black Hole at her only while she is stuck in a full attack; her wings do not help against it.

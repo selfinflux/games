@@ -53,6 +53,7 @@
 //                             no-war-sight      the Angel rolls one die for initiative instead of the best of three
 //                             no-robe           an Angel without the Robe of Runes (+2 DC for 2 rounds and 1 slot back, twice)
 //                             no-night-flash    the Angel holds the Word weapons from the start against the Wizard Lich too
+//                             wind-breath       the Angel wears Wind Breath instead of the Heartstone of the Night Hag Queen: 4 more initiative, 3 less on spell DCs, 7 less AC
 //                             no-zero-state     the Aeon casts no Zero State
 //         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
 //                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound
@@ -99,11 +100,11 @@ const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: t
 // An Angel. dice: Storm of Justice, plus 2 maximized dice from the Sword of Heaven and, against undead, half of the whole hit again (Abolish Undeath).
 // s8: slots for Bolstered Storms, s9: for Bolstered and Empowered Storms or Persistent Words, words: Word spells in slots of level 7.
 // wordDC: Will DC 42 plus the 5 points that Piercing Rays and the aura of the halo take off the enemy's save. kills: caster level 30 or more.
-// Initiative 46 + the best of three d20 (War Sight); nightFlash: against the Wizard Lich she opens with the estoc Night Flash (+5) and changes to the Word weapons, a move action of 2 seconds.
+// As an Aasimar (Musetouched). Initiative 44 + the best of three d20 (War Sight); nightFlash: against the Wizard Lich she opens with the estoc Night Flash (+5) and changes to the Word weapons, a move action of 2 seconds.
 const HOLY = { noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, trueSeeing: true, gm: GM, rods: QUICK, healing: 160 };
-const angel = changes => ({ ...HOLY, init: 46 + best(CHECK.has('no-war-sight') ? 1 : 3), nightFlash: !CHECK.has('no-night-flash'), hp: 343, temp: 11, sv: { F: 50, R: 51, W: 53 }, ac: 57, spontaneous: true, dice: 33, s8: 7, s9: 6, words: 7, wordDC: 47, robe: 2, kills: true, heals: 6, potions: 6, phoenix: true, renewals: 2, rebirth: true, concentration: [41, 8], ...changes });
+const angel = changes => ({ ...HOLY, init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), nightFlash: !CHECK.has('no-night-flash'), hp: 343, temp: 11, sv: { F: 49, R: 50, W: 52 }, ac: 56, spontaneous: true, dice: 33, s8: 7, s9: 6, words: 7, wordDC: 47, robe: 2, kills: true, heals: 6, potions: 6, phoenix: true, renewals: 2, rebirth: true, concentration: [41, 8], ...changes });
 // The same path from a class whose spellbook does not merge: a book of its own, caster level 20, 4 slots of each level and 2 of level 10, no Word that kills
-const ownBook = changes => angel({ nightFlash: false, spontaneous: false, dice: 23, s8: 4, s9: 3, words: 4, wordDC: 34, kills: false, heals: 4, renewals: 1, rebirth: false, concentration: [28, 8], ...changes });
+const ownBook = changes => angel({ ac: 57, nightFlash: false, spontaneous: false, dice: 23, s8: 4, s9: 3, words: 4, wordDC: 34, kills: false, heals: 4, renewals: 1, rebirth: false, concentration: [28, 8], ...changes });
 const MAIN = {
   // AC, saves and temporary HP were read in game on 2026-12-22, less the Accord of Balance
   Sorcerer: () => ({ ...LICH, init: option('lichfirst', 24) + d20(), hp: 412, temp: 79, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 58 : 64, sv: { F: 33, R: 33, W: 33 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 11, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
@@ -120,14 +121,15 @@ const MAIN = {
   Diviner: () => diviner(DIVINERS[0]),
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
-// The other ways to build an Angel, compared in angel-oracle.md. Rough inputs, at the upper end of what the rules allow
+// The other ways to build an Angel, compared in angel-oracle.md. Rough inputs, at the upper end of what the rules allow (AC 57: as a Small character)
 const OTHER_ANGELS = {
-  AngelAasimar: () => angel({ init: 43 + best(3), hp: 363, sv: { F: 50, R: 49, W: 52 } }), // the same Oracle as an Aasimar (Idyllkin): 20 HP more, 3 initiative less
-  AngelNature: () => angel({ init: 9 + d20(), nightFlash: false, hp: 353, sv: { F: 52, R: 49, W: 54 }, s9: 5, wordDC: 44, robe: 0, concentration: [44, 8], noEmpower: true }), // the former build of the page: Nature mystery, Sin Mage's Staff, no initiative gear
-  AngelPlain: () => angel({ sv: { F: 39, R: 40, W: 42 }, rebirth: false }), // another Oracle archetype: no return from death, Charisma only once on saves
-  AngelPriest: () => angel({ init: 51 + d20(), sv: { F: 39, R: 32, W: 43 }, spontaneous: false, dice: 29, s8: 5, s9: 4, words: 6, heals: 5, rebirth: false, concentration: [39, 8] }), // Cleric 18 / Inquisitor 2: Wisdom to initiative, prepared, caster level 28, 30 with Spell Specialization for the Word
-  AngelDruid: () => angel({ init: 40 + d20(), sv: { F: 35, R: 29, W: 39 }, spontaneous: false, s8: 5, s9: 4, words: 0, heals: 5, rebirth: false, concentration: [41, 8] }), // Druid or Shaman 20: no Word spells on the list
-  AngelUndeadOracle: () => angel({ init: 41 + best(2), nightFlash: false, hp: 354, evil: true, carrion: true, sv: { F: 32, R: 33, W: 29 }, dice: 23, kills: false, phoenix: false, renewals: 0, rebirth: false, concentration: [31, 8], forms: 1 }), // Slayer (Bloodseeker) 10 / Oracle 10, merged: caster level 20, no slots of level 10
+  AngelHalfling: () => angel({ init: 46 + best(3), sv: { F: 50, R: 51, W: 53 }, ac: 57 }), // the same Oracle as a Halfling (Hasty): 2 initiative and 1 point on AC and every save more
+  AngelIdyllkin: () => angel({ init: 43 + best(3), hp: 363, sv: { F: 50, R: 49, W: 52 } }), // the same Oracle as an Aasimar (Idyllkin): CON instead of DEX, so 20 HP more and 1 initiative less
+  AngelNature: () => angel({ init: 9 + d20(), nightFlash: false, hp: 353, sv: { F: 52, R: 49, W: 54 }, ac: 57, s9: 5, wordDC: 44, robe: 0, concentration: [44, 8], noEmpower: true }), // the former build of the page: Nature mystery, Sin Mage's Staff, no initiative gear
+  AngelPlain: () => angel({ sv: { F: 38, R: 39, W: 41 }, rebirth: false }), // another Oracle archetype: no return from death, Charisma only once on saves
+  AngelPriest: () => angel({ init: 51 + d20(), sv: { F: 39, R: 32, W: 43 }, ac: 57, spontaneous: false, dice: 29, s8: 5, s9: 4, words: 6, heals: 5, rebirth: false, concentration: [39, 8] }), // Cleric 18 / Inquisitor 2: Wisdom to initiative, prepared, caster level 28, 30 with Spell Specialization for the Word
+  AngelDruid: () => angel({ init: 40 + d20(), sv: { F: 35, R: 29, W: 39 }, ac: 57, spontaneous: false, s8: 5, s9: 4, words: 0, heals: 5, rebirth: false, concentration: [41, 8] }), // Druid or Shaman 20: no Word spells on the list
+  AngelUndeadOracle: () => angel({ init: 41 + best(2), nightFlash: false, hp: 354, evil: true, carrion: true, sv: { F: 32, R: 33, W: 29 }, ac: 57, dice: 23, kills: false, phoenix: false, renewals: 0, rebirth: false, concentration: [31, 8], forms: 1 }), // Slayer (Bloodseeker) 10 / Oracle 10, merged: caster level 20, no slots of level 10
   AngelUndead: () => ownBook({ init: 60 + d20(), hp: 351, evil: true, carrion: true, sv: { F: 34, R: 32, W: 29 } }), // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3
   AngelWizard: () => ownBook({ init: 72, hp: 322, images: 8, sv: { F: 27, R: 28, W: 30 }, ac: 49, dice: 26, arcane: 12 }), // Divination Wizard 20
   AngelPaladin: () => ownBook({ init: 37 + d20(), hp: 384, sv: { F: 45, R: 38, W: 42 }, weapon: 'melee', walk: 2.2, layOnHands: 19 }), // Paladin 20 with a two-handed weapon
@@ -271,6 +273,7 @@ function hurt(u, amount, how, t) {
 function side(build) {
   const main = { build, main: true, ...(MAIN[build] || OTHER_ANGELS[build] || GUESTS[build])() };
   if (ANGELS.includes(build)) { if (CHECK.has('no-phoenix')) Object.assign(main, { phoenix: false, renewals: 0 }); if (CHECK.has('no-rebirth')) main.rebirth = false; if (CHECK.has('no-robe')) main.robe = 0; }
+  if (build === 'Angel' && CHECK.has('wind-breath')) Object.assign(main, { init: main.init + 4, wordDC: main.wordDC - 3, ac: main.ac - 7 });
   if (GUESTS[build]) { main.hp *= MORE_HP; main.fortress = ARMORED_GUESTS.includes(build) && !ARMOR.has('none'); }
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
   if (ARMOR.has(OTHER_ANGELS[build] ? 'Angel' : build) && WEARING[build]) {

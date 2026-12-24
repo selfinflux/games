@@ -237,7 +237,7 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | — | **63** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | — | **62** |
 | Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | — | **57** |
-| [Angel Oracle](angel-oracle.md) | best of 3 d20 | +8 (curse 4, Hasty 2, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 46**, 51 with Night Flash in hand |
+| [Angel Oracle](angel-oracle.md) | best of 3 d20 | +6 (curse 4, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 44**, 49 with Night Flash in hand |
 | Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | — | **d20 + 24** |
 | Azata Paladin | d20 | — | — | — | +4 | — | — | — | — | **d20 + 4** |
 

@@ -37,7 +37,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Metamagic feats on the free and the quickened cast | No extra time | No extra time |
 | Start | d20 + 24, after the Wizard | Always 67 |
 | Against the [Gold Dragon](gold-dragon-wizard.md) | Ahead in 30% of the runs | 27% |
-| Against the [Angel](angel-oracle.md) | 43% | 61%, because he can silence her earlier |
+| Against the [Angel](angel-oracle.md) | 43% | 70%, because he can silence her earlier |
 | Against the [Divination Wizard Swarm](swarm-diviner.md) | Needs no silence to win | 79% without the silence |
 | Against the [Swarm Sword Saint](swarm-sword-saint.md) | 100%, in every [stance](duel-score-sheet.md#how-a-swarm-stands) | 97%, and 87% if its bodies form a whole circle |
 
@@ -72,7 +72,7 @@ Kill clock with these changes, 2,000 runs a pair (4,000 for the Angel and the un
 |---|---:|---:|---:|
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | 44% | **70%** | 44% |
 | Gold Dragon | 31% | **56%** | 31% |
-| [Angel](angel-oracle.md) | 43% | 43% | 43% |
+| [Angel](angel-oracle.md) | 43% | 42% | 43% |
 | The five others | 100% | 100%, up to a quarter faster | 100% |
 
 - **The damage does it.** With only the initiative and no damage nothing changes.
@@ -112,7 +112,7 @@ Before the Lich transformation he is an ordinary fragile Sorcerer. Stay behind t
 
 ### Initiative
 
-d20 + 24: Improved Initiative 4, Improved Initiative (Mythic) 10, DEX 26 (18 + belt 8) +8, Pickpocket 2. He starts after every build with a fixed 20 on the die, after the Angel (best of three d20 + 46), and before the Azata most of the time. In real time only the order counts, and his summons shorten the wait: he can act about 2 to 4 seconds after contact ([start of the fight](duel-rules-and-mechanics.md#start-of-the-fight)).
+d20 + 24: Improved Initiative 4, Improved Initiative (Mythic) 10, DEX 26 (18 + belt 8) +8, Pickpocket 2. He starts after every build with a fixed 20 on the die, after the Angel (best of three d20 + 44), and before the Azata most of the time. In real time only the order counts, and his summons shorten the wait: he can act about 2 to 4 seconds after contact ([start of the fight](duel-rules-and-mechanics.md#start-of-the-fight)).
 
 ## Feats
 
@@ -323,7 +323,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 - **An undead opponent who hits hard.** Only two exist: another Lich, and a Bloodseeker (a Slayer archetype) in [Carrion Form](duel-rules-and-mechanics.md#undead-opponents). On the Angel path the second one [beats him in 98% of the runs](angel-oracle.md#the-undead-angel), because Sun Form protects her from Tsunami as well. On the Gold Dragon path the duel is close (56%).
 - **A Gold Dragon in the Living Fortress.** Dragon Pride and the armor together leave a quarter of the damage for 10 hits. His breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. **Pride is the weak point:** a Gold Dragon without it loses every run, so use it up with the cheap Feasts first.
 - **Wearing that armor himself does not help:** 35% of his spells would fail in it, and his score would drop from 8.6 to 7.5.
-- **An Angel who acts first,** in 57% of the runs. Her Storms of Justice deal extra damage to undead, three of them land before he can silence her, and she comes back once. What makes her fast is mostly open to him as well: with the Ring of Guiding Star, the Wind Master Helmet, Wind Breath, Night Flash and Inspirational Leader he would roll d20 + 47 and be ahead in 57%. That number leaves out what it costs him: Draven's Hat, the Heartstone, the staff and a mythic ability.
+- **An Angel who acts first,** in 57% of the runs. Her Storms of Justice deal extra damage to undead, three of them land before he can silence her, and she comes back once. What makes her fast is mostly open to him as well: with the Ring of Guiding Star, the Wind Master Helmet, Wind Breath, Night Flash and Inspirational Leader he would roll d20 + 47 and be ahead in 62%. That number leaves out what it costs him: Draven's Hat, the Heartstone, the staff and a mythic ability.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Zero State** or another dispel strips Incorporeal Form, Bone Shield, Seamantle and True Seeing. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 

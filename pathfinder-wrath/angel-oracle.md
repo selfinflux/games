@@ -1,6 +1,8 @@
 # Oracle 20 / Angel MR10 — solo duel build
 
-Second place in the [duel score sheet](duel-score-sheet.md) with 7.9, and the best of [eleven Angels](#all-angels-compared) that were calculated on 2026-12-24. She acts before the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. With that she is even with both Lich builds and beats everybody else.
+Second place in the [duel score sheet](duel-score-sheet.md) with 7.9. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. With that her duels with both Lich builds are close, and she beats everybody else.
+
+**She is an Aasimar of human height,** because the owner does not want a small character. The first version of this page was a Halfling with 2 more initiative and the same score ([race](#race)).
 
 **She does not take the first place.** Deadly Magic still silences her, and nothing she can prepare before the fight prevents that ([answers to the Lich](#answers-to-the-lich)). One other Angel does beat both Liches, in 98% of the runs each: the [undead Angel](#the-undead-angel). She loses to both Gold Dragons and to the Azata and scores 6.8.
 
@@ -12,26 +14,26 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 |---|---|
 | Class | Oracle 20, **Enlightened Philosopher** archetype, **Battle** mystery, Powerless Prophecy curse |
 | Mythic | Angel at MR3, merged into the Oracle spellbook |
-| Race and alignment | Halfling, Hasty heritage; Lawful Good |
-| Key numbers with the listed gear | HP 343; initiative best of three d20 + 46; saves 50 / 51 / 53, 6 more against evil; AC 51, 57 against evil; caster level 30; DC of the Words 42, 44 with the Robe of Runes |
+| Race and alignment | Aasimar, Musetouched heritage; Lawful Good |
+| Key numbers with the listed gear | HP 343; initiative best of three d20 + 44; saves 49 / 50 / 52, 6 more against evil; AC 50, 56 against evil; caster level 30; DC of the Words 42, 44 with the Robe of Runes |
 | Damage | Storm of Justice, no save. With a Grandmaster's Rod 936 to an undead, 519 to an evil and 414 to any other enemy as the free cast; 788, 420 and 315 as the standard cast |
 | Opening plan | Phoenix Gift and Sun Form before contact, then a free, a swift and a standard spell in the first pause |
 | Main weakness | Deadly Magic: a silenced Angel has her potions and her legs, nothing else |
 
 ## Why she wins duels
 
-- **She acts early.** The Battle mystery's War Sight rolls three dice for initiative and keeps the best, and gear and feats add 46 ([sum](#initiative)). She is always before the Undead Sorcerer and the Azata and mostly before the Trickster.
+- **She acts early.** The Battle mystery's War Sight rolls three dice for initiative and keeps the best, and gear and feats add 44 ([sum](#initiative)). She is always before the Undead Sorcerer and the Azata and mostly before the Trickster.
 - **Storm of Justice allows no save and no spell resistance.** Level 8, 30 feet around a point, long range, one die per caster level without a cap: d10 to undead, d8 to other evil creatures, d6 to the rest. The Sword of Heaven adds 2 maximized dice, and its upgrade **Abolish Undeath** adds half of the whole hit against undead.
 - **Words kill whatever the HP.** Holy Word reaches every creature that is not good, Blasphemy every creature that is not evil, 40 feet around her. A level-20 character who fails the Will save against caster level 30 dies. The spells have no death descriptor, so being undead or having Death Ward does not help. They are bursts around the caster: Razmir's Mask does not turn them back, and Magic Nullification does not stop them.
 - **Five lives.** Last Stand (12 seconds at 1 HP or more); Phoenix Gift, which heals her to full instead of letting her fall, and 2 renewals of it; and the **Final Revelation** of the Enlightened Philosopher: once a day she comes back with full HP, 6 seconds after her death, and can act 6 seconds later. The game waits 2 rounds before it calls a fight lost, so this counts under the [duel rules](duel-rules-and-mechanics.md#duel-rules).
-- **Saves of 50 and more.** Charisma counts twice on every save: once through the Final Revelation, once through Bestow Grace of the Champion.
+- **Saves of about 50.** Charisma counts twice on every save: once through the Final Revelation, once through Bestow Grace of the Champion.
 - **Little gets through in full.** In Sun Form she is incorporeal: no critical hits, no trips, half damage from weapons and from most energy. The [Living Fortress](duel-score-sheet.md#living-fortress) takes another 25% off every kind of damage, and divine spells do not fail in it. A Feast of Blood is unholy: against it only the armor and the 10 resistance of Solar Winds help.
 
 ## Character creation
 
 | Field | Choice |
 |---|---|
-| Race | Halfling: +2 DEX, +2 CHA, −2 STR, +1 on all saves. Heritage **Hasty**: +2 initiative, normal speed |
+| Race | Aasimar, heritage **Musetouched (Azata-Blooded)**: +2 DEX, +2 CHA, no penalty; Glitterdust once a day; acid, cold and electricity resistance 5 ([other races](#race)) |
 | Class | Oracle at every level, archetype **Enlightened Philosopher** |
 | Mystery | **Battle** |
 | Curse | **Powerless Prophecy**: +4 initiative from level 5, +4 on saves and AC in the first round from level 15 |
@@ -48,7 +50,7 @@ The curse leaves her staggered in the first round. By the code that stops only f
 
 | Ability | Bought | After race | Cost |
 |---|---:|---:|---:|
-| STR | 7 | 5 | −4 |
+| STR | 7 | 7 | −4 |
 | DEX | 16 | **18** | 10 |
 | CON | 16 | **16** | 10 |
 | INT | 7 | 7 | −4 |
@@ -59,17 +61,29 @@ Total cost 25. All five increases go to **CHA**: 24 at level 20, 32 with the mas
 
 Skills: no duel depends on one. INT 7 leaves about 2 points a level: Perception and Persuasion.
 
+### Race
+
+What this build needs from a race is +2 DEX and +2 CHA. Changed from Halfling to Aasimar on 2026-12-24, because the owner finds a Halfling too short. Only the duel with the Wizard Lich depends on it; in all others her share moves by 1 of 100 runs at most.
+
+| Race | What changes | She is ahead of the Wizard Lich in | Score |
+|---|---|---:|---:|
+| **Aasimar, Musetouched** | This page | 30% | **7.9** |
+| Halfling, Hasty | +2 initiative, +1 on AC and on every save, −2 STR; a small character | 40% | 7.9 |
+| Kitsune; Tiefling, Spitespawn or Beastbrood; Half-Elf, Kindred-Raised with the free +2 in DEX | Medium size and the same +2 DEX and +2 CHA. The Kitsune loses 2 STR, the Spitespawn 2 INT, the Beastbrood 2 WIS and with it 1 on Will | The same inputs, not calculated on their own | 7.9 |
+| Aasimar, Idyllkin | +2 CON instead of DEX: 20 HP more, 1 initiative less | 22% | 7.5 |
+
+**Not a Dhampir,** although it has the same +2 DEX and +2 CHA: positive energy harms one, so Heal and the potions would hurt her.
+
 ### Initiative
 
-Best of three d20 + 46: Improved Initiative 4, Improved Initiative (Mythic) 10, Inspirational Leader 6, DEX 26 +8, Ring of Guiding Star 4, Wind Master Helmet 4, Powerless Prophecy 4, Hasty 2, Pickpocket 2, Eaglesoul 2. With the estoc **Night Flash** in hand it is 51.
+Best of three d20 + 44: Improved Initiative 4, Improved Initiative (Mythic) 10, Inspirational Leader 6, DEX 26 +8, Ring of Guiding Star 4, Wind Master Helmet 4, Powerless Prophecy 4, Pickpocket 2, Eaglesoul 2. With the estoc **Night Flash** in hand it is 49. One [swap](#equipment) adds 4 more.
 
 | Opponent | Initiative | She acts first |
 |---|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md), [Azata](azata-paladin.md) | d20 + 24, d20 + 4 | Always |
-| [Trickster](trickster-sword-saint.md) | 57 | 85% |
-| [Wizard Lich](lich-divination-wizard.md) | 67 | 53% with Night Flash in hand, never without it |
-| [Aeon](aeon-divination-wizard.md) | 65 | 21% |
-| [Gold Dragon](gold-dragon-wizard.md), [Swarm Sword Saint](swarm-sword-saint.md), [Diviner Swarm](swarm-diviner.md) | 72, 76, 78 | Never |
+| [Trickster](trickster-sword-saint.md) | 57 | 75% |
+| [Wizard Lich](lich-divination-wizard.md) | 67 | 33% with Night Flash in hand, never without it |
+| [Aeon](aeon-divination-wizard.md), [Gold Dragon](gold-dragon-wizard.md), [Swarm Sword Saint](swarm-sword-saint.md), [Diviner Swarm](swarm-diviner.md) | 65, 72, 76, 78 | Never |
 
 Only the order counts, not the margin ([start of the fight](duel-rules-and-mechanics.md#start-of-the-fight)).
 
@@ -162,17 +176,19 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 6 Potions of Heal | 1 / 2, 3 / 4, 6 or more | 6 casts empowered and maximized that ignore spell immunity; 6 quickened spells; 110 HP a potion |
 | Before the fight | Potion of Heroism, Greater | 10 or more | +4 on saves and attacks, immunity to fear, 11 temporary HP |
 
-Two swaps were calculated and rejected. The Bound of Possibility, whose Angel form gives the Sword of Heaven 4 extra dice instead of 2, changes nothing against either Lich and costs saves and DC against the Gold Dragon (91% instead of 97%). The Sin Mage's Staff gives 3 caster levels but takes the hands of the two DC weapons, and the Storm already does enough damage.
+**One swap is a matter of taste: Wind Breath (1 copy) or an Amulet of Quick Draw (3 copies) in place of the Heartstone.** It gives 4 initiative and costs 3 DC, 7 AC and the spell resistance. She is then ahead of the Wizard Lich in 46% of the runs instead of 30%, but of the Gold Dragon in 87% instead of 97%; nothing changes against the Sorcerer, and the score stays 7.9. Take it if you expect to meet a Wizard Lich (`wind-breath` in the calculation).
 
-**The armor is heavy.** Full plate weighs 50 pounds, a heavy load for STR 5. With the belt and Eaglesoul her STR is 17, and the whole kit is a light load again (by the game's formula). In the campaign wear light armor until the belt is there.
+Two others were calculated and rejected. The Bound of Possibility, whose Angel form gives the Sword of Heaven 4 extra dice instead of 2, changes nothing against either Lich and costs saves and DC against the Gold Dragon (88% instead of 97%). The Sin Mage's Staff gives 3 caster levels but takes the hands of the two DC weapons, and the Storm already does enough damage.
+
+**The armor is heavy.** Full plate weighs 50 pounds, a heavy load for STR 7. With the belt and Eaglesoul her STR is 19, and the whole kit is a light load again (by the game's formula). In the campaign wear light armor until the belt is there.
 
 ## Numbers
 
 | Value | Sum |
 |---|---|
 | HP 343 | 103 (d8) + 140 (CON 24) + 20 Toughness + 20 Toughness (Mythic) + 50 mythic + 10 Mythic Resolve; 11 temporary HP from the potion on top. The favored class is not counted, as in the other builds of the [kill clock](duel-score-sheet.md#kill-clock) |
-| Fortitude 50 / Reflex 51 / Will 53 | Base 6 / 6 / 12, abilities 7 / 8 / 4, CHA twice 22, Cape of Morta 6, Heroism, Greater 4, gloves 3, Halfling 1, Mythic Resolve 1. The halo adds 6 against evil, the curse 4 in the first round |
-| AC 51 | 10 + 14 armor + 1 DEX + 7 natural + 4 Shield (Aegis) + 11 CHA as deflection (Sun Form) + 3 gloves + 1 size. 57 against evil |
+| Fortitude 49 / Reflex 50 / Will 52 | Base 6 / 6 / 12, abilities 7 / 8 / 4, CHA twice 22, Cape of Morta 6, Heroism, Greater 4, gloves 3, Mythic Resolve 1. The halo adds 6 against evil, the curse 4 in the first round |
+| AC 50 | 10 + 14 armor + 1 DEX + 7 natural + 4 Shield (Aegis) + 11 CHA as deflection (Sun Form) + 3 gloves. 56 against evil |
 | DC of the Words 42 | 10 + 7 spell level + 11 CHA + 4 Spell Focus line with its mythic version + 3 Heartstone + 1 cape + 2 bracers + 2 estoc + 2 dagger. 44 for 2 rounds after a use of the Robe of Runes. The halo takes 5 off the enemy's saves on top |
 | Caster level 30 | 20 + MR10; Storm of Justice rolls 33 dice (School Mastery 1, Spell Specialization 2) |
 | Concentration | d20 + 47. A hit of 100 during a standard cast asks for 68, so big hits stop it |
@@ -243,6 +259,8 @@ Only one rod can be on at a time, and switching costs nothing. The first spell a
 
 He now silences her, usually 3 to 5 seconds after contact, brings her to her Last Stand and heals himself to full before his own ends.
 
+**Against the Wizard Lich she gets this opening in 1 duel of 3.** In the others he acts first, and his first Feast silences her: go on with step 1 of the next rounds.
+
 ### Next rounds against a Lich
 
 1. **Silenced:** drink a Potion of Heal every 3 seconds once her Last Stand is about to end (key 0), and keep walking. Spells, scrolls and wands do not work; potions, weapon attacks and supernatural abilities do. Phoenix Gift goes off by itself when it is up.
@@ -263,7 +281,7 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | Robe of Runes, then **key 4** | Key 6 | Key 6. The same plan with Holy Word |
 | [Swarm Sword Saint](swarm-sword-saint.md) | Grandmaster's Rod, **key 1** on as many bodies as possible | Key 6 | Grandmaster's Rod, key 3. All six rod charges go here, because [Magic Nullification](swarm-sword-saint.md#magic-nullification) stops every other Storm. Then the robe and keys 4 and 6 |
 | [Diviner Swarm](swarm-diviner.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Key 3. Its Tsunami does nothing to her in Sun Form |
-| [Azata](azata-paladin.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Grandmaster's Rod, key 3. After her Last Stand push her below −44 HP; then weapon set 3, Divine Power as the free spell, and 1 shot with the lawful crossbow (attack +39 against AC 42) |
+| [Azata](azata-paladin.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Grandmaster's Rod, key 3. After her Last Stand push her below −44 HP; then weapon set 3, Divine Power as the free spell, and 1 shot with the lawful crossbow (attack +38 against AC 42) |
 | [Aeon](aeon-divination-wizard.md) | Grandmaster's Rod, **key 1** | Heal, if needed | Key 3 two seconds before his Last Stand ends. His Zero State takes her buffs: renew Phoenix Gift as the free spell |
 | [Trickster](trickster-sword-saint.md) | Grandmaster's Rod, **key 1** | Heal, if needed | Key 3 at the end of his Last Stand. Storm of Justice asks for no save, so Trick Fate does not help him |
 
@@ -283,35 +301,35 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 | Opponent | She needs | The opponent needs | She is ahead | Check with her weakest assumption gone | Verdict |
 |---|---:|---:|---:|---|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 35 (15–54) | 37 (31–425) | 57% | No return after death: 19% | Close |
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 43 (16–56) | 34 (26–46) | 39% | Deadly Magic does not silence her: 98% | Close |
-| [Gold Dragon](gold-dragon-wizard.md) | 19 (16–36) | 123 (68–239) | 98% | Words do not kill: 56% | Likely win |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 44 (30–56) | 32 (26–41) | 30% | Deadly Magic does not silence her: 98% | Close |
+| [Gold Dragon](gold-dragon-wizard.md) | 21 (16–39) | 106 (62–195) | 97% | Words do not kill: 53% | Likely win |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 23 (22–29) | 229 (172–306) | 100% | Magic Nullification stops the rods too: 82% | Likely win |
-| [Azata](azata-paladin.md) | 24 (21–39) | 195 (136–280) | 100% | Words do not kill: 99% | Clear win |
-| [Aeon](aeon-divination-wizard.md) | 16 (14–17) | 157 (122–211) | 100% | Phoenix Gift does not work: 100% | Clear win |
-| [Trickster](trickster-sword-saint.md) | 14 (13–16) | 92 (62–126) | 100% | Phoenix Gift does not work: 100% | Clear win |
+| [Azata](azata-paladin.md) | 24 (21–41) | 177 (125–250) | 100% | Words do not kill: 99% | Clear win |
+| [Aeon](aeon-divination-wizard.md) | 16 (16–17) | 162 (121–218) | 100% | Phoenix Gift does not work: 100% | Clear win |
+| [Trickster](trickster-sword-saint.md) | 14 (13–16) | 91 (62–125) | 100% | Phoenix Gift does not work: 100% | Clear win |
 | [Diviner Swarm](swarm-diviner.md), in the Swarm's seat | 23 (18–24) | never | 100% | The bodies form a whole circle: 100% | Clear win |
-| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), in the Gold Dragon's seat | 19 (16–34) | 128 (74–244) | 99% | Words do not kill: 86% | Likely win |
+| [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), in the Gold Dragon's seat | 21 (16–35) | 111 (67–199) | 98% | Words do not kill: 84% | Likely win |
 
-**Points:** 0.5 + 0.5 + 0.75 + 0.75 + 1 + 1 + 1 = 5.5 of 7, a score of **7.9**. The Undead Sorcerer has 6.0 points, 8.6. If tests confirm that the Words kill and that the rods get through Magic Nullification, the two likely wins become clear ones, and she is level with him at 8.6.
+**Points:** 0.5 + 0.5 + 0.75 + 0.75 + 1 + 1 + 1 = 5.5 of 7, a score of **7.9**. The Undead Sorcerer has 6.0 points, 8.6. If tests confirm that the Words kill and that the rods get through Magic Nullification, the two likely wins become clear ones, and she is level with him at 8.6. The closest call is the Wizard Lich: he is ahead in 70% of the runs, and from 75% on it would count as a likely loss, with 7.5 for her and still the second place.
 
 ## Answers to the Lich
 
 **The question behind this study was whether any preparation, any Angel spell or any item turns the duel with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) around.** The answer: it turns a clear loss into an even duel, not into a win. The former build of this page is ahead in 10% of the runs, this one in 57%. What is left is the silence. Without it she would be ahead in 95% against the Sorcerer and in 98% against the Wizard.
 
-What helps, and whether he can use it as well. The percentages say how often **he** is ahead (Sorcerer / Wizard Lich); with her full kit it is 43% / 61%.
+What helps, and whether he can use it as well. The percentages say how often **he** is ahead (Sorcerer / Wizard Lich); with her full kit it is 43% / 70%.
 
 | Answer | Without it | Can the Lich use it too? |
 |---|---:|---|
-| **Acting first:** best of three d20 + 46 | One die instead of three: 43% / 77% | The gear yes: d20 + 47 at best, and then he is ahead in 57%. For that he gives up Draven's Hat, the Heartstone, his staff and a mythic ability, which is not even counted here. War Sight no |
+| **Acting first:** best of three d20 + 44 | One die instead of three: 43% / 81% | The gear yes: d20 + 47 at best, and then he is ahead in 62%. For that he gives up Draven's Hat, the Heartstone, his staff and a mythic ability, which is not even counted here. War Sight no |
 | **Night Flash** at the start | – / 88% | He has no use for it |
-| **The return after death** | 81% / 91% | No |
+| **The return after death** | 81% / 94% | No |
 | **Storm of Justice with Abolish Undeath:** two lives in one pause | — | No. His own answer to an undead is Tsunami, which does nothing to her in Sun Form |
-| **The Living Fortress** | 46% / 65% | He could wear it, but 35% of his arcane spells would fail |
-| **Phoenix Gift** and its renewals | 43% / 64% | No |
-| **The Robe of Runes** | 42% / 62% | Yes, it is open to every caster |
+| **The Living Fortress** | 46% / 73% | He could wear it, but 35% of his arcane spells would fail |
+| **Phoenix Gift** and its renewals | 43% / 74% | No |
+| **The Robe of Runes** | 42% / 72% | Yes, it is open to every caster |
 | **Potions and equipment under silence** | — | Yes, both sides |
 
-He has one more answer of his own: he wins time by renewing the silence **as soon as 12 seconds or less of it are left**, not in the last second. That costs him nothing and is already in all numbers. If he waits until the last second, she is ahead in 82%.
+He has one more answer of his own: he wins time by renewing the silence **as soon as 12 seconds or less of it are left**, not in the last second. That costs him nothing and is already in all numbers. If he waits until the last second, she is ahead of the Sorcerer in 82% and of the Wizard in 46%.
 
 Checked and rejected, because it does nothing or he passes it:
 
@@ -323,13 +341,14 @@ Checked and rejected, because it does nothing or he passes it:
 
 ## All Angels compared
 
-Eleven ways to build an Angel, with the same rules and item counts and gear of their own, against the seven other builds of the score sheet: 1,200 runs a pair, 4,000 for the winner. The cells show how often the Angel is ahead. The points follow the [verdicts](duel-score-sheet.md#how-a-score-is-made) with a check run each; every win of a Lich over a living Angel counts as likely only, because without the silence she is even or ahead. The inputs of the ten others are rough and at the upper end of what the rules allow.
+Twelve ways to build an Angel, with the same rules and item counts and gear of their own, against the seven other builds of the score sheet: 1,200 runs a pair, 4,000 for the first two. The cells show how often the Angel is ahead. The points follow the [verdicts](duel-score-sheet.md#how-a-score-is-made) with a check run each; every win of a Lich over a living Angel counts as likely only, because without the silence she is even or ahead. The first four are the same Oracle with one thing changed. The inputs of the other eight are rough and at the upper end of what the rules allow.
 
 | Angel | Sorcerer Lich | Wizard Lich | Gold Dragon | Swarm | Azata | Aeon | Trickster | Points | Score |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Oracle 20, Enlightened Philosopher, Battle, Halfling** | 57% | 39% | 98% | 100% | 100% | 100% | 100% | **5.5** | **7.9** |
-| The same as an Aasimar | 57% | 21% | 97% | 100% | 100% | 100% | 100% | 5.25 | 7.5 |
-| Oracle 20 with another archetype, Battle | 20% | 9% | 82% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
+| **Oracle 20, Enlightened Philosopher, Battle, Aasimar (Musetouched)** | 57% | 30% | 97% | 100% | 100% | 100% | 100% | **5.5** | **7.9** |
+| The same as a Halfling (Hasty) | 57% | 40% | 98% | 100% | 100% | 100% | 100% | 5.5 | 7.9 |
+| The same as an Aasimar (Idyllkin) | 56% | 22% | 97% | 100% | 100% | 100% | 100% | 5.25 | 7.5 |
+| The same with another Oracle archetype | 20% | 5% | 81% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
 | Cleric 18 / Inquisitor 2 | 18% | 7% | 82% | 100% | 98% | 100% | 100% | 4.75 | 6.8 |
 | Paladin 20 with a two-handed weapon | 5% | 24% | 58% | 100% | 100% | 99% | 100% | 4.75 | 6.8 |
 | Paladin (Divine Hunter) 20 with a bow | 1% | 1% | 66% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
@@ -343,10 +362,11 @@ The reason for each in one line:
 
 | Angel | Why it ends there |
 |---|---|
-| **Halfling, Battle** | The only one that acts early, comes back after death and casts from a merged book |
-| Aasimar | 20 HP more, 3 initiative less. That is enough for the Wizard Lich to act first much more often |
-| Another Oracle archetype | No return after death, and Charisma only once on the saves: both Liches need 20 seconds instead of 35 |
-| Cleric 18 / Inquisitor 2 | Wisdom on initiative through the Inquisitor, and no 6-second casts, but no return, 10 to 19 points less on the saves and 4 dice less |
+| **Enlightened Philosopher, Battle** | The only kind that acts early, comes back after death and casts from a merged book |
+| Halfling | 2 initiative more. She acts before the Wizard Lich in 53% of the duels instead of 33%, and that duel stays close |
+| Idyllkin | 20 HP more, 1 initiative less. That is enough to make the Wizard Lich a likely loss |
+| Another Oracle archetype | No return after death, and Charisma only once on the saves: both Liches need about 20 seconds instead of 35 |
+| Cleric 18 / Inquisitor 2 | Wisdom on initiative through the Inquisitor, and no 6-second casts, but no return, 9 to 18 points less on the saves and 4 dice less |
 | Paladin, two-handed | The most HP and Lay On Hands under silence, but the Paladin book does not merge: 4 Storms at caster level 20, and its Holy Word kills nobody |
 | Divine Hunter, bow | The same with 40 HP less. In Incorporeal Form the Sorcerer takes half of what the arrows deal |
 | Undead Angel, own book | Feast of Blood does nothing to her. Two dragons and the Azata are not stopped by that |
@@ -361,8 +381,8 @@ Not calculated one by one, because a stronger relative is in the table:
 
 - **Crusader and Angelfire Apostle** cast like the Cleric, the Crusader with fewer slots; **Feyspeaker** is a Druid with Charisma. None of them returns after death.
 - **Warpriest, Inquisitor, Hunter and Ranger** stand where the Paladin stands, without a merged book and with fewer HP or lower saves. **The Sword of Heaven upgrades for a weapon Angel** do little in a duel: Demon Bane needs demons, Heavenly Host needs allies, and Overwhelming Flames needs several enemies side by side.
-- **Dips into other classes** cost the best Angel her level-20 revelation: the return after death and a second time Charisma on the saves. The third row shows what that is worth.
-- **Other mysteries:** War Sight belongs to Battle. With one die instead of three the Wizard Lich is ahead in 77%, and she scores 7.5.
+- **Dips into other classes** cost the best Angel her level-20 revelation: the return after death and a second time Charisma on the saves. The fourth row shows what that is worth.
+- **Other mysteries:** War Sight belongs to Battle. With one die instead of three the Wizard Lich is ahead in 81%, and she scores 7.5.
 - **Oracle 20 on the Legend path** is a different build ([Legends](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter)).
 
 ## The undead Angel
@@ -388,7 +408,7 @@ The runner-up worth its own section, because she does what the best Angel cannot
 | Azata | — | — | 21% |
 | Aeon, Trickster | — | — | 100% |
 
-**Why she is not the best Angel.** Everything that makes her undead for one opponent is paid for against the others: no merged book, 10 dice less, no Word that kills, saves 16 to 24 points lower, no return after death. In Carrion Form nothing of the Living Fortress is left. The form is no secret weapon in the score either: both wins count as likely, not clear, because without it she has 10% and 4%.
+**Why she is not the best Angel.** Everything that makes her undead for one opponent is paid for against the others: no merged book, 10 dice less, no Word that kills, saves 15 to 23 points lower, no return after death. In Carrion Form nothing of the Living Fortress is left. The form is no secret weapon in the score either: both wins count as likely, not clear, because without it she has 10% and 4%.
 
 **What to watch, read from the files:**
 
@@ -410,13 +430,13 @@ A side note, because this page is about duels. In a party the duel build works w
 
 | What | How to test it | If it fails |
 |---|---|---|
-| The return after death, 6 seconds dead and 6 seconds out of reach, with every action ready | Let her die in a fight at level 20, without allies | Both Liches are ahead (81% and 91%) |
-| A silence that still runs stays on her through death (`StayOnDeath`) | The same test with a silence on her | She is ahead in 79% against the Sorcerer, 57% against the Wizard |
-| Holy Word and Blasphemy kill a level-20 character at caster level 30 | Cast them at a companion or a hired mercenary | 56% instead of 98% against the Gold Dragon, and 7.5 instead of 7.9 as her score |
+| The return after death, 6 seconds dead and 6 seconds out of reach, with every action ready | Let her die in a fight at level 20, without allies | Both Liches are ahead (81% and 94%) |
+| A silence that still runs stays on her through death (`StayOnDeath`) | The same test with a silence on her | She is ahead in 79% against the Sorcerer, 42% against the Wizard |
+| Holy Word and Blasphemy kill a level-20 character at caster level 30 | Cast them at a companion or a hired mercenary | 53% instead of 97% against the Gold Dragon, and 7.5 instead of 7.9 as her score |
 | The rods get a spell through Magic Nullification | Storm of Justice with a Grandmaster's Rod at a Swarm | 82% instead of 100% against the Swarm Sword Saint, still a likely win |
 | Phoenix Gift renewed as a free spell while Last Stand runs | Any hard fight | Nothing changes in the verdicts |
 | Robe of Runes: slot back and +2 DC for 2 rounds, as a free action | Out of combat | Nothing changes in the verdicts |
-| Initiative 46, three dice, and staggered in the first round without losing a spell | Combat log of the first round | With one die 77% for the Wizard Lich |
+| Initiative 44, three dice, and staggered in the first round without losing a spell | Combat log of the first round | With one die 81% for the Wizard Lich |
 | Sword of Heaven: 2 maximized dice on every Storm, half again against undead, and still there after a change of weapon sets | Combat log against an undead | Longer fights, first of all against the Liches |
 | Carrion Form together with Sun Form and with spells from the Angel book | The undead Angel only | The undead Angel is no better than the others |
 
@@ -424,7 +444,7 @@ A side note, because this page is about duels. In a party the duel build works w
 
 - **Distance is not modelled.** She wants 40 feet for the Words and more than 60 against a Lich.
 - **Night Flash against the Wizard Lich** assumes that she sees who stands in front of her and takes that weapon set in hand before contact. If the set had to be chosen blind, he would be ahead in 88% and her score would be 7.5.
-- The clock counts AC 53 against everybody and concentration 41. With the exact values one number moves: the Azata needs 164 seconds instead of 195. No verdict changes.
+- The clock counts AC 52 against everybody and concentration 41. With the exact values one number moves: the Azata needs 150 seconds instead of 177. No verdict changes.
 - AC, saves and HP are sums from the listed gear, not read off a character sheet.
 
 **Open to every build and counted for none:** the three artifacts of Aroden from The Last Sarkorians (one of the three), meals and Vile Ichors, the Tome of Ancient Perfection, and the Demongraft of Act 4, which raises DCs but sets off a frenzy below 20% HP.
@@ -445,7 +465,8 @@ Read on 2026-12-22 and 2026-12-24 from Steam build 20212986 ([verification](duel
 | `Spells/Level6/HolyWord.jbp`, `Blasphemy.jbp`, `Dictum.jbp`, `WordOfChaos.jbp` | Effects by hit dice and caster level, alignment filter, 40 feet, never the caster herself |
 | `Classes/Oracle/OracleSpellbook.jbp` and its tables | Spells known by level, slots at caster level 30 |
 | `Classes/Oracle/Archetypes/EnlightenedPhilosopher/`, `ContextActionResurrect`, `ResurrectionLogic` | Mental Acuity; Charisma to saves; return after 1 round with full HP; 1 more round out of reach |
-| `OracleRevelationWarSight`, `PowerlessProphecyCurse*`, `HastyHalfling`, `HalflingRace` | Dice, initiative, first round |
+| `OracleRevelationWarSight`, `PowerlessProphecyCurse*` | Dice, initiative, first round |
+| `AasimarRace`, `AzataHeritage`, `HastyHalfling`, `KitsuneHeritageClassic`, `TieflingHeritageDiv`, `TieflingHeritageRakshasa`, `KindredRaisedHalfElf`, `NegativeEnergyAffinityDhampir` | What each race gives and costs |
 | `AbilityData.get_CanBeCastByCaster`, `get_RequireFullRoundAction`, `AutoMetamagic.ShouldApplyTo`, `RazmirMaskBuff` | What a staggered character may cast; which spells Speed of Light quickens; the free cast |
 | `RobeOfRunes`, `ScorchingBracersWristItem`, `DestroyerOfPlanesItem`, `DaggerOfTheBetrayerFeature`, `CloakOfMorta`, `LivingFortress*` | Gear |
 | `EncumbranceHelper` | Load limits by Strength |
