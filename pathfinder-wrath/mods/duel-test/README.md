@@ -107,7 +107,7 @@ Each character still hosts half of the fights, because small differences can rem
 
 - An open place in the Threshold, 10 m apart, in sight of each other. The mod takes away everybody else, the traps and the zones of the story, so that whoever walks meets only the other one.
 - **Both walk.** She may run away and he may follow; how is part of [their rules](#the-better-rules).
-- Both have all their buffs up: the saves `Manual_51` and `Manual_52`, made with the two buff buttons.
+- Both have all their buffs up: each fights from a save made right after the two buff buttons. The two saves of the 20 duels went to the Recycle Bin on 2026-12-25 with all other test saves; [step 3](#playing-a-duel) makes new ones.
 - Last Stand stands behind Phoenix Gift and Your Phylactery, as in both guides ([why](../../angel-oracle-fan-angel.md)). Loading a save shuffles that order, so the mod puts it right.
 - No pets: `BringPets` is off, so the Skeletal Marksman of Fan Lich does not take part.
 - Whoever lies on the ground for 18 seconds has lost. A return to life by an own ability within that time counts.
@@ -116,7 +116,7 @@ Each character still hosts half of the fights, because small differences can rem
 
 1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it.
 2. Copy `DuelTest.dll`, `Info.json`, `duel.json` and the two files with the better rules to a new folder `DuelTest` in the `Mods` folder of the game. Unity Mod Manager and Wrath Tactics have to be installed.
-3. Write the two saves into `duel.json`: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
+3. Make a save of each character with the buffs up: load the ready save, press Important Buffs and Normal Buffs, save to a new slot at once. Then write the two saves into `duel.json`, where `NN` stands now: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
 4. Start the game, load any save, press `Ctrl+F10` and open the options of Duel Test:
 
 | Button | Does |

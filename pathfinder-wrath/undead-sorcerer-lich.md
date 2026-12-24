@@ -13,7 +13,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Class | Sorcerer 20 ([no archetype](#geomancer-or-no-archetype)), Undead bloodline |
 | Mythic | First Ascension: Danse Macabre; Lich at MR3, merged into the Sorcerer spellbook; Arcane bloodline through Second Bloodline |
 | Race and alignment | Aasimar, Musetouched (Azata-Blooded) heritage; Neutral Evil |
-| Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 64 in Incorporeal Form; saves 33 each; DR 10/— |
+| Key numbers with the listed gear | HP 432; initiative d20 + 24; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; AC 68 in Incorporeal Form; saves 37 each; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,110 damage in 2 seconds to every living enemy in the area |
 | Main weakness | Undead opponents: Feast of Blood does nothing to them. The build that uses this best, an [Angel who turns undead](angel-oracle.md#the-undead-angel), beats him in 98% of the runs, but scores only 7.1 over the field. Of the living the Gold Dragon in the armor Living Fortress is a little ahead, 54% |
 
@@ -91,7 +91,7 @@ The other archetypes are behind: a Seeker with the Undead bloodline has no Incor
 | Background | Pickpocket: +2 initiative |
 | Alignment and deity | Neutral Evil, Urgathoa |
 | Ability increases | CHA at levels 4, 8, 12, 16 and 20 |
-| Armor and hands | No armor; staff in the main hand, off-hand empty |
+| Armor and hands | [Haramaki of Divine Guidance](undead-sorcerer-fan-lich.md#gear): no spell failure, no limit on DEX. Staff in the main hand, off-hand empty |
 
 ### 25-point buy
 
@@ -221,6 +221,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Head | **Draven's Hat** | Haste and Slow are cast quickened; once a day it quickens any spell up to level 9. Non-good wearers only |
 | Glasses | **Razmir's Mask** | +8 enhancement to INT, WIS and CHA; the first spell every 6 seconds is free; Spell Turning |
 | Body | Cloth of Heavy Fortification | 75% chance to negate critical hits, if the spells against them are dispelled |
+| Armor | **Haramaki of Divine Guidance** | +4 AC on top of Mage Armor and +4 on all saves. Added on 2026-12-25; before that the slot was empty |
 | Main hand | **Sin Mage's Staff** | +3 caster level, +1 spell DC |
 | Second weapon set | Axiomatic Bleed Heavy Crossbow +5 | The lawful weapon against an Azata: True Strike and 1 shot, if the skeleton is down |
 | Neck | **Heartstone of the Night Hag Queen** | +3 spell DC, +7 natural armor, spell resistance |
@@ -232,7 +233,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection while he is not incorporeal |
 | Quick slots | 2 **Grandmaster's Rods**, 3 **Greater Quicken** rods | 6 spells empowered and maximized; 9 quickened spells of level 9 or lower. Every rod has 3 uses a day and is full again after a rest |
 | Scroll | **Scroll of Freedom of Movement**, 1 a fight | He uses it himself before the fight, so that Tsunami cannot push him (Use Magic Device +40 against DC 27). The skeleton cannot cast it on him: Spell Turning sends it back ([seen in game](undead-sorcerer-fan-lich.md#buffs)) |
-| Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
+| Skeleton | **Deadeye** (+4 axiomatic composite longbow) and a piece in every other slot ([list](undead-sorcerer-fan-lich.md#the-skeletons-gear)) | The lawful weapon against an Azata; about 43 damage an arrow |
 
 Wind Breath at the neck would make his initiative d20 + 28, still behind the same opponents. A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported; every verdict stays the same with 1 rod of each kind.
 
@@ -244,10 +245,10 @@ Wind Breath at the neck would make his initiative d20 + 28, still behind the sam
 | CHA 34 | 17 + 2 race + 5 levels + 8 mask + 2 cloak |
 | Caster level of Feast of Blood 38 | 30 merged + 2 Dark Rites + 3 staff + 1 School Mastery + 2 Spell Specialization |
 | Tsunami DC 39 | 10 + 9 spell level + 12 CHA + 3 Heartstone + 1 staff + 2 Spell Focus and Greater Spell Focus + 2 School Power. The game shows 1 more |
-| Fortitude / Reflex / Will | 33 each with all buffs, Heroism, Greater included; Reflex and Will rolled twice; Evasion. Read in game |
-| AC 64 | In Incorporeal Form with all buffs, touch 38; 58 without the form. Read in game |
+| Fortitude / Reflex / Will | 37 each with all buffs, Heroism, Greater and the haramaki included; Reflex and Will rolled twice; Evasion. Read in game |
+| AC 68 | In Incorporeal Form with all buffs, touch 38; 62 without the form. The 62 was read in game |
 
-The numbers read in game were taken with the Accord of Balance, a story bonus of Inevitable Excess (+2 to all abilities), and are given here without it ([both](undead-sorcerer-fan-lich.md#numbers)).
+The numbers read in game were taken with the Accord of Balance, a story bonus of Inevitable Excess (+2 to all abilities), and are given here without it ([both](undead-sorcerer-fan-lich.md#numbers)). The [scores](duel-score-sheet.md) were calculated before the haramaki, with saves of 33 and AC 64, and were not redone: it only adds to the first place.
 
 | Cast | Free or quickened | Standard | Notes |
 |---|---:|---:|---|
@@ -344,7 +345,7 @@ Other limits:
 
 - The [duel against the other Lich](duel-score-sheet.md#the-duel-of-the-two-liches) is a calculation with one large guess: how often Explosive Runes hit a target that walks. The verdict does not depend on it.
 - The kill clock leaves the 20 HP of the favored class out for every build that was added up by hand, this one included. With them no verdict changes.
-- It still uses estimates for the skeleton (about 260 HP, +39 to hit, 15 damage an arrow). In game he has 319 HP and attacks from +35 for 1d8+11, before buffs.
+- It still uses estimates for the skeleton (about 260 HP, +39 to hit, 15 damage an arrow). In game it has 319 HP, and with [full gear](undead-sorcerer-fan-lich.md#the-skeletons-gear) it attacks from +45 for about 43 an arrow, before buffs.
 - How well the build plays the early campaign was not tested.
 
 ## Sources

@@ -10,9 +10,9 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 
 ## Which save to load
 
-**"Fan Angel READY"** (`Manual_50`): rested, all gear on, weapon set 2 in hand, one Grandmaster's Rod switched on, action bar and buff buttons set, no buffs running, the game's own Artificial Intelligence off for her. The older "Fan Angel geared" (`Manual_49`) is the same with weapon set 1 in hand.
+**"Fan Angel READY Tidy Pack"** (`Manual_53`): rested, all gear on, weapon set 2 in hand, one Grandmaster's Rod switched on, action bar and buff buttons set, no buffs running, the game's own Artificial Intelligence off for her. On 2026-12-25 it replaced "Fan Angel READY": only the starting gear, a Potion of Cure Light Wounds and the torches left the pack, everything else is the same (compared in the save files).
 
-**"Fan Angel buffed test"** (`Manual_51`): the same character with both buff buttons used and nobody around. Load it and walk into the fight: Phoenix Gift stands before Last Stand. The short buffs, Sun Form among them, have less than 3 minutes left.
+A save with the buffs up is not kept: make it before the fight, as in the [steps below](#automatic-play). Loading it puts Phoenix Gift before Last Stand, and the short buffs, Sun Form among them, last only a few minutes.
 
 She stands alone in the camp of Threshold. From the start of the DLC the way there is: rug hall, west stairs, down the curved stairs, hall with the blue cracks, south-west stairs, along the curved stairs to the east, tiled hall, north passage, blue portal, and in the Group Manager **Accept** with nobody else. The barrier of fog at the compass mark of the map cannot be passed. One rest on the plateau west of the white tent fills all spells.
 
@@ -22,7 +22,7 @@ She stands alone in the camp of Threshold. From the start of the DLC the way the
 
 The mod Wrath Tactics casts everything by itself.
 
-1. Load `Manual_50` and save to a new slot.
+1. Load `Manual_53` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star). Wait 11 seconds.
 3. Click **Normal Buffs** right before the fight. Wait 10 seconds.
 4. **Save to a new slot and load that save.** This puts Phoenix Gift before Last Stand ([why](#phoenix-gift-before-last-stand)). Time stands still while the game loads, so no buff gets shorter.

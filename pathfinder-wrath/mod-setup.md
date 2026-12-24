@@ -19,7 +19,7 @@ It gives a character a list of rules: if this is true, cast that. Fan Lich then 
 
 ### Playing with it
 
-1. Load **"Fan Lich READY Wrath Tactics"** (`Manual_47`) to play alone, or **"Fan Lich Party READY Wrath Tactics"** (`Manual_48`) with the companions.
+1. Load **"Fan Lich PARTY READY"** (`Manual_59`) for normal play with the companions, or **"Fan Lich SOLO READY"** (`Manual_58`) to play alone.
 2. Out of combat click **Important Buffs**, and right before contact **Normal Buffs**, as before.
 3. Walk up to the enemy. The rules start with the fight; nothing has to be pressed.
 4. **To take over**, give any order by hand. The rules wait until it is finished.
@@ -30,7 +30,7 @@ Pausing with Space works as always.
 
 ### Two settings that matter
 
-- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_47` and `Manual_48`. For the companions it stays on.
+- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_58` and `Manual_59`. For the companions it stays on.
 - **The rules belong to the playthrough, not to the save.** Every save of Fan Lich uses the same rules, alone and with the party.
 
 ### The rules of Fan Lich
@@ -75,7 +75,7 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 
 - **Feast, Slow and Tsunami are aimed at the ground** (target "point at condition target"), and Stormbolts has no target, so Spell Turning cannot send them back.
 - **That point lies 1.5 m from the enemy toward him.** With an enemy in reach it would lie behind him, and the wave would run the wrong way. This happened in a test and killed his own skeleton; therefore the 2 m in rule 32.
-- **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. **With companions the rules never cast it.** Stormbolts and Chain Lightning, which only hit enemies, take its place.
+- **Tsunami hits everybody in its way**, 50 feet from him toward the enemy, companions and the skeleton too. **With companions the rules never cast it.** Stormbolts and Chain Lightning, which only hit enemies, take its place. **Alone they cast it, whether the skeleton stands in the way or not:** on 2026-12-25 three Tsunamis and one blow of a golem killed it ([test](undead-sorcerer-fan-lich.md#the-new-gear-in-a-fight)). Before a fight with undead or constructs place it behind him.
 - **Constructs are immune to most spells.** Stormbolts hurts them only because Deadly Magic ignores that immunity: 240 to the Adamantine Golem.
 - **The swift rules stand before the standard ones.** The mod judges a rule before it switches the rod on, so it takes a swift rule for a standard cast and skips it once the standard action is spent. With the other order, used in a party until fight 21, he cast almost no swift Feast.
 - **The one wait in the second round (rules 11 to 28 and 35 to 52)** saves the free spell of every later round. The marker of Razmir's Mask comes every 6 seconds, and his standard cast is ready every 6 seconds too. A standard cast that is running when the marker comes uses it up, and then this repeats every round. After one wait the order is right for the rest of the fight.

@@ -194,9 +194,27 @@ Counted for the [five companions](lich-party.md#gear). "Copies" is what the clea
 | Scroll of Freedom of Movement | more than 6 | [Counted above](#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22) | 5, now 6 |
 | Greater Quicken Metamagic Rod | 4 | Counted above | 1, now 4 |
 
-The Flawless items, rings, cloaks and boots in the [table of the party page](lich-party.md#gear) were added up to the numbers there. Checked in the first party save of 2026-12-22, which `Manual_48` has replaced: no item is above its cap. The companions who stay in the camp hold their own starting gear, which is not counted.
+The Flawless items, rings, cloaks and boots in the [table of the party page](lich-party.md#gear) were added up to the numbers there. Checked in the party save of 2026-12-25 (`Manual_59`): no item is above its cap. The companions who stay in the camp hold their own starting gear, which is not counted.
 
 The gear the DLC gives each companion at the start is not in these numbers. Elemental Punisher has no usable source and Disfigured Angel only one unclear container, so neither is used.
+
+## The last empty slots of the Lich and his skeleton (2026-12-25)
+
+Counted when the armor slot of Fan Lich and ten slots of [his skeleton](undead-sorcerer-fan-lich.md#the-skeletons-gear) were filled. "Copies" is what the clear sources of one playthrough give, Inevitable Excess included.
+
+| Item | Copies | Where | Used |
+|---|---:|---|---|
+| Legacy of the Last Azlanti | 1 | The Last Sarkorians, Act 5: the crusade event that reforges the shard of Aroden's shield, **or** the Storyteller | 1 |
+| Cloak of Reflections | 1 | A Dance of Masks, trophy of the arena's first tier | 1 |
+| Flawless Ring of Protection +7 | 1, with drops 2 | Hidden loot in Inevitable Excess; drop: Inevitable Darkness | 1 |
+| Goggles of Malocchio | 2 | Tavern vendor in Act 3; Inevitable Excess jeweler | 1; Arueshalae starts with her own |
+| Gloves of Dueling | 13 | Act 3 tailor 1; Inevitable Excess tailor 12 | 1; the four other pairs in the party save are starting gear of companions |
+| Haramaki of Divine Guidance, Ring of Evasion | 2 each | Counted above | 2 each: he and the skeleton |
+| Bracers of Slaughter, Deadeye, Ronneck's Sacrifice, True Serenity | 1 each | Counted above | 1 each |
+
+- **The three trophies of the arena** in A Dance of Masks (Cloak of Reflections, Heartstone of the Night Hag Queen, Bracers of Slaughter) come one after the other. They are no choice, so all three count.
+- **Counted and not used:** Grave Shivering 1 and Soulless Command 1 (Inevitable Excess, the ziggurat), Gloves of Heavy Impact 1, Surefire Gloves 1, Sure Footing 2, Lone Wolf's Cloak 2.
+- **No usable source:** Robe of False Death, Robe of the True Master, Glasses of Undeniable Truth, Death From Afar, Gloves of Precise Shot, Skin of the Rough Beast, Archer's Archfoe, Bracers of the Ruby Phoenix Champion.
 
 ## What this changed in the builds (2026-12-22)
 

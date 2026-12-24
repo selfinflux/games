@@ -38,7 +38,7 @@ The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan an
 | Background | Pickpocket: +2 initiative |
 | Alignment and deity | Neutral Evil, Urgathoa |
 | Ability increases | CHA at levels 4, 8, 12, 16 and 20 |
-| Armor and hands | No armor; staff in the main hand, off-hand empty |
+| Armor and hands | No armor in the scores. A [Haramaki of Divine Guidance](undead-sorcerer-fan-lich.md#gear) fits the slot: +4 AC on top of Mage Armor, +4 on all saves, no spell failure. Staff in the main hand, off-hand empty |
 
 Preparing a spell from an opposition school uses two slots of that level. Abjuration, Conjuration, Necromancy and Transmutation hold the core spells, so none of them is opposed.
 
@@ -213,7 +213,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Rings | **Ring of Evasion** + Ring of Protection +6 | Evasion; +6 deflection |
 | Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 1 free | 6 spells empowered and maximized; 6 quickened spells of level 9 or lower |
 | Scroll | **Scroll of Freedom of Movement**, 1 a fight | 70 minutes in which Tsunami cannot push him either. Use Magic Device +31 against DC 24 |
-| Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband | The lawful weapon against an Azata |
+| Skeleton | **Deadeye** (+4 axiomatic composite longbow), a Dexterity belt, a mental headband; the other slots can be filled [like those of Fan Lich's skeleton](undead-sorcerer-fan-lich.md#the-skeletons-gear) | The lawful weapon against an Azata |
 
 A main-campaign character has 1 Grandmaster's Rod and 3 quickened casts fewer unless the Inevitable Excess copies are imported. The clock hardly notices: every verdict stays the same with 1 rod of each kind.
 

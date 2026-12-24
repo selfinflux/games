@@ -7,9 +7,9 @@ It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in 
 
 ## Which save to load
 
-**"Fan Diviner READY Final Hotkeys 123"** (`Manual_35`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
+**"Fan Diviner READY Tidy Pack"** (`Manual_56`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
 
-It is the only save of this character. The six earlier ones (`Manual_29` to `Manual_34`, from before the opening dialog to after the won fight) went to the Recycle Bin on 2026-12-22, because the owner asked for useless saves to be removed.
+It is the only save of this character. On 2026-12-25 it replaced `Manual_35`: the starting weapons, four weak scrolls, a potion, a journal and the torches are gone, and everything else is the same (compared in the save files). The six earlier saves had gone to the Recycle Bin on 2026-12-22.
 
 ## How to play it
 
@@ -187,7 +187,7 @@ What the important items do: Quarterstaff of the War Mage and Dagger of the Betr
 
 ### Prepared spells
 
-"Sel." is the Selective version. Checked against the save file "READY Final Hotkeys 123"; the gear table too.
+"Sel." is the Selective version. Checked against the save file of 2026-12-22; the gear table too.
 
 **One slip to fix at the next rest:** the main's third Meteor Swarm is the ordinary version, which also hits the own bodies. Key `2` is bound to the Selective one, so the hotkeys are safe. Do not cast the ordinary one from the spellbook near the clones; replace it with a Selective Meteor Swarm before the next rest.
 

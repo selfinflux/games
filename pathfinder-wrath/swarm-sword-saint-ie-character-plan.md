@@ -274,7 +274,7 @@ Attacks of opportunity are not in the table.
 
 ### Current setup (2026-12-22)
 
-The state of the save **"Fan Swarm READY All Gear And Buffs"** (the newer "Fan Swarm READY Auto Arcane Accuracy" differs only in Arcane Accuracy being on automatic), read from the save file and the character sheets. Every one of the 72 gear slots (12 on each of six bodies) is filled. The off-hand stays empty on purpose: the heavy pick is held in two hands. All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
+The state of the save **"Fan Swarm READY Tidy Pack"**, read from the save file and the character sheets of the saves before it. They differ only in Arcane Accuracy, which is now on automatic, and in the pack, which was tidied on 2026-12-25. Every one of the 72 gear slots (12 on each of six bodies) is filled. The off-hand stays empty on purpose: the heavy pick is held in two hands. All items were added with ToyBox inside the [item caps](item-availability.md); nothing was bought.
 
 **Gear**
 
@@ -294,9 +294,9 @@ The state of the save **"Fan Swarm READY All Gear And Buffs"** (the newer "Fan S
 | Ring 2 | Ring of Evasion | Ring of Protection +6 | Hasting Expanse | Zaoris's Beauty | Hasting Expanse | Ring of Guiding Star |
 | Boots | Boots of Perfect Grounding | Boots of Freest Rein | Boots of Freest Rein | Ronneck's Sacrifice | **Boots of the Battle Herald** | Boots of Free Rein |
 
-Fan's quick slots hold scrolls of Magic Missile, Shield and Expeditious Retreat from the character start.
+Fan's quick slots are empty since 2026-12-25; three weak scrolls from the character start were in them.
 
-Shared stash: 5 Potions of Heroism, Greater; 100 Diamond Dust (Stoneskin costs 5 a cast); 2 Gloves of Enduring Wizard (useless here); the starting weapons, studded armor and torches.
+Shared stash: 5 Potions of Heroism, Greater; 100 Diamond Dust (Stoneskin costs 5 a cast). Taken out on 2026-12-25: 2 Gloves of Enduring Wizard, which are useless here, the starting weapons, the studded armor and the torches.
 
 **Why the last pieces were chosen** (added after the won fight; the armor, gloves, second-ring and most glasses, shirt and boots slots were empty before)
 
@@ -415,7 +415,7 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 
 | Save | File | State |
 |---|---|---|
-| **Fan Swarm READY Auto Arcane Accuracy** | `Manual_28_Fan_Swarm_READY_Auto_Arcane_Accuracy.zks` | **The only one kept.** After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested, Arcane Accuracy on automatic for all six bodies (checked in the save file). The older "Fan Swarm READY All Gear And Buffs" (`Manual_27`) went to the Recycle Bin on 2026-12-22 |
+| **Fan Swarm READY Tidy Pack** | `Manual_57_Fan_Swarm_READY_Tidy_Pack.zks` | **The only one kept.** After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested, Arcane Accuracy on automatic for all six bodies. Made on 2026-12-25 from `Manual_28`, which went to the Recycle Bin: only the pack was tidied. Compared in the save files, picks, spells, gear and action bars are the same; the Arcane Weapon Enhancement that was running has ended, and the Normal button renews it |
 
 ## Differences from the guide
 
@@ -435,4 +435,4 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 4. **Spells: prepared** on all six bodies.
 5. **Buff buttons: set and tested** ([buff groups](#buff-groups-in-buff-it-2-the-limit)). **Default combat state**: Swarm Feast on, Spell Combat off, Magic Nullification off, Arcane Accuracy on automatic; the full checklist is in [how to play](swarm-sword-saint-how-to-play.md#what-must-be-on-and-off).
 6. **Coloxus Dominator and Vavakia fight: won** (2026-12-22).
-7. **Next:** go on with the story from the save "Fan Swarm READY Auto Arcane Accuracy". Clone 1's Body Desynchronization has ended by itself.
+7. **Next:** go on with the story from the save "Fan Swarm READY Tidy Pack". Clone 1's Body Desynchronization has ended by itself.

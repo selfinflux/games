@@ -26,7 +26,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Background | Pickpocket: +2 initiative |
 | Alignment and deity | Chaotic Neutral, Atheism |
 | Ability increases | INT at levels 4, 8, 12, 16 and 20 |
-| Armor and hands | No armor, no shield; off-hand empty |
+| Armor and hands | No armor in the scores. A [Haramaki of Divine Guidance](undead-sorcerer-fan-lich.md#gear) fits the slot: +4 AC on top of Mage Armor, +4 on all saves, no spell failure; the [Swarm Sword Saint](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) wears one too. No shield, off-hand empty |
 
 ### 25-point buy
 

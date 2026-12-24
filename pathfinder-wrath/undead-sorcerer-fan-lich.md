@@ -8,7 +8,14 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 ## Which save to load
 
-**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY Wrath Tactics" (`Manual_48`, [party page](lich-party.md#which-save-to-load)).
+Two saves of the same character, with the same picks, rules and buff buttons:
+
+| Save | Use it for | Who is there |
+|---|---|---|
+| **"Fan Lich PARTY READY"** (`Manual_59`) | **Normal play** of Inevitable Excess | He, his skeleton and the [five companions](lich-party.md#which-save-to-load) |
+| **"Fan Lich SOLO READY"** (`Manual_58`) | Solo duels and tests | He and his skeleton. Only alone do his rules cast Tsunami, which would hit companions |
+
+Both: rested, every gear slot filled, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. On 2026-12-25 everything useless was taken out of the pack, and the last empty slots were filled: his armor and ten slots of the skeleton ([gear](#gear)).
 
 ## How to play it
 
@@ -16,11 +23,11 @@ The first place of the [duel score sheet](duel-score-sheet.md), built and tested
 
 **The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami, and Stormbolts when the slots of level 9 are gone. Another Lich is silenced first.
 
-1. Load `Manual_47`, save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
+1. Load `Manual_59` with the party or `Manual_58` alone, and save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
 4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
-5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved. With companions the rules never cast Tsunami, because it hits allies too.
+5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved. With companions the rules never cast Tsunami, because it hits allies too. **Alone they cast it, and it can kill his own skeleton** ([seen](#the-new-gear-in-a-fight)): before a fight with undead or constructs place the skeleton behind him.
 6. **Against another Lich nothing has to be pressed either.** The rules switch Deadly Magic on, silence him with a quickened Slow every round and cast Tsunami ([rules](mod-setup.md#the-rules-of-fan-lich)). In three tests 1, 2 and 3 Liches of CR 25 died without casting a spell. If he turns incorporeal, take over: Tsunami does not hurt him then.
 
 In three test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 16 to 25 seconds of game time, without one spell ordered by hand. In a fourth a Skeletal Champion and an Adamantine Golem came first: all six died in 25 seconds. On 2026-12-24 the companions got rules too ([party page](lich-party.md#in-a-fight)). The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
@@ -174,6 +181,19 @@ One opening on 2026-12-22 against a Vavakia (CR 28, 2,071 HP, spell resistance 3
 | Incorporeal Form | AC 66, flat-footed 55, touch 39 |
 | Tsunami | Takes Bolstered, but **not Empowered**: the spell level plus the ordinary cost of the feat may not pass 10 |
 
+### The new gear in a fight
+
+Three short fights in the solo game on 2026-12-25, both buff buttons pressed, everything played by the rules. The enemies were placed next to him with ToyBox and are in no save.
+
+| Enemy | What happened |
+|---|---|
+| Vavakia, CR 28, AC 84 | Dead after about 10 seconds and 4 Feasts of Blood (456, 456, 342, 456). The skeleton shot 4 arrows and missed with all of them |
+| Adamantine Golem, CR 19 | Dead after the first Tsunami |
+| 2 Adamantine Golem Vanguards, CR 23, AC 49 | 5 arrows of the skeleton hit, for 38 to 53 each, **43 on average**; the damage reduction of the golem would have taken 30 off each, but the Bracers of Slaughter ignore it. Then **three Tsunamis of its own master (144, 115 and 135) and one blow of a golem killed the skeleton.** One golem died; the fight was broken off with the second one alive |
+
+- **The arrows are now worth something against AC 50,** about 40 points each and six or seven a round, but not against the fully buffed demons with AC 80 and more.
+- **Tsunami runs over the skeleton too** when it stands between him and the enemy. The rules cast it only when he is alone, and only at undead and constructs.
+
 ### Fear
 
 The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and then Frightened for over a minute, with no action bar. Undead are immune to mind-affecting effects, but mythic monsters ignore that kind of immunity.
@@ -195,18 +215,30 @@ Read in game. The Accord of Balance is a story bonus of the DLC, +2 to all abili
 |---|---:|---:|
 | HP | **452** | 432 |
 | STR / DEX / CON / INT / WIS / CHA | 17 / 28 / — / 30 / 22 / 36 | 15 / 26 / — / 28 / 20 / 34 |
-| AC / touch / flat-footed, no buffs | 36 / 26 / 29 | 35 / 26 / 28 |
-| AC / touch / flat-footed, all buffs | 59 / 32 / 48 | 58 |
-| AC / touch / flat-footed, Incorporeal Form too | 66 / 39 / 55 | 64 |
-| Saves with all buffs | 34 each | 33 each |
-| Temporary HP from buffs | 79 | 79 |
+| AC / touch / flat-footed, no buffs | 41 / 29 / 31 | 40 / 28 / 31 |
+| AC / touch / flat-footed, all buffs | 63 / 32 / 52 | 62 |
+| AC / touch / flat-footed, Incorporeal Form too (calculated) | 70 / 39 / 59 | 68 |
+| Fortitude / Reflex / Will, no buffs | 34 / 31 / 34 | 1 less each |
+| Saves with all buffs | 38 each | 37 each |
+| Temporary HP from buffs, partly rolled | 79 and 86 seen | the same |
 | Initiative | d20 + 25 | d20 + 24 |
 | Speed | 50, with Haste 80 | the same |
 | Caster level of the spellbook | 30; spell penetration 35; concentration +152 | the same |
 | DC of Feast of Blood / Tsunami | 35, with metamagic 36 / 41 | 1 less |
 | **Skeletal Marksman**, level 22 | HP 341 | HP 319 |
 
-The skeleton attacks at +35/+35/+30/+25/+20 for 1d8+11, critical 19–20/×3, saves +13/+23/+16 without buffs.
+AC and saves were read again on 2026-12-25 with the [haramaki](#gear) on. Before it they were 36 / 29 / 26 without buffs, 59 / 32 / 48 with all buffs and 66 / 39 / 55 in Incorporeal Form, and every save was 4 lower.
+
+**The skeleton** with its [full gear](#the-skeletons-gear), read on the character sheet on 2026-12-25, with the Accord of Balance; critical 19–20/×3:
+
+| Value | Before, no buffs | Now, no buffs | Now, both buff buttons |
+|---|---:|---:|---:|
+| AC / touch / flat-footed | 25 / 25 / 10 | **46 / 32 / 31** | 48 / 34 / 31 |
+| Fortitude / Reflex / Will | 18 / 24 / 17 | **29 / 35 / 28** | 34 / 42 / 33 |
+| Attacks in a round | +35/+35/+30/+25/+20 (2026-12-22) | **+45/+45/+40/+35/+30/+25** | +55/+55/+55/+50/+45/+40/+35 |
+| One arrow | 1d8+11 | **1d8+15** | 1d8+19 |
+| On top of every hit, not shown on the sheet | — | **3d10 force and 2d6 holy** | the same |
+| HP | 341 | 341 | 341 and 59 temporary |
 
 20 of the HP are the favored class bonus, which the first version of the guide had left out.
 
@@ -245,6 +277,7 @@ Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
 | Head | Draven's Hat | 1 |
 | Glasses | Razmir's Mask | 1 |
 | Body | Cloth of Heavy Fortification | 1 |
+| Armor | **Haramaki of Divine Guidance** (since 2026-12-25) | 2 with the skeleton's, cap 2 |
 | Weapon set 1 | Sin Mage's Staff | 1 |
 | Weapon set 2 | Axiomatic Bleed Heavy Crossbow +5 | 1 |
 | Neck | Heartstone of the Night Hag Queen | 1 |
@@ -253,12 +286,38 @@ Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
 | Gloves | Embroidered Gloves | 1 |
 | Belt | Flawless Belt of Physical Perfection +8 | 2 with the skeleton's, cap 3 |
 | Boots | Boots of Outbreak | 1 |
-| Rings | Ring of Evasion, Ring of Protection +6 | 1 each |
+| Rings | Ring of Evasion, Ring of Protection +6 | 2 with the skeleton's, cap 2; 1 |
 | Quick slots | 2 Grandmaster's Rods, 3 Greater Quicken Metamagic Rods | 2 (cap 2), 3 (cap 4) |
-| Stash | Scroll of Freedom of Movement; Diamond Dust | 1; 100 |
-| **Skeleton** | Deadeye, Flawless Headband of Mental Perfection +8, Flawless Belt of Physical Perfection +8 | 1 each |
+| Stash | Scroll of Freedom of Movement; Diamond Dust. Nothing else since 2026-12-25 | 1; 90 |
+| **Skeleton** | Every slot filled | [Its own table](#the-skeletons-gear) |
 
-The scroll is used up by the Important button, one for each press after the old one has run out ([why](#buffs)). The party save holds 6.
+The scroll is used up by the Important button, one for each press after the old one has run out ([why](#buffs)). The party save holds 6, and one spare Greater Quicken rod.
+
+**Why a haramaki on a Sorcerer:** it has no spell failure and no limit on DEX. Its own armor bonus does not add to Mage Armor, but its enhancement of +4 does, and it gives +4 (sacred) on all saves. Archmage Armor asks for no empty armor slot. Until 2026-12-25 the slot was empty, because the guide said "no armor"; it was empty in the [duels against Fan Angel](duel-score-sheet.md#the-duel-in-the-game) too.
+
+### The skeleton's gear
+
+Every slot is filled, in the solo and in the party save. "Copies" counts the main character and the five companions too ([sources](item-availability.md#the-last-empty-slots-of-the-lich-and-his-skeleton-2026-12-25)).
+
+| Slot | Item | What it gives the skeleton | Copies |
+|---|---|---|---:|
+| Weapon | **Deadeye** (+4 axiomatic composite longbow) | Lawful arrows, the answer to an Azata's regeneration | 1 of 1 |
+| Head | Flawless Headband of Mental Perfection +8 | CHA for its HP | 1 of 3; Staunton and Queen Galfrey wear the others |
+| Belt | Flawless Belt of Physical Perfection +8 | STR and DEX | 2 of 3 with his; Kestoglyr wears the third |
+| Armor | **Haramaki of Divine Guidance** | AC, +4 on all saves | 2 of 2 with his |
+| Shirt | True Serenity | Spell resistance 34 against chaotic enemies, so against demons | 1 of 1 |
+| Glasses | Goggles of Malocchio | A critical hit with the bow disorients for 1d4 rounds; +10 Perception | 1 of 2; Arueshalae starts with her own |
+| Neck | **Legacy of the Last Azlanti** | +2d6 holy on every hit against everybody who is not human; a burst of 20d6 on critical hits, 7 a day; initiative rolled twice | 1 of 1 |
+| Wrists | **Bracers of Slaughter** | +3d10 force on every hit, all damage reduction ignored, +10 armor | 1 of 1 |
+| Cloak | **Cloak of Reflections** | +7 on saves; resistance 35 to fire, acid, cold and electricity, and the prevented damage heals | 1 of 1 |
+| Gloves | Gloves of Dueling | +2 on attack and damage through Weapon Training: Bows | 1 of 13 |
+| Rings | **Flawless Ring of Protection +7**, Ring of Evasion | +7 AC and moderate fortification; no damage after a successful Reflex save | 1 of 1; 2 of 2 with his |
+| Boots | Ronneck's Sacrifice | Twice the bonus of Haste on AC, attack and Reflex; whoever lands a critical hit on it is stunned for 1d4 rounds | 1 of 1 |
+
+- **Until 2026-12-25 it wore only the headband and the belt** and shot with its own Composite Longbow +3. The Deadeye, which this page listed as in use, lay in the pack: a bow dragged onto its filled weapon slot does not go there.
+- The pieces were put on with a temporary button in the [duel mod](mods/duel-test/README.md), by the game's own functions, and nothing was bought. The button is not in the published version.
+- **Checked against the saves of the day before:** picks, spells, action bars, rules and all other gear are the same.
+- The [duels](duel-score-sheet.md#the-duel-in-the-game) were played without the skeleton, and the ranking was calculated with a weaker one. More gear on the first place changes no place.
 
 ## Level picks
 
@@ -338,4 +397,4 @@ If the character is built again, these picks are better:
 
 ## Sources
 
-Combat log and character sheets of 2026-12-22, the save file `Manual_47_Fan_Lich_READY_Wrath_Tactics.zks`, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).
+Combat log and character sheets of 2026-12-22, the save file of 2026-12-24, which `Manual_58_Fan_Lich_SOLO_READY.zks` has replaced, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).

@@ -19,15 +19,25 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - **Every item in the whole game may be used**, not only what the Inevitable Excess vendors sell.
 - **Cap:** at most as many copies as one normal playthrough of the whole game gives. The main character and the five clones share one count. The counts are in [item availability](item-availability.md); count an item there before adding it if it is not listed yet.
 - **Do not buy gear in the test game. Add it with ToyBox**, up to the cap (decided 2026-12-22). ToyBox is used for items only.
-- **No empty gear slot** on the main or on any clone, as far as the caps allow (asked and done on 2026-12-22; only the off-hand stays empty, for the two-handed grip).
+- **No empty gear slot** on the main or on any clone, as far as the caps allow (asked and done on 2026-12-22; only the off-hand stays empty, for the two-handed grip). The same holds for pets: the skeleton of the Lich got its last ten pieces on 2026-12-25.
+- **Keep the pack tidy** (asked on 2026-12-25). It holds only what is used: potions, scrolls and materials for the buffs, and spare rods. No starting weapons, no replaced gear, no torches.
 
 ### Test game
 
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22. Only where real time cannot say who is first, because two orders fall into the same moment, the order of turn-based mode decides, never a lot (2026-12-24).
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)), **"Fan Lich READY Wrath Tactics"** for the Lich alone ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)), **"Fan Lich Party READY Wrath Tactics"** for the Lich with five companions ([its save](lich-party.md#which-save-to-load)) and **"Fan Angel READY"** for the Angel ([its save](angel-oracle-fan-angel.md#which-save-to-load)), with a second one, "Fan Angel buffed test", that has her buffs up; when the setup changes, make a new one and say which save is the latest.
-- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-24 the two test saves of Wrath Tactics and "Fan Lich READY Final" went there, because `Manual_47` replaces them, and later that day the older "Fan Lich Party READY", which `Manual_48` replaces, with three quick saves of the same party. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of each character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-25 there are these five and no others; when the setup changes, make a new one and say which save is the latest:
+
+| Save | File | Character |
+|---|---|---|
+| **"Fan Lich PARTY READY"** | `Manual_59` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
+| **"Fan Lich SOLO READY"** | `Manual_58` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
+| **"Fan Angel READY Tidy Pack"** | `Manual_53` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
+| **"Fan Swarm READY Tidy Pack"** | `Manual_57` | The Sword Saint Swarm ([page](swarm-sword-saint-how-to-play.md#which-save-to-load)) |
+| **"Fan Diviner READY Tidy Pack"** | `Manual_56` | The Diviner Swarm ([page](swarm-diviner.md#which-save-to-load)) |
+
+- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves above replaced all others.
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Every tested character gets the whole setup:** gear, buff buttons, rules for automatic play, and a ready save (asked for the Angel on 2026-12-24).

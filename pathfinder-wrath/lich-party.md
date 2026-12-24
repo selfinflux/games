@@ -11,9 +11,9 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 
 ## Which save to load
 
-**"Fan Lich Party READY Wrath Tactics"** (`Manual_48`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. Press **Important Buffs** first.
+**"Fan Lich PARTY READY"** (`Manual_59`), **the save for normal play**: Inevitable Excess, Unfair, Threshold camp. Rested, every gear slot of all six and of the skeleton filled, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. The pack holds only what is used: 6 Scrolls of Freedom of Movement, 90 Diamond Dust and one spare Greater Quicken rod. Press **Important Buffs** first.
 
-For a solo duel load "Fan Lich READY Wrath Tactics" (`Manual_47`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
+For a solo duel load "Fan Lich SOLO READY" (`Manual_58`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
 ## The answer: four undead and one living archer
 
@@ -25,7 +25,7 @@ For a solo duel load "Fan Lich READY Wrath Tactics" (`Manual_47`) instead ([the 
 | 4 | **Queen Galfrey** | undead, Bard 20 | Inspire Courage, Heroism, Greater for 24 hours, all Knowledge and Lore skills |
 | 5 | **Arueshalae** | living, Ranger 20 | Archer against demons and undead, and the only Trickery 20 of the team |
 
-The skeleton (Skeletal Marksman) comes on top of the five seats.
+The skeleton (Skeletal Marksman) comes on top of the five seats, since 2026-12-25 with [gear in every slot](undead-sorcerer-fan-lich.md#the-skeletons-gear).
 
 **Not all undead, because no undead companion can open locks and disarm traps**, and the fifth undead, Ciar, deals about a tenth of Arueshalae's damage against high AC. One living companion costs one level-7 slot for `Blessing of Unlife` every 6 hours. Two or more living ones cost more slots and gain little.
 
@@ -98,6 +98,10 @@ Copies used by the five together with the main character and the skeleton:
 | Goggles of Quick Grasp | 1 | 2 |
 | Goggles of Ferocious Pact | 1 | 1 |
 | Marksman's Steady Hand | 1 besides Arueshalae's own | 1 |
+| Haramaki of Divine Guidance | 2: the main character and the skeleton | 2 |
+| Ring of Evasion | 2: the same two | 2 |
+| Goggles of Malocchio | 1 on the skeleton, besides Arueshalae's own | 2 |
+| Gloves of Dueling | 1 on the skeleton, besides those the companions start with | 13 |
 
 **An imported campaign party** brings its campaign gear, not the DLC starting gear in the "Keep" column. Cloth of Heavy Fortification then exists only once, for the main character. The other items of that column were not counted one by one.
 
@@ -250,7 +254,7 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 **The party fights by itself.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) play all six characters:
 
-1. Load `Manual_48` and save to a new slot.
+1. Load `Manual_59` and save to a new slot.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. Nothing has to be pressed in the fight. An order by hand always comes first, and the rules go on after it.
 4. To play one character by hand, click the `T` on that portrait.
@@ -389,4 +393,4 @@ No rule makes Ember, Lann, Wenduag, Daeran, Regill, Nenio, Woljif, Greybor, Came
 
 ## Sources
 
-Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the first party save was made after it; `Manual_48` has replaced it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).
+Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the first party save was made after it; `Manual_59` has replaced it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).

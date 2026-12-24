@@ -29,7 +29,7 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Background | Pickpocket: +2 initiative |
 | Alignment and deity | Lawful Neutral, Irori |
 | Ability increases | INT at levels 4, 8, 12, 16 and 20 |
-| Armor and hands | No armor; Sin Mage's Staff, off-hand empty |
+| Armor and hands | No armor in the scores. A [Haramaki of Divine Guidance](undead-sorcerer-fan-lich.md#gear) fits the slot: +4 AC on top of Mage Armor, +4 on all saves, no spell failure. Sin Mage's Staff, off-hand empty |
 
 Enchantment and Illusion spells cost two Wizard slots each, so Mirror Image, Greater Invisibility and Greater Heroism are double-cost buffs here. Evocation stays at normal cost for Hellfire Ray and Sirocco. Opposition schools affect only the Wizard book, not the Aeon book.
 

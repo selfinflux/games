@@ -15,7 +15,7 @@ Played in **real time with pause**, always.
 
 ## Which save to load
 
-**"Fan Swarm READY Auto Arcane Accuracy"**, the latest: every gear slot of all six bodies filled, all spells prepared, buff buttons set, Arcane Accuracy on automatic for all six. "Fan Swarm READY All Gear And Buffs" is the same state without the automatic.
+**"Fan Swarm READY Tidy Pack"** (`Manual_57`): every gear slot of all six bodies filled, all spells prepared, buff buttons set, Arcane Accuracy on automatic for all six. It is the only save of this character; since 2026-12-25 its pack holds only 5 Potions of Heroism, Greater and 100 Diamond Dust.
 
 ## One fight in five steps
 
