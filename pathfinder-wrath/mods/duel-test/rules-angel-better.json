@@ -64,6 +64,231 @@
         "Uninterruptible": false
       },
       {
+        "Id": "d0e20000-0000-4000-8000-000000000010",
+        "Name": "Duel with a Lich, first second: no spell before her turn",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Combat",
+                "Property": "CombatRounds",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "0.15",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Melee"
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000011",
+        "Name": "Back from death, a Lich waits: no spell before the last moment",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Combat",
+                "Property": "CombatRounds",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "0.9",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "DoNothing",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Melee"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000012",
+        "Name": "A Lich out of reach: Phoenix Gift again, free",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "af92783492851f445abb2c01d346c376@L10",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "d0e20000-0000-4000-8000-000000000001",
         "Name": "Lich without Last Stand, before any heal: Free cast: Storm Bolstered + Grandmaster's Rod",
         "Enabled": true,
@@ -118,6 +343,22 @@
                 "Operator": "Equal",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "900",
                 "Value2": ""
               },
               {
@@ -204,6 +445,22 @@
                 "Value2": ""
               },
               {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "900",
+                "Value2": ""
+              },
+              {
                 "Subject": "EnemyNearest",
                 "Property": "HasBuff",
                 "Operator": "NotEqual",
@@ -284,6 +541,22 @@
                 "Operator": "Equal",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "900",
                 "Value2": ""
               },
               {
@@ -370,11 +643,35 @@
                 "Value2": ""
               },
               {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "550",
+                "Value2": ""
+              },
+              {
                 "Subject": "EnemyNearest",
                 "Property": "HasBuff",
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
                 "Value2": ""
               }
             ]
@@ -386,6 +683,113 @@
           "FallbackAbilityIds": [],
           "Sources": "Spell",
           "MetamagicRod": 4
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000015",
+        "Name": "Lich without Last Stand, before any heal: Standard cast: Storm + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "900",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "b118f142f9bc88a44acbba737a135382@L8",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
         },
         "Target": {
           "Type": "PointAtConditionTarget",
@@ -505,6 +909,194 @@
                 "Value2": ""
               }
             ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              }
+            ]
           }
         ],
         "Action": {
@@ -516,6 +1108,261 @@
         },
         "Target": {
           "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000013",
+        "Name": "Second life, silenced by a Lich: Potion of Heal",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "322",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "UseItem",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": []
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000014",
+        "Name": "Second life, silenced by a Lich: Potion of Heal from the pack",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpFlat",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "322",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": [],
+          "Sources": "Potion",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000006",
+        "Name": "Second life, silenced by a Lich: walk away",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "MoveAwayFromTarget",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Medium"
+        },
+        "Target": {
+          "Type": "ConditionTarget",
           "Filter": ""
         },
         "PresetId": null,
@@ -554,6 +1401,138 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
               }
             ]
           },
@@ -590,6 +1569,162 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "9988e25ec217c0249a28213e7dc0017c",
                 "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
               }
             ]
           },
@@ -617,6 +1752,138 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
                 "Value2": ""
               }
             ]
@@ -653,6 +1920,162 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
                 "Value2": ""
               }
             ]
@@ -703,6 +2126,138 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
               }
             ]
           },
@@ -738,6 +2293,162 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "d19c2e7ec505b734a973ce8d0986f4d6",
+                "Value2": "0"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "CreatureType",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Undead",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasClass",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9988e25ec217c0249a28213e7dc0017c",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
                 "Value2": ""
               }
             ]
@@ -1103,6 +2814,58 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Combat",
+                "Property": "CombatRounds",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
                 "Value2": ""
               }
             ]
@@ -1784,6 +3547,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
+                "Value2": ""
               }
             ]
           }
@@ -1910,6 +3681,58 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "group:spellcaster",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
                 "Value2": ""
               }
             ]
@@ -2040,6 +3863,58 @@
                 "Value2": ""
               }
             ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "4"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8a65794ca43f67542a62c2cb5f306022",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
           }
         ],
         "Action": {
@@ -2095,6 +3970,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
                 "Value2": ""
               }
             ]
@@ -3001,6 +4884,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12f2f2cf326dfd743b2cce5b14e99b3c",
+                "Value2": ""
               }
             ]
           }
@@ -3173,6 +5064,50 @@
                 "Value2": ""
               }
             ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "10",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Ally",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
           }
         ],
         "Action": {
@@ -3181,6 +5116,140 @@
           "FallbackAbilityIds": [],
           "Sources": "Spell",
           "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000007",
+        "Name": "Alone, enemy out of reach: walk closer",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "MoveToTarget",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Far"
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d0e20000-0000-4000-8000-000000000008",
+        "Name": "Alone, levels 8 and 9 used up: walk closer",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "LessThan",
+                "Value": "false",
+                "Value2": "2"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "MoveToTarget",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Medium"
         },
         "Target": {
           "Type": "ConditionTarget",

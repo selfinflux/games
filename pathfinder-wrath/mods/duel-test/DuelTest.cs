@@ -14,6 +14,7 @@ using HarmonyLib;
 using Kingmaker;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Root;
+using Kingmaker.Controllers;
 using Kingmaker.Controllers.Combat;
 using Kingmaker.EntitySystem;
 using Kingmaker.EntitySystem.Entities;
@@ -31,8 +32,12 @@ using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Abilities.Components;
 using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.UnitLogic.Buffs;
+using Kingmaker.UnitLogic.Commands;
+using Kingmaker.UnitLogic.Commands.Base;
 using Kingmaker.UnitLogic.Parts;
 using Kingmaker.View;
+using Kingmaker.View.MapObjects.SriptZones;
+using Kingmaker.View.MapObjects.Traps;
 using Newtonsoft.Json;
 using Owlcat.Runtime.Visual.RenderPipeline.RendererFeatures.FogOfWar;
 using UnityEngine;
@@ -48,7 +53,9 @@ namespace DuelTest {
         public Side A, B;
         public string AfterSeries;          // save to load when the series is over
         public int Pairs = 1;               // fights with A as host and with B as host
-        public float[] Arena;               // x, y, z where the host stands: an empty place, the same for every fight
+        public float[] Arena;               // x, y, z of the middle between the two: an open place, the same for every fight
+        public bool Survey;                 // true: first write the most open places of the area into the log
+        public bool Watch;                                             // a line in the log whenever one of the two starts or stops to notice the other
         public float DistanceMeters = 10f;
         public float MaxGameSeconds = 300f;
         public float DeadSeconds = 18f;     // a fighter who stays dead this long has lost
@@ -188,12 +195,15 @@ namespace DuelTest {
             Game.Instance.IsPaused = true;
             Log($"host at {Host.Position}, orientation {Host.Orientation:F0}");
             if (c.Arena != null) {
-                var spot = ObstacleAnalyzer.GetNearestNode(new Vector3(c.Arena[0], c.Arena[1], c.Arena[2])).position;
+                var middle = new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]);
+                var spot = ObstacleAnalyzer.GetNearestNode(middle + Vector3.forward * (c.DistanceMeters / 2f)).position;
                 Host.Translocate(spot, 180f);
                 foreach (var pet in Game.Instance.Player.PartyAndPets.Where(u => u != Host).ToList())
                     if (c.BringPets) pet.Translocate(ObstacleAnalyzer.GetNearestNode(spot + Vector3.right * 2f).position, 180f); else pet.IsInGame = false;
                 Game.Instance.UI.GetCameraRig()?.ScrollTo(spot);
             }
+            ClearArena();
+            if (c.Survey) { c.Survey = false; foreach (var x in OpenPlaces()) yield return title + " - looking for open places"; }
             yield return title + " - bringing the guest in";
             Import(FindSave(guest.Save), guest.UnitId, c);
             for (int i = 0; i < 60; i++) yield return title + " - settling";
@@ -226,6 +236,7 @@ namespace DuelTest {
                         + $"guest sees host={Guest.HasLOS(Host)} knows={Guest.Group.Memory.Contains(Host)} combat={Guest.IsInCombat} awake={Guest.IsAwake} fog={Guest.IsInFogOfWar} "
                         + $"stealth={Guest.Descriptor.State.IsInStealth}/{Host.Descriptor.State.IsInStealth} peaceful={(bool)Game.Instance.LoadedAreaState.Settings.Peaceful}");
                 }
+                if (c.Watch) Recorder.Watch();
                 hostDead = !Host.Descriptor.State.IsConscious ? (hostDead < 0 ? t : hostDead) : -1;
                 guestDead = !Guest.Descriptor.State.IsConscious ? (guestDead < 0 ? t : guestDead) : -1;
                 if (t >= nextState) { nextState = t + 6; Recorder.State("round", Host); Recorder.State("round", Guest); }
@@ -242,6 +253,39 @@ namespace DuelTest {
             File.AppendAllText(Path.Combine(Main.Entry.Path, "results.csv"),
                 string.Join(",", DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"), host.Name, guest.Name, result, len.ToString("F1", CultureInfo.InvariantCulture),
                     Host.HPLeft, Guest.HPLeft) + "\n");
+        }
+
+        // Whoever walks must not run into the inhabitants of the area, its traps or its story. Nothing of this is ever saved.
+        static void ClearArena() {
+            var state = Game.Instance.State; var party = Game.Instance.Player.PartyAndPets.ToList();
+            var others = state.Units.All.Where(u => u.IsInGame && !party.Contains(u)).ToList();
+            foreach (var u in others) u.IsInGame = false;
+            var zones = state.ScriptZones.Where(z => z.IsActive).ToList();
+            foreach (var z in zones) z.IsActive = false;
+            var traps = state.MapObjects.All.OfType<TrapObjectData>().Where(x => x.TrapActive).ToList();
+            foreach (var x in traps) x.TrapActive = false;
+            Log($"arena cleared: {others.Count} units, {zones.Count} story zones, {traps.Count} traps");
+        }
+
+        // Logs the places with the most room on all sides: how far one can walk straight on, in 24 directions, up to 60 m.
+        static IEnumerable OpenPlaces() {
+            var from = Host.Position; var found = new List<(float Least, float Mean, Vector3 P)>(); int looked = 0;
+            for (int x = -180; x <= 180; x += 2) {
+                for (int z = -180; z <= 180; z += 2) for (int y = -20; y <= 20; y += 10) {
+                    var want = from + new Vector3(x, y, z); var p = ObstacleAnalyzer.GetNearestNode(want).position;
+                    if (new Vector2(p.x - want.x, p.z - want.z).magnitude > 1f || found.Any(f => (f.P - p).sqrMagnitude < 1f)) continue;
+                    looked++; float least = 60, sum = 0;
+                    for (int a = 0; a < 360; a += 15) {
+                        var end = ObstacleAnalyzer.TraceAlongNavmesh(p, p + Quaternion.Euler(0, a, 0) * Vector3.forward * 60f);
+                        float d = new Vector2(end.x - p.x, end.z - p.z).magnitude; sum += d; least = Mathf.Min(least, d);
+                    }
+                    found.Add((least, sum / 24, p));
+                }
+                yield return null;
+            }
+            var best = new List<(float Least, float Mean, Vector3 P)>();
+            foreach (var f in found.OrderByDescending(f => f.Least)) { if (best.Count < 8 && best.All(b => (b.P - f.P).magnitude > 12f)) best.Add(f); }
+            Log($"open places ({looked} looked at): " + string.Join("; ", best.Select(b => $"({b.P.x:F1}, {b.P.y:F1}, {b.P.z:F1}) least {b.Least:F0} m, mean {b.Mean:F0} m")));
         }
 
         // Without the mask there is nothing to wait for.
@@ -387,9 +431,21 @@ namespace DuelTest {
         static string N(UnitEntityData u) => u == null ? "-" : u.CharacterName;
         static string B(BlueprintScriptableObject b) => b == null ? "-" : b.name;
 
+        static string watched;
+        public static void Watch() {
+            string S(UnitEntityData u, UnitEntityData o) {
+                var m = u.Group.Memory.Find(o);
+                return $"{N(u)}[{u.Descriptor.State.LifeState}{(u.Descriptor.State.IsHelpless ? " helpless" : "")}{(u.IsSleeping ? " asleep" : "")}{(u.IsInFogOfWar ? " fog" : "")} combat={(u.IsInCombat ? 1 : 0)}/{((bool)u.Group.IsInCombat ? 1 : 0)} "
+                    + $"ready={(Game.Instance.ReadyForCombatUnitGroups.Contains(u.Group) ? 1 : 0)} near={(u.CanBeInVisionRange.Contains(o) ? 1 : 0)} sees={(u.HasLOS(o) ? 1 : 0)} knows={(m == null ? "no" : m.Visible ? "sees" : "recalls")} "
+                    + $"waits={(u.CombatState.Cooldown.Initiative > 0 ? 1 : 0)} prepared={(u.CombatState.Prepared ? 1 : 0)} busy={(u.Commands.Empty ? 0 : 1)}]";
+            }
+            var now = S(Duel.Host, Duel.Guest) + " " + S(Duel.Guest, Duel.Host) + (Game.Instance.Player.IsInCombat ? " party in combat" : "");
+            if (now != watched) { watched = now; Duel.Log($"watch {(Duel.Now - T0).ToString("F3", CultureInfo.InvariantCulture)} {now}"); }
+        }
+
         public static void State(string tag, UnitEntityData u) =>
             Line($"[{tag}] {N(u)} HP {u.HPLeft}/{u.MaxHP} temp {u.Stats.TemporaryHitPoints.ModifiedValue} AC {u.Stats.AC.ModifiedValue} init {u.Stats.Initiative.ModifiedValue} "
-                + $"dead={u.Descriptor.State.IsDead} combat={u.IsInCombat} buffs({u.Buffs.RawFacts.Count})"
+                + $"dead={u.Descriptor.State.IsDead} combat={u.IsInCombat} at ({u.Position.x:F1}, {u.Position.z:F1}) apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m speed {u.CurrentSpeedMps:F1} buffs({u.Buffs.RawFacts.Count})"
                 + (tag == "start" ? ": " + string.Join(", ", u.Buffs.RawFacts.Select(b => b.Blueprint.name)) : ""));
 
         public void OnEventAboutToTrigger(RuleDealDamage e) { }
@@ -397,7 +453,7 @@ namespace DuelTest {
         public void OnEventAboutToTrigger(RuleHealDamage e) { }
         public void OnEventDidTrigger(RuleHealDamage e) { if (Mine(e.Target) && e.Value > 0) Line($"{N(e.Target)} healed {e.Value} ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP {e.Target.HPLeft}"); }
         public void OnEventAboutToTrigger(RuleCastSpell e) { }
-        public void OnEventDidTrigger(RuleCastSpell e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success}"); }
+        public void OnEventDidTrigger(RuleCastSpell e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
         public void OnEventAboutToTrigger(RuleSavingThrow e) { }
         public void OnEventDidTrigger(RuleSavingThrow e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} save {e.Type} {e.RollResult} v DC {e.DifficultyClass}: {(e.IsPassed ? "passed" : "FAILED")} ({B(e.Reason.Ability?.Blueprint)})"); }
         public void HandleBuffDidAdded(Buff b) { if (Mine(b.Owner)) Line($"{N(b.Owner)} +buff {b.Blueprint.name}"); }
@@ -418,8 +474,8 @@ namespace DuelTest {
             if (!Duel.Active) return p.PartyAndPets;
             if (GuestSide) return Duel.Guests;
             if (Owner != null) return p.PartyAndPets;
-            // The main loop: everybody gets a turn. Both sides think at the same moments, twice a second, so who comes first in the list is drawn by lot each time.
-            return (UnityEngine.Random.value < 0.5f ? p.PartyAndPets.Concat(Duel.Guests) : Duel.Guests.Concat(p.PartyAndPets)).ToList();
+            // The main loop: everybody gets a turn. Both sides think at the same moments, twice a second: the higher initiative first.
+            return (TiesByInitiative.GuestFirst ? Duel.Guests.Concat(p.PartyAndPets) : p.PartyAndPets.Concat(Duel.Guests)).ToList();
         }
         public static bool IsFoe(UnitEntityData u) => GuestSide ? u.Group.IsPlayerParty : u.IsPlayersEnemy;
 
@@ -442,6 +498,7 @@ namespace DuelTest {
                 }
             h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "EvaluateUnit"),
                 prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Enter)), finalizer: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Leave)));
+            h.Patch(AccessTools.Method(T("Engine.CommandDiagnostics"), "Relevant"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(GuestToo)));
             h.Patch(AccessTools.Method(T("Persistence.ConfigManager"), "Save"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NoSave)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
@@ -461,6 +518,11 @@ namespace DuelTest {
         static void Enter(UnitEntityData unit) => Owner = unit;
         static void Leave() => Owner = null;
         static bool NoSave() => !Duel.Active;
+
+        // When a command of one of our own has ended, the rules are read again at once instead of at the next half second: for the guest's commands too.
+        static void GuestToo(UnitCommand command, ref bool __result) {
+            if (!__result && Duel.Active && command != null && Duel.Guests.Contains(command.Executor)) __result = command is UnitUseAbility || command is UnitAttack || command is UnitMoveTo;
+        }
 
         // The guest's rules come from his own game's rules file; they are added in memory only.
         public static void AddRules(Side guest, string otherFile = null) {
@@ -520,6 +582,46 @@ namespace DuelTest {
             }
         }
     }
+
+    // Whoever is in the fog of war falls asleep when the fight is over: the clock of rounds stands still and nothing is noticed. When the host fell, the fog
+    // closed over both. The guest got his free spell back 3 seconds late and saw the host's return late; the host, back from death, could not be ordered about
+    // for a moment, counted as hidden and slept on for 0.8 seconds, and the first round of the new fight began that much late: longer than the 6 seconds in
+    // which nobody can touch her, so she came first. Neither of the two is ever hidden.
+    [HarmonyPatch(typeof(UnitEntityData), nameof(UnitEntityData.AlwaysRevealedInFogOfWar), MethodType.Getter)]
+    static class BothStayAwake { static void Postfix(UnitEntityData __instance, ref bool __result) { if (Duel.IsDuelist(__instance)) __result = true; } }
+
+    // Two orders at the same moment: in real time the game carries them out in the order of a list that has nothing to do with the builds. Here they go by the order of turn-based mode,
+    // the game's own: the initiative rolled for this fight, then the bonus, then Dexterity, then one more roll.
+    [HarmonyPatch(typeof(SleepingUnitsController), nameof(SleepingUnitsController.Tick))]
+    static class TiesByInitiative {
+        static readonly UnitCombatPrepareController.UnitEntityOrderComaprer Order = new UnitCombatPrepareController.UnitEntityOrderComaprer();
+        public static bool GuestFirst => Duel.Host != null && Duel.Guest != null && Order.Compare(Duel.Guest.CombatState, Duel.Host.CombatState) < 0;
+        static void Postfix() {
+            if (!Duel.Active || Duel.Host == null || Duel.Guest == null) return;
+            var units = Game.Instance.State.AwakeUnits; int h = units.IndexOf(Duel.Host), g = units.IndexOf(Duel.Guest);
+            if (h >= 0 && g >= 0 && GuestFirst != g < h) { units[h] = Duel.Guest; units[g] = Duel.Host; }
+        }
+    }
+
+    // Outside a fight only the auras of the player's own party work: the guest's work too, so that both roll the same initiative.
+    [HarmonyPatch(typeof(AreaEffectEntityData), nameof(AreaEffectEntityData.Tick))]
+    static class GuestKeepsHisAuras {
+        public static bool InRoster(UnitEntityData u) => u.IsInCompanionRoster() || Duel.Active && Duel.Guests.Contains(u);
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> code) {
+            var faction = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayerFaction");
+            var roster = AccessTools.Method(typeof(UnitHelper), nameof(UnitHelper.IsInCompanionRoster)); int n = 0;
+            foreach (var c in code) {
+                if (Equals(c.operand, faction)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(GuestMayTargetHimself), nameof(GuestMayTargetHimself.OneOfUs)); n++; }
+                else if (Equals(c.operand, roster)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(GuestKeepsHisAuras), nameof(InRoster)); n++; }
+                yield return c;
+            }
+            if (n != 2) throw new Exception("AreaEffectEntityData.Tick has changed: " + n);
+        }
+    }
+
+    // After a fight the game sends enemies back to the place where they stood when it began: not the guest, the host stays where he is too.
+    [HarmonyPatch(typeof(UnitCombatState), nameof(UnitCombatState.ReturnToStartingPositionIfNeeded))]
+    static class GuestStaysWhereHeIs { static bool Prefix(UnitCombatState __instance) => !(Duel.Active && Duel.Guests.Contains(__instance.Unit)); }
 
     // When a fight is over, the game lets every fallen character get up again after 9 seconds. That is no ability of the build: only a return of her or his own counts.
     [HarmonyPatch(typeof(UnitReturnToConsciousController), nameof(UnitReturnToConsciousController.MakeUnitConscious))]

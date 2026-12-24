@@ -45,6 +45,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 ### Start of the fight
 
 - Every unit that enters combat in the same moment is sorted by initiative result. The first one waits **1 second**, the last one **6 seconds**, the others are spread evenly in between: place *k* of *N* waits 1 + 5 × (*k* − 1) / (*N* − 1) seconds.
+- **Two orders in the same moment** go in the order of turn-based mode: the higher initiative result of this fight first, then the higher bonus, then Dexterity. Never by lot (owner, 2026-12-24). The [mod for duels](mods/duel-test/README.md#what-is-made-equal) does it this way.
 - **Only the order counts, not the margin.** 78 against 57 gives the same head start as 58 against 57: 5 seconds in a duel of two units, less for the first of several own units.
 - Summons take over their caster's initiative result and stand next to it in the order. Own units therefore shorten the wait of a slower main character: alone against one faster main it waits 6 seconds, with four summons of its own about 2.
 - A waiting unit can walk, but it cannot act or make attacks of opportunity, and it is flat-footed.

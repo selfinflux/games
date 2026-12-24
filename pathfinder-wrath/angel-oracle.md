@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build
 
-Second place in the [duel score sheet](duel-score-sheet.md) with 7.5, behind the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.6. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 17 of 20, 3 were draws, she won none, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) it is close, 31%. She beats everybody else.
+Second place in the [duel score sheet](duel-score-sheet.md) with 7.5, behind the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.6. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 19 of 20, she won 1, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) it is close, 31%. She beats everybody else.
 
 **Built and tested in game on 2026-12-24** as the character [Fan Angel](angel-oracle-fan-angel.md): the save, automatic play, real numbers and test results are on that page. The numbers held, the words kill. The test also showed in which order the lives of both sides are used, and a way not to waste her Phoenix Gift ([what changed](#what-the-test-changed)).
 
@@ -268,7 +268,7 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 
 ### Next rounds against a Lich
 
-1. **Silenced:** drink a Potion of Heal every 3 seconds once her Last Stand is about to end (key 0), and keep walking. Spells, scrolls and wands do not work; potions, weapon attacks and supernatural abilities do. Phoenix Gift goes off by itself. **Against the Sorcerer do not renew it:** the free spell is worth more as a Storm. If she renews it whenever it is gone, he is ahead in 45% instead of 36%; against the Wizard it makes little difference (71% and 69%).
+1. **Silenced:** drink a Potion of Heal every 3 seconds once her Last Stand is about to end (key 0), and keep walking. In the [duels in the game](duel-score-sheet.md#the-duel-in-the-game) the Undead Sorcerer had two or three Feasts ready for that moment, and potions did not save her there: against him keep all six for her second life. Spells, scrolls and wands do not work; potions, weapon attacks and supernatural abilities do. Phoenix Gift goes off by itself. **Against the Sorcerer do not renew it:** the free spell is worth more as a Storm. If she renews it whenever it is gone, he is ahead in 45% instead of 36%; against the Wizard it makes little difference (71% and 69%).
 2. **The silence is over** (it lasts 1 to 3 rounds, and he renews it when he can): pause at once and give everything in one go.
    - Grandmaster's Rod on, **key 1**, free: 936.
    - Greater Quicken rod on, **key 2**, swift: 602.
@@ -276,7 +276,7 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 
    Together that is his 432 HP and Your Phylactery, which fills him up at the first hit that would kill him. Last Stand comes after it.
 3. **His Last Stand is about to end and she can cast:** start key 3 two seconds before the end and keep key 1 for the moment it is over. He heals himself in his last half second, so one hit is not enough. **A Holy Word that he does not save against ends it at once:** a kill deals no damage, so neither the phylactery nor his HP help him once Last Stand is used up.
-4. **After her death** she comes back once, 12 seconds later, with full HP and without her buffs. A silence that still runs goes on. Give everything at once, as in step 2, before he can act. In the game itself this can only work while a companion or a pet still stands, and that was not tested.
+4. **After her death** she comes back once, 12 seconds later, with full HP and without her buffs. A silence that still runs goes on. If he is within 80 feet, give everything at once, as in step 2, before he can act; a Storm clicked on the ground in front of him reaches that far. If he stays farther away, the free spell is a new Phoenix Gift. Once he has silenced her again, drink the potions as fast as possible, from 320 HP down. In the game itself this can only work while a companion or a pet still stands, and that was not tested.
 
 ### Opening against everybody else
 
@@ -304,7 +304,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 
 | Opponent | She needs | The opponent needs | She is ahead | Check with her weakest assumption gone | Verdict |
 |---|---:|---:|---:|---|---|
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work: 58%; no return after death: 26% | Close by the calculation; **in the game he won [17 of 20](duel-score-sheet.md#the-duel-in-the-game): a likely loss** |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work: 58%; no return after death: 26% | Close by the calculation; **in the game he won [19 of 20](duel-score-sheet.md#the-duel-in-the-game): a likely loss** |
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 (27–59) | 34 (27–41) | 31% | No return after death: 9%. Deadly Magic does not silence her: 99% | Close |
 | [Gold Dragon](gold-dragon-wizard.md) | 23 (16–47) | 117 (72–232) | 97% | Phoenix Gift does not work: 88%; no Robe of Runes: 90% | Likely win |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 23 (22–29) | 216 (160–290) | 100% | Magic Nullification stops the rods too: 77% | Likely win |
@@ -332,7 +332,7 @@ The first one applies to every Enlightened Philosopher, also to the [Legends wit
 
 ## Answers to the Lich
 
-**The question behind this study was whether any preparation, any Angel spell or any item turns the duel with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) around.** The answer: no. The former build of this page is ahead in 9% of the calculated runs, this one in 64%, but in the game he won [17 of 20](duel-score-sheet.md#the-duel-in-the-game). What decides is the silence: without it she would be ahead in 100% against the Sorcerer and in 99% against the Wizard.
+**The question behind this study was whether any preparation, any Angel spell or any item turns the duel with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) around.** The answer: no. The former build of this page is ahead in 9% of the calculated runs, this one in 64%, but in the game he won [19 of 20](duel-score-sheet.md#the-duel-in-the-game). What decides is the silence: without it she would be ahead in 100% against the Sorcerer and in 99% against the Wizard.
 
 What was tried, and whether he can use it as well. The percentages say how often **he** is ahead (Sorcerer / Wizard Lich); with her full kit it is 36% / 69%.
 

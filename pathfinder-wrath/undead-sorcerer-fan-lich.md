@@ -3,7 +3,7 @@
 The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
-- **Duels against [Fan Angel](angel-oracle-fan-angel.md) in the game,** both played by automatic rules made for this duel: he won 17 of 20, 3 were draws, she won none ([what was seen](duel-score-sheet.md#the-duel-in-the-game)).
+- **Duels against [Fan Angel](angel-oracle-fan-angel.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)).
 - **Not checked:** a duel against a player who pauses and chooses, and Tsunami against Incorporeal Form. The rest of the ranking is still a calculation.
 
 ## Which save to load
@@ -180,7 +180,7 @@ The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and th
 
 **Heroism, Greater** is the answer: immunity to fear, +4 on attacks, saves and skills, and 35 temporary HP for about 35 minutes. In this game it is not mind-affecting, so it works on undead from any caster, from a scroll and from a potion. His saves went from 30 to **34 each**.
 
-**Restore Undead works while Last Stand runs:** in the [duels against Fan Angel](mods/duel-test/README.md#results) it filled him from 1 to 452 HP. Your Phylactery was seen there too: the first hit that would have killed him filled him up, and Last Stand came only after that.
+**Restore Undead works while Last Stand runs:** in the first [duels against Fan Angel](mods/duel-test/README.md#dropped-duels) it filled him from 1 to 452 HP. Against her it is better to wait until Last Stand is over: he cannot die before that, and her next Storm would take the HP away again. Your Phylactery was seen there too: the first hit that would have killed him filled him up, and Last Stand came only after that.
 
 ### Still open
 
