@@ -37,7 +37,7 @@ All percentages are calculated: 400 to 500 simulated duels per pair, assumptions
 | Prepared casters | Every clone must memorize its own spells and make its own Selective or Quickened versions, then rest | Read; the same as for the Magus clones |
 | Spontaneous casters | Slots are there after a rest, nothing to memorize | Read |
 | Level-9 spells, metamagic | Nothing in the path or in Swarm Form or Swarm Feast blocks casting | Read; **seen in game** on 2026-12-22 |
-| Do they cast on their own | No. Only one personal ability without variants can be automatic, so every area spell is an order by hand | Read |
+| Do they cast on their own | No. Only one ability without variants can be automatic, a personal one or one aimed at an enemy, so every spell on a point is an order by hand. The mod [Wrath Tactics](mod-setup.md#wrath-tactics) can cast them by rules; it was not tried with a Swarm | Read |
 | Animal companions | Never multiplied: a clone counts as a pet itself, and the game gives a pet no pet | Read |
 | Last Stand | Each body has its own, once a day | Read in the save; **held in game** ([evidence](#new-evidence-from-the-combat-log)) |
 | Fiery Body with Swarm Form or Feast | Compatible: the Swarm buffs are not polymorphs | Read |

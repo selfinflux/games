@@ -2,14 +2,28 @@
 
 The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
-- **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs and one opening against four Unfair demons.
+- **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
 - **Not checked:** a duel against another player, and Tsunami against Incorporeal Form. The ranking is still a calculation.
 
 ## Which save to load
 
-**"Fan Lich READY Final"** (`Manual_40`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running. It is the latest **solo** save. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
+**"Fan Lich READY Wrath Tactics"** (`Manual_47`): rested, all gear on, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. It is the latest **solo** save. "Fan Lich READY Final" (`Manual_40`) is the same with the Artificial Intelligence on. With the five companions the latest is "Fan Lich Party READY" (`Manual_44`, [party page](lich-party.md#which-save-to-load)).
 
 ## How to play it
+
+### Automatic play
+
+**The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP.
+
+1. Load `Manual_47`, save to a new slot.
+2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
+3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
+4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest one.
+5. Against weak enemies click the `T` on his portrait: rules off, slots and rods saved.
+
+In two test fights against a Vavakia, two Coloxus Dominators and a Kalavakus Marauder all four died in 23 and 25 seconds of game time, without one spell ordered by hand. The rules, the tests and the way to put them back: [mods and their settings](mod-setup.md#wrath-tactics).
+
+The rest of this chapter is the play by hand. In a duel it is still useful for what the rules cannot judge, such as the moment for Incorporeal Form.
 
 ### Before a fight
 
@@ -68,13 +82,13 @@ Two full rounds deal about 2,220 to each enemy. The toughest one on 2026-12-23, 
 **Rules behind the steps**
 
 - **Look at the frame of the rod.** Bright means on. A rod stays on after the cast until its 3 charges are gone, and pressing its key while it is on switches it off.
-- **Only one rod can be on.** Switching one on switches the other one off.
+- **Only one rod can be on.** Switching one on switches the other one off. **Draven's Hat is not a rod for this rule:** with it and a Grandmaster's Rod on, the swift `2` dealt 456 instead of 313 ([seen on 2026-12-24](mod-setup.md#four-feasts-in-the-first-round)). It works for one spell a day.
 - **Click the ground, not the enemy.** A click on an enemy who wears Razmir's Mask sends the whole area back ([test](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and a click on any enemy easily becomes an ordinary attack order. Pressing the same key a second time stops the aiming, and the next click on the ground is then a move order.
 - **Slots.** After the buffs 7 slots of level 7 and 7 of level 8 are left. Rounds 1 to 3 use 6 and 3 of them, rounds 4 and 5 the last 4 of level 8.
 - **Deadly Magic lasts 5 rounds a day.** Switch it off before a heal or a buff.
 - **Temporary HP are replaced, not added up.** Each hit of Feast of Blood sets them to its own damage, even if they were higher before. The strongest Feast should come last if he is about to be hit.
 
-The damage numbers of round 1 were seen in game. The rounds after it are calculated from the game files and have not been played yet.
+The damage numbers of round 1 were seen in game, and on 2026-12-24 the three casts a round of the later rounds too, cast by the mod. This exact order of keys has not been played by hand after round 1.
 
 ### Why these three casts
 
@@ -114,6 +128,8 @@ The numbers in bold are the three casts of the opening. They follow from the tab
 1. Press `5`: **Deadly Magic off**.
 2. Press `4`: **Restore Undead**, without a click. It brings him and the skeleton to full HP.
 3. Press `5`: Deadly Magic on again, before the next Feast.
+
+The [rules](mod-setup.md#the-rules) do these three steps alone below 50% HP (tested: from 134 to 452 HP).
 
 The heal takes the place of one of the three casts. As the first spell of a round it is the free cast and works at once. Later in the round switch a Greater Quicken rod on before step 2: it uses a charge and makes the heal the swift cast, also at once (by the game files). Without that it takes 2 seconds. A Grandmaster's Rod that is on loses no charge to it.
 

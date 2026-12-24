@@ -2,7 +2,7 @@
 
 Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Edition*, checked against the game's own data files. **The measure that decides everything is a solo duel, one player against one player, in real time with pause.** Every complete guide has one natural level 1-20 progression: no retraining, no prerequisite bypasses. In the test game a mod (ToyBox) is used only to add items, never above the number of copies one playthrough gives.
 
-**Start here:** [Project requirements and game settings](pathfinder-wrath/requirements-and-settings.md) lists what this repo is for, the item, save and repo rules, and the settings of the test game.
+**Start here:** [Project requirements and game settings](pathfinder-wrath/requirements-and-settings.md) lists what this repo is for, the item, save and repo rules, and the settings of the test game. [Mods and their settings](pathfinder-wrath/mod-setup.md) says how each mod is set up, with copies of the settings files.
 
 **The strongest duel build:** [Undead Sorcerer / Lich](pathfinder-wrath/undead-sorcerer-lich.md), first of eight in the [duel score sheet](pathfinder-wrath/duel-score-sheet.md). The result is calculated from the game files; nobody has played a duel yet. His spells were tested in game with the character [Fan Lich](pathfinder-wrath/undead-sorcerer-fan-lich.md), whose page has the save, how to play him, and all picks, gear, spells and buffs. For the campaign, [his party](pathfinder-wrath/lich-party.md) lists the five companions with gear, spells, buffs, how to play them and one won test fight.
 

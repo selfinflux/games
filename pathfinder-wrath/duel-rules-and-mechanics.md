@@ -86,7 +86,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Metamagic feats and casting time:** a prepared caster and an Arcanist cast such a spell at normal speed. For a Sorcerer or an Oracle it becomes a full-round spell, unless it is the mask's free spell or a quickened one.
 - One cast cannot be both the mask's free spell and a quickened spell. A masked caster with a rod therefore gets three spells per round: free, swift and standard.
 - **Greater Aeon's Bane** turns any standard ability that is not physical into a move-type one, full-round summons included: 2 seconds instead of 6 (by the code).
-- **Automatic abilities.** A right-click makes a unit use one personal ability, such as Arcane Accuracy, by itself every round, on its swift action. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
+- **Automatic abilities.** A right-click makes a unit use one ability without variants by itself before its attacks: a personal one, such as Arcane Accuracy, every round on its swift action, or one that is aimed at an enemy (by the code; only the personal kind was tested). It runs through the game's own Artificial Intelligence, so it stops when that is switched off and no attack is ordered. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
 
 ## Razmir's Mask and Spell Turning
 

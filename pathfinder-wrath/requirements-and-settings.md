@@ -1,6 +1,6 @@
 # Project requirements and game settings
 
-What the owner of this repo asked for, and the settings of the test game. Read this page first; when another page disagrees with it, this page wins. Last updated 2026-12-22.
+What the owner of this repo asked for, and the settings of the test game. Read this page first; when another page disagrees with it, this page wins. Last updated 2026-12-24.
 
 ## Requirements
 
@@ -26,11 +26,11 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)) **"Fan Lich READY Final"** for the Lich alone ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)) and **"Fan Lich Party READY"** for the Lich with five companions ([its save](lich-party.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). They are now **"Fan Swarm READY Auto Arcane Accuracy"** for the Sword Saint, **"Fan Diviner READY Final Hotkeys 123"** for the Diviner ([its save](swarm-diviner.md#which-save-to-load)) **"Fan Lich READY Wrath Tactics"** for the Lich alone ([its save](undead-sorcerer-fan-lich.md#which-save-to-load)) and **"Fan Lich Party READY"** for the Lich with five companions ([its save](lich-party.md#which-save-to-load)); when the setup changes, make a new one and say which save is the latest.
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. On 2026-12-22 the owner asked for all useless ones to go; only the latest ready save of each character was kept ([save in use](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)).
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
-- **Mods:** keep the used ones up to date and remove those that are not needed.
+- **Mods:** keep the used ones up to date and remove those that are not needed. Their exact settings are written down in [mods and their settings](mod-setup.md), with copies of the settings files (asked on 2026-12-24).
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
 
 ### Repo
@@ -51,18 +51,18 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Mods installed
 
-Read from the game's `Mods` folder and compared with the authors' newest releases on 2026-12-22. Unity Mod Manager is 0.32.4. An update takes effect after a restart of the game.
+**How each one is set up: [mods and their settings](mod-setup.md).** Read from the game's `Mods` folder; ToyBox, Buff It 2 The Limit and Puzzle Skip were compared with the authors' newest releases on 2026-12-22. Unity Mod Manager is 0.32.4. An update takes effect after a restart of the game.
 
 | Mod | Version | State | Used here for |
 |---|---|---|---|
 | ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
-| Buff It 2 The Limit | **1.22.3, the newest** (updated from 1.21.1) | Enabled | The two buff buttons before a fight |
-| ~~Wrath Tactics~~ | 1.40.0 | **Removed** to the Recycle Bin | It plays companions by rules. Here all six bodies get one target by hand, and by its manual an attack ordered by hand holds back its swift rules, so it would not add Arcane Accuracy either; the game's own right-click automatic does that. Its saved rules belonged to two campaigns that have no save left |
+| Buff It 2 The Limit | **1.22.3, the newest** (updated from 1.21.1) | Enabled | The buff buttons before a fight |
+| Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
 
-After the update of Buff It 2 The Limit its files were compared with the downloaded release and its settings with their state before: all equal. **Not yet checked:** a start of the game with the new version. The game was running during the removals, so 4 cache and log files of Wrath Tactics (3) and Hansen Equipment Manager (1) could not be removed; both leftover folders went to the Recycle Bin later the same day.
+After the update of Buff It 2 The Limit its files were compared with the downloaded release and its settings with their state before: all equal. Since then the game has started with the new version, and both buttons worked in the tests of 2026-12-24. The game was running during the removals, so 4 cache and log files of Wrath Tactics (3) and Hansen Equipment Manager (1) could not be removed; both leftover folders went to the Recycle Bin later the same day.
 
 **Other mods:** none is needed. Two are useful but optional: **ModFinder**, a separate program that shows and installs updates for mods, and **Quick Cast**, a movable panel for casting spells from all bodies. Do not add Tabletop Tweaks or other rule and bug-fix mods to this character: they change feats, stacking and items, so the numbers here would no longer hold, and some can no longer be removed from a save.
 

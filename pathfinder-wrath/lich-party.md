@@ -13,7 +13,7 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 
 **"Fan Lich Party READY"** (`Manual_44`): Inevitable Excess, Unfair, Threshold camp. Rested, all gear on, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running. Press **Important Buffs** first.
 
-For a solo duel load "Fan Lich READY Final" (`Manual_40`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
+For a solo duel load "Fan Lich READY Wrath Tactics" (`Manual_47`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
 ## The answer: four undead and one living archer
 
@@ -247,6 +247,8 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 3. **Normal Buffs** right before contact, with everybody close together, so that Haste reaches all.
 
 ### In a fight
+
+**The main character can play alone here too.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) belong to the playthrough and run in this save for him only. Select him alone and switch his Artificial Intelligence off first, because it is on in `Manual_44`; or click the `T` on his portrait to play him by hand. The rules heal only by **his** HP, so Restore Undead for a companion is still an order by hand. Not tested with the party.
 
 Pause (Space) as soon as somebody can act.
 
