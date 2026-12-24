@@ -48,6 +48,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | Difficulty | Unfair preset: damage to party ×2.0, number of enemies Increased, additional enemy behaviors on, critical hits Normal, Death's Door off, dead companions rise after combat off, auto level-up off, retrain off ([full list](swarm-sword-saint-ie-character-plan.md#difficulty-and-save)) |
 | Crusade | Automode on (locked in this campaign) |
 | Combat | Real time with pause; turn-based mode off |
+| Graphics | **V-Sync off** (Options, Graphics; since 2026-12-24). With V-Sync on, on the 240 Hz screen in a borderless window, the game ran at 0.23 to 0.33 of normal speed; switched off, at about 0.97, measured in the camp for 40 seconds. If fights feel like slow motion, look here first |
 
 ### Mods installed
 
