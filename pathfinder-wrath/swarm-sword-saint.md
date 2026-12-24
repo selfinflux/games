@@ -126,7 +126,7 @@ What it stops, by the code (read again on 2026-12-22, not seen in game):
 | The areas of Stinking Cloud and Acid Fog, which the buff names | Bursts around their caster (Zero State, Holy Word and its relatives), because the caster counts as their target |
 | | Other lingering areas, breath weapons, supernatural abilities, weapons, Swarm Feast |
 
-An earlier version of this page said that "SR: no" abilities get through. That rule (`UnitPartSpellResistance`, type `Simple`) belongs to other immunities; the buff uses the type `AllSpells`, which asks only whether the ability is a spell. In a duel it pays off against the Angel only: against the other casters the lost buffs cost more than the immunity brings ([check](duel-score-sheet.md#other-checks)).
+An earlier version of this page said that "SR: no" abilities get through. That rule (`UnitPartSpellResistance`, type `Simple`) belongs to other immunities; the buff uses the type `AllSpells`, which asks only whether the ability is a spell. In a duel it pays off against the Angel only, and there it buys time, not the duel: against the other casters the lost buffs cost more than the immunity brings ([check](duel-score-sheet.md#other-checks)).
 
 ## Clones and equipment
 
@@ -301,7 +301,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 54 s | 25 s | Likely loss: ahead in 3% of the runs, in a whole circle in 13% |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 112 s | 25 s | Clear loss, in every stance |
-| [Angel Oracle](angel-oracle.md) | 234 s | 23 s | Likely loss. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 73% of the runs |
+| [Angel Oracle](angel-oracle.md) | 229 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 18% of the runs |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 20 s | 30 s | Likely win: ahead in 97% of the runs, with the smaller kit in 68%, side by side in 63% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
@@ -309,7 +309,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 37 s | Clear win |
 
 - **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. In a half circle it catches one or two bodies, but one Feast empties a body and the next one after its Last Stand ends it, and he casts three in the first seconds. Spreading out gains 6 seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
-- **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells kill any body within 40 feet of her that fails a Will save, so attack from the full 50 feet.
+- **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells are bursts around her, so they pass it: they kill any body within 40 feet of her that fails a Will save. Attack from the full 50 feet.
 - **Gold Dragon.** Dragon Pride takes 10 hits, and 28 swings a round use it up in about 5 seconds. Side by side his storms empty the bodies within 23 seconds and the duel is close; in a half circle he needs 30. With Inspirational Leader he acts before two or three of the clones, so place them before contact and do not split targets.
 - **Aeon.** Do not cluster inside one Zero State burst: it strips spell buffs, not class features, Swarm size or items. While Edict of Invulnerability is up, only force and energy damage counts.
 - **Trickster Sword Saint.** Trick Fate improves his rolls, not yours, and does not get him past your weapon protection; his Bane of Spirit or a Swarmbane Clasp would. The main's Cloth of Heavy Fortification negates 75% of his critical hits; there is only one copy, so the clones have none.

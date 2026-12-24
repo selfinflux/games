@@ -6,11 +6,13 @@
 // Usage: node kill-clock.js [runs] [only=Build] [check ...]      e.g. node kill-clock.js 1000 no-regeneration
 //        only=Sorcerer-Angel runs a single pair with the same rolls as in the whole table, so pairs can run side by side.
 //        armor=Angel,Dragon,Carrion is the default: who wears the Living Fortress (one copy a playthrough, so only the main character).
+//        In Carrion Form it does nothing: the game switches the armor slot off.
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
 //        guests prints the guests against the whole field instead of the table: nine Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleSaint,
 //        LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
 //        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
+//        angels prints the other ways to build an Angel (angel-oracle.md) against the whole field. only=AngelUndead-Sorcerer runs one of these pairs.
 //        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
@@ -36,16 +38,21 @@
 //                             no-pet            the Skeletal Champion does nothing and does not count
 //                             no-heighten       the Sorcerer without Heighten Spell: his slots of levels 9 and 10 cannot hold Feasts and Restore Undead
 //                             no-apotheosis     damage can stop the Sorcerer's standard casts
+//                             silence=N         a Lich renews his silence while N seconds or less of the old one are left: 12 against an Angel (his best timing), 1 against everybody else
+//                             silence-ends      the silence ends with a death, as this clock counted until 2026-12-24. In the game it stays and runs on
+//                             lichfirst=N       the Sorcerer rolls d20 + N for initiative instead of d20 + 24
 //                             intelligence-lich the Wizard Lich as his guide had him before: INT first, 252 HP
 //                             runes-hit         Explosive Runes always hit (otherwise 1 in 2, because they go off 2 seconds after the cast)
 //                             runes-miss        Explosive Runes never hit
 //         about the others    no-pride          the Gold Dragon without Dragon Pride
 //                             late-dragon       the Gold Dragon without Inspirational Leader: he acts after the Wizard Lich
-//                             no-form           the undead Gold Dragon stays out of Carrion Form
+//                             no-form           the undead Gold Dragon and the undead Angels stay out of Carrion Form
 //                             no-kill-words     the Angel's Word spells do not kill
 //                             no-phoenix        the Angel's Phoenix Gift does not work
 //                             no-rebirth        the Angel, and a Legend with Oracle 20, does not come back 1 round after the death
-//                             radiant-ground    the Angel stands in her own Radiant Ground from the start
+//                             no-war-sight      the Angel rolls one die for initiative instead of the best of three
+//                             no-robe           an Angel without the Robe of Runes (+2 DC for 2 rounds and 1 slot back, twice)
+//                             no-night-flash    the Angel holds the Word weapons from the start against the Wizard Lich too
 //                             no-zero-state     the Aeon casts no Zero State
 //         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
 //                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound
@@ -61,6 +68,7 @@ const args = process.argv.slice(2);
 const RUNS = +(args.find(a => /^\d+$/.test(a)) || 1000);
 const ONLY = (args.find(a => a.startsWith('only=')) || '').slice(5);
 const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor|swarm)=/.test(a)));
+const option = (name, otherwise) => +((args.find(a => a.startsWith(name + '=')) || '=' + otherwise).split('=')[1]);
 const ARMOR = new Set((args.find(a => a.startsWith('armor=')) || 'armor=Angel,Dragon,Carrion').slice(6).split(','));
 const STANCE = (args.find(a => a.startsWith('swarm=')) || 'swarm=half').slice(6);
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
@@ -71,6 +79,7 @@ const seed = text => { state = 0; for (const c of text) state = (Math.imul(state
 const rnd = () => { state = (state + 0x6D2B79F5) | 0; let x = Math.imul(state ^ (state >>> 15), 1 | state); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
 const between = (a, b) => a + (b - a) * rnd();
 const d20 = () => 1 + Math.floor(rnd() * 20);
+const best = rolls => { let r = 0; while (rolls-- > 0) r = Math.max(r, d20()); return r; };
 const d3 = () => 1 + Math.floor(rnd() * 3);
 const spread = () => between(1 - SPREAD, 1 + SPREAD);
 
@@ -87,22 +96,45 @@ const ONE = CHECK.has('one-spell'), PLAIN = CHECK.has('plain-feasts'), LAWFUL = 
 // waves (prepared Tsunamis; the Sorcerer uses his slots of level 9, and those of level 10 for heightened free ones), runes (Explosive Runes in slots of level 3 to 6) and slows (quickened by Draven's Hat, only to carry the silence)
 // formEnds: Incorporeal Form lasts 20 rounds, once a day, and is cast about 8 seconds before the start. The Angel's Sun Form lasts 33 rounds and can be cast again.
 const LICH = { undead: true, evil: true, lich: true, noNegative: true, noFire: true, noCritical: true, evasion: true, trueSeeing: true, drW: 10, drO: 10, images: 8, phylactery: !CHECK.has('no-phylactery'), gm: GM, rods: QUICK + 1, deadly: CHECK.has('no-silence') ? 0 : 5 };
+// An Angel. dice: Storm of Justice, plus 2 maximized dice from the Sword of Heaven and, against undead, half of the whole hit again (Abolish Undeath).
+// s8: slots for Bolstered Storms, s9: for Bolstered and Empowered Storms or Persistent Words, words: Word spells in slots of level 7.
+// wordDC: Will DC 42 plus the 5 points that Piercing Rays and the aura of the halo take off the enemy's save. kills: caster level 30 or more.
+// Initiative 46 + the best of three d20 (War Sight); nightFlash: against the Wizard Lich she opens with the estoc Night Flash (+5) and changes to the Word weapons, a move action of 2 seconds.
+const HOLY = { noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, trueSeeing: true, gm: GM, rods: QUICK, healing: 160 };
+const angel = changes => ({ ...HOLY, init: 46 + best(CHECK.has('no-war-sight') ? 1 : 3), nightFlash: !CHECK.has('no-night-flash'), hp: 343, temp: 11, sv: { F: 50, R: 51, W: 53 }, ac: 57, spontaneous: true, dice: 33, s8: 7, s9: 6, words: 7, wordDC: 47, robe: 2, kills: true, heals: 6, potions: 6, phoenix: true, renewals: 2, rebirth: true, concentration: [41, 8], ...changes });
+// The same path from a class whose spellbook does not merge: a book of its own, caster level 20, 4 slots of each level and 2 of level 10, no Word that kills
+const ownBook = changes => angel({ nightFlash: false, spontaneous: false, dice: 23, s8: 4, s9: 3, words: 4, wordDC: 34, kills: false, heals: 4, renewals: 1, rebirth: false, concentration: [28, 8], ...changes });
 const MAIN = {
   // AC, saves and temporary HP were read in game on 2026-12-22, less the Accord of Balance
-  Sorcerer: () => ({ ...LICH, init: 24 + d20(), hp: 412, temp: 79, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 58 : 64, sv: { F: 33, R: 33, W: 33 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 11, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
+  Sorcerer: () => ({ ...LICH, init: option('lichfirst', 24) + d20(), hp: 412, temp: 79, spontaneous: true, incorporeal: !CHECK.has('no-incorporeal'), formEnds: 112, ac: CHECK.has('no-incorporeal') ? 58 : 64, sv: { F: 33, R: 33, W: 33 }, rollReflexTwice: true, rollWillTwice: true, s7: 8, s8: 7, s9: 5, s10: 3, runes: 11, slows: 4, waveDC: 39, cl: 38, concentration: CHECK.has('no-apotheosis') ? [51, 7] : null }),
   Lich: () => (CHECK.has('intelligence-lich')
     ? { ...LICH, init: 61, hp: 252, temp: 72, ac: 47, sv: { F: 24, R: 25, W: 26 }, restores: 2, s7: 5, s8: 6, s9: 4, s10: 4, waves: 1, runes: 10, slows: 2, waveDC: 36, cl: 36, concentration: [50, 8] }
     : { ...LICH, init: 67, hp: 412, temp: 76, ac: 48, sv: { F: 30, R: 27, W: 28 }, rollReflexTwice: true, rollWillTwice: true, restores: CHECK.has('one-restore') ? 1 : 2, s7: 4, s8: 4, s9: 3, s10: 3, waves: 1, runes: 10, slows: 2, waveDC: 33, cl: 38, concentration: [47, 8] }),
-  Angel: () => ({ init: 9 + d20(), hp: 353, heal: CHECK.has('radiant-ground') ? 56 : 0, noNegative: true, incorporeal: true, displaced: true, evasion: true, drW: 5, drO: 5, resist: { holy: 10, unholy: 10, divine: 10, force: 10, fire: 50, sonic: 30 }, fortification: 0.75, sv: { F: 49, R: 46, W: 51 }, ac: 57, trueSeeing: true, phoenix: !CHECK.has('no-phoenix'), rebirth: !CHECK.has('no-rebirth'), renewals: CHECK.has('no-phoenix') ? 0 : 2, storms: 8, words: 8, persistent: 5, heals: 6, potions: 6, gm: GM, rods: QUICK, concentration: [44, 8] }),
+  Angel: () => angel({}),
   Azata: () => ({ init: 4 + d20(), hp: 314, heal: 45, regeneration: !CHECK.has('no-regeneration'), songEnds: between(45, 58), refills: 8, noNegative: true, drW: 5, drO: 15, areaTaken: 0.5, fortification: 0.75, sv: { F: 41, R: 34, W: 38 }, rollTwice: true, ac: 42, trueSeeing: true, walk: 2.2, layOnHands: 19 }),
   Swarm: () => ({ init: 78, hp: CHECK.has('small-kit') ? 388 : 428, heal: 20, swarm: true, evil: true, areaTaken: 1.5, fortification: 0.75, evasion: true, noNegative: !CHECK.has('no-death-ward'), sv: { F: 38, R: 41, W: 43 }, ac: 54, trueSeeing: true, images: 4, attacks: 4, damage: 41 }),
   Dragon: () => ({ init: CHECK.has('late-dragon') ? 66 : 72, hp: 395, temp: 20, noNegative: true, noFire: true, noCritical: true, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 8, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 4, caustics: 4, potions: 6, gm: GM }),
   Aeon: () => ({ init: 65, hp: 352, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 21, R: 28, W: 26 }, evasion: true, ac: 49, novas: 3, zeroStates: CHECK.has('no-zero-state') ? 0 : 2, sevens: 2, tsunamis: 3, potions: 6, rods: QUICK + 1, gm: GM, trueSeeing: true, concentration: [40, 9] }),
-  // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3: against a Lich he fights in Carrion Form, undead and a swarm
+  // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3: against a Lich he fights in Carrion Form, undead and a swarm, without the effect of his armor
   Carrion: () => ({ init: 60 + d20(), hp: 395, temp: 20, evil: true, noNegative: true, noFire: true, noAcid: true, fortification: 0.75, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 5, sv: { F: 30, R: 30, W: 30 }, evasion: true, ac: 47, storms: 2, meteors: 0, caustics: 0, potions: 6, gm: GM }),
   Diviner: () => diviner(DIVINERS[0]),
   Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
 };
+// The other ways to build an Angel, compared in angel-oracle.md. Rough inputs, at the upper end of what the rules allow
+const OTHER_ANGELS = {
+  AngelAasimar: () => angel({ init: 43 + best(3), hp: 363, sv: { F: 50, R: 49, W: 52 } }), // the same Oracle as an Aasimar (Idyllkin): 20 HP more, 3 initiative less
+  AngelNature: () => angel({ init: 9 + d20(), nightFlash: false, hp: 353, sv: { F: 52, R: 49, W: 54 }, s9: 5, wordDC: 44, robe: 0, concentration: [44, 8], noEmpower: true }), // the former build of the page: Nature mystery, Sin Mage's Staff, no initiative gear
+  AngelPlain: () => angel({ sv: { F: 39, R: 40, W: 42 }, rebirth: false }), // another Oracle archetype: no return from death, Charisma only once on saves
+  AngelPriest: () => angel({ init: 51 + d20(), sv: { F: 39, R: 32, W: 43 }, spontaneous: false, dice: 29, s8: 5, s9: 4, words: 6, heals: 5, rebirth: false, concentration: [39, 8] }), // Cleric 18 / Inquisitor 2: Wisdom to initiative, prepared, caster level 28, 30 with Spell Specialization for the Word
+  AngelDruid: () => angel({ init: 40 + d20(), sv: { F: 35, R: 29, W: 39 }, spontaneous: false, s8: 5, s9: 4, words: 0, heals: 5, rebirth: false, concentration: [41, 8] }), // Druid or Shaman 20: no Word spells on the list
+  AngelUndeadOracle: () => angel({ init: 41 + best(2), nightFlash: false, hp: 354, evil: true, carrion: true, sv: { F: 32, R: 33, W: 29 }, dice: 23, kills: false, phoenix: false, renewals: 0, rebirth: false, concentration: [31, 8], forms: 1 }), // Slayer (Bloodseeker) 10 / Oracle 10, merged: caster level 20, no slots of level 10
+  AngelUndead: () => ownBook({ init: 60 + d20(), hp: 351, evil: true, carrion: true, sv: { F: 34, R: 32, W: 29 } }), // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3
+  AngelWizard: () => ownBook({ init: 72, hp: 322, images: 8, sv: { F: 27, R: 28, W: 30 }, ac: 49, dice: 26, arcane: 12 }), // Divination Wizard 20
+  AngelPaladin: () => ownBook({ init: 37 + d20(), hp: 384, sv: { F: 45, R: 38, W: 42 }, weapon: 'melee', walk: 2.2, layOnHands: 19 }), // Paladin 20 with a two-handed weapon
+  AngelArcher: () => ownBook({ init: 43 + d20(), hp: 344, sv: { F: 43, R: 43, W: 40 }, weapon: 'bow', layOnHands: 19 }), // Paladin (Divine Hunter) 20 with a bow
+};
+const ANGELS = ['Angel', ...Object.keys(OTHER_ANGELS)];
+const lawfulGood = foe => foe.build === 'Dragon' || (ANGELS.includes(foe.build) && !foe.main.evil); // no smite against them
 // Guests: candidates without a seat in the field, with estimated inputs at the upper end of what the rules allow. One that loses here loses with an exact build too.
 // A Legend has 40 character levels, but 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells and no
 // second life, except the Final Revelation of an Enlightened Philosopher (Oracle 20), a class feature: back once, 1 round after the death, with full HP and without buffs.
@@ -141,8 +173,8 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { Sorcerer: 2, Lich: 3, Angel: 4, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
-const CASTERS = ['Sorcerer', 'Lich', 'Angel', 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
+const SUMMONS = { ...Object.fromEntries(ANGELS.map(n => [n, 4])), Sorcerer: 2, Lich: 3, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
+const CASTERS = ['Sorcerer', 'Lich', ...ANGELS.filter(n => n !== 'AngelPaladin'), 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
 const ORACLES = ['LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint'];
 const ARCHERS = ['LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin'];
 const MELEE = ['Azata', 'Trickster', 'Swarm', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
@@ -157,12 +189,12 @@ const NEAR = {
 }[STANCE];
 
 // The chance that Domain of the Hungry Flesh trips (d20 + 46 against the target's combat maneuver defense, estimated)
-const TRIPPED = { Angel: 0.6, Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
+const TRIPPED = { ...Object.fromEntries(ANGELS.map(n => [n, 0.6])), Dragon: 0.95, Aeon: 0.8, Trickster: 0.4 };
 
 // Living Fortress, +5 full plate: 25% less damage of every kind, DR 10/— on top of other DR, heavy fortification. What it costs each wearer:
 // ac: Dexterity counts for 1 point at most, no Canny Defense, full plate instead of Bracers of Armor or Archmage Armor. saves: the Haramaki of Divine Guidance goes.
 // fails: 35% of the spells from an arcane class book are lost, slot and action included. Divine spells and those of a separate mythic book (Dragon, Aeon, Trickster) do not fail; neither does a breath.
-const WEARING = { Angel: { ac: -4 }, Dragon: { ac: -7, fails: true }, Carrion: { ac: -14 }, Swarm: { ac: -16, saves: -4 }, Diviner: { saves: -4, fails: true }, Aeon: { ac: -7, fails: true }, Trickster: { ac: -14 }, Sorcerer: { ac: -7, fails: true }, Lich: { ac: -7, fails: true } };
+const WEARING = { ...Object.fromEntries(ANGELS.filter(n => n !== 'AngelWizard').map(n => [n, { ac: -4 }])), Dragon: { ac: -7, fails: true }, Carrion: { ac: -14 }, Swarm: { ac: -16, saves: -4 }, Diviner: { saves: -4, fails: true }, Aeon: { ac: -7, fails: true }, Trickster: { ac: -14 }, Sorcerer: { ac: -7, fails: true }, Lich: { ac: -7, fails: true } };
 const ARMORED_GUESTS = ['LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
 const fizzles = b => b.fails && rnd() < 0.35;
 
@@ -187,7 +219,7 @@ function die(u, t) {
 
 function settle(u, t) {
   if (u.dead) return;
-  if (u.away) { if (t < u.guardEnds) return; u.away = false; u.hp = u.max; u.silenced = 0; return; }
+  if (u.away) { if (t < u.guardEnds) return; u.away = false; u.hp = u.max; if (CHECK.has('silence-ends')) u.silenced = 0; return; } // the silence is a buff that stays on the dead and runs on
   if (u.lastStand === 'ready' && u.hp < 0.05 * u.max) { u.lastStand = 'active'; u.guardEnds = t + 12; u.hp = Math.max(u.hp, 1); return; }
   if (u.lastStand === 'active') { if (t < u.guardEnds) { u.hp = Math.max(u.hp, 1); return; } u.lastStand = 'used'; }
   if (u.hp <= 0 && u.phoenix) { u.phoenix = false; u.hp = u.max; return; }
@@ -237,10 +269,11 @@ function hurt(u, amount, how, t) {
 
 // ---------- one duel ----------
 function side(build) {
-  const main = { build, main: true, ...(MAIN[build] || GUESTS[build])() };
+  const main = { build, main: true, ...(MAIN[build] || OTHER_ANGELS[build] || GUESTS[build])() };
+  if (ANGELS.includes(build)) { if (CHECK.has('no-phoenix')) Object.assign(main, { phoenix: false, renewals: 0 }); if (CHECK.has('no-rebirth')) main.rebirth = false; if (CHECK.has('no-robe')) main.robe = 0; }
   if (GUESTS[build]) { main.hp *= MORE_HP; main.fortress = ARMORED_GUESTS.includes(build) && !ARMOR.has('none'); }
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
-  if (ARMOR.has(build) && WEARING[build]) {
+  if (ARMOR.has(OTHER_ANGELS[build] ? 'Angel' : build) && WEARING[build]) {
     const { ac = 0, saves = 0, fails = false } = WEARING[build];
     Object.assign(main, { fortress: true, fails, ac: main.ac + ac });
     for (const s in main.sv) main.sv[s] += saves;
@@ -252,7 +285,7 @@ function side(build) {
   if (build === 'Diviner') for (const row of DIVINERS.slice(1)) bodies.push({ build, ...diviner(row) });
   if (PET[build] && !CHECK.has('no-pet')) bodies.push({ build, pet: true, ...PETS[PET[build]]() });
   for (const b of bodies) {
-    b.hp *= spread(); b.max = b.hp; b.ac += Math.round(between(-3, 3));
+    b.hp0 = b.hp; b.hp *= spread(); b.max = b.hp; b.ac += Math.round(between(-3, 3));
     Object.assign(b, { lastStand: b.pet ? 'none' : 'ready', queue: [], round: 0, tick: 0, inPit: 0, edict: 0, trickFate: b.trickFate || 0, suppressed: 0, silenced: 0 });
   }
   for (const s in main.sv) main.sv[s] += Math.round(between(-3, 3));
@@ -266,11 +299,17 @@ function duel(first, second) {
   for (const [me, foe] of [[X, Y], [Y, X]]) {
     me.foe = foe;
     for (const b of me.bodies) { b.side = me; order.push([b.init + rnd() * 0.5, b]); }
-    for (let i = 0; i < SUMMONS[me.build]; i++) order.push([me.main.init + between(-0.5, 0.5), null]);
+    for (let i = 0; i < SUMMONS[me.build]; i++) order.push([me.main.init + between(-0.5, 0.5), null, me]);
     // Magic Nullification: immune to spells, but its own spell buffs (True Seeing, Death Ward) are gone
-    if (me.build === 'Swarm' && !CHECK.has('no-nullification') && (foe.build === 'Angel' || (CHECK.has('nullification') && CASTERS.includes(foe.build)))) for (const b of me.bodies) Object.assign(b, { nullified: true, trueSeeing: false, images: 0, noNegative: false });
+    if (me.build === 'Swarm' && !CHECK.has('no-nullification') && (ANGELS.includes(foe.build) || (CHECK.has('nullification') && CASTERS.includes(foe.build)))) for (const b of me.bodies) Object.assign(b, { nullified: true, trueSeeing: false, images: 0, noNegative: false });
   }
-  for (const me of [X, Y]) if (['Carrion', 'LegendPriest', 'LegendSorcerer'].includes(me.build) && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, potions: 0 });
+  for (const me of [X, Y]) if (['Carrion', 'LegendPriest', 'LegendSorcerer'].includes(me.build) && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, fortress: false, potions: 0 });
+  for (const me of [X, Y]) {
+    const m = me.main;
+    // Carrion Form of an undead Angel: undead and a swarm. Armor, weapon and staff do nothing in it; Sun Form goes on. HP from Charisma instead of Constitution
+    if (m.carrion && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) { const more = (m.build === 'AngelUndeadOracle' ? 434 : 310) / m.hp0; m.hp *= more; m.max = m.hp; Object.assign(m, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, fortress: false, potions: 0, carrionEnds: 112, formEnds: 130 }); }
+    if (m.nightFlash && me.foe.build === 'Lich') { m.init += 5; m.changes = true; for (const o of order) if (o[1] === m || (!o[1] && o[2] === me)) o[0] += 5; }
+  }
   // Start delay by place in the order: 1 + 5k / (N - 1) seconds
   order.sort((p, q) => q[0] - p[0]).forEach(([, b], k) => { if (b) { const s = 1 + 5 * k / (order.length - 1); Object.assign(b, { start: s, standard: s, swift: s, free: s, move: s }); } });
   const units = [...X.bodies, ...Y.bodies], supernovas = [], domains = [];
@@ -321,7 +360,7 @@ function duel(first, second) {
     const deadly = me.main.deadlyUntil > t && (alive.some(b => b.nullified) || 2 * alive.filter(b => b.silenced < t + 12).length >= alive.length);
     for (const b of me.foe.bodies) {
       if (b.dead || (b !== target && rnd() > (b.pet || target.pet ? 0.3 : NEAR[radius]))) continue;
-      if (deadly) b.silenced = t + 6 * d3();
+      if (deadly && !b.away) b.silenced = t + 6 * d3();
       if (b.nullified && !breath && !(gm && !CHECK.has('rods-blocked')) && !deadly) continue;
       const saved = kind && save(b, kind, dc, t);
       let damage = saved ? (b.evasion && kind === 'R' ? 0 : half) : full;
@@ -343,12 +382,17 @@ function duel(first, second) {
     const ramp = Math.min(10, 2 * b.round); // Unrelenting Assault
     let hit, damage, force = 0, type = 'physical', lawful = false, critChance, critTimes;
     if (me.build === 'Azata') {
-      const smite = !['Dragon', 'Angel'].includes(foe.build), bonus = (smite ? [54, 54, 54, 49, 44, 39] : [43, 43, 43, 38, 33, 28])[number - 1];
+      const smite = !lawfulGood(foe), bonus = (smite ? [54, 54, 54, 49, 44, 39] : [43, 43, 43, 38, 33, 28])[number - 1];
       const r = d20(), ac = SWARMS.includes(foe.build) && !target.main ? target.ac - 8 : target.ac; // Brilliant Energy against clones
       hit = r === 20 || (r !== 1 && r + bonus >= ac);
       damage = (smite ? 90 : 67) + ramp; type = b.joyOfLife > t ? 'holy' : 'physical'; critChance = 0.2; critTimes = 2;
+    } else if (b.weapon) {
+      const smite = !lawfulGood(foe) && foe.main.evil, bow = b.weapon === 'bow', off = [0, 0, 0, 0, ...(bow ? [0] : []), 5, 10, 15][number - 1];
+      const r = d20(), marked = target.ac - 6; // the aura of the halo and Guide the Faithful
+      hit = r === 20 || (r !== 1 && r + (bow ? (smite ? 52 : 46) : smite ? 54 : 43) - off >= marked);
+      damage = ((bow ? (smite ? 41 : 24) : smite ? 90 : 67) + ramp) * (target.undead ? 1.5 : 1); type = 'holy'; critChance = 0.2; critTimes = 2; lawful = LAWFUL;
     } else if (GUESTS[me.build]) {
-      const smite = !['Dragon', 'Angel'].includes(foe.build) && (!me.main.oracle || me.main.smites);
+      const smite = !lawfulGood(foe) && (!me.main.oracle || me.main.smites);
       hit = rnd() < (target.swarm && ARCHERS.includes(me.build) ? 0.47 : 0.93); // Swarm That Walks: half of the shots miss
       damage = (me.build === 'LegendPriest' ? 75 : smite ? 100 : 78) + ramp; critChance = 0.3; critTimes = 2.5; lawful = LAWFUL;
       if (target.incorporeal) type = 'holy'; // ghost touch: full damage
@@ -372,12 +416,13 @@ function duel(first, second) {
   const fullAttack = (b, attacks) => { b.standard = t + 6; for (let i = 1; i <= attacks; i++) b.queue.push([t + i * 6 / attacks, i]); b.round++; };
 
   // ---------- what each build orders ----------
+  const renew = foe => option('silence', ANGELS.includes(foe.build) ? 12 : 1); // an early renewal closes the gaps in which an Angel could cast
   function lich(b) {
     const me = b.side, foe = me.foe, x = focus(foe), left = guarded(b, t) ? b.guardEnds - t : 0, canRestore = !CHECK.has('no-restore');
     const dice = b.cl * 3.5, most = b.cl * 6, bolster = 2 * b.cl;
     // Deadly Magic: 1 round at a time, renewed when the silence runs out
     const silence = () => {
-      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : ['Angel', 'Aeon', 'Trickster', ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + 1 : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
+      const wanted = ['Dragon', 'Carrion'].includes(foe.build) ? true : [...ANGELS, 'Aeon', 'Trickster', ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter', ...LICHES].includes(foe.build) ? foe.main.silenced <= t + renew(foe) : foe.build === 'Azata' ? t > 30 && x.silenced <= t + 1 : foe.build === 'Diviner' ? foe.bodies.some(u => !u.dead && !(u.silenced > t + 1)) : x.nullified;
       if (b.deadly > 0 && !(b.deadlyUntil > t) && wanted) { b.deadly--; b.deadlyUntil = t + 6; }
     };
     // Feast of Blood: the strongest version this action allows. A spontaneous caster gets metamagic only into free and quickened casts.
@@ -432,7 +477,7 @@ function duel(first, second) {
       else if (trippable(foe.main) && isOpen(x) && !b.opened && b.s8 > 0) { b.opened = true; b.s8--; b.free = t + 6; domains.push({ me, next: t, first: true }); }
       else if ((!left || left > 6.5) && (worthIt || (strip && x.guardEnds - t > 5.8)) && feast('free')) b.free = t + 6;
     }
-    if ([...LICHES, ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric'].includes(foe.build) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + 1) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
+    if (([...LICHES, ...ORACLES, 'LegendPriest', 'LegendSorcerer', 'LegendCleric'].includes(foe.build) || (ANGELS.includes(foe.build) && foe.main.undead)) && t >= b.swift && b.slows > 0 && b.deadly > 0 && foe.main.silenced <= t + renew(foe)) { b.slows--; b.swift = t + 6; if (!fizzles(b)) { silence(); area(me, 0, 0, null, 0, 'none', 30); } }
     if (t >= b.swift && b.rods > 0 && (isOpen(x) || (strip && b.rods > 3 && x.guardEnds - t > 5.8)) && !finishing(x) && feast('swift')) { b.rods--; b.swift = t + 6; }
     const beforeVolley = foe.build === 'Diviner' && left && left <= 2.4 && b.temp < 0.6 * b.max; // temporary HP for the moment his own Last Stand ends
     if (t >= b.standard && !b.cast && (worthIt || strip || beforeVolley || (!x.dead && x.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
@@ -451,7 +496,7 @@ function duel(first, second) {
       if (x.build === 'Trickster' || (x.lich && rnd() < 0.7)) x.noCritical = false;
       if (x.build === 'Sorcerer' && rnd() < 0.7) x.incorporeal = false;
       if (x.build === 'Swarm') x.noNegative = false;
-      if (x.build === 'Angel') { if (x.incorporeal) for (const s in x.sv) x.sv[s] -= 12; Object.assign(x, { phoenix: false, incorporeal: false, displaced: false }); }
+      if (ANGELS.includes(x.build)) { if (x.incorporeal) for (const s in x.sv) x.sv[s] -= 12; Object.assign(x, { phoenix: false, incorporeal: false, displaced: false }); }
     }
   };
   // Heal, Mass against the undead: 250, a Will save halves it; the rod maximizes and empowers
@@ -472,51 +517,85 @@ function duel(first, second) {
     hurt(x, damage, { type: 'ascendant' }, t);
   };
 
+  function angelAct(b) {
+    const me = b.side, foe = me.foe, killWords = b.kills && !CHECK.has('no-kill-words'), changing = b.changes && t < b.start + 2;
+    const metamagic = mode => mode !== 'standard' || !b.spontaneous; // a standard cast with a metamagic feat takes a spontaneous caster 6 seconds
+    const runes = () => b.robe > 0 || b.runic > t ? 2 : 0, wordDC = () => b.wordDC + runes() - (changing ? 4 : 0); // Robe of Runes: +2 for 2 rounds after a recall, a free action that also gives back a slot
+    const inside = SWARMS.includes(foe.build) ? NEAR[40] : CASTERS.includes(foe.build) ? 1 - 0.5 * foe.kiting : 1; // the chance that a target stands within 40 feet of her
+    // Storm of Justice: the die depends on the target
+    const stormDamage = (x, mode, gm, level) => {
+      const die = x.undead ? 10 : x.evil ? 8 : 6, roll = gm ? b.dice * die : b.dice * (die + 1) / 2, flat = 2 * die + (metamagic(mode) ? 2 * b.dice : 0);
+      return (roll + flat) * (gm || (metamagic(mode) && level > 8 && !b.noEmpower) ? 1.5 : 1) * (x.undead ? 1.5 : 1);
+    };
+    const storm = mode => {
+      const x = focus(foe), gm = b.gm > 0 && mode !== 'swift' && (x.nullified || x.hp + (x.temp || 0) > 0.7 * stormDamage(x, 'standard', false, 8) * (x.areaTaken || 1) * (x.pride > 0 ? 0.5 : 1));
+      const level = (!gm && mode === 'swift' ? ['s9', 's8'] : ['s8', 's9']).find(k => b[k] > 0);
+      if (!level) return false;
+      b[level]--; if (gm) b.gm--;
+      const damage = stormDamage(x, mode, gm, +level.slice(1));
+      area(me, damage, damage, null, 0, 'holy', 30, { gm });
+      return true;
+    };
+    // Holy Word or Dictum: a burst around her, so Magic Nullification does not stop it. Persistent Spell from a slot of level 9
+    const persists = mode => b.s9 > 0 && mode !== 'swift' && metamagic(mode);
+    const word = mode => {
+      const twice = persists(mode);
+      if (!twice && !(b.words > 0)) return false;
+      if (b.robe > 0 && !(b.runic > t)) { b.robe--; b.runic = t + 12; b.s9++; }
+      if (twice) b.s9--; else b.words--;
+      for (const x of foe.bodies) {
+        if (x.dead || rnd() > inside) continue;
+        const dc = wordDC(), saved = save(x, 'W', dc, t) && (!twice || save(x, 'W', dc, t));
+        if (saved || !killWords) hurt(x, 43 * me.power, { type: 'sonic', area: true }, t); else kill(x, t);
+      }
+      return true;
+    };
+    // A Word if it is expected to take more HP than a Storm. Dragon Pride and the armor lower damage but do not stop a kill
+    const wordIsBetter = (x, mode) => {
+      if (x.nullified) return false;
+      if (!LAWFUL && x.regeneration && x.lastStand !== 'ready') return true;
+      const fails = Math.min(0.95, Math.max(0.05, (wordDC() - 1 - x.sv.W - (x.stormBlessing > t ? 10 : 0)) / 20)) ** (x.rollTwice || x.rollWillTwice ? 2 : 1) * (x.trickFate > t ? 0 : 1);
+      const life = Math.max(1, x.hp + (x.temp || 0) + (x.regeneration ? 44 : 0)), taken = (x.areaTaken || 1) * (x.pride > 0 ? 0.5 - (x.fortress ? 0.25 : 0) : x.fortress ? 0.75 : 1);
+      return (persists(mode) ? 1 - (1 - fails) ** 2 : fails) * inside * life > Math.min(life, stormDamage(x, mode, b.gm > 0 && mode !== 'swift', 8) * me.power * taken);
+    };
+    const arcane = () => { if (!(b.arcane > 0)) return false; b.arcane--; area(me, 110, 55, 'R', 42, 'ascendant', 20); return true; }; // the Wizard's own spells
+    const attack = mode => {
+      const x = focus(foe);
+      if (x.nullified && (b.gm <= 0 || mode === 'swift' || CHECK.has('rods-blocked'))) return word(mode);
+      return killWords && wordIsBetter(x, mode) ? word(mode) || storm(mode) : storm(mode) || arcane() || word(mode);
+    };
+    const fight = () => { if (b.weapon === 'bow') { b.standard = t + 6; for (let i = 1; i <= 8; i++) b.queue.push([t + i * 0.25, i]); b.round++; } else fullAttack(b, 7); };
+    const lay = () => { if (b.layOnHands > 0 && t >= b.swift && b.hp < b.max - 60) { b.layOnHands--; b.swift = t + 6; b.hp += 60; } }; // supernatural, so a silence does not stop it
+    if (b.changes && !b.changed) { b.changed = true; b.standard = b.start + 2; b.move = b.start + 3; }
+    if (b.cast && t >= b.cast) { const form = b.casting; b.cast = 0; b.casting = false; if (!(b.silenced > t)) { if (form) Object.assign(b, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, carrionEnds: t + 120 }); else attack('standard'); } }
+    if (b.lost) { b.lost = false; if (b.s8 > 0) b.s8--; }
+    if (b.weapon && t >= b.standard && t >= b.start + (b.walk || 0) && !focus(foe).dead) fight();
+    if (b.silenced > t) { lay(); drink(b); return; }
+    const target = focus(foe), left = guarded(b, t) ? b.guardEnds - t : 0, heal = () => { b.heals--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + b.healing); };
+    if (!b.weapon) finish(b, target);
+    if (finishing(target)) { if (t >= b.swift && b.heals > 0 && b.hp < 0.45 * b.max) heal(); return; }
+    if (b.carrion && LICHES.includes(foe.build) && !CHECK.has('no-form') && b.carrionEnds < t + 14 && t >= b.standard && !b.cast) { b.standard = t + 6; b.cast = t + 2; b.casting = true; }
+    if (t >= b.free) {
+      if (b.formEnds && b.formEnds < t + 8 && (b.s9 > 0 || b.forms > 0)) { if (b.forms > 0) b.forms--; else b.s9--; b.free = t + 6; if (!b.incorporeal) b.ac += 6; b.incorporeal = true; b.formEnds = t + 130; } // Sun Form again
+      else if (!b.phoenix && b.renewals > 0 && left < 6 && !isOpen(target)) { b.renewals--; b.phoenix = true; b.free = t + 6; }
+      else if (isOpen(target) && attack('free')) b.free = t + 6;
+    }
+    if (t >= b.swift) {
+      if (b.heals > 0 && (left ? left < 0.5 : b.hp < 0.45 * b.max)) heal();
+      else if (isOpen(target) && !(left && left < 5 && b.heals > 0)) {
+        const byRod = b.rods > 0 && b.s8 + b.s9 > 0 && !target.nullified && !(killWords && wordIsBetter(target, 'swift'));
+        if (byRod ? storm('swift') && b.rods-- : word('swift')) b.swift = t + 6;
+      }
+    }
+    if (!b.weapon && t >= b.standard && !b.cast && (isOpen(target) || (!target.dead && target.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
+  }
+
   const act = {
     Sorcerer: lich,
     Lich: lich,
-    Angel(b) {
-      const me = b.side, foe = me.foe, dice = foe.main.undead ? 10 : foe.main.evil ? 8 : 6; // Storm of Justice: the die depends on the target
-      const plain = 33 * (dice + 1) / 2 + 2 * dice, strong = 35 * dice * 1.5;
-      const storm = (gm, metamagic) => { b.storms--; if (gm) b.gm--; const damage = gm ? strong + (metamagic ? 105 : 0) : plain + (metamagic ? 70 : 0); area(me, damage, damage, null, 0, 'holy', 30, { gm }); }; // Bolstered on free and quickened casts
-      // Blasphemy, Dictum, Holy Word or Word of Chaos, whichever fits: 40 feet around her, Will DC 39 (2 of it Unfailing Beacon), saves 3 lower through Piercing Rays
-      const word = persistent => {
-        if (persistent) b.persistent--; else b.words--;
-        const inside = SWARMS.includes(foe.build) ? NEAR[40] : CASTERS.includes(foe.build) ? 1 - 0.5 * foe.kiting : 1;
-        for (const x of foe.bodies) {
-          if (x.dead || rnd() > inside) continue;
-          const saved = save(x, 'W', 42, t) && (!persistent || save(x, 'W', 42, t));
-          if (saved || CHECK.has('no-kill-words')) hurt(x, 43 * me.power, { type: 'sonic', area: true }, t); else kill(x, t);
-        }
-      };
-      const attack = free => {
-        const x = focus(foe), needsWord = !LAWFUL && x.regeneration && x.lastStand !== 'ready' && !CHECK.has('no-kill-words'), blocked = x.nullified && (b.gm <= 0 || CHECK.has('rods-blocked'));
-        if (needsWord || b.storms <= 0 || blocked) {
-          if (b.persistent > 0 && (free || b.words <= 0)) word(true); else if (b.words > 0) word(false);
-        } else storm(b.gm > 0 && (x.nullified || x.hp + (x.temp || 0) > 0.7 * plain * (x.areaTaken || 1) * (x.pride > 0 ? 0.5 : 1)), free);
-      };
-      if (b.cast && t >= b.cast) { b.cast = 0; if (!(b.silenced > t)) attack(false); }
-      if (b.lost) { b.lost = false; if (b.storms > 0) b.storms--; }
-      if (b.silenced > t) { drink(b); return; }
-      const target = focus(foe), left = guarded(b, t) ? b.guardEnds - t : 0;
-      finish(b, target);
-      if (finishing(target)) { if (t >= b.swift && b.heals > 0 && b.hp < 0.45 * b.max) { b.heals--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 160); } return; }
-      if (t >= b.free) {
-        if (!b.phoenix && b.renewals > 0 && left < 6) { b.renewals--; b.phoenix = true; b.free = t + 6; }
-        else if (isOpen(target)) { b.free = t + 6; attack(true); }
-      }
-      if (t >= b.swift) {
-        if (b.heals > 0 && (left ? left < 0.5 : b.hp < 0.45 * b.max)) { b.heals--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 160); }
-        else if (isOpen(target) && !(left && left < 5 && b.heals > 0)) {
-          const fails = (41 - target.sv.W - (target.stormBlessing > t ? 10 : 0)) / 20;
-          b.swift = t + 6;
-          if (b.rods > 0 && b.storms > 0 && !target.nullified && !target.regeneration && fails < 0.5) { b.rods--; storm(false, true); } else if (b.words > 0) word(false);
-        }
-      }
-      if (t >= b.standard && !b.cast && (isOpen(target) || (!target.dead && target.guardEnds - t <= 2))) { b.standard = t + 6; b.cast = t + 2; }
-    },
+    ...Object.fromEntries(ANGELS.map(n => [n, angelAct])),
     Azata(b) {
-      const foe = b.side.foe, target = focus(foe), smite = !['Dragon', 'Angel'].includes(foe.build);
+      const foe = b.side.foe, target = focus(foe), smite = !lawfulGood(foe);
       if (b.joyOfLife === undefined) b.joyOfLife = between(40, 56);
       if (t >= b.free && !(b.silenced > t)) {
         if (b.refills > 0 && b.songEnds <= t + (LICHES.includes(foe.build) ? 45 : 6)) { b.refills--; b.songEnds = t + 60; b.free = t + 6; } // Second Breath or Heroes Never Surrender; early against a Lich, who can silence her
@@ -602,7 +681,7 @@ function duel(first, second) {
       finish(b, x);
       if (finishing(x)) return;
       if (t >= b.free && !silent) {
-        if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build))) { b.free = t + 6; zeroState(b); }
+        if (b.zeroStates > 0 && ([...ANGELS, 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build))) { b.free = t + 6; zeroState(b); }
         else if (b.novas > 0) { b.novas--; b.free = t + 6; supernovas.push({ me, damage: 34, next: t, stays: u => rnd() < (SWARMS.includes(foe.build) ? NEAR[20] / 2 : 0.4) }); }
       }
       if (t >= b.swift) {
@@ -695,7 +774,7 @@ function duel(first, second) {
       if (finishing(target)) return;
       if (t >= b.free) { if (b.novas > 0) { b.free = t + 6; supernova(); } else if (isOpen(target)) { b.free = t + 6; tsunami(false); } }
       if (b.bane && t >= b.move) {
-        if (b.zeroStates > 0 && (['Angel', 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build)) && (b.zeroStates > 1 || target.trickFate > t || target.phoenix)) { b.move = t + 6; zeroState(b); }
+        if (b.zeroStates > 0 && ([...ANGELS, 'Azata', 'Trickster'].includes(foe.build) || LICHES.includes(foe.build)) && (b.zeroStates > 1 || target.trickFate > t || target.phoenix)) { b.move = t + 6; zeroState(b); }
         else if (b.novas > 0) { b.move = t + 6; supernova(); }
         else if (isOpen(target)) { b.move = t + 6; tsunami(false); }
       }
@@ -716,6 +795,7 @@ function duel(first, second) {
       if (t >= b.tick + 6) { b.tick = t; if (b.heal && !b.dead) b.hp = Math.min(b.max, b.hp + b.heal); }
       settle(b, t);
       if (b.incorporeal && t >= b.formEnds) { b.incorporeal = false; b.ac -= 6; }
+      if (b.undead && b.carrion && t >= b.carrionEnds) Object.assign(b, { undead: false, areaTaken: 1, halfWeapon: false, noCritical: false });
       if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', 58, t) ? 0 : t + 6; }
       if (t < b.start || b.inPit > t || b.away || b.prone > t) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
@@ -731,10 +811,11 @@ function duel(first, second) {
 // ---------- table ----------
 const spreadOf = list => { list.sort((p, q) => p - q); return [0.1, 0.5, 0.9].map(q => list[Math.floor(list.length * q)]).map(x => (x >= 999 ? 'never' : x.toFixed(0))).join('/'); };
 const builds = Object.keys(MAIN), pairs = [];
-if (CHECK.has('guests') || Object.keys(GUESTS).some(g => ONLY.split('-')[0] === g)) for (const g of Object.keys(GUESTS)) for (const b of builds) pairs.push([g, b]);
+if (CHECK.has('angels') || OTHER_ANGELS[ONLY.split('-')[0]]) for (const a of Object.keys(OTHER_ANGELS)) for (const b of builds.filter(n => n !== 'Angel')) pairs.push([a, b]);
+else if (CHECK.has('guests') || Object.keys(GUESTS).some(g => ONLY.split('-')[0] === g)) for (const g of Object.keys(GUESTS)) for (const b of builds) pairs.push([g, b]);
 else for (let i = 0; i < builds.length; i++) for (let j = i + 1; j < builds.length; j++) pairs.push([builds[i], builds[j]]);
 console.log(`checks: ${[...CHECK].join(', ') || 'none'}; Living Fortress on: ${[...ARMOR].join(', ')}; Swarm bodies: ${STANCE}; ${RUNS} runs a pair; seconds needed in the fastest 10%, half and 90% of the runs`);
-console.log('pair'.padEnd(CHECK.has('guests') ? 32 : 22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
+console.log('pair'.padEnd(CHECK.has('guests') || CHECK.has('angels') ? 32 : 22), 'first needs'.padEnd(18), 'second needs'.padEnd(18), 'first is ahead');
 for (const [one, two] of pairs) {
   if (ONLY && one !== ONLY && two !== ONLY && `${one}-${two}` !== ONLY) continue;
   const firstNeeds = [], secondNeeds = [];
@@ -746,5 +827,5 @@ for (const [one, two] of pairs) {
     firstNeeds.push(secondDown); secondNeeds.push(firstDown);
     ahead += secondDown < firstDown ? 1 : secondDown === firstDown ? 0.5 : 0;
   }
-  console.log(`${one} - ${two}`.padEnd(CHECK.has('guests') ? 32 : 22), spreadOf(firstNeeds).padEnd(18), spreadOf(secondNeeds).padEnd(18), `${(100 * ahead / RUNS).toFixed(0)}%`);
+  console.log(`${one} - ${two}`.padEnd(CHECK.has('guests') || CHECK.has('angels') ? 32 : 22), spreadOf(firstNeeds).padEnd(18), spreadOf(secondNeeds).padEnd(18), `${(100 * ahead / RUNS).toFixed(0)}%`);
 }

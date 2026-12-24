@@ -1,6 +1,6 @@
 # Paladin 20 / Azata MR10 "Undying" — solo duel build
 
-A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is only sixth with 2.1 ([what beats it](#what-beats-it)).
+A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is only sixth with 1.4, level with the Aeon and the Trickster ([what beats it](#what-beats-it)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **nothing here has been seen in game yet**, and one unseen rule decides the build ([what to test first](#limits-and-open-questions)).
 
@@ -226,7 +226,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 |---|---:|---:|---|---|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 117 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
-| [Angel Oracle](angel-oracle.md) | 196 s | 38 s | Close | Close | No smite against a good Angel. The kill words are the danger; keep Last Stand and the refills |
+| [Angel Oracle](angel-oracle.md) | 195 s | 24 s | Clear loss | Likely loss | No smite against a good Angel, who also acts first. The kill words are the danger; keep Last Stand and the refills |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 44 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. His storms take her below 0 within 10 seconds |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 434 s | 24 s | Likely loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 61% of the runs |
@@ -235,7 +235,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 
 ## What beats it
 
-One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she has 2.1 points; without it she would have 7.1, or 9.3 once a test confirms the regeneration rule.
+One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she scores 1.4; without it she would score 6.8, or 8.9 once a test confirms the regeneration rule.
 
 - **Lawful weapon damage.** 1 point per round after damage reduction is enough, and she then dies at 44 below 0 HP. Sources a player can have:
   - an axiomatic weapon: Axiomatic Bleed Heavy Crossbow +5 (any caster; True Strike and 1 shot), Tidebringer, Deadeye or the Axiomatic Holy Glaive +5 ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22));
