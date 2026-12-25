@@ -27,7 +27,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22. Only where real time cannot say who is first, because two orders fall into the same moment, the order of turn-based mode decides, never a lot (2026-12-24). One additional test was asked for by the owner on 2026-12-25: the duel between Fan Angel and Fan Lich, fought once more in turns ([result](duel-score-sheet.md#the-same-duel-in-turns)). It decides no score.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-25 there are these seven; when the setup changes, make a new one and say which save is the latest:
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-26 there are these eight; when the setup changes, make a new one and say which save is the latest:
 
 | Save | File | Character |
 |---|---|---|
@@ -38,12 +38,14 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | **"Fan Swarm READY Tidy Pack"** | `Manual_57` | The Sword Saint Swarm ([page](swarm-sword-saint-how-to-play.md#which-save-to-load)) |
 | **"Fan Diviner READY Tidy Pack"** | `Manual_56` | The Diviner Swarm ([page](swarm-diviner.md#which-save-to-load)) |
 | **"Fan Legend READY"** | `Manual_69` | The Legend archer, Paladin 20 / Oracle 20 ([page](legend-archer-fan-legend.md#which-save-to-load)) |
+| **"Fan Trickster READY 6"** | `Manual_88` | The Trickster Sword Saint ([page](trickster-sword-saint-fan-trickster.md#which-save-to-load)) |
 
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves of the other characters replaced all others. On the evening of 2026-12-25 the saves made on the way to Fan Dragon and the "buffed test" saves of the [Duel Test](mods/duel-test/README.md) mod followed.
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Every tested character gets the whole setup:** gear, buff buttons, rules for automatic play, and a ready save (asked for the Angel on 2026-12-24).
 - **Mods:** keep the used ones up to date and remove those that are not needed. Their exact settings are written down in [mods and their settings](mod-setup.md), with copies of the settings files (asked on 2026-12-24).
+- **A weapon build must hit.** Before one is built, work out its hits per full attack against the AC of the field, and put the points into the attack first (asked on 2026-12-26, after the [Legend archer](legend-archer-fan-legend.md) hit the Lich with a quarter of his arrows). A fight in the game counts for more than a calculation.
 - Claims about the build are checked in game where possible, and the result is written down, failures included. Anything not checked is marked as not checked.
 
 ### Repo
@@ -83,7 +85,7 @@ After the update of Buff It 2 The Limit its files were compared with the downloa
 
 ## Character settings
 
-This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so are the third, [Fan Lich](undead-sorcerer-fan-lich.md), the fourth, [Fan Angel](angel-oracle-fan-angel.md), the fifth, [Fan Dragon](gold-dragon-oracle-fan-dragon.md), and the sixth, [Fan Legend](legend-archer-fan-legend.md).
+This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so are the third, [Fan Lich](undead-sorcerer-fan-lich.md), the fourth, [Fan Angel](angel-oracle-fan-angel.md), the fifth, [Fan Dragon](gold-dragon-oracle-fan-dragon.md), the sixth, [Fan Legend](legend-archer-fan-legend.md), and the seventh, [Fan Trickster](trickster-sword-saint-fan-trickster.md).
 
 | Field | Value |
 |---|---|

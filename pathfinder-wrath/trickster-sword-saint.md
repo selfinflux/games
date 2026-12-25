@@ -1,10 +1,12 @@
 # INT Sword Saint 20 / Trickster MR10 — solo duel build
 
-A Human Sword Saint (Magus archetype) who raises only INT and fights with Death's Consonant, a heavy pick that adds INT to attack and damage. Trickster supplies Trick Fate (a natural 20 on every d20 roll for 3 rounds) and skill tricks: Perception II for the special critical feats, Knowledge (World) III to ignore feat prerequisites, Lore (Religion) II for the Luck and Travel domains, and Use Magic Device III for a Wizard spellbook. The plan is to be in reach when his start delay ends, full attack, and get rid of the enemy's critical immunity. One natural level 1-20 progression: no retraining, no mods.
+A Human Sword Saint (Magus archetype) who raises only INT and fights with Death's Consonant, a heavy pick that adds INT to attack and damage. Trickster supplies Trick Fate (a natural 20 on every d20 roll for 3 rounds, 6 with Extend Spell) and skill tricks: Perception II for the special critical feats, Knowledge (World) III to ignore feat prerequisites, Lore (Religion) II for the Luck and Travel domains, and Use Magic Device III for a Wizard spellbook. The plan is to be in reach when his start delay ends, full attack, and get rid of the enemy's critical immunity. One natural level 1-20 progression: no retraining, no mods.
 
-In the [duel score sheet](duel-score-sheet.md) it is seventh of nine with 1.8, ahead of the [Aeon Wizard](aeon-divination-wizard.md) and the Azata. Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll, almost every opponent is immune to critical hits, and his dispels come back from Razmir's Mask ([matchups](#matchups)).
+In the [duel score sheet](duel-score-sheet.md) it is seventh of nine with 2.5, ahead of the Azata and the [Aeon Wizard](aeon-divination-wizard.md). Trick Fate does nothing against damage that asks for no roll, almost every opponent is immune to critical hits, and his dispels come back from Razmir's Mask ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to this build.
+
+**Built in the game on 2026-12-26:** the ready character, his gear, buffs, rules and all his duels are on the page of [Fan Trickster](trickster-sword-saint-fan-trickster.md). Where the plan below differs, that page is the tested one: Extend Spell and Metamagic (Completely Normal Spell) instead of the dispel feats, the domains Destruction and Travel, and two Rings of Guiding Star.
 
 ## At a glance
 
@@ -14,8 +16,8 @@ Duel rules, action economy and the interactions shared by every build are in [Du
 | Mythic | First Ascension: Bit of Fun; Trickster at MR3 |
 | Race and alignment | Human; Chaotic Neutral, no deity |
 | Weapon | Death's Consonant Heavy Pick +3 (INT to attack and damage), off-hand empty |
-| Key numbers with the listed gear | Initiative 57; INT 32 |
-| Opening plan | Walk into reach during the start delay, then swift Dimension Strike and a full attack in one pause |
+| Key numbers | Initiative 67, INT 35, HP 393, AC 56 (measured, all buffs on) |
+| Opening plan | He acts first: Trick Fate with the free spell of the mask, walk up, full attack; then one free Potion of Heal every 6 seconds |
 
 ## Character creation
 
@@ -50,13 +52,16 @@ Until you have Death's Consonant there is no INT-to-attack conversion, so the ea
 | Source | Bonus |
 |---|---:|
 | Perfect Reflexes (Sword Saint 19): die fixed at 20 | 20 |
-| Lightning Draw: INT 32 | +11 |
-| DEX 22 (14 + belt +8) | +6 |
+| Lightning Draw: INT 35 | +12 |
+| DEX 25 | +7 |
 | Pickpocket | +2 |
 | Improved Initiative | +4 |
 | Improved Initiative (Mythic) at MR10 | +10 |
 | Wind Breath | +4 |
-| **Total** | **57** |
+| 2 Rings of Guiding Star | +8 |
+| **Total** | **67** |
+
+Read in the duels, with the +2 on all scores of the Accord of Balance. Without the rings he has 59 and acts after both the Angel and the Gold Dragon in most fights.
 
 ## Feats
 
@@ -138,15 +143,16 @@ The domains are **Luck** and **Travel**. Travel gives +10 feet of speed and Dime
 | Neck | **Wind Breath** | +4 morale initiative |
 | Gloves | **Gloves of Enduring Wizard** | 20 temporary HP for 1 minute after casting a spell of level 7 or higher (Trick Fate, Fiery Body) |
 | Boots | **Boots of Perfect Grounding** | Immunity to electricity, stun and stagger |
-| Ring 1 | **Ring of Protection +6** | +6 deflection. The Ring of Triumphant Advance has no counted copy, so morale bonuses are not doubled. |
-| Ring 2 | **Bane of Spirit** | +4 on saves against mind-affecting, fear, death and compulsion effects, −2 against poison, paralysis and movement effects. Swift action: lose HP equal to half your level for +2 attack and a force-damage weapon for 1 round ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It shares the swift action with Hop and Dimension Strike. |
-| Rods | Greater Quicken, ordinary Extend | Finite charges; the Extend rod stops at spell level 6, so it cannot extend Trick Fate (level 7) |
-| Second weapon set | **Tidebringer** (+5 axiomatic trident) | The lawful weapon that finishes an Azata far below 0 HP ([why](duel-score-sheet.md#lawful-weapons)) |
+| Both rings | **2 Rings of Guiding Star** | +4 initiative each, and they add up: 67 is first against everybody he met. Against somebody slow a **Hasting Expanse** in place of one gives one more attack a round |
+| Rings left out | Ring of Protection +6, Bane of Spirit | +6 deflection. Bane of Spirit: | +4 on saves against mind-affecting, fear, death and compulsion effects, −2 against poison, paralysis and movement effects. Swift action: lose HP equal to half your level for +2 attack and a force-damage weapon for 1 round ([physical immunity](duel-rules-and-mechanics.md#physical-immunity-and-force-damage)). It shares the swift action with Hop and Dimension Strike. |
+| Rods | Greater Quicken, ordinary Extend | Not needed: the feat Extend Spell gives Trick Fate 6 rounds, and the mask makes it free |
+| Second weapon set | **Axiomatic Bleed Heavy Crossbow +5** | The lawful weapon that finishes an Azata far below 0 HP ([why](duel-score-sheet.md#lawful-weapons)): a simple weapon, not yet tried with him. **Tidebringer does not work:** a Sword Saint cannot equip it (seen in game on 2026-12-26) |
 
-- INT 32 = 24 + 8 from the mask; the headband's +8 does not add to it.
+- INT 32 = 24 + 8 from the mask; the headband's +8 does not add to it. In the test game it is 35.
 - **Goggles of Pure Sight** can replace the mask (glasses slot); then the headband supplies the +8.
 - **Heartstone of the Night Hag Queen** can replace Wind Breath: +7 natural armor enhancement, SR 38 and +3 spell DC, for 4 less initiative. DC does not help dispel checks.
-- Carry a Ghost Touch option for incorporeal targets. Brilliant Energy fails against undead and constructs; elemental damage meets immunities. Do not add Keen: Improved Critical already covers the threat range.
+- **Ghost Touch** is part of the arcane weapon: 1 of its 5 points, full damage against incorporeal targets.
+- **Echolocation** (Wizard book, level 5) removes every miss from concealment. With True Seeing alone 9 of 22 swings against Fan Angel were lost. Brilliant Energy fails against undead and constructs; elemental damage meets immunities. Do not add Keen: Improved Critical already covers the threat range.
 - Razmir's Mask comes from a quest choice in the A Dance of Masks DLC (Razmir's Ring is the alternative). Every item here is within the copies one playthrough gives ([item availability](item-availability.md)).
 
 ## Spells
@@ -185,7 +191,7 @@ Freedom of Movement and Death Ward come from scrolls or potions. Trick Fate is i
 ### Preparation order
 
 1. Long protections first, then the summons late enough to last, then their buffs.
-2. Short defenses, the weapon enhancement, and **Trick Fate last**, in the moment before contact. It lasts 3 rounds (18 seconds), and up to 6 of them are start delay; the Greater Extend rod that could make it 6 rounds has no counted copy.
+2. Short defenses, the weapon enhancement, and **no Trick Fate yet**: cast it in the fight with the free spell of the mask, at the first moment he can act. Extended by the feat it lasts 6 rounds (36 seconds).
 3. Switch back to Death's Consonant before the duel if you held something else while casting.
 
 Do not use Transformation: it blocks the casting and spell items this plan needs. Record every remaining duration; nothing pauses.
@@ -194,7 +200,7 @@ Do not use Transformation: it blocks the casting and spell items this plan needs
 
 ### Actions
 
-Walking is not an action in real time, so a full attack is allowed right after walking up. A move-type Hop blocks the full attack for 3 seconds, a swift Hop (Domain Zealot) does not. Land inside the pick's reach. The attacks of a full attack are spread over 6 seconds, and an enemy who walks away takes some of them with him: follow, and use a swift Hop when he is out of reach.
+Walking is not an action in real time, so a full attack is allowed right after walking up. A move-type Hop blocks the full attack for 3 seconds, a swift Hop (Domain Zealot) does not. **On foot he is faster all the same:** the first hit came after 2.4 seconds, with a Hop first after 2.8 to 4.7. Land inside the pick's reach. The attacks of a full attack are spread over 6 seconds, and an enemy who walks away takes some of them with him: follow, and use a swift Hop when he is out of reach.
 
 The mask makes the first spell every 6 seconds a free action ([action economy](duel-rules-and-mechanics.md#action-economy)). Trick Fate can also be quickened with a Greater Quicken rod (it is level 7), which spends the swift action; otherwise it costs a standard action.
 
@@ -208,17 +214,19 @@ Your dispel check is d20 + the spell's caster level + 4 (the two feats) against 
 
 ### Opening, real time with pause
 
-1. **At contact order a walk** to the enemy's main character. He is slower than every fixed-20 build, so he waits up to 6 seconds, and with 50 to 60 feet of speed he arrives long before that.
-2. **When the wait ends, pause and give the orders in this order:** the mask's free spell (Mirror Image, or Trick Fate if less than 6 seconds of it are left), swift Dimension Strike, full attack.
+1. **At contact order the attack.** With 67 he acts at second 1, and walking up is part of the order.
+2. **At once: the mask's free spell for Trick Fate.** The first hit lands at about 2.3 seconds; an opponent with a lower initiative acts at about 5.9. Then the free spell goes to a **Potion of Heal** whenever he is below 72% HP. Dimension Strike is only for the time without Trick Fate.
 3. **Every 6 seconds** pause when the swift action is ready again and look at the table.
 
 | What you see | Order |
 |---|---|
-| Less than 6 seconds of Trick Fate left | Free: **Trick Fate** again. 2 more casts are planned |
+| Trick Fate has ended | Free: **Trick Fate** again. 3 casts a day |
+| Below 72% HP | Free: **Potion of Heal** (110 HP). It does not stop the attacks |
+| The enemy lies unconscious | **Order the attack again.** The game ends it when somebody goes down, and some enemies come back |
 | The enemy walked out of reach | Swift: **Hop** next to him, then the full attack again |
 | A critical-immune enemy | Nothing special: ordinary damage, the force dice of Bane Blade and the Bracers of Slaughter |
 | Swarm bodies, an incorporeal enemy or a running Edict of Invulnerability | Swift: **Bane of Spirit** every round (costs 10 HP) |
-| An Azata far below 0 HP, her Last Stand over | Change to **Tidebringer** and hit once |
+| An Azata far below 0 HP, her Last Stand over | Change to the **axiomatic crossbow** and hit once |
 | The enemy's Last Stand runs (12 seconds) | Keep hitting only if nothing else can be killed; otherwise attack a pet or a clone, renew buffs, then come back |
 | Silenced by a Lich | No Trick Fate, no free spell: attacks, Hop and arcana still work |
 
@@ -240,18 +248,20 @@ Without the mask, recasting takes a standard action (2 seconds, and no full atta
 
 ### Matchups
 
-Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, not played duels.
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock), with the numbers measured on [Fan Trickster](trickster-sword-saint-fan-trickster.md). Where duels have been played, the row says so.
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 59 s | 14 s | Clear loss |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 99 s | 16 s | Clear loss |
-| [Angel Oracle](angel-oracle.md) | 82 s | 14 s | Clear loss |
-| [Gold Dragon Oracle](gold-dragon-wizard.md) | 66 s | 14 s | Clear loss |
-| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 37 s | 16 s | Clear loss |
-| [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 174 s | 15 s | Clear loss: Trick Fate only halves Tsunami and Meteor Swarm, and six bodies cast them |
-| [Undying Azata](azata-paladin.md) | 20 s | 32 s | Clear win |
-| [Aeon Wizard](aeon-divination-wizard.md) | 40 s | 20 s | Likely loss |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 45 s | 14 s | Clear loss |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 46 s | 16 s | Clear loss; in the game he lost all 8 trial duels |
+| [Angel Oracle](angel-oracle.md) | 49 s | 17 s | Clear loss; in the game he lost all 14 trial duels |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 43 s | 18 s | Likely loss; in the game he won 1 of 20 duels |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 26 s | 17 s | Clear loss |
+| [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 64 s | 15 s | Clear loss: Trick Fate only halves Tsunami and Meteor Swarm, and six bodies cast them |
+| [Undying Azata](azata-paladin.md) | 17 s | 49 s | Clear win with a lawful weapon, a loss without one |
+| [Aeon Wizard](aeon-divination-wizard.md) | 22 s | 26 s | Close: he is ahead in 62% of the runs |
+
+**Points:** 0 + 0 + 0 + 0.25 + 0 + 1 + 0.5 = 1.75 of 7, a score of **2.5**.
 
 | Opponent or defense | Response |
 |---|---|

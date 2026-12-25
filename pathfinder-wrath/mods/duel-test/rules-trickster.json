@@ -1,0 +1,490 @@
+{
+  "GlobalRules": [],
+  "CharacterRules": {
+    "ae8e5faa-8d53-4cbc-8594-13b7ce8f7a95": [
+      {
+        "Id": "643eb9d0-0ff4-db83-ad6a-300ec3746eb1",
+        "Name": "Free cast: Trick Fate",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "6e109d21da9e1c44fb772a9eca2cafdd@L7#72",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "3fb4b518-a771-3cd5-15ba-7097d7daa704",
+        "Name": "Free cast: Potion of Heal",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "72",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": [],
+          "Sources": "Potion",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "664b42c2-e71a-d303-aea2-018408ba818f",
+        "Name": "Free cast: Haste when it is gone",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "03464790f40c3c24aa684b57155f3280",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "486eaff58293f6441a5c2759c4872f98@L3",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b471723d-dc31-1551-dde9-426298e5e468",
+        "Name": "Free cast: Mirror Image when it is gone",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "98dc7e7cc6ef59f4abe20c65708ac623",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "3e4ab69ada402d145a5e0ad3ad4b8564@L2",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c99b2ff1-8da9-4eca-88b9-1002e9217ca7",
+        "Name": "Free cast: Shocking Grasp through the pick",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "ab395d2335d3f384e99dddee8562978f",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "EnemyNearest",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b445e344-78fa-ac74-5079-cdaf6215dd9a",
+        "Name": "Enemy down, Last Stand spent: Potion of Heal",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c5455f88975e16648b4abc47a28fa120",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": [],
+          "Sources": "Potion",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "109bafee-8ef2-9038-c664-98e42a9a5969",
+        "Name": "Swift: Dimension Strike without Trick Fate",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "c25e4bf29c7baa24aa1d6f630a6c1fc3",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "cf7c4eaa2b47d7242b2c734df567cefb",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "3ac9cd4f-6235-6cba-b8d0-81512b76d611",
+        "Name": "Full attack with the pick",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "AttackTarget"
+        },
+        "Target": {
+          "Type": "EnemyNearest",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ]
+  },
+  "TacticsEnabled": {
+    "ae8e5faa-8d53-4cbc-8594-13b7ce8f7a95": true
+  },
+  "ShowPortraitToggles": true,
+  "TickIntervalSeconds": 0.5,
+  "OutOfCombatTickIntervalSeconds": 2,
+  "DebugLogging": false,
+  "RecentBuffGuids": []
+}

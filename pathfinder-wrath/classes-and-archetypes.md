@@ -61,7 +61,7 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 - **Why CON:** the path adds up to 8 to the ability with the highest base value. With CON she has 576 HP; the sums for CHA give 395. No ability score raises the DC of the Dragon's own spells, and none falls below 18.
 - **What could turn it:** without Dragon Pride she falls to 75% against the Sorcerer, 44% against the Wizard Lich and 24% against the Angel.
 
-**Verdicts by the [scoring rule](duel-score-sheet.md#how-a-score-is-made):** Clear against Azata, Aeon and Trickster, Likely against both Liches, the Angel and the Swarm. That is 6.0 points of 7, **8.6 of 10** and the first place. What she changed in the [score sheet](duel-score-sheet.md#results) when she took the Wizard's seat on 2026-12-25, first with the sums on paper, then with the numbers measured in game:
+**Verdicts by the [scoring rule](duel-score-sheet.md#how-a-score-is-made):** Clear against Azata and Aeon, Likely against both Liches, the Angel, the Swarm and, since he was measured on 2026-12-26, the Trickster. That is 5.75 points of 7, **8.2 of 10** and the first place. Until that day it was 8.6, as in the table. What she changed in the [score sheet](duel-score-sheet.md#results) when she took the Wizard's seat on 2026-12-25, first with the sums on paper, then with the numbers measured in game:
 
 | Place | Build | Score with the measured Oracle | With the Oracle on paper | Before, with the Wizard |
 |---:|---|---:|---:|---:|
@@ -73,7 +73,7 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 | 6 | Swarm Diviner, for comparison | 4.6 | 5.0 | 5.7 |
 | 7 | Trickster, Aeon, Azata | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 |
 
-**Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). None of the other classes was built, and her duels with the other builds were not played.
+**Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). With the measured Trickster of 2026-12-26 the last column is 98 to 100% for every class. None of the other classes was built, and of her duels with the other builds only those with the Trickster were played: she won 19 of 20, he won 1.
 
 The comparison also found three mistakes in the numbers of the Wizard; they are corrected and listed on [the page of the build](gold-dragon-wizard.md#the-wizard-version).
 

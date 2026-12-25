@@ -165,7 +165,8 @@ const MAIN = {
   // Slayer (Bloodseeker) 10 / Sword Saint 7 / Wizard 3: against a Lich he fights in Carrion Form, undead and a swarm, without the effect of his armor
   Carrion: () => ({ init: 60 + d20(), hp: 395, temp: 20, evil: true, noNegative: true, noFire: true, noAcid: true, fortification: 0.75, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 5, stormDC: 33, breathDC: 58, fires: CHECK.has('no-fires') ? 0 : 4, suns: CHECK.has('no-fires') ? 0 : 4, sv: { F: 37, R: 38, W: 37 }, evasion: true, ac: 47, storms: 2, meteors: 0, caustics: 0, potions: 6, gm: GM }),
   Diviner: () => diviner(DIVINERS[0]),
-  Trickster: () => ({ init: 57, hp: 293, temp: 20, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 27, R: 23, W: 24 }, ac: 55, trickFate: between(10, 16), trickFates: 2, walk: 0.5, trueSeeing: true }),
+  // Measured in game on 2026-12-26 (Fan Trickster), less the Accord of Balance: 5 swings a round of about 115 before armor, ghost touch, Trick Fate extended to 36 seconds and cast in the fight
+  Trickster: () => ({ init: 65, hp: 353, temp: 64, noNegative: true, noFire: true, noCritical: true, images: 8, sv: { F: 39, R: 33, W: 33 }, ac: 54, trickFate: 0, trickFates: 3, potions: 6, walk: 0.1, trueSeeing: true }),
 };
 // The other ways to build an Angel, compared in angel-oracle.md. Rough inputs, at the upper end of what the rules allow (AC 57: as a Small character)
 const OTHER_ANGELS = {
@@ -518,7 +519,8 @@ function duel(first, second) {
     } else if (me.build === 'Trickster') {
       const fate = b.trickFate > t;
       hit = fate || rnd() < (SWARMS.includes(target.build) && !target.main ? 0.35 : 0.8);
-      damage = 55 + ramp; force = 7; critChance = fate ? 1 : 0.3; critTimes = 6; lawful = LAWFUL;
+      damage = 90; force = 7; critChance = fate ? 1 : 0.25; critTimes = 8; lawful = LAWFUL;
+      if (target.incorporeal) type = 'holy'; // ghost touch: full damage
     } else {
       hit = rnd() < 0.95;
       damage = b.damage + ramp; force = 7; critChance = 0.13; critTimes = 7; lawful = LAWFUL && b === me.bodies[1];
@@ -868,9 +870,10 @@ function duel(first, second) {
     },
     Trickster(b) {
       const target = focus(b.side.foe);
-      if (t >= b.free && b.trickFate <= t + 0.6 && b.trickFates > 0 && !(b.silenced > t)) { b.trickFates--; b.trickFate = t + 18; b.free = t + 6; }
-      if (t >= b.swift && (target.swarm || target.incorporeal || target.edict > t)) { b.baneOfSpirit = t + 6; b.hp -= 10; b.swift = t + 6; settle(b, t); }
-      if (t >= b.standard && t >= b.start + b.walk) fullAttack(b, 4);
+      if (t >= b.free && b.trickFate <= t + 0.6 && b.trickFates > 0 && !(b.silenced > t)) { b.trickFates--; b.trickFate = t + 36; b.free = t + 6; }
+      if (t >= b.free && b.potions > 0 && b.hp < 0.72 * b.max) { b.potions--; b.hp = Math.min(b.max, Math.max(b.hp, 1) + 110); b.free = t + 6; } // the mask makes a potion free too
+      if (t >= b.swift && (target.swarm || target.edict > t)) { b.baneOfSpirit = t + 6; b.hp -= 10; b.swift = t + 6; settle(b, t); }
+      if (t >= b.standard && t >= b.start + b.walk) fullAttack(b, 5);
     },
     Swarm(b) {
       const me = b.side, target = me.foe.main;

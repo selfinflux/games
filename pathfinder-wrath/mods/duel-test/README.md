@@ -19,6 +19,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 
 [Fan Legend](../../legend-archer-fan-legend.md), a Legend archer from outside the ranking, against Fan Dragon in the evening, in [real time](#fan-legend-against-fan-dragon): 20 duels, **Fan Legend won 20**, Fan Dragon 0.
 
+[Fan Trickster](../../trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, against Fan Dragon on 2026-12-26, in [real time](#fan-trickster-in-the-game): 20 duels, **Fan Dragon won 19**, Fan Trickster 1.
+
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
 
 A trial on the same day, which does not count for the ranking: Fan Swarm with all six bodies against Fan Lich, in real time. **Fan Lich won all 6** ([details](#fan-swarm-against-fan-lich)).
@@ -214,7 +216,7 @@ Not tested: the rules that Fan Lich has in the game, a duel without Incorporeal 
 | 20 | Fan Legend | Fan Legend | 49.1 s | 14 s | 26.1 and 49.1 s | — | — | 343 | 3731 in 52 hits | 332 + 313 + 318 + 184 | 0 | 6 / 3 | 0 |
 
 - **"Failed saves"** are Reflex saves on which he rolled a 1. "Other damage" is what those let through.
-- **Duels 15, 16 and 17** ended with her unconscious and not dead. In 16 and 17 that was her second life. In 15 it was the first: her return from death needs a death, and he does not shoot at somebody who is down, so `DeadSeconds` (18) decided the duel. The table shows no death for her there.
+- **Duels 15, 16 and 17** ended with her unconscious and not dead. In 16 and 17 that was her second life. In 15 it was the first: her return from death needs a death, and until version 0.7.0 nobody attacked an unconscious duelist, so `DeadSeconds` (18) decided the duel. The table shows no death for her there. With the rule of today he would have had to win her second life too, as in the 19 others.
 - **Test duels before the series, not counted:** 2 with [rules-dragon.json](rules-dragon.json) and 2 with earlier versions of the rules above; he won all 4. Two more were stopped to change her rules.
 
 What it means is on [his page](../../legend-archer-fan-legend.md#what-was-seen-in-the-duels).
@@ -235,6 +237,50 @@ A trial of 6 duels in real time on 2026-12-25 between 22:56 and 23:07, which doe
 | 6 | Fan Lich | The same | The same | Fan Lich | 52.9 s |
 
 In duels 3 to 6 33 of 190 arrows hit, for 61 damage each. In 1 and 2, with Deadly Aim on, 4 of 75 did.
+
+### Fan Trickster in the game
+
+20 duels against Fan Dragon in real time on 2026-12-26 from 02:53, with version 0.7.0. His rules were [rules-trickster.json](rules-trickster.json), hers [rules-dragon-archer.json](rules-dragon-archer.json), the settings [duel-trickster.json](duel-trickster.json). The game ran in the background at about 80 frames a second.
+
+| # | Host | Winner | Length | She dies at | His Last Stand | He dies at | His blows | Of them above 300 | Damage to him |
+|---:|---|---|---:|---|---:|---|---:|---:|---:|
+| 1 | Fan Trickster | Fan Dragon | 26.2 s | — | 14.1 s | 26.2 s | 2019 in 23 hits | 1 | 1161 |
+| 2 | Fan Dragon | **Fan Trickster** | 55.4 s | 25.5 s, 55.4 s | 13.7 s | — | 5646 in 40 hits | 6 | 1136 |
+| 3 | Fan Trickster | Fan Dragon | 35.1 s | 19.5 s | 10.8 s | 35.1 s | 2235 in 21 hits | 1 | 1777 |
+| 4 | Fan Dragon | Fan Dragon | 51.8 s | 31.4 s | 13.7 s | 52.2 s | 4767 in 39 hits | 5 | 1275 |
+| 5 | Fan Trickster | Fan Dragon | 48.3 s | 28.0 s | 13.6 s | 48.3 s | 5994 in 34 hits | 7 | 1240 |
+| 6 | Fan Dragon | Fan Dragon | 25.9 s | — | 13.7 s | 25.9 s | 3121 in 23 hits | 3 | 1018 |
+| 7 | Fan Trickster | Fan Dragon | 40.7 s | 23.1 s | 11.0 s | 40.7 s | 2707 in 22 hits | 2 | 1773 |
+| 8 | Fan Dragon | Fan Dragon | 25.9 s | — | 13.7 s | 25.9 s | 4252 in 21 hits | 6 | 1019 |
+| 9 | Fan Trickster | Fan Dragon | 25.8 s | — | 13.7 s | 25.8 s (unconscious) | 1944 in 22 hits | 1 | 996 |
+| 10 | Fan Dragon | Fan Dragon | 48.6 s | 28.9 s | 13.7 s | 48.6 s | 4975 in 34 hits | 6 | 1250 |
+| 11 | Fan Trickster | Fan Dragon | 40.4 s | 23.3 s | 10.9 s | 40.4 s | 3500 in 24 hits | 3 | 1575 |
+| 12 | Fan Dragon | Fan Dragon | 25.9 s | — | 13.7 s | 28.0 s | 2366 in 23 hits | 1 | 1195 |
+| 13 | Fan Trickster | Fan Dragon | 46.3 s | 26.6 s | 13.6 s | 46.3 s | 5890 in 31 hits | 7 | 1343 |
+| 14 | Fan Dragon | Fan Dragon | 26.3 s | — | 13.8 s | 26.3 s | 3466 in 25 hits | 3 | 1010 |
+| 15 | Fan Trickster | Fan Dragon | 45.6 s | 25.9 s | 13.7 s | 45.6 s (unconscious) | 3097 in 31 hits | 2 | 1226 |
+| 16 | Fan Dragon | Fan Dragon | 34.1 s | 18.4 s | 10.1 s | 34.1 s | 2470 in 20 hits | 2 | 1771 |
+| 17 | Fan Trickster | Fan Dragon | 25.7 s | — | 13.6 s | 25.7 s (unconscious) | 3805 in 22 hits | 5 | 995 |
+| 18 | Fan Dragon | Fan Dragon | 52.0 s | 31.8 s | 13.8 s | 52.0 s | 4326 in 38 hits | 4 | 1369 |
+| 19 | Fan Trickster | Fan Dragon | 23.2 s | — | 10.9 s | 23.2 s | 2906 in 19 hits | 3 | 1399 |
+| 20 | Fan Dragon | Fan Dragon | 48.1 s | 27.9 s | 13.7 s | 48.1 s | 5234 in 35 hits | 6 | 1354 |
+
+- **Median length 37.8 seconds.** 74 of his 547 hits did more than 300; those are the criticals that got through her fortification.
+- **He won 0 as host and 1 as guest.**
+- [summarize-trickster.js](summarize-trickster.js) makes this table from `duels.log`.
+
+**Trials before the series.** They do not count for the ranking:
+
+| Trials | Against | Duels | He won | He lost | Draw | Length |
+|---|---|---:|---:|---:|---:|---|
+| T1, T4, T11, T12 | Fan Lich | 8 | 0 | 8 | 0 | 18.1 to 18.5 s |
+| T3, T6 to T9 | Fan Angel | 14 | 0 | 14 | 0 | 13.2 to 26.5 s |
+| T2, T10, T13, T14 | Fan Dragon | 10 | 2 | 7 | 1 | 22.1 to 55.6 s |
+
+- **T4** brought Ghost Touch against Incorporeal Form, **T6** the second Ring of Guiding Star, **T7** potions during Last Stand, **T8** and **T9** compared Spell Combat and the walk with Dimensional Hop, **T12** had the Hasting Expanse on. **T13** tried both sets of rules of Fan Dragon: with the ones against an archer she won twice, with the others once and once it was a draw.
+- **T5,** two more duels lost against Fan Angel, is not counted: a second rest had taken 2 INT from him by Abyssal Corruption.
+- **T10:** he won the second duel because she lay there unconscious and nobody attacked her. That led to [the change in version 0.7.0](#what-is-made-equal). In T14, the first trial with it, he won a duel in which she died twice.
+- **A first series was stopped** after 3 duels, all won by Fan Dragon, to put that change in.
 
 ### Dropped duels
 
@@ -413,6 +459,7 @@ The game treats an enemy differently from a character of the player. For the two
 | Since 0.3.0: the size of a Swarm is read from the player's main character, so a guest would have size 0 | Its own size counts |
 | Since 0.3.0: auras such as Swarm Feast reach the enemy before both are in place | They begin with the fight |
 | Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
+| Since 0.7.0: Wrath Tactics sees only units above 0 HP. Monsters die there, a character may only be unconscious, and then nobody attacked any more | A duelist below 0 HP is attacked until dead. One who is still awake there, by Ferocity, goes on by the rules |
 
 Each character still hosts half of the fights, because small differences can remain.
 
@@ -427,6 +474,7 @@ Each character still hosts half of the fights, because small differences can rem
 - No pets: `BringPets` is off, so the Skeletal Marksman of Fan Lich does not take part. `"Pets"` sets it for one side alone: the game treats the clones of a Swarm as pets, so Fan Swarm has it on. A side has lost only when all its bodies are down.
 - With `"HalfCircle": true` the bodies of a Swarm begin in a half circle, turned to where the arena has most room: the main body at `DistanceMeters`, the clones 14.5 m away, with 8.7 m between neighbors.
 - Whoever lies on the ground for 18 seconds has lost (`DeadSeconds`; 6 in the trial with the Swarm, where nobody can come back). A return to life by an own ability within that time counts.
+- **Since 0.7.0 somebody who is only unconscious is attacked until dead** (asked by the owner on 2026-12-26). Of the older series only duel 15 of [Fan Legend against Fan Dragon](#fan-legend-against-fan-dragon) ended with somebody unconscious whose return from death was still unused.
 
 ## Playing a duel
 

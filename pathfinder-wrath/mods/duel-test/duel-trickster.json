@@ -1,0 +1,38 @@
+{
+  "A": {
+    "Name": "Fan Trickster",
+    "Ready": "Manual_88_Fan_Trickster_READY_6",
+    "Save": "Manual_89_Fan_Trickster_buffed_test_5",
+    "UnitId": "ae8e5faa-8d53-4cbc-8594-13b7ce8f7a95",
+    "GameId": "4dfa24ac975e4ce2998fdff287edfbd5"
+  },
+  "B": {
+    "Name": "Fan Dragon",
+    "Ready": "Manual_67_Fan_Dragon_READY_AI_off_1",
+    "UnitId": "8e5d4ccd-b265-4abe-9915-076a7375c8f6",
+    "GameId": "774551d86e0b43d697bfd5eec779b364",
+    "Save": "Manual_73_Fan_Dragon_buffed_test"
+  },
+  "AfterSeries": "Manual_88_Fan_Trickster_READY_6",
+  "Pairs": 1,
+  "Arena": [
+    134.5,
+    60.1,
+    71.8
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "S2 series v Fan Dragon, finishing blows",
+      "RulesA": "rules-trickster.json",
+      "RulesB": "rules-dragon-archer.json",
+      "Pairs": 10
+    }
+  ]
+}

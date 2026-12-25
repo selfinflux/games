@@ -1,6 +1,6 @@
 # Paladin 20 / Azata MR10 "Undying" — solo duel build
 
-A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel and the Undead Sorcerer in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is last with 1.1 ([what beats it](#what-beats-it)).
+A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel and the Undead Sorcerer in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is eighth of nine with 1.1 ([what beats it](#what-beats-it)).
 
 **Smite Evil fails against a mask** (seen in the game on 2026-12-25, [duel of another paladin](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up)): Razmir's Mask sends it back, and every main character of the score sheet wears one. Against them count +43 and about 81 a hit, not the +54 and 108 of the tables below. It still works on clones, pets and everybody without a mask.
 
@@ -233,7 +233,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 121 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 450 s | 24 s | Clear loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 57% of the runs |
 | [Aeon Wizard](aeon-divination-wizard.md) | 33 s | 45 s | Likely win | Likely win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 32 s | 20 s | Clear loss | Likely win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 49 s | 17 s | Clear loss | Likely win | Trick Fate makes his hits critical for 36 seconds; his axiomatic crossbow is in the second weapon set |
 
 ## What beats it
 

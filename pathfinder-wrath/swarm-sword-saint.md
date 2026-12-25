@@ -254,7 +254,7 @@ The short version for real play is [how to play](swarm-sword-saint-how-to-play.m
 
 - **Swarm Feast on**, Magic Nullification off, Spell Combat off, **Arcane Accuracy on automatic** on all six bodies.
 - Both buff groups, plus a Scroll of Death Ward on each body if a Lich is possible. The buttons do nothing once combat has started.
-- **One clone carries a lawful weapon in its second set:** Tidebringer (+5 trident) or the Axiomatic Holy Glaive +5. Without it an Azata cannot be killed ([lawful weapons](duel-score-sheet.md#lawful-weapons)).
+- **One clone carries a lawful weapon in its second set:** the Axiomatic Bleed Heavy Crossbow +5, a simple weapon. A Sword Saint cannot equip Tidebringer (seen in game on 2026-12-26). Without it an Azata cannot be killed ([lawful weapons](duel-score-sheet.md#lawful-weapons)).
 - **Stand apart**, in a half circle about 45 feet from the enemy, neighbors about 30 feet from each other ([why and how](#where-the-bodies-stand)).
 
 ### Where the bodies stand
@@ -306,7 +306,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. On
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 121 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 40 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 37 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 17 s | 26 s | Clear win |
 
 - **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. In a half circle it catches one or two bodies, but one Feast empties a body and the next one after its Last Stand ends it, and he casts three in the first seconds. Spreading out gains 6 seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
 - **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells are bursts around her, so they pass it: they kill any body within 40 feet of her that fails a Will save. Attack from the full 50 feet.

@@ -1,6 +1,6 @@
 # Oracle 20 / Angel MR10 — solo duel build
 
-Third place in the [duel score sheet](duel-score-sheet.md) with 6.8, behind the [Gold Dragon](gold-dragon-wizard.md) with 8.6, who is the same kind of Oracle on another path, and the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2. Of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 none is clearly better. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 19 of 20, she won 1, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) (31%) it is close, and the Gold Dragon is the likely winner against her (92%). She beats everybody else.
+Third place in the [duel score sheet](duel-score-sheet.md) with 6.8, behind the [Gold Dragon](gold-dragon-wizard.md), who is the same kind of Oracle on another path, and the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), both with 8.2. Of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 none is clearly better. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 19 of 20, she won 1, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) (31%) it is close, and the Gold Dragon is the likely winner against her (92%). She beats everybody else.
 
 **Built and tested in game on 2026-12-24** as the character [Fan Angel](angel-oracle-fan-angel.md): the save, automatic play, real numbers and test results are on that page. The numbers held, the words kill. The test also showed in which order the lives of both sides are used, and a way not to waste her Phoenix Gift ([what changed](#what-the-test-changed)).
 
@@ -26,7 +26,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 
 ## Why she wins duels
 
-- **She acts early.** The Battle mystery's War Sight rolls three dice for initiative and keeps the best, and gear and feats add 44 ([sum](#initiative)). She is always before the Undead Sorcerer and the Azata and mostly before the Trickster.
+- **She acts early.** The Battle mystery's War Sight rolls three dice for initiative and keeps the best, and gear and feats add 44 ([sum](#initiative)). She is always before the Undead Sorcerer and the Azata. The Trickster, 67 since 2026-12-26, is before her.
 - **Storm of Justice allows no save and no spell resistance.** Level 8, 30 feet around a point, long range, one die per caster level without a cap: d10 to undead, d8 to other evil creatures, d6 to the rest. The Sword of Heaven adds 2 maximized dice, and its upgrade **Abolish Undeath** adds half of the whole hit against undead.
 - **Words kill whatever the HP.** Holy Word reaches every creature that is not good, Blasphemy every creature that is not evil, 40 feet around her. A level-20 character who fails the Will save against caster level 30 dies. The spells have no death descriptor, so being undead or having Death Ward does not help. They are bursts around the caster: Razmir's Mask does not turn them back, and Magic Nullification does not stop them.
 - **Five lives.** Phoenix Gift, which heals her to full instead of letting her fall; Last Stand (12 seconds at 1 HP or more); 2 renewals of Phoenix Gift as the free spell; and the **Final Revelation** of the Enlightened Philosopher: once a day she comes back with full HP, 6 seconds after her death, and can act 6 seconds later. The score counts this return by the owner's decision ([duel rules](duel-rules-and-mechanics.md#duel-rules)); in the game itself a fight she fights alone is lost 3 seconds after she falls ([seen in game](angel-oracle-fan-angel.md#what-did-not-work-as-calculated)).
@@ -85,7 +85,7 @@ Best of three d20 + 44: Improved Initiative 4, Improved Initiative (Mythic) 10, 
 | Opponent | Initiative | She acts first |
 |---|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md), [Azata](azata-paladin.md) | d20 + 24, d20 + 4 | Always |
-| [Trickster](trickster-sword-saint.md) | 57 | 75% |
+| [Trickster](trickster-sword-saint.md) | 67 with two Rings of Guiding Star | 0%: her best is 64, 69 with Night Flash |
 | [Wizard Lich](lich-divination-wizard.md) | 67 | 33% with Night Flash in hand, never without it |
 | [Gold Dragon](gold-dragon-wizard.md) | Best of three d20 + 44, the same as hers | 50% |
 | [Aeon](aeon-divination-wizard.md), [Swarm Sword Saint](swarm-sword-saint.md), [Diviner Swarm](swarm-diviner.md) | 65, 76, 78 | Never |
@@ -313,11 +313,11 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 23 (22–29) | 216 (160–290) | 100% | Magic Nullification stops the rods too: 77% | Likely win |
 | [Azata](azata-paladin.md) | 23 (21–37) | 226 (154–345) | 100% | Words do not kill: 99% | Clear win |
 | [Aeon](aeon-divination-wizard.md) | 16 (16–23) | 149 (116–205) | 100% | Phoenix Gift does not work: 100% | Clear win |
-| [Trickster](trickster-sword-saint.md) | 14 (13–16) | 82 (57–109) | 100% | Phoenix Gift does not work: 100% | Clear win |
+| [Trickster](trickster-sword-saint.md) | 17 (16–21) | 49 (41–61) | 100% | Phoenix Gift does not work: 100% | Clear win; in the game she won all [14 trial duels](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels) |
 | [Diviner Swarm](swarm-diviner.md), in the Swarm's seat | 23 (18–24) | never | 100% | The bodies form a whole circle: 100% | Clear win |
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), in the Gold Dragon's seat | 34 (22–40) | 515 (232–never) | 100% | No Robe of Runes: 100% | Clear win |
 
-**Points:** 0.25 + 0.5 + 0.25 + 0.75 + 1 + 1 + 1 = 4.75 of 7, a score of **6.8**. The Gold Dragon has 6.0 points, 8.6, the Undead Sorcerer 5.75, 8.2. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 7.1.
+**Points:** 0.25 + 0.5 + 0.25 + 0.75 + 1 + 1 + 1 = 4.75 of 7, a score of **6.8**. The Gold Dragon and the Undead Sorcerer have 5.75 points each, 8.2. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 7.1.
 
 ### What the test changed
 
@@ -355,7 +355,7 @@ He has one more answer of his own: he wins time by renewing the silence **as soo
 
 Checked and rejected, because it does nothing or he passes it:
 
-- **Protection from the silence.** Deadly Magic allows no save and needs no attack roll; it rides on every spell of his that reaches her. Spell resistance does not stop a Feast of Blood, Spell Turning does not turn an area on the ground, and no buff, scroll or item in the files protects from it or ends it. Only Magic Nullification does, and only a Swarm has that.
+- **Protection from the silence.** Deadly Magic allows no save and needs no attack roll; it rides on every spell of his that reaches her. Spell resistance does not stop a Feast of Blood, Spell Turning does not turn an area on the ground, and no buff, scroll or item in the files protects from it or ends it. Magic Nullification does not either: everybody can take it from MR3 on, but spells under Deadly Magic pass it ([list](swarm-sword-saint.md#magic-nullification)).
 - **Silencing him.** All 66 effects in the files that forbid casting were read. Each asks for a save he makes, or for a weapon hit that does not reach him in time.
 - **Not being a target of Feast of Blood.** No obtainable item makes a living character undead or a construct. A class does: see the [undead Angel](#the-undead-angel).
 - **More healing.** Temporary HP, fast healing, a second potion and Radiant Ground change nothing: he deals about 833 damage in 6 seconds through the armor, against 343 HP.
@@ -370,14 +370,14 @@ Twelve ways to build an Angel, with the same rules and item counts and gear of t
 | **Oracle 20, Enlightened Philosopher, Battle, Aasimar (Musetouched)** | 64% | 31% | 8% | 100% | 100% | 100% | 100% | **5.0** | **7.1** |
 | The same as a Halfling (Hasty) | 63% | 43% | 9% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
 | The same as an Aasimar (Idyllkin) | 66% | 25% | 8% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
-| The first one with another Oracle archetype | 26% | 9% | 1% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
-| [Undead Angel](#the-undead-angel): Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3 | **98%** | **97%** | 0% | 89% | 41% | 99% | 100% | 4.75 | 6.8 |
-| Paladin 20 with a two-handed weapon | 14% | 3% | 6% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
-| Paladin (Divine Hunter) 20 with a bow | 16% | 0% | 5% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
-| Cleric 18 / Inquisitor 2 | 26% | 11% | 0% | 100% | 98% | 100% | 100% | 4.5 | 6.4 |
+| The first one with another Oracle archetype | 26% | 9% | 1% | 100% | 100% | 100% | 99% | 4.5 | 6.4 |
+| [Undead Angel](#the-undead-angel): Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3 | **98%** | **97%** | 0% | 89% | 41% | 99% | 99% | 4.5 | 6.4 |
+| Paladin 20 with a two-handed weapon | 14% | 3% | 6% | 100% | 100% | 99% | 95% | 4.25 | 6.1 |
+| Paladin (Divine Hunter) 20 with a bow | 16% | 0% | 5% | 100% | 100% | 99% | 98% | 4.25 | 6.1 |
+| Cleric 18 / Inquisitor 2 | 26% | 11% | 0% | 100% | 98% | 100% | 99% | 4.25 | 6.1 |
 | Oracle 20, Enlightened Philosopher, Nature (the former build of this page) | 9% | 12% | 0% | 100% | 95% | 100% | 100% | 4.25 | 6.1 |
-| Undead Angel: Slayer (Bloodseeker) 10 / Oracle 10, merged | 86% | 80% | 0% | 95% | 72% | 97% | 99% | 4.5 | 6.4 |
-| Druid 20 or Shaman 20 | 24% | 0% | 0% | 93% | 94% | 100% | 100% | 4.0 | 5.7 |
+| Undead Angel: Slayer (Bloodseeker) 10 / Oracle 10, merged | 86% | 80% | 0% | 95% | 72% | 97% | 72% | 4.0 | 5.7 |
+| Druid 20 or Shaman 20 | 24% | 0% | 0% | 93% | 94% | 100% | 99% | 3.75 | 5.4 |
 | Wizard (Divination) 20 | 20% | 19% | 0% | 89% | 47% | 100% | 100% | 3.5 | 5.0 |
 
 **The one of this page is the recommendation:** in this calculation only she and her Halfling twin reach 7.1 (the Paladin fell to 6.4 on 2026-12-25, because Razmir's Mask sends Smite Evil back), and only her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 6.8; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
@@ -406,7 +406,7 @@ Not calculated one by one, because a stronger relative is in the table:
 - **Crusader and Angelfire Apostle** cast like the Cleric, the Crusader with fewer slots; **Feyspeaker** is a Druid with Charisma. None of them returns after death.
 - **Warpriest, Inquisitor, Hunter and Ranger** stand where the Paladin stands, without a merged book and with fewer HP or lower saves. **The Sword of Heaven upgrades for a weapon Angel** do little in a duel: Demon Bane needs demons, Heavenly Host needs allies, and Overwhelming Flames needs several enemies side by side.
 - **Dips into other classes** cost the best Angel her level-20 revelation: the return after death and a second time Charisma on the saves. The row with another Oracle archetype shows what that is worth.
-- **Other mysteries:** War Sight belongs to Battle. With one die instead of three the Wizard Lich is ahead in 80%, a likely loss, and she would score 6.8. War Sight also decides who starts against the Trickster.
+- **Other mysteries:** War Sight belongs to Battle. With one die instead of three the Wizard Lich is ahead in 80%, a likely loss, and she would score 6.8. Against the Trickster it no longer matters: with 67 he starts.
 - **Oracle 20 on the Legend path** is a different build ([Legends](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter)).
 
 ## The undead Angel
@@ -438,7 +438,7 @@ The runner-up worth its own section, because she does what the best Angel cannot
 
 - The Angel path has no alignment requirement and is open from the start. It binds the alignment to Lawful Good, Neutral Good, Lawful Neutral or True Neutral only once the character has one of these. So take Bloodseeker 1 to 10 while Evil. Whether later level-ups work as planned has not been tried.
 - **Heal, Potions of Heal and Radiant Ground hurt her** in the form. Phoenix Gift has no such check. Eaglesoul staggers an evil caster, so she goes without it.
-- With 10 Oracle levels in place of Sword Saint and Wizard the book merges and she keeps Charisma for HP in the form, but she acts later and has no Phoenix Gift: 86% and 80% against the Liches, 6.1 over the field.
+- With 10 Oracle levels in place of Sword Saint and Wizard the book merges and she keeps Charisma for HP in the form, but she acts later and has no Phoenix Gift: 86% and 80% against the Liches, 5.7 over the field.
 
 This is an outline: feats and spells were not laid out level by level.
 

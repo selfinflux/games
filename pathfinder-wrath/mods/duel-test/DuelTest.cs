@@ -643,17 +643,25 @@ namespace DuelTest {
 
         public static ItemsCollection Bag(Player p) => GuestSide ? Owner.Inventory : p.Inventory;
 
+        // Wrath Tactics takes nobody below 1 HP for a target, and stops the rules of such a character. Monsters die at 0 HP, but a duelist lies unconscious until
+        // his Constitution below 0 is reached, and with Ferocity he even fights on for a round. So in a duel: whoever is not dead is still a target, and whoever is awake still follows his rules.
+        static bool Lingers(UnitEntityData u) => Duel.Active && Duel.IsDuelist(u) && u.HPLeft <= 0 && !u.Descriptor.State.IsDead;
+        public static int Left(UnitEntityData u) => Lingers(u) ? 1 : u.HPLeft;
+        public static int OwnLeft(UnitEntityData u) => Lingers(u) && u.Descriptor.State.IsConscious ? 1 : u.HPLeft;
+        public static bool StillFought(UnitEntityData u) => u.IsInCombat || Lingers(u);
+
         public static void Install(Harmony h) {
             if (installed) return;
             var getBag = AccessTools.PropertyGetter(typeof(Player), "Inventory");
             var getParty = AccessTools.PropertyGetter(typeof(Player), "PartyAndPets");
             var getFoe = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayersEnemy");
+            var getLeft = AccessTools.PropertyGetter(typeof(UnitEntityData), "HPLeft");
             var swap = new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Swap));
             int n = 0;
             foreach (var type in T("Engine.TacticsEvaluator").Assembly.GetTypes().Where(t => t.FullName.StartsWith("WrathTactics.Engine")))
                 foreach (var m in AccessTools.GetDeclaredMethods(type)) {
                     if (m.IsAbstract || m.ContainsGenericParameters || m.GetMethodBody() == null) continue;
-                    bool hit = PatchProcessor.ReadMethodBody(m).Any(x => Equals(x.Value, getParty) || Equals(x.Value, getFoe) || Equals(x.Value, getBag));
+                    bool hit = PatchProcessor.ReadMethodBody(m).Any(x => Equals(x.Value, getParty) || Equals(x.Value, getFoe) || Equals(x.Value, getBag) || Equals(x.Value, getLeft));
                     if (!hit) continue;
                     h.Patch(m, transpiler: swap); n++;
                     Duel.Log("bridge: " + type.Name + "." + m.Name);
@@ -668,12 +676,17 @@ namespace DuelTest {
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
         }
 
-        static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> code) {
+        static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> code, MethodBase original) {
             var getParty = AccessTools.PropertyGetter(typeof(Player), "PartyAndPets");
             var getFoe = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsPlayersEnemy");
             var getBag = AccessTools.PropertyGetter(typeof(Player), "Inventory");
+            var getLeft = AccessTools.PropertyGetter(typeof(UnitEntityData), "HPLeft");
+            var getFighting = AccessTools.PropertyGetter(typeof(UnitEntityData), "IsInCombat");
+            bool own = original.Name == "Tick" || original.Name == "EvaluateUnit", foes = original.Name.Contains("GetVisibleEnemies") || original.Name == "IsLivingCombatEnemy";
             foreach (var c in code) {
-                if (Equals(c.operand, getBag)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(Bag)); }
+                if (Equals(c.operand, getLeft)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), own ? nameof(OwnLeft) : nameof(Left)); }
+                else if (foes && Equals(c.operand, getFighting)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(StillFought)); }
+                else if (Equals(c.operand, getBag)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(Bag)); }
                 else if (Equals(c.operand, getParty)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(Party)); }
                 else if (Equals(c.operand, getFoe)) { c.opcode = OpCodes.Call; c.operand = AccessTools.Method(typeof(WrathTacticsBridge), nameof(IsFoe)); }
                 yield return c;

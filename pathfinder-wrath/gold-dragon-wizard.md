@@ -1,6 +1,6 @@
 # Oracle 20 / Gold Dragon MR10 — solo duel build
 
-**First of eight in the [duel score sheet](duel-score-sheet.md) with 8.6,** a quarter of a point of the 7 ahead of the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2. She was built in the game on 2026-12-25 as [Fan Dragon](gold-dragon-oracle-fan-dragon.md), whose page has the save, how to play her, and every pick, spell, buff and rule. **Against [Fan Lich](undead-sorcerer-fan-lich.md) she won 20 of 20 [duels in the game](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game);** her other match-ups are calculated only. She fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them. She owes the place to two things that add up, a second life with full HP and an armor that leaves a quarter of the damage together with Dragon Pride. A [version that turns undead](#the-undead-gold-dragon) was made against the Liches and is now behind her everywhere.
+**First of eight in the [duel score sheet](duel-score-sheet.md) with 8.2,** level with the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) and placed before him because she beats him one on one. She was built in the game on 2026-12-25 as [Fan Dragon](gold-dragon-oracle-fan-dragon.md), whose page has the save, how to play her, and every pick, spell, buff and rule. **Against [Fan Lich](undead-sorcerer-fan-lich.md) she won 20 of 20 [duels in the game](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game);** against [Fan Trickster](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels) 19 of 20. Her other match-ups are calculated only. She fights with areas: Razmir's Mask does not turn them back, spell resistance does not stop them, and at MR10 the path empowers and maximizes every one of them. She owes the place to two things that add up, a second life with full HP and an armor that leaves a quarter of the damage together with Dragon Pride. A [version that turns undead](#the-undead-gold-dragon) was made against the Liches and is now behind her everywhere.
 
 **Changed on 2026-12-25:** until then this page used a Divination Wizard. All classes were compared for this path ([table](classes-and-archetypes.md#the-best-class-for-a-gold-dragon)), and the Enlightened Philosopher is clearly the best. The [Wizard](#the-wizard-version) is now a section below. The file keeps its old name so that links go on working.
 
@@ -152,9 +152,9 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), with the numbers 
 | [Divination Wizard Swarm](swarm-diviner.md) | 30 s | 168 s | Clear win: ahead in every run, without the second life in 97% |
 | [Undying Azata](azata-paladin.md) | 24 s | 73 s | Clear win with the crossbow, likely loss without a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 146 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 66 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 18 s | 43 s | Likely win: ahead in every run, and 19 of 20 [in the game](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels). Without the second life he needs only 1.44 times as long as she does |
 
-**Points:** 0.75 + 0.75 + 0.75 + 0.75 + 1 + 1 + 1 = 6.0 of 7, a score of **8.6**. The win over the Undead Sorcerer counts as likely and not as clear although she won 20 of 20 in the game: a clear win also needs a calculation that holds when her weakest assumption fails, and this one does not (75% without Dragon Pride). As a clear win it would give her 8.9.
+**Points:** 0.75 + 0.75 + 0.75 + 0.75 + 1 + 1 + 0.75 = 5.75 of 7, a score of **8.2**. The win over the Undead Sorcerer counts as likely and not as clear although she won 20 of 20 in the game: a clear win also needs a calculation that holds when her weakest assumption fails, and this one does not (75% without Dragon Pride). As a clear win it would give her 8.6.
 
 ### What the result rests on
 
@@ -184,7 +184,7 @@ Until 2026-12-25 this was the build of the page: an Elf, Wizard 20 without an ar
 |---|---:|---:|---:|---:|---:|
 | With the gear of the old page | 63% | 71% | 2% | 3% | 6.4 |
 | With the items that raise the DC, as above | 69% | 85% | 1% | 0% | 6.8 |
-| The Oracle, for comparison | 98% | 93% | 92% | 85% | **8.6** |
+| The Oracle, for comparison | 98% | 93% | 92% | 85% | **8.2** |
 
 **Three things on the old page were wrong,** found while the classes were compared: Dragon Pride was renewed while charges were left; his saves are about 37 / 38 / 37, not 30; and the items that raise a spell DC work on Dragon Storm too, which gives DC 44 instead of 33. The first mistake helped him and the other two hurt him, so his score did not change.
 
@@ -206,7 +206,7 @@ A version made against the Lich builds, when the page still had the Wizard. **It
 | How he plays | Against the Wizard Lich Carrion Form and Dragon Pride just before contact. Against the Undead Sorcerer he does a little better alive in the armor. Then as above: Dragon Storm, Dragon Might, breath with **Disrupting Breath**, which counts double against undead |
 
 - **He beats one Lich, not both:** the Wizard Lich in 88% of the runs (25 against 40 seconds). The duel with the Sorcerer is close: he is ahead in 48% in the form (24 against 24 seconds) and in 65% alive in the armor.
-- **In the field of the score sheet he has 6.1,** against 8.6 for the Oracle: no second life, and the Angel's Holy Word kills him. The Angel beats him in every run and the Sword Saint Swarm in 91%; with the Diviner Swarm it is close (61% for the Swarm) ([table](duel-score-sheet.md#the-undead-gold-dragon)).
+- **In the field of the score sheet he has 5.7,** against 8.2 for the Oracle: no second life, and the Angel's Holy Word kills him. The Angel beats him in every run and the Sword Saint Swarm in 91%; with the Diviner Swarm it is close (61% for the Swarm) ([table](duel-score-sheet.md#the-undead-gold-dragon)).
 - **Everything hangs on Dragon Pride.** Without it the Sorcerer is ahead in 98% of the runs and the Wizard Lich in 58%.
 - Read from the files and calculated, not seen in game. The spells and the breath in the form are allowed by the code; the level-by-level route is not worked out.
 

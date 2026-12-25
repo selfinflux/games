@@ -2,7 +2,7 @@
 
 An Elf Divination Wizard with the Aeon path kept as a separate spellbook. It shares the Lich's Forewarned initiative core and adds Zero State (a 30-foot burst dispel with +10 on every check), Greater Aeon's Bane (a second standard-action spell every 6 seconds, cast as a move-type action), swift-action Edicts, free-action gazes and Perfect Form. One natural level 1-20 progression: no dips, no retraining, no mods.
 
-In the [duel score sheet](duel-score-sheet.md) it is eighth of nine with 1.4, behind the [Trickster Sword Saint](trickster-sword-saint.md). Zero State is still the best dispel in the field, but targeted spells come back from Razmir's Mask, and the areas that do land deal little damage ([matchups](#matchups)).
+In the [duel score sheet](duel-score-sheet.md) it is last of nine with 1.1, level with the [Azata](azata-paladin.md), who is ahead of it one on one. Zero State is still the best dispel in the field, but targeted spells come back from Razmir's Mask, and the areas that do land deal little damage ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Aeon.
 
@@ -349,7 +349,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 40 s | 18 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 47 s | 15 s | Clear loss: Edict of Invulnerability stops Tsunami and Swarm Feast, not the fire of Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 45 s | 33 s | Likely loss |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 20 s | 40 s | Likely win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 26 s | 22 s | Close; he is ahead in 62% |
 
 - **Both Lich builds:** Zero State takes Bone Shield, Seamantle, True Seeing, Mirror Image and the Sorcerer's Incorporeal Form, not Feast of Blood and not Restore Undead. It is centered on you, so his mask does not turn it. His first Feast silences you; nothing here answers that.
 - **Angel:** Zero State takes her incorporeal form, Phoenix Gift and the bonus on her saves, and you can cast it before she acts. It is not enough: her first Storm of Justice brings you to your Last Stand, and the next one after it kills you.

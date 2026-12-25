@@ -3,13 +3,13 @@
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
 - [Oracle / Gold Dragon](gold-dragon-wizard.md), first place, and [the character](gold-dragon-oracle-fan-dragon.md)
-- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), second place, and [the character](undead-sorcerer-fan-lich.md)
+- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), second place with the same score, and [the character](undead-sorcerer-fan-lich.md)
 - [Oracle / Angel](angel-oracle.md), third place, and [her character in the test game](angel-oracle-fan-angel.md)
 - [Divination Wizard / Lich](lich-divination-wizard.md), fourth place
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
-- [INT Sword Saint / Trickster](trickster-sword-saint.md)
+- [INT Sword Saint / Trickster](trickster-sword-saint.md), and [the character](trickster-sword-saint-fan-trickster.md)
 - [Paladin / Oracle, Legend](legend-archer-fan-legend.md), the archer, a guest outside the ranking
 
 How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
@@ -124,17 +124,19 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 
 ## Trick Fate
 
-A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). Only a Greater Extend rod could make it 6, and that rod has no counted copy; the ordinary Extend rod stops at spell level 6. The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
+A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). **With the feat Extend Spell it lasts 6 rounds, 36 seconds**; Completely Normal Spell brings the extended version back to level 7, so a character with 3 casts of level 7 has it for 108 seconds a day (seen in game on 2026-12-26). The Greater Extend rod has no counted copy, and the ordinary one stops at spell level 6. The target rolls a natural 20 on every d20: attacks, saves, skill checks and dispel checks.
 
 - It affects only its owner's rolls. It does not set an enemy's dispel die, and it does not protect against effects without a roll, such as Corrupt Magic.
-- It does not get through critical immunity, concealment, spell resistance or fortification.
+- It confirms every critical threat, but it does not get through critical immunity, concealment, spell resistance or fortification. Echolocation takes care of concealment.
+- **A 20 on a combat maneuver always succeeds** (by the code, `RuleCombatManeuver`), whatever the defense. Not tried in game.
 - It is a spell effect, so it can be dispelled.
 
 ## Critical immunity
 
 - Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count.
 - Natural 20s, automatic confirmation (Sword Saint Weapon Mastery), Dimension Strike and critical feats do not override it. Ordinary weapon damage still lands.
-- **Cloth of Heavy Fortification** (body slot, the default for every build here once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity.
+- **Cloth of Heavy Fortification** (body slot, the default for every build here once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity. The roll comes after the confirmation, and nothing in the game bypasses it. In the duels of [Fan Trickster](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels), who confirms every critical, about 24% got through.
+- **Deadly Blow of the Student of War** (level 10) is the one thing found that ignores critical immunity. It does not touch fortification (read from the files).
 
 ## Damage reduced by a percentage
 
@@ -194,6 +196,12 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 4. HP below 0 by at least the CON score, for a mythic character by twice the CON score: dead.
 5. Below 0 HP: conscious with Ferocity, otherwise unconscious.
 
+**Unconscious is not dead, and not Last Stand either** (seen on 2026-12-26). In Last Stand the character stands and goes on fighting with any HP. Below 0 HP without it the character lies there, and a return from death does not start, because nobody has died.
+
+- **Ferocity of a Half-Orc lasts 1 round:** 6 seconds more on the feet, then unconscious.
+- **The game ends a running attack when the target falls unconscious.** A new order works. Attack again, or the enemy lies there and can be healed.
+- **Wrath Tactics gives no such order:** it sees only enemies with more than 0 HP. In the duels here [the mod corrects that](mods/duel-test/README.md#what-is-made-equal) since version 0.7.0. Monsters die at 0 HP, so it makes no difference against them.
+
 - **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from [axiomatic weapons](duel-score-sheet.md#lawful-weapons), a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
 - **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger, which the Freedom of Movement spell includes, removes that.
 - **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Nausea alone does not end it. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
@@ -250,7 +258,7 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 | Aeon, Perfect Form active | 20 | +10 | +4 | — | +11 | +2 | +14 | +4 | — | **65** |
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | — | **63** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | — | **62** |
-| Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | — | **57** |
+| Trickster Sword Saint (measured; 2 Rings of Guiding Star) | 20 | — | — | +12 | +7 | +2 | +14 | +12 (Wind Breath and both rings) | — | **67** |
 | [Angel Oracle](angel-oracle.md), [Gold Dragon Oracle](gold-dragon-wizard.md) | best of 3 d20 | +6 (curse 4, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 44**, 49 for the Angel with Night Flash in hand |
 | Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | — | **d20 + 24** |
 | Azata Paladin | d20 | — | — | — | +4 | — | — | — | — | **d20 + 4** |

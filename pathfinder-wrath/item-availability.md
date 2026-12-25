@@ -230,6 +230,22 @@ Counted for [Fan Legend](legend-archer-fan-legend.md#gear). "Copies" is what the
 | Horns of Naraga (head, permanent True Seeing) | 1 | Loot in the Place of Calling, Inevitable Excess | 0, better than the headband beside Razmir's Mask ([why](legend-archer-fan-legend.md#an-archer-who-hits-better)) |
 | Belt of the Last of the First Humans (5 to hit, 10 damage) | 1 | Relic event in the fourth DLC | 0, costs 8 STR, DEX and CON |
 
+## The Trickster Sword Saint (2026-12-26)
+
+Worn by [Fan Trickster](trickster-sword-saint-fan-trickster.md#gear); everything was counted above.
+
+| Item | Copies | Used |
+|---|---:|---:|
+| Ring of Guiding Star | 2 | 2 |
+| Death's Consonant, Bracers of Slaughter, Wind Breath, Razmir's Mask | At least 1 each | 1 each |
+| Hasting Expanse | 2 | 1, in the pack |
+| Potion of Heal | at least 6 | 6 |
+| Dinosaur Bone | more than 200 | 10 |
+| One scroll of every spell in his Wizard book ([list](trickster-sword-saint-fan-trickster.md#spells)) | Scroll vendors | 1 each, copied into the book |
+| Axiomatic Bleed Heavy Crossbow +5 | 1 | 0. The only lawful weapon he could use, for the duel with the Azata |
+
+**A Sword Saint knows simple weapons and his chosen one.** Tidebringer and Night Flash are no choice for him.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

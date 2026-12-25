@@ -2,11 +2,12 @@
 
 The [Gold Dragon Oracle](gold-dragon-wizard.md) of the [duel score sheet](duel-score-sheet.md), built in game on 2026-12-25 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page holds everything about the character: the save, how to play her, the automatic play, the test results, and all numbers, gear, spells and buffs. Why the build is what it is, and her match-ups, are in the [guide](gold-dragon-wizard.md).
 
-- **First place of the duel ranking:** 8.6 of 10.
+- **First place of the duel ranking:** 8.2 of 10, level with the Undead Sorcerer / Lich, whom she beats one on one.
 - **20 duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** the first place until then: she won 20, he won 0, most of them after 15 seconds ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
 - **She plays by herself.** 19 rules cast everything against monsters, 14 others in a duel, and two buttons put all buffs on.
 - **21 fights against 17 set-ups of Unfair monsters,** alone and by rules: all won, no death ([results](#against-monsters)).
 - **20 duels against [Fan Legend](legend-archer-fan-legend.md),** a Legend archer from outside the ranking: she lost all 20 ([why](#against-a-living-archer)).
+- **20 duels against [Fan Trickster](trickster-sword-saint-fan-trickster.md):** she won 19 of 20, he won 1 ([what was seen](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels)). She used the [rules against an archer](mods/duel-test/rules-dragon-archer.json) there, which did at least as well as her other ones.
 - **Not played:** duels against the other builds of the ranking.
 
 ## Which save to load

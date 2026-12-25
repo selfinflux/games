@@ -220,7 +220,7 @@ The owner's idea of 2026-12-25: a class that hits, instead of one with two lives
 | Ahead of the Wizard Lich | 21% | **71%** | 25% |
 | Ahead of the Angel | 84% | 78% | 0% |
 | Ahead of the Gold Dragon Oracle | 100% | 100% | 70% |
-| Score over the field | 6.3 | **6.9** | 4.1 |
+| Score over the field | 6.3 | **6.9** | 3.8 |
 
 - **Favored Enemy (undead)** of Ranger 20 gives 10 to hit and 10 damage. It is not aimed at the enemy, so no mask turns it back. Against the living the two Rangers have 10 less of each.
 - **The points decide more than the class.** He needs CHA 13 for his spells, because Razmir's Mask adds 8. That leaves the head free for the **Horns of Naraga** ([1 copy](item-availability.md), Inevitable Excess): True Seeing that no death and no silence ends.
@@ -238,7 +238,7 @@ Played: the Gold Dragon, 20 of 20 won, and Fan Lich, 6 of 6 lost. The rest is ca
 | [Angel Oracle](angel-oracle.md) | 84%, 45% if nobody wears the Living Fortress | 89 s | never |
 | [Wizard Lich](lich-divination-wizard.md) | 21% | 54 s | 34 s |
 | The [Swarm Sword Saint](swarm-sword-saint.md) | 0% | never | 44 s |
-| [Azata](azata-paladin.md), [Aeon](aeon-divination-wizard.md), [Trickster](trickster-sword-saint.md) | 100% | 15, 78, 18 s | 99, 158, 138 s |
+| [Azata](azata-paladin.md), [Aeon](aeon-divination-wizard.md), [Trickster](trickster-sword-saint.md) | 100% | 15, 78, 18 s | 99, 158, 86 s |
 
 ## Why these choices
 

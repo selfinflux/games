@@ -293,7 +293,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 30 s | 60 s | Likely win: 92%. Without the silence he is ahead in 57% of the runs; without an answer to Tsunami's knock-down he loses (8%) |
 | [Undying Azata](azata-paladin.md) | 14 s | 62 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 14 s | 82 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 59 s | Clear win: no save, so Trick Fate does not help |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 45 s | Clear win: no save, so Trick Fate does not help |
 
 ## What beats him
 

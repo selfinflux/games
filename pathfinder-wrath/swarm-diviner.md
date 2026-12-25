@@ -229,7 +229,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 168 s | 30 s | Clear loss: the dragon is ahead in every run, without her return from death in 97% |
 | [Undying Azata](azata-paladin.md) | 24 s | 450 s | Clear win with a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 47 s | Clear win |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 174 s | Clear win |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 64 s | Clear win |
 | [Swarm Sword Saint](swarm-sword-saint.md) | 18 s | 45 s | Clear win |
 
 - **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 57% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
