@@ -1,6 +1,8 @@
 # Paladin 20 / Azata MR10 "Undying" — solo duel build
 
-A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is only sixth with 1.4, level with the Aeon and the Trickster ([what beats it](#what-beats-it)).
+A surprise build. The Azata's Song of Defiance gives regeneration that only lawful damage can stop, and the crusade armor Indomitable Life keeps its wearer on her feet below 0 HP. Together, by the game's own life check, no amount of damage kills her or even knocks her out while the song runs. Everything else in the build protects the song, and a full attack every 6 seconds does the rest. **If the opponent has no lawful weapon, she is ahead of every build except the Angel and the Undead Sorcerer in every run of the [kill clock](duel-score-sheet.md#kill-clock).** Such a weapon costs an opponent nothing but a second weapon set, so the score sheet gives every kit one, and with it she is last with 1.1 ([what beats it](#what-beats-it)).
+
+**Smite Evil fails against a mask** (seen in the game on 2026-12-25, [duel of another paladin](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up)): Razmir's Mask sends it back, and every main character of the score sheet wears one. Against them count +43 and about 81 a hit, not the +54 and 108 of the tables below. It still works on clones, pets and everybody without a mask.
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **nothing here has been seen in game yet**, and one unseen rule decides the build ([what to test first](#limits-and-open-questions)).
 
@@ -224,18 +226,18 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 
 | Opponent | She needs | The opponent needs, with a lawful weapon | Verdict with it | Without it | What to watch |
 |---|---:|---:|---|---|---|
-| [Divination Wizard / Lich](lich-divination-wizard.md) | 43 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 113 s | 14 s | Clear loss | Likely win | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
+| [Divination Wizard / Lich](lich-divination-wizard.md) | 62 s | 14 s | Clear loss | Likely win | No Brilliant Energy. The skeleton with the lawful bow first. Deadly Magic's silence stops the song refills, so refill early |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 408 s | 14 s | Clear loss | Likely loss | The same; his Incorporeal Form halves her physical damage, but not the holy damage of Joy of Life or the force dice |
 | [Angel Oracle](angel-oracle.md) | 226 s | 23 s | Clear loss | Likely loss | No smite against a good Angel, who also acts first. The kill words are the danger; keep Last Stand and the refills |
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 73 s | 24 s | Clear loss | Likely win | No smite against a good dragon: use Radiance +6. The dragon's storms take her below 0 within 10 seconds |
-| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 105 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
-| [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 434 s | 24 s | Likely loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 61% of the runs |
-| [Aeon Wizard](aeon-divination-wizard.md) | 28 s | 44 s | Likely win | Likely win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 21 s | 20 s | Likely loss | Likely win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
+| [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 121 s | 17 s | Clear loss | Likely win | Main body first, then the clone with the lawful weapon |
+| [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 450 s | 24 s | Clear loss | Close | Its spells take her far below 0 HP at once; after her Last Stand the main shoots the crossbow once. The character in the test game has no lawful weapon yet: then she is ahead in 57% of the runs |
+| [Aeon Wizard](aeon-divination-wizard.md) | 33 s | 45 s | Likely win | Likely win | Joy of Life against the Edict; walk out of circles; Zero State strips Freedom of Movement |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 32 s | 20 s | Clear loss | Likely win | Trick Fate makes his hits critical for 18 seconds; his Tidebringer is in the second weapon set |
 
 ## What beats it
 
-One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she scores 1.4; without it she would score 6.8, or 8.9 once a test confirms the regeneration rule.
+One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she scores 1.1; without it she would score 6.1, or 7.9 once a test confirms the regeneration rule.
 
 - **Lawful weapon damage.** 1 point per round after damage reduction is enough, and she then dies at 44 below 0 HP. Sources a player can have:
   - an axiomatic weapon: Axiomatic Bleed Heavy Crossbow +5 (any caster; True Strike and 1 shot), Tidebringer, Deadeye or the Axiomatic Holy Glaive +5 ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22));

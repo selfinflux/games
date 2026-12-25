@@ -1,0 +1,115 @@
+// Puts on the gear a new character has in the pack, without the screen and the mouse: order.txt "equip" reads gear.json in this mod's folder.
+// It uses the game's own check and its own function for each slot, so nothing can be worn that the inventory window would refuse. No item is made or changed.
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using Kingmaker;
+using Kingmaker.Blueprints.Root;
+using Kingmaker.Items;
+using Kingmaker.Items.Slots;
+using Kingmaker.UnitLogic.Commands;
+using Kingmaker.View.MapObjects;
+using Newtonsoft.Json;
+using UnityEngine;
+
+namespace DuelTest {
+    public class GearList {
+        public string Name;                 // the name of the main character the list is for: anyone else is left alone
+        public List<string> Wear = new List<string>();      // ids of the items' blueprints, one entry for each piece, quick slots in the wanted order
+        public int WeaponSet;               // 0 to 3: the weapon set the weapons go to and that is then in hand
+        public bool EmptyHands;             // first take off whatever is in the hands and the quick slots
+        public List<string> Drop = new List<string>();      // ids of items in the pack to put down, all copies that are not worn
+    }
+
+    public static class Gear {
+        public static void Equip(string file) {
+            if (!File.Exists(file)) { Duel.Log("equip: no gear.json"); return; }
+            var list = JsonConvert.DeserializeObject<GearList>(File.ReadAllText(file));
+            var unit = Game.Instance.Player.MainCharacter.Value;
+            if (unit == null || unit.CharacterName != list.Name) { Duel.Log($"equip: the main character is {unit?.CharacterName}, the list is for {list.Name}"); return; }
+            if (Game.Instance.Player.IsInCombat) { Duel.Log("equip: not in combat"); return; }
+            var body = unit.Body;
+            var pack = Game.Instance.Player.Inventory;
+            if (list.EmptyHands)
+                foreach (var s in body.HandsEquipmentSets.SelectMany(h => new ItemSlot[] { h.PrimaryHand, h.SecondaryHand }).Concat(body.QuickSlots).Where(s => s.HasItem && s.CanRemoveItem()).ToList()) s.RemoveItem();
+            body.CurrentHandEquipmentSetIndex = list.WeaponSet;
+            var filled = new HashSet<ItemSlot>();
+            foreach (var id in list.Wear) {
+                var item = pack.FirstOrDefault(i => i.HoldingSlot == null && i.Blueprint.AssetGuid.ToString() == id);
+                if (item == null) { Duel.Log($"equip: {id} is not in the pack"); continue; }
+                IEnumerable<ItemSlot> slots = item is ItemEntityWeapon || item is ItemEntityShield
+                    ? new ItemSlot[] { body.HandsEquipmentSets[list.WeaponSet].PrimaryHand, body.HandsEquipmentSets[list.WeaponSet].SecondaryHand }
+                    : body.EquipmentSlots.Where(s => !(s is HandSlot));
+                var fits = slots.Where(s => !filled.Contains(s) && s.CanInsertItem(item)).ToList();
+                var slot = fits.FirstOrDefault(s => !s.HasItem) ?? fits.FirstOrDefault();
+                if (slot == null) { Duel.Log($"equip: no slot takes {item.Name}"); continue; }
+                var before = slot.MaybeItem?.Name;
+                var done = slot.InsertItem(item);
+                if (done) filled.Add(slot);
+                Duel.Log($"equip: {item.Name} -> {slot.GetType().Name}{(before == null ? "" : " instead of " + before)}: {(done ? "worn" : "REFUSED")}");
+            }
+            foreach (var item in pack.Where(i => i.HoldingSlot == null && list.Drop.Contains(i.Blueprint.AssetGuid.ToString())).ToList())
+                Duel.Log($"equip: put down {item.Name} x{item.Count}: {pack.DropItem(item)}");
+            Duel.Log("equip: pack " + string.Join(", ", pack.Where(i => i.HoldingSlot == null).Select(i => $"{i.Name} x{i.Count} [{i.Blueprint.AssetGuid}]")));
+            var st = unit.Descriptor.Stats;
+            Duel.Log($"equip: {unit.CharacterName} HP {st.HitPoints.ModifiedValue}, AC {st.AC.ModifiedValue}, saves {st.SaveFortitude.ModifiedValue}/{st.SaveReflex.ModifiedValue}/{st.SaveWill.ModifiedValue}, STR {st.Strength.ModifiedValue} DEX {st.Dexterity.ModifiedValue} CON {st.Constitution.ModifiedValue} INT {st.Intelligence.ModifiedValue} WIS {st.Wisdom.ModifiedValue} CHA {st.Charisma.ModifiedValue}, UniqueId {unit.UniqueId}, GameId {Game.Instance.Player.GameId}");
+        }
+    }
+
+    // order.txt "walk": writes the exits of the area into the log. "walk 2" sends the main character to exit 2, "walk 10.5 0 -33" to that place, at the normal pace and
+    // with everything that happens on the way (dialogs, traps, fights). Going through the exit itself is left to the player.
+    public static class Walk {
+        public static void Go(string order) {
+            var unit = Game.Instance.Player.MainCharacter.Value;
+            if (unit == null || Game.Instance.Player.IsInCombat) { Duel.Log("walk: not now"); return; }
+            var exits = Game.Instance.State.MapObjects.Where(m => m.IsInGame && m.View != null && m.Get<AreaTransitionPart>() != null).OrderBy(m => Vector3.Distance(m.View.transform.position, unit.Position)).ToList();
+            var words = order.Split(new[] { (char)32 }, System.StringSplitOptions.RemoveEmptyEntries).Skip(1).ToArray();
+            if (words.Length == 0) {
+                Duel.Log($"walk: {unit.CharacterName} is at {At(unit.Position)}, area {Game.Instance.CurrentlyLoadedArea.AreaName}, game mode {Game.Instance.CurrentMode}, moving {unit.View.AgentASP.IsReallyMoving}");
+                for (var i = 0; i < exits.Count; i++) Duel.Log($"walk: exit {i + 1} to {exits[i].Get<AreaTransitionPart>().AreaEnterPoint?.name} at {At(exits[i].View.transform.position)}, {Vector3.Distance(exits[i].View.transform.position, unit.Position):F0} m");
+                return;
+            }
+            Vector3 to;
+            if (words.Length == 1) { var n = int.Parse(words[0]); if (n < 1 || n > exits.Count) { Duel.Log("walk: no such exit"); return; } to = exits[n - 1].View.transform.position; }
+            else { var f = words.Select(w => float.Parse(w, CultureInfo.InvariantCulture)).ToArray(); to = new Vector3(f[0], f[1], f[2]); }
+            Game.Instance.IsPaused = false;
+            unit.Commands.InterruptAll();
+            unit.Commands.Run(new UnitMoveTo(to, words.Length == 1 ? 3f : 0.5f));
+            Duel.Log($"walk: from {At(unit.Position)} to {At(to)}");
+        }
+        // "enter 2": goes through exit 2 the way a click on it does, once the character stands next to it.
+        public static void Enter(string order) {
+            var unit = Game.Instance.Player.MainCharacter.Value;
+            var n = int.Parse(order.Substring(5));
+            var exits = Game.Instance.State.MapObjects.Where(m => m.IsInGame && m.View != null && m.Get<AreaTransitionPart>() != null).OrderBy(m => Vector3.Distance(m.View.transform.position, unit.Position)).ToList();
+            if (n < 1 || n > exits.Count || Vector3.Distance(exits[n - 1].View.transform.position, unit.Position) > 6f || Game.Instance.Player.IsInCombat) { Duel.Log("enter: no exit within 6 m"); return; }
+            Duel.Log("enter: " + exits[n - 1].Get<AreaTransitionPart>().AreaEnterPoint?.name);
+            AreaTransitionGroupCommand.ExecuteTransition(exits[n - 1].Get<AreaTransitionPart>());
+        }
+
+        // "rest": the rest the game itself uses where a story gives one (an inn, for example): the time passes, spells and daily uses come back.
+        public static void Rest() {
+            var unit = Game.Instance.Player.MainCharacter.Value;
+            if (unit == null || Game.Instance.Player.IsInCombat || Game.Instance.CurrentMode != Kingmaker.GameModes.GameModeType.Default) { Duel.Log("rest: not now, game mode " + Game.Instance.CurrentMode); return; }
+            Slots(unit, "before the rest"); Game.Instance.RestController.StartScripted(true, false); Slots(unit, "after the rest");
+        }
+        static void Slots(Kingmaker.EntitySystem.Entities.UnitEntityData unit, string when) {
+            foreach (var b in unit.Spellbooks) Duel.Log($"rest: {when} {b.Blueprint.name}, caster level {b.CasterLevel}: " + string.Join(" ", Enumerable.Range(1, 10).Select(l => $"{b.GetSpontaneousSlots(l)}/{b.GetSpellsPerDay(l)}")));
+            Duel.Log($"rest: {when} " + string.Join(", ", unit.Descriptor.Resources.PersistantResources.Select(r => $"{r.Blueprint.name} {r.Amount}/{r.GetMaxAmount(unit.Descriptor)}")));
+        }
+
+        // "talk" writes what is said and the answers into the log, "talk 2" gives answer 2; where there is nothing to choose, "talk 1" goes on.
+        public static void Talk(string order) {
+            var d = Game.Instance.DialogController;
+            if (d?.CurrentCue == null) { Duel.Log("talk: no dialog, game mode " + Game.Instance.CurrentMode); return; }
+            var answers = d.Answers.ToList();
+            if (answers.Count == 0) answers.Add(BlueprintRoot.Instance.Dialog.ContinueAnswer);
+            var rest = order.Substring(4).Trim();
+            if (rest != "") { var n = int.Parse(rest); if (n < 1 || n > answers.Count) { Duel.Log("talk: no such answer"); return; } Duel.Log("talk: chose " + answers[n - 1].DisplayText); d.SelectAnswer(answers[n - 1]); return; }
+            Duel.Log($"talk: {d.CurrentSpeakerName}: {d.CurrentCue.DisplayText}");
+            for (var i = 0; i < answers.Count; i++) Duel.Log($"talk: {i + 1} {answers[i].DisplayText}");
+        }
+        static string At(Vector3 p) => string.Format(CultureInfo.InvariantCulture, "{0:F1} {1:F1} {2:F1}", p.x, p.y, p.z);
+    }
+}

@@ -216,6 +216,20 @@ Counted when the armor slot of Fan Lich and ten slots of [his skeleton](undead-s
 - **Counted and not used:** Grave Shivering 1 and Soulless Command 1 (Inevitable Excess, the ziggurat), Gloves of Heavy Impact 1, Surefire Gloves 1, Sure Footing 2, Lone Wolf's Cloak 2.
 - **No usable source:** Robe of False Death, Robe of the True Master, Glasses of Undeniable Truth, Death From Afar, Gloves of Precise Shot, Skin of the Rough Beast, Archer's Archfoe, Bracers of the Ruby Phoenix Champion.
 
+## The Legend archer (2026-12-25)
+
+Counted for [Fan Legend](legend-archer-fan-legend.md#gear). "Copies" is what the clear sources of one playthrough give, Inevitable Excess included.
+
+| Item | Copies | Where | Used |
+|---|---:|---|---:|
+| Scroll of Echolocation (`33770ff24b320e343bb767815f800fc4`, caster level 9, 90 minutes) | 31 | Gesmerha in Inevitable Excess 30, a scroll vendor of the main campaign 1 | 6 |
+| Quiver of Rose's Thorns | 1 | A trader in The Last Sarkorians (`DLC4_NegociantTable`) | 1 |
+| Killing Pace, Hasting Expanse, Calming Warden | 2 each | Counted above | 1 each |
+| Bracers of Slaughter, Legacy of the Last Azlanti, Flawless Headband of Mental Perfection +8, Flawless Cloak of Resistance +7 | 1 each | Counted above | 1 each |
+| Greater Quicken Metamagic Rod | 4 | Counted above | 3 |
+| Horns of Naraga (head, permanent True Seeing) | 1 | Loot in the Place of Calling, Inevitable Excess | 0, better than the headband beside Razmir's Mask ([why](legend-archer-fan-legend.md#an-archer-who-hits-better)) |
+| Belt of the Last of the First Humans (5 to hit, 10 damage) | 1 | Relic event in the fourth DLC | 0, costs 8 STR, DEX and CON |
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

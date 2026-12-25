@@ -7,9 +7,9 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Unity Mod Manager | 0.32.4 | Loads the other mods | Nothing set |
 | ToyBox | 1.7.36 | Adding items up to the [cap](item-availability.md), and "Change Party" | [Below](#toybox) |
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
-| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md) and [Fan Dragon](gold-dragon-oracle-fan-dragon.md), in a fight by rules | [Below](#wrath-tactics) |
+| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Dragon](gold-dragon-oracle-fan-dragon.md) and [Fan Legend](legend-archer-fan-legend.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
-| [Duel Test](mods/duel-test/README.md) | 0.4.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0) | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
+| [Duel Test](mods/duel-test/README.md) | 0.6.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0), let one character fight groups of monsters (0.5.0), and dress a new character, walk and rest without the screen (0.6.0) | Lets the characters of two saves fight each other by their rules, and tests the rules against monsters | [Its page](mods/duel-test/README.md) |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
@@ -142,12 +142,21 @@ What the mod turned out not to be able to do, seen in its log while her rules we
 
 ### Fan Dragon
 
-She has 13 rules; the table is on [her page](gold-dragon-oracle-fan-dragon.md#automatic-rules). The file is [mods/wrath-tactics-fan-dragon.json](mods/wrath-tactics-fan-dragon.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-774551d86e0b43d697bfd5eec779b364.json` and load a save of hers. Her character id inside the file is `8e5d4ccd-b265-4abe-9915-076a7375c8f6`. The script [make-dragon-rules.js](mods/duel-test/make-dragon-rules.js) writes the same file.
+She has 19 rules against monsters; the table is on [her page](gold-dragon-oracle-fan-dragon.md#automatic-rules). The file is [mods/wrath-tactics-fan-dragon.json](mods/wrath-tactics-fan-dragon.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-774551d86e0b43d697bfd5eec779b364.json` and load a save of hers. Her character id inside the file is `8e5d4ccd-b265-4abe-9915-076a7375c8f6`. The script [make-dragon-monster-rules.js](mods/duel-test/make-dragon-monster-rules.js) writes the same file. For a duel put [rules-dragon.json](mods/duel-test/rules-dragon.json) in its place; [make-dragon-rules.js](mods/duel-test/make-dragon-rules.js) writes that one.
 
-- **The breath is an ability, not a spell** (`CastAbility`), and the rule aims it at the ground beside the enemy. Aimed at him, Razmir's Mask would send it back.
+- **The breath is an ability, not a spell** (`CastAbility`), and the rule aims it at the ground 1.5 m in front of the enemy. Aimed at him, Razmir's Mask would send it back, and if a cloud hides him she walks up to him first. When he stands beside her, that point lies behind her back and the breath hits nobody; a second rule aims at him then.
+- **The game's own AI has to be off for her** (the round button beside the portraits; it is saved with the character). With it on, the game orders weapon attacks between the spells of the rules and runs her into melee.
+- **The condition `SpellResistMargin`** is her caster level minus the spell resistance of the enemy, for the spell of that rule. From -13 up the spell gets through in at least 4 of 10 casts.
 - **An order given before her turn is not lost, it waits,** and the breath then goes where the enemy stood when it was given. A rule of its own keeps her still for the first second of a duel.
 - **Dragon Pride needs two conditions:** its buff is gone and its cooldown is not running. The game refuses the cast otherwise, and the rule would try again and again.
 - **Bolstered spells** are found by a mark in the name of the spell: `#512` after the level.
+
+### Fan Legend
+
+He has 9 rules; the table is on [his page](legend-archer-fan-legend.md#how-to-play-him). The file is [mods/wrath-tactics-fan-legend.json](mods/wrath-tactics-fan-legend.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-84be5e6440c04654aff8876dfeb396c6.json` and load a save of his. The script [make-legend-rules.js](mods/duel-test/make-legend-rules.js) writes the same file.
+
+- **`AttackTarget` is enough for an archer:** the order is a full attack, and the free Heal and the one with the rod do not stop it.
+- **The game's own AI is off for him too,** otherwise it picks targets of its own.
 
 ### Tests of the first version on 2026-12-24
 
@@ -236,6 +245,7 @@ The lists belong to the playthrough and are on the pages of the characters:
 | Fan Lich, alone and with the party | Important, Normal | [Alone](undead-sorcerer-fan-lich.md#buffs), [party](lich-party.md#buff-buttons) | [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json) | `bi2tl-5630ca76f8d642d0ae185d55b0ff4207.json` |
 | Fan Angel | Important, Normal | [Groups](angel-oracle-fan-angel.md#buffs) | [buff-it-2-fan-angel.json](mods/buff-it-2-fan-angel.json) | `bi2tl-c5de300cb4ac42acbed715f7899fc231.json` |
 | Fan Dragon | Important, Normal | [Groups](gold-dragon-oracle-fan-dragon.md#buffs) | [buff-it-2-fan-dragon.json](mods/buff-it-2-fan-dragon.json) | `bi2tl-774551d86e0b43d697bfd5eec779b364.json` |
+| Fan Legend | Important, Normal | [Groups](legend-archer-fan-legend.md#buffs) | [buff-it-2-fan-legend.json](mods/buff-it-2-fan-legend.json) | `bi2tl-84be5e6440c04654aff8876dfeb396c6.json` |
 | Fan, Swarm Sword Saint | Normal, Important | [Groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-sword-saint.json](mods/buff-it-2-swarm-sword-saint.json) | `bi2tl-79780339970444538bda1f8381a34737.json` |
 | Fan Diviner | Normal, Quick | [Groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-diviner.json](mods/buff-it-2-swarm-diviner.json) | `bi2tl-f80c6ef369c14edf95b9d1d5ac2eea01.json` |
 
@@ -258,7 +268,7 @@ Copies of every settings file of the test game, made on 2026-12-24, those of Fan
 | [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json), [fan-angel](mods/buff-it-2-fan-angel.json), [fan-dragon](mods/buff-it-2-fan-dragon.json), [swarm-sword-saint](mods/buff-it-2-swarm-sword-saint.json), [swarm-diviner](mods/buff-it-2-swarm-diviner.json) | The buff buttons | [Above](#buff-it-2-the-limit) |
 | [toybox-settings.xml](mods/toybox-settings.xml) | ToyBox, no cheat switched on | `Mods\0ToyBox0\Settings.xml` |
 | [toybox-key-bindings.json](mods/toybox-key-bindings.json) | Its keys | `Mods\0ToyBox0\UserSettings\bindings.json` |
-| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json); [duel-dragon.json](mods/duel-test/duel-dragon.json), [rules-dragon.json](mods/duel-test/rules-dragon.json) | The duels and the better rules used in them. In use at the moment is the set of Fan Dragon. Not installed: [duel-swarm.json](mods/duel-test/duel-swarm.json), [rules-swarm.json](mods/duel-test/rules-swarm.json) and [rules-lich-group.json](mods/duel-test/rules-lich-group.json) for the trial with the Swarm | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
+| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json); [duel-dragon.json](mods/duel-test/duel-dragon.json), [rules-dragon.json](mods/duel-test/rules-dragon.json), [rules-dragon-monsters.json](mods/duel-test/rules-dragon-monsters.json) | The duels, the fights against monsters and the rules used in them. In use at the moment is the set of Fan Dragon. Not installed: [duel-swarm.json](mods/duel-test/duel-swarm.json), [rules-swarm.json](mods/duel-test/rules-swarm.json) and [rules-lich-group.json](mods/duel-test/rules-lich-group.json) for the trial with the Swarm | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
 
 Puzzle Skip has no settings, and Unity Mod Manager runs with its defaults.
 

@@ -291,7 +291,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 170 s | 37 s | Likely loss: the dragon is ahead in 93% of the runs. Without her return from death he would be ahead in 67%, without Dragon Pride in 56%, without her [armor](duel-score-sheet.md#living-fortress) in 41% |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 46 s | Likely win: ahead in 95% of the runs, in 87% if its bodies form a whole circle, in 75% if Restore Undead fails |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 30 s | 60 s | Likely win: 92%. Without the silence he is ahead in 57% of the runs; without an answer to Tsunami's knock-down he loses (8%) |
-| [Undying Azata](azata-paladin.md) | 14 s | 43 s | Clear win with a lawful weapon (in the check without his skeleton 95%, just enough), likely loss without one |
+| [Undying Azata](azata-paladin.md) | 14 s | 62 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 14 s | 82 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 14 s | 59 s | Clear win: no save, so Trick Fate does not help |
 

@@ -70,8 +70,8 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 | 3 | Angel Oracle | 6.8 | 7.1 | 7.5 |
 | 4 | Divination Wizard / Lich | 6.4 | 6.4 | 6.8 |
 | 5 | Swarm Sword Saint | 5.7 | 6.1 | 6.4 |
-| 6 | Swarm Diviner, for comparison | 4.3 | 4.6 | 5.4 |
-| 7 | Azata, Aeon, Trickster | 1.4 each | 1.4 each | 1.4 each |
+| 6 | Swarm Diviner, for comparison | 4.6 | 5.0 | 5.7 |
+| 7 | Trickster, Aeon, Azata | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 |
 
 **Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). None of the other classes was built, and her duels with the other builds were not played.
 
@@ -316,7 +316,7 @@ Base class, d10: Weapon. CHA on saves, Lay on Hands as a swift action.
 | Archetype | From | What it brings (level) | In a solo duel |
 |---|---|---|---|
 | Divine Hunter | Base game | Divine Hunter Proficiencies (1), Precise Shot (1), Shared Precision (3), Divine Hunter Bond (5), Distant Mercy (6), Aura of Clear Sight (8), Hunter's Blessing (11), Righteous Hunter (14) | Weapon |
-| Hospitaler | Base game | Channel Positive Energy (4), Aura of Life (11) | Calculated before. The class of the [Undying Azata](azata-paladin.md), 1.4 points of 10. |
+| Hospitaler | Base game | Channel Positive Energy (4), Aura of Life (11) | Calculated before. The class of the [Undying Azata](azata-paladin.md), 1.1 points of 10. |
 | Divine Guardian | Base game | Guarding Hands (2), Divine Troth (2), Courageous Defense (3), Divine Guardian Bonus Feat (7) | Party |
 | Warrior of the Holy Light | Base game | Power of Faith (4), Shining Light (14) | Party |
 | Martyr | Base game | Stigmata (1), Bardic Performance (1), Inspire Courage (1), See No Evil, Hear No Evil (2), Aura of Health (3), Martyr's Mercy (3), Aura Mastery (3), Aura of Courage (3), 6 more | Party |

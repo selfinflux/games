@@ -4,12 +4,14 @@ The [Gold Dragon Oracle](gold-dragon-wizard.md) of the [duel score sheet](duel-s
 
 - **First place of the duel ranking:** 8.6 of 10.
 - **20 duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** the first place until then: she won 20, he won 0, most of them after 15 seconds ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
-- **She plays by herself.** 13 rules cast everything, and two buttons put all buffs on.
-- **Not played:** duels against the other builds, and fights against monsters with these rules.
+- **She plays by herself.** 19 rules cast everything against monsters, 14 others in a duel, and two buttons put all buffs on.
+- **21 fights against 17 set-ups of Unfair monsters,** alone and by rules: all won, no death ([results](#against-monsters)).
+- **20 duels against [Fan Legend](legend-archer-fan-legend.md),** a Legend archer from outside the ranking: she lost all 20 ([why](#against-a-living-archer)).
+- **Not played:** duels against the other builds of the ranking.
 
 ## Which save to load
 
-**"Fan Dragon READY Tidy Pack"** (`Manual_63`): rested, all gear on, weapon set 1 in hand, **Perfect Mind** switched on, all rods off, action bar and buff buttons set, no buffs running.
+**"Fan Dragon READY AI off 1"** (`Manual_67`): rested, all gear on, weapon set 1 in hand, **Perfect Mind** switched on, all rods off, the game's own AI off, action bar and buff buttons set, no buffs running.
 
 She stands alone in the camp of Threshold, reached on the same way as [Fan Angel's](angel-oracle-fan-angel.md#which-save-to-load). The save lies outside the gate, on the upper part of the ramp, where the camp can be placed.
 
@@ -21,7 +23,7 @@ She stands alone in the camp of Threshold, reached on the same way as [Fan Angel
 
 The mod Wrath Tactics casts everything by itself.
 
-1. Load `Manual_63` and save to a new slot.
+1. Load `Manual_67` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star). Wait 16 seconds.
 3. Click **Normal Buffs** right before the fight. Wait 10 seconds. The shortest of them last 2 minutes.
 4. Walk up to the enemy. The fight runs alone. An order by hand always comes first, and the rules go on after it.
@@ -34,11 +36,12 @@ Pause (Space) as soon as she can act. **In this order,** because the first spell
 | Round | Free: the first spell | Swift | Standard |
 |---:|---|---|---|
 | 1 | `2` Dragon Storm, within 12 m of the enemy | `3` Dragon Might | `1` breath, clicked on the ground beside the enemy |
-| 2 and later | `2` the second Dragon Storm; then `5` Bolstered Sunburst against undead, `6` Bolstered Fire Storm against everybody else | `3` Dragon Might, or below half of her HP `0` (rod on) and `8` Heal | `1` breath |
+| 2 and later | Dragon Wrath against one or two strong enemies within 9 m, `2` the second Dragon Storm against a group; then `5` Bolstered Sunburst against undead, `6` Bolstered Fire Storm against everybody else | `3` Dragon Might, or below half of her HP `0` (rod on) and `8` Heal | `1` breath |
 | The enemy is in Last Stand | Keep it | `0` and `8` Heal | Nothing: damage is wasted for 12 seconds |
 | She is silenced | — | `9` Potion of Heal, for her a swift action | `1` breath: it is not a spell |
 
 - **Never click the breath on an enemy with Razmir's Mask.** Clicked on him it comes back; clicked on the ground beside him it does not.
+- **Dragon Wrath** (Dragon book, level 9) has no key on the bar: cast it from the spellbook, or drag it onto key `7` in place of Cold Ice Strike. It hits every enemy within 9 m with 3 rays, with no save and no spell resistance: 300 damage a ray, 450 with Dragon Might. **Not against a wearer of Razmir's Mask:** each volley is cast at him, so by the code the mask turns it back.
 - **Dragon Might lasts 6 seconds** and raises everything she deals in that time by half. 4 a day.
 - **After her return from death** `4` Dragon Pride first, then the breath.
 - **Leave the rods off** except for Heal. Dragon Storm, Dragon Might and Dragon Pride accept no metamagic at all.
@@ -63,25 +66,55 @@ Pause (Space) as soon as she can act. **In this order,** because the first spell
 
 ## Automatic rules
 
-13 rules of Wrath Tactics, checked twice a second from top to bottom; the first one that fits is done. They were the same in the 20 duels.
+Rules of Wrath Tactics, checked twice a second from top to bottom; the first one that fits is done. There are two sets:
+
+- **Against monsters,** the set in the game since 2026-12-25: 19 rules, in the table below.
+- **For a duel:** 14 rules, 13 of them from the 20 duels against Fan Lich, [below](#the-rules-for-a-duel).
 
 | # | When | Does |
 |---:|---|---|
 | 1 | Always | Switches **Perfect Mind** on: all her damage is holy |
-| 2 | A duel with a Lich, first second | Nothing. An order given before her turn would wait, and the breath would go to the place where he stood when it was given |
-| 3 | Free spell ready, Dragon Pride gone and no cooldown, enemy above 200 HP | **Dragon Pride** again |
-| 4 | Below 45% HP, or below 70% while the enemy's Last Stand runs | **Heal** with the Greater Quicken Rod |
-| 5, 6 | Silenced and below 50% HP | **Potion of Heal**, from the quick slot or from the pack |
-| 7 | Free spell ready, enemy within 10 m, not in Last Stand, and worth it: more than 350 HP, another Lich, or 4 enemies near her | **Dragon Storm** |
-| 8 | Free spell ready, enemy undead | **Sunburst**, Bolstered |
-| 9, 10 | Free spell ready | **Fire Storm**, Bolstered, from the Dragon book, then from the Oracle book (only above 300 HP) |
-| 11 | Free spell spent, breath ready, enemy above 300 HP | **Dragon Might** |
-| 12 | Enemy within 10 m, not in Last Stand | **Breath**, at the ground beside the enemy |
-| 13 | Enemy too far away | Walks closer |
+| 2 | Just back from death, free spell not there yet | Waits for it, 3 seconds at most: **Dragon Pride** has to come first |
+| 3 | Between fights, below 75% HP | **Heal** |
+| 4 | Below 55% HP, free spell spent, not in Last Stand and no Dragon Might running | **Heal** with the Greater Quicken Rod |
+| 5 | Below 35% HP, free spell ready, Last Stand of the day already used up | **Heal** as the free spell |
+| 6, 7 | Silenced and below 55% HP | **Potion of Heal**, from the quick slot or from the pack |
+| 8 | Free spell ready, Dragon Pride gone and no cooldown, 2 enemies above 300 HP or one above 700 | **Dragon Pride** again |
+| 9 | Free spell ready, within 10 m: 3 enemies above 250 HP, or 2 above 500 HP and with a Reflex save below 40 | **Dragon Storm** |
+| 10 | Free spell ready, within 10 m: one enemy above 600 HP, 2 above 500 or 3 above 250; below 60% of her HP any enemy above 150 | **Dragon Wrath** |
+| 11 | Free spell ready, enemy undead, above 150 HP, spell resistance not too high | **Sunburst**, Bolstered |
+| 12, 13 | Free spell ready, enemy above 150 HP, spell resistance not too high | **Fire Storm**, Bolstered, from the Oracle book, then from the Dragon book |
+| 14, 15 | Free spell ready, below 60% of her HP, any enemy above 150 HP | **Dragon Storm**, then **Fire Storm**: in need nothing is saved for later |
+| 16 | Free spell spent, breath ready, the nearest enemy above 700 HP or 2 above 350 | **Dragon Might** |
+| 17, 18 | Enemy within 10 m | **Breath**: at the ground in front of the nearest enemy, or at the enemy himself when he stands beside her |
+| 19 | Enemy farther away | Walks up to **10 m** and no closer. The monsters do the rest of the way |
 
 - **Free spell** means the first spell every 6 seconds, which costs no action with Razmir's Mask.
+- **"Not too high"** means a chance of at least 40% to get through the spell resistance. She has caster level 20 and nothing on top, and many bosses have 39 to 42. Dragon Storm, Dragon Wrath and the breath ignore spell resistance.
+- **Dragon Wrath** shares the 3 slots of level 9 with Dragon Pride. One goes into the buffs, so two are left. **Summon Dragon III** was tried as the first spell against bosses and made it worse: archers go on shooting at her, and the dragon of level 29 did no damage to them.
+- **No Heal with the rod while Dragon Might runs.** Both are swift actions. Wrath Tactics then casts the Heal without the rod, as a standard action, and it takes the place of the breath. In two fights against the Memitims the breath came 6 seconds late because of it.
 - **She never uses the crossbow.** Against an Azata take over and switch to weapon set 2.
+- **The game's own AI has to be off,** as it is in the save. It is the round button beside the portraits. With it on, the game orders weapon attacks between the spells and runs her into melee.
 - The rules are in [mods/wrath-tactics-fan-dragon.json](mods/wrath-tactics-fan-dragon.json); [mods and their settings](mod-setup.md#fan-dragon) says how to put them back.
+
+### The rules for a duel
+
+They are in [rules-dragon.json](mods/duel-test/rules-dragon.json). Copy that file over the one in the game before a duel against another character.
+
+| # | When | Does |
+|---:|---|---|
+| 1 | Always | Switches **Perfect Mind** on: all her damage is holy |
+| 2 | Just back from death, free spell not there yet | Waits for it, 3 seconds at most: **Dragon Pride** has to come first |
+| 3 | A duel with a Lich, first second | Nothing. An order given before her turn would wait, and the breath would go to the place where he stood when it was given |
+| 4 | Free spell ready, Dragon Pride gone and no cooldown, enemy above 200 HP | **Dragon Pride** again |
+| 5 | Below 45% HP, or below 70% while the enemy's Last Stand runs | **Heal** with the Greater Quicken Rod |
+| 6, 7 | Silenced and below 50% HP | **Potion of Heal**, from the quick slot or from the pack |
+| 8 | Free spell ready, enemy within 10 m, not in Last Stand, and worth it: more than 350 HP, another Lich, or 4 enemies near her | **Dragon Storm** |
+| 9 | Free spell ready, enemy undead | **Sunburst**, Bolstered |
+| 10, 11 | Free spell ready | **Fire Storm**, Bolstered, from the Dragon book, then from the Oracle book (only above 300 HP) |
+| 12 | Free spell spent, breath ready, enemy above 300 HP | **Dragon Might** |
+| 13 | Enemy within 10 m, not in Last Stand | **Breath**, at the ground beside the enemy |
+| 14 | Enemy too far away | Walks closer |
 
 ## Buffs
 
@@ -210,6 +243,42 @@ The [table of the guide](gold-dragon-wizard.md#equipment), added with ToyBox wit
 | Potion of Heal | 110 HP, a swift action, also under a silence |
 | Damage she took in a duel | 357 to 446; lowest HP 189 of 616 |
 
-**Not seen:** her Last Stand, her return from death and a second Dragon Pride, because no duel lasted long enough; the breath against the living; the rules against monsters.
+### Against monsters
+
+Tested on 2026-12-25 with the [Duel Test](mods/duel-test/README.md#fights-against-monsters) mod: alone, in real time, both buff buttons pressed, nothing ordered by hand. 21 fights, all won, challenge ratings 16 to 31. Rule 2 was added afterwards; it only acts after a death, and she did not die in them. All of them are [in a table](mods/duel-test/README.md#fights-against-monsters).
+
+| Group | Won after | Her lowest HP of 616 |
+|---|---|---|
+| 14 of the 17 set-ups, among them a Balor (CR 30), 2 Raveneers (CR 31), a Devastator, golems, a crowd of 9 | 1 to 9 s | 541 or more |
+| 2 Memitims (CR 27, 1,638 HP each in the fight, one of them an archer), 4 fights | 9 to 17 s | 369, 297, 1 and 1 |
+| Painajai and Mythic Vrock, 2 fights | 15 and 21 s | 533 |
+| Six groups in a row, no rest and no new buffs | 51 s in all | 86, against the last one, a Balor |
+
+- **The hardest are archers with a high Reflex save and Evasion,** such as the Memitim: 10 hits use Dragon Pride up in about 6 seconds, after that one arrow deals about 200, and Dragon Storm does nothing to them. HP 1 means that her Last Stand of the day had to catch her.
+- **Her slots last for about 4 hard groups.** Then level 9 and 10 are empty, and against a high spell resistance only the breath is left: the Balor that dies in 3 seconds against a rested Fan Dragon took 20. Rest after 3 or 4 hard fights, and press **Normal Buffs** again before each of them.
+- **A breath against the living** deals 320 to 370, with Dragon Might 480 to 535, half of that on a passed save, and burns for about 270 every 6 seconds. Disrupting Breath doubles it only against undead.
+
+### Her return from death
+
+Seen in the game on 2026-12-25, against monsters and against Fan Lich. In these tests she was not allowed to attack in her first life.
+
+- **She stands up 6 seconds after her death** with full HP (576, without Righteous Might) and no buffs, and the cooldown of Dragon Pride is gone.
+- **Then, by the rules:** Dragon Pride as the free spell, Dragon Might, breath, Dragon Storm. In two duels Fan Lich needed 51 and 64 seconds to kill her once although she only healed herself. After her return she killed him in 26 and 29 seconds and lost no HP. Against monsters she won all 4 fights after the return: a Balor in 15 and 26 seconds (502 and 458 of 576 HP left), 2 Kolyaruts in 14 seconds each (404 and 508 left).
+- **Alone in real time the game itself is lost when she falls.** The mod keeps it running for the test. With a companion still standing the game goes on, by the code, and the return counts in normal play too; that was not played.
+- **A fault that the test showed:** right after the return the free spell of the mask is missing for about 3 seconds. The rules took it for spent and ordered Dragon Might first, which used the free spell up; Dragon Pride never came, and the 2 Kolyaruts killed her a second time. Rule 2 of both sets waits for it now. The 20 duels against Fan Lich were played without that rule; nobody returned from death in them.
+
+### Against a living archer
+
+[Fan Legend](legend-archer-fan-legend.md) won 20 of 20 duels against her on 2026-12-25 ([table](mods/duel-test/README.md#fan-legend-against-fan-dragon)). He is what she is weakest against: 11 arrows in 6 seconds use the 10 hits of Dragon Pride up at once, and a Reflex save of 68 with Evasion lets breath, Dragon Storm and Fire Storm pass.
+
+- **The burning is what still works.** Scorching Breath sets him on fire even when he evades the breath. 6 seconds later it deals up to 343 damage, and then he makes a Reflex save against the DC of the breath to put it out.
+- **Breathe again only after the burning has ticked.** A new breath before that replaces the fire and the tick is lost.
+- **Dragon Might counts for the burning only if it is up when the fire ticks,** so it is cast after the breath, not before it.
+- **Stay 3 to 5 m away.** From 1 m the breath goes past him.
+- **No Dragon Wrath against Razmir's Mask:** the mask sends it back.
+
+11 rules do this by themselves: [rules-dragon-archer.json](mods/duel-test/rules-dragon-archer.json), used in all 20 duels. They are for a living opponent with Evasion; against everybody else the [duel rules above](#the-rules-for-a-duel) are the right ones.
+
+**Not seen:** a duel against a living spellcaster.
 
 **How she differs from the calculation of the guide:** more HP, saves and breath DC than the sums on paper, and a Dragon Storm that cannot be Bolstered. The [score sheet](duel-score-sheet.md#what-moved-from-the-first-version) was calculated again with these numbers.

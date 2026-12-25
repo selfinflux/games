@@ -370,17 +370,17 @@ Twelve ways to build an Angel, with the same rules and item counts and gear of t
 | **Oracle 20, Enlightened Philosopher, Battle, Aasimar (Musetouched)** | 64% | 31% | 8% | 100% | 100% | 100% | 100% | **5.0** | **7.1** |
 | The same as a Halfling (Hasty) | 63% | 43% | 9% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
 | The same as an Aasimar (Idyllkin) | 66% | 25% | 8% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
-| Paladin 20 with a two-handed weapon | 35% | 11% | 6% | 100% | 100% | 99% | 100% | 5.0 | 7.1 |
 | The first one with another Oracle archetype | 26% | 9% | 1% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
-| [Undead Angel](#the-undead-angel): Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3 | **98%** | **97%** | 0% | 89% | 27% | 99% | 100% | 4.75 | 6.8 |
-| Paladin (Divine Hunter) 20 with a bow | 13% | 1% | 6% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
+| [Undead Angel](#the-undead-angel): Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3 | **98%** | **97%** | 0% | 89% | 41% | 99% | 100% | 4.75 | 6.8 |
+| Paladin 20 with a two-handed weapon | 14% | 3% | 6% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
+| Paladin (Divine Hunter) 20 with a bow | 16% | 0% | 5% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
 | Cleric 18 / Inquisitor 2 | 26% | 11% | 0% | 100% | 98% | 100% | 100% | 4.5 | 6.4 |
 | Oracle 20, Enlightened Philosopher, Nature (the former build of this page) | 9% | 12% | 0% | 100% | 95% | 100% | 100% | 4.25 | 6.1 |
-| Undead Angel: Slayer (Bloodseeker) 10 / Oracle 10, merged | 86% | 80% | 0% | 95% | 20% | 97% | 99% | 4.25 | 6.1 |
+| Undead Angel: Slayer (Bloodseeker) 10 / Oracle 10, merged | 86% | 80% | 0% | 95% | 72% | 97% | 99% | 4.5 | 6.4 |
 | Druid 20 or Shaman 20 | 24% | 0% | 0% | 93% | 94% | 100% | 100% | 4.0 | 5.7 |
 | Wizard (Divination) 20 | 20% | 19% | 0% | 89% | 47% | 100% | 100% | 3.5 | 5.0 |
 
-**The one of this page is the recommendation:** in this calculation only she, her Halfling twin and the Paladin reach 7.1, and only her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 6.8; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
+**The one of this page is the recommendation:** in this calculation only she and her Halfling twin reach 7.1 (the Paladin fell to 6.4 on 2026-12-25, because Razmir's Mask sends Smite Evil back), and only her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 6.8; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
 
 The reason for each in one line:
 
@@ -429,7 +429,7 @@ The runner-up worth its own section, because she does what the best Angel cannot
 | Gold Dragon | never | 26 s | 0%; 3% if Dragon Pride failed |
 | Undead Gold Dragon | — | — | 1% |
 | Swarm Sword Saint | 23 s | 151 s | 89%, 0% if Magic Nullification stops the rods |
-| Azata | never | 45 s | 27% |
+| Azata | never | 123 s | 41% |
 | Aeon, Trickster | 14 s against the Aeon | 89 s | 99%, 100% |
 
 **Why she is not the recommendation.** Everything that makes her undead for one opponent is paid for against the others: no merged book, 10 dice less, no Word that kills, no return after death, saves 16 to 24 points lower. In Carrion Form nothing of the Living Fortress is left. The form is no secret weapon in the score either: both wins count as likely, not clear, because without it she has 24% and 18%.

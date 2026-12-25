@@ -304,7 +304,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. On
 | [Angel Oracle](angel-oracle.md) | 216 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 23% of the runs |
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 49 s | 38 s | Likely loss: ahead in 15% of the runs, in a whole circle in 37%, with the smaller kit in 6%, side by side in 0% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
-| [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
+| [Undying Azata](azata-paladin.md) | 17 s | 121 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 40 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 37 s | Clear win |
 

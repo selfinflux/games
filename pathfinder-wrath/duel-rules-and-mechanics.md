@@ -10,6 +10,7 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
 - [INT Sword Saint / Trickster](trickster-sword-saint.md)
+- [Paladin / Oracle, Legend](legend-archer-fan-legend.md), the archer, a guest outside the ranking
 
 How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 
@@ -95,6 +96,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Scores:** +8 enhancement to INT, WIS and CHA, which does not stack with a +8 mental headband.
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
 - **Spell Turning** (component `SpellTurning`; seen in game on 2026-12-22 against Enslave Soul, Devour and Studied Target, [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
+- **Smite Evil is turned back** (seen in game on 2026-12-25): a paladin who smites a wearer puts the mark on himself. By the code Aura of Justice, Quarry and Instant Enemy are aimed at the enemy as well. A ranger's Favored Enemy is not, so it works.
 - **Friendly spells are turned back too** (seen in game on 2026-12-22): Freedom of Movement and Heroism, Greater from an ally ended on the ally. The wearer has to cast his own single-target buffs or use scrolls; communal spells, and areas placed on the ground, reach him.
 - **An area spell is turned back too if it was clicked on the wearer** (seen in game on 2026-12-23). A Lich with Deadly Magic on cast Glitterdust at Arueshalae, who wore the mask. Clicked on her figure, the whole area went off around the Lich and his party, and nobody was silenced. Clicked on the ground beside her, it covered her: she was silenced for 3 rounds although she passed the Will save. The setting `convert-snap-logic` in `general_settings.json` decides what a click on a figure means: with `true`, as in this game, it takes the figure as the target; by the code, Ctrl then takes the ground.
 
@@ -219,6 +221,8 @@ A prone unit cannot act for at least 3 seconds and loses its cast, its queued at
 ## Seeing through illusions
 
 - **Mirror Image** absorbs hits and near misses: with *n* images a hit strikes the real body only 1 time in *n* + 1. The attacker's True Seeing (or being blind) skips the images completely; blindsight does not. The check looks only at the attacker, so by the code it also works against a wearer of Razmir's Mask.
+- **True Seeing that no death, dispel or silence ends** comes from the Horns of Naraga (head) or the Glasses of Undeniable Truth, which do not go with Razmir's Mask.
+- **Seamantle** gives its wearer 8 AC against every attacker without the Freedom of Movement spell or boots. By the code (`ACBonusUnlessFactMultiple`) and in game: the arrows of Fan Legend met AC 70 before his death and 78 after it, when his spell was gone.
 - **Concealment** (Displacement, Blur, invisibility) is ignored inside the range of blindsight, for example from the Echolocation spell. True Seeing covers it as well.
 - A masked caster can renew Mirror Image every 6 seconds as the free spell. Without True Seeing that swallows almost every hit of a six-attack round.
 

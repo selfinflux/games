@@ -1,0 +1,45 @@
+{
+  "A": {
+    "Name": "Fan Legend",
+    "Ready": "Manual_69_Fan_Legend_READY",
+    "Save": "Manual_NN_Fan_Legend_buffed_test",
+    "UnitId": "7e005bee-4122-4094-9488-7857fe94eea1",
+    "GameId": "84be5e6440c04654aff8876dfeb396c6"
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Ready": "Manual_58_Fan_Lich_SOLO_READY",
+    "LastCast": "853b5266404060f4f8afd9cf7859ef1f",
+    "Save": "Manual_NN_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207"
+  },
+  "AfterSeries": null,
+  "Pairs": 1,
+  "Arena": [
+    134.5,
+    60.1,
+    71.8
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "P1 v all Feasts",
+      "RulesA": "rules-legend.json",
+      "RulesB": "rules-lich-dragon.json",
+      "Pairs": 1
+    },
+    {
+      "Name": "P2 v better rules",
+      "RulesA": "rules-legend.json",
+      "RulesB": "rules-lich-better.json",
+      "Pairs": 1
+    }
+  ]
+}

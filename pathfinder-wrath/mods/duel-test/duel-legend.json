@@ -1,0 +1,38 @@
+{
+  "A": {
+    "Name": "Fan Dragon",
+    "Ready": "Manual_67_Fan_Dragon_READY_AI_off_1",
+    "Save": "Manual_NN_Fan_Dragon_buffed_test",
+    "UnitId": "8e5d4ccd-b265-4abe-9915-076a7375c8f6",
+    "GameId": "774551d86e0b43d697bfd5eec779b364"
+  },
+  "B": {
+    "Name": "Fan Legend",
+    "Ready": "Manual_69_Fan_Legend_READY",
+    "Save": "Manual_NN_Fan_Legend_buffed_test",
+    "UnitId": "7e005bee-4122-4094-9488-7857fe94eea1",
+    "GameId": "84be5e6440c04654aff8876dfeb396c6"
+  },
+  "AfterSeries": null,
+  "Pairs": 10,
+  "Arena": [
+    134.5,
+    60.1,
+    71.8
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "SERIES Fan Dragon v Fan Legend, 20 duels",
+      "RulesA": "rules-dragon-archer.json",
+      "RulesB": "rules-legend.json",
+      "Pairs": 10
+    }
+  ]
+}

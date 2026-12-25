@@ -2,7 +2,7 @@
 
 A Human Sword Saint (Magus archetype) who raises only INT and fights with Death's Consonant, a heavy pick that adds INT to attack and damage. Trickster supplies Trick Fate (a natural 20 on every d20 roll for 3 rounds) and skill tricks: Perception II for the special critical feats, Knowledge (World) III to ignore feat prerequisites, Lore (Religion) II for the Luck and Travel domains, and Use Magic Device III for a Wizard spellbook. The plan is to be in reach when his start delay ends, full attack, and get rid of the enemy's critical immunity. One natural level 1-20 progression: no retraining, no mods.
 
-In the [duel score sheet](duel-score-sheet.md) it shares the last place with the [Aeon Wizard](aeon-divination-wizard.md) at 1.4. Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll, almost every opponent is immune to critical hits, and his dispels come back from Razmir's Mask ([matchups](#matchups)).
+In the [duel score sheet](duel-score-sheet.md) it is seventh of nine with 1.8, ahead of the [Aeon Wizard](aeon-divination-wizard.md) and the Azata. Trick Fate lasts 18 seconds and does nothing against damage that asks for no roll, almost every opponent is immune to critical hits, and his dispels come back from Razmir's Mask ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to this build.
 
@@ -250,7 +250,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 66 s | 14 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 37 s | 16 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 174 s | 15 s | Clear loss: Trick Fate only halves Tsunami and Meteor Swarm, and six bodies cast them |
-| [Undying Azata](azata-paladin.md) | 20 s | 21 s | Likely win |
+| [Undying Azata](azata-paladin.md) | 20 s | 32 s | Clear win |
 | [Aeon Wizard](aeon-divination-wizard.md) | 40 s | 20 s | Likely loss |
 
 | Opponent or defense | Response |

@@ -313,7 +313,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. Th
 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 119 s | 24 s | Likely loss, [in the game](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game) too (0 of 20): the dragon is ahead in 98% of the runs, without her return from death in 82%, without her [Living Fortress](duel-score-sheet.md#living-fortress) in 84%, without Dragon Pride in 75% |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 91 s | Likely win: every run, however its bodies stand (side by side 19 s), but 87% without Incorporeal Form. He won 6 of 6 [trial duels in the game](duel-score-sheet.md#the-lich-against-the-two-swarms) |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 25 s | 158 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (97%) |
-| [Undying Azata](azata-paladin.md) | 14 s | 113 s | Clear win with a lawful weapon, likely loss without one |
+| [Undying Azata](azata-paladin.md) | 14 s | 408 s | Clear win with a lawful weapon, likely win without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 154 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 16 s | 99 s | Clear win: no save, so Trick Fate does not help |
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), a build made against a Lich | 24 s | 24 s | Close: he is ahead in 52% of the runs, in 35% if the dragon stays alive in his armor |

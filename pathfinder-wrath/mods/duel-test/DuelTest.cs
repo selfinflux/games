@@ -78,6 +78,7 @@ namespace DuelTest {
         public bool LichSpent;              // turn-based only, for a test: from her return to life on he has no Deadly Magic
         public float MaxRealMinutes = 30f;  // turn-based only: the clock of the game stands still during a turn
         public List<Trial> Trials = new List<Trial>();
+        public List<Hunt> Hunts = new List<Hunt>();                    // fights of side A against monsters (see Hunts.cs)
     }
 
     [EnableReloading]
@@ -122,11 +123,11 @@ namespace DuelTest {
 
         static void Stop(string why) {
             if (job != null) Duel.Log("series " + why);
-            job = null; Duel.End(); Duel.CurrentTrial = null; status = why;
+            job = null; Duel.End(); Hunts.Finish(); Duel.CurrentTrial = null; status = why;
         }
 
         // A series can be started without touching the game, so that the computer stays free for something else: write one word into order.txt in the
-        // mod's folder (prepare, trials, series, a, b or stop). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
+        // mod's folder (prepare, trials, series, a, b, hunts, aioff, equip, walk, enter, talk, rest, ready, stop, or reload after a new build of the mod). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
         static float nextLook;
         static void LookForOrder() {
             if (Time.realtimeSinceStartup < nextLook) return;
@@ -137,9 +138,15 @@ namespace DuelTest {
             try { order = File.ReadAllText(file).Trim().ToLowerInvariant(); File.Delete(file); } catch (IOException) { return; }   // still being written
             Duel.Log($"order.txt: {order}, status {status}");
             if (order == "stop") { Stop("stopped by order.txt"); return; }
+            if (order == "reload") { Stop("reloaded by order.txt"); AccessTools.Method(typeof(UnityModManager.ModEntry), "Reload").Invoke(Entry, null); return; }
             if (job != null || Game.Instance?.CurrentlyLoadedArea == null) { Duel.Log("not started: " + (job != null ? "a series is running" : "no save is loaded")); return; }
             Application.runInBackground = true;
-            if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
+            if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
+            if (order == "rest") { Walk.Rest(); return; }
+            if (order.StartsWith("talk")) { Walk.Talk(order); return; }
+            if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
+            if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
+            if (order == "ready") job = Duel.Ready(); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
         }
 
@@ -147,7 +154,7 @@ namespace DuelTest {
             LookForOrder();
             if (job == null) return;
             try {
-                if (!job.MoveNext()) { job = null; Duel.End(); status = "series finished"; return; }
+                if (!job.MoveNext()) { job = null; Duel.End(); Hunts.Finish(); status = "series finished"; return; }
                 if (job.Current is string s) status = s;
             } catch (Exception ex) { Duel.Log("ERROR " + ex); Stop("error, see duels.log"); }
         }
@@ -175,17 +182,18 @@ namespace DuelTest {
             Turns.Finish(); Active = Calm = false; Guests.Clear(); HostTeam.Clear(); Ruled.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
         }
 
-        static SaveInfo FindSave(string name) {
+        public static SaveInfo FindSave(string name) {
             Game.Instance.SaveManager.UpdateSaveListIfNeeded();
             foreach (var s in Game.Instance.SaveManager)
                 if (Path.GetFileNameWithoutExtension(s.FolderName) == name) return s;
             throw new Exception("save not found: " + name);
         }
 
-        static IEnumerable Load(SaveInfo save, string unitId) {
+        public static IEnumerable Load(SaveInfo save, string unitId) {
+            int calm = 0; float start = Time.realtimeSinceStartup;
+            while (LoadingProcess.Instance.IsLoadingInProcess && Time.realtimeSinceStartup - start < 120) yield return null;   // an order to load is lost while another save is being loaded
             Game.Instance.LoadGame(save);
             yield return null;
-            int calm = 0; float start = Time.realtimeSinceStartup;
             while (calm < 90) {
                 if (Time.realtimeSinceStartup - start > 240) throw new Exception("loading took more than 4 minutes: " + save.Name);
                 bool ready = !LoadingProcess.Instance.IsLoadingInProcess && Game.Instance.CurrentlyLoadedArea != null
@@ -194,10 +202,18 @@ namespace DuelTest {
                 calm = ready ? calm + 1 : 0;
                 yield return null;
             }
+            var off = Game.Instance.Player.GameTime - save.GameSaveTime;
+            if (Math.Abs(off.TotalSeconds) > 30) throw new Exception($"this is not the save {save.Name}: its clock differs by {off}");
         }
 
         // The two saves with the buffs up, which every duel starts from: loads the ready save of each side, presses Important Buffs and Normal Buffs of Buff It 2 The Limit,
         // casts the last ability and saves to a new slot. The names of the new files are in the log and belong into duel.json as Save.
+        // "ready": the character as it stands goes into a new save, with the game's own AI off, so that only the rules play it
+        public static IEnumerator Ready() {
+            var me = Game.Instance.Player.MainCharacter.Value; me.IsAIEnabled = false; Game.Instance.IsPaused = true;
+            foreach (var x in SaveAs(me.CharacterName + " READY")) yield return "ready - saving";
+            Log("=== ready: " + me.CharacterName);
+        }
         public static IEnumerator Prepare(Config c) {
             var buffs = AccessTools.TypeByName("BuffIt2TheLimit.GlobalBubbleBuffer"); var press = AccessTools.Method(buffs, "Execute"); var group = AccessTools.TypeByName("BuffIt2TheLimit.BuffGroup");
             foreach (var side in new[] { c.A, c.B }.Where(x => !string.IsNullOrEmpty(x.Ready))) {
@@ -215,13 +231,27 @@ namespace DuelTest {
                 Game.Instance.IsPaused = true;
                 Log($"{me.CharacterName}: HP {me.HPLeft}, AC {me.Stats.AC.ModifiedValue}, saves {me.Stats.SaveFortitude.ModifiedValue}/{me.Stats.SaveReflex.ModifiedValue}/{me.Stats.SaveWill.ModifiedValue}, "
                     + "buffs with an end: " + string.Join(", ", me.Buffs.Enumerable.Where(b => !b.IsPermanent && !b.Blueprint.IsHiddenInUI).Select(b => $"{b.Name} {b.TimeLeft.TotalSeconds:F0} s")));
-                var save = Game.Instance.SaveManager.CreateNewSave(side.Name + " buffed test"); bool done = false;
-                Game.Instance.SaveGame(save, () => done = true);
-                float began = Time.realtimeSinceStartup;
-                while (!done || LoadingProcess.Instance.IsLoadingInProcess) { if (Time.realtimeSinceStartup - began > 90) throw new Exception("saving took more than 90 seconds"); yield return "preparing " + side.Name + " - saving"; }
-                Log("saved as " + Path.GetFileNameWithoutExtension(save.FolderName));
+                foreach (var x in SaveAs(side.Name + " buffed test")) yield return "preparing " + side.Name + " - saving";
             }
             Log("=== prepared");
+        }
+
+        static IEnumerable SaveAs(string name) {
+            var save = Game.Instance.SaveManager.CreateNewSave(name); bool done = false;
+            Game.Instance.SaveGame(save, () => done = true);
+            float began = Time.realtimeSinceStartup;
+            while (!done || LoadingProcess.Instance.IsLoadingInProcess) { if (Time.realtimeSinceStartup - began > 90) throw new Exception("saving took more than 90 seconds"); yield return null; }
+            Log("saved as " + Path.GetFileNameWithoutExtension(save.FolderName));
+        }
+
+        // The game's own AI off for side A, as with the round button beside the portraits, and a new save: with it on the game orders weapon attacks between the spells of the rules
+        // and runs the character into melee.
+        public static IEnumerator AiOff(Config c) {
+            foreach (var x in Load(FindSave(c.A.Ready), c.A.UnitId)) yield return "AI off - loading";
+            var me = Game.Instance.Player.MainCharacter.Value; bool was = me.IsAIEnabled; me.IsAIEnabled = false; Game.Instance.IsPaused = true;
+            Log($"{me.CharacterName}: the game's own AI was {(was ? "on" : "off")}, now {(me.IsAIEnabled ? "on" : "off")}");
+            foreach (var x in SaveAs(c.A.Name + " READY AI off")) yield return "AI off - saving";
+            Log("=== AI off");
         }
 
         public static Trial CurrentTrial;                              // the trial being played, null in a normal fight
@@ -346,7 +376,7 @@ namespace DuelTest {
         }
 
         // Whoever walks must not run into the inhabitants of the area, its traps or its story. Nothing of this is ever saved.
-        static void ClearArena() {
+        public static void ClearArena() {
             var state = Game.Instance.State; var party = Game.Instance.Player.PartyAndPets.ToList();
             var others = state.Units.All.Where(u => u.IsInGame && !party.Contains(u)).ToList();
             foreach (var u in others) u.IsInGame = false;
@@ -541,11 +571,11 @@ namespace DuelTest {
     // ---- what happened ----
 
     public class Recorder : IGlobalRulebookHandler<RuleDealDamage>, IGlobalRulebookHandler<RuleCastSpell>, IGlobalRulebookHandler<RuleHealDamage>,
-        IGlobalRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleAttackRoll>, IUnitBuffHandler, IUnitLifeStateChanged {
+        IGlobalRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleAttackRoll>, IGlobalRulebookHandler<RuleSpellResistanceCheck>, IUnitBuffHandler, IUnitLifeStateChanged {
         public static float T0;
-        static bool Mine(UnitEntityData u) => Duel.IsDuelist(u);
+        static bool Mine(UnitEntityData u) => Duel.IsDuelist(u) || Hunts.Known(u);
         static void Line(string s) => Duel.Log($"t={(Duel.Now - T0).ToString("F1", CultureInfo.InvariantCulture)} {s}");
-        static string N(UnitEntityData u) => u == null ? "-" : u.CharacterName;
+        static string N(UnitEntityData u) => u == null ? "-" : Hunts.On && Hunts.Mobs.IndexOf(u) is int k && k >= 0 ? u.CharacterName + " " + (k + 1) : u.CharacterName;
         static string B(BlueprintScriptableObject b) => b == null ? "-" : b.name;
 
         // How the swings of everybody ended, for the end of the log.
@@ -571,7 +601,7 @@ namespace DuelTest {
             if (now != watched) { watched = now; Duel.Log($"watch {(Duel.Now - T0).ToString("F3", CultureInfo.InvariantCulture)} {now}"); }
         }
 
-        static float Apart(UnitEntityData u) { var other = Duel.Guests.Contains(u) ? Duel.Host : Duel.Guest; return other == null ? 0 : u.DistanceTo(other); }
+        static float Apart(UnitEntityData u) { var other = Hunts.On ? (u == Hunts.Hero ? Hunts.Mobs.Where(m => m.Descriptor.State.IsConscious).OrderBy(m => m.DistanceTo(u)).FirstOrDefault() : Hunts.Hero) : Duel.Guests.Contains(u) ? Duel.Host : Duel.Guest; return other == null ? 0 : u.DistanceTo(other); }
 
         public static void State(string tag, UnitEntityData u) =>
             Line($"[{tag}] {N(u)} HP {u.HPLeft}/{u.MaxHP} temp {u.Stats.TemporaryHitPoints.ModifiedValue} AC {u.Stats.AC.ModifiedValue} init {u.Stats.Initiative.ModifiedValue} "
@@ -579,11 +609,13 @@ namespace DuelTest {
                 + (tag == "start" ? ": " + string.Join(", ", u.Buffs.RawFacts.Select(b => b.Blueprint.name)) : ""));
 
         public void OnEventAboutToTrigger(RuleDealDamage e) { }
-        public void OnEventDidTrigger(RuleDealDamage e) { if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
+        public void OnEventDidTrigger(RuleDealDamage e) { if (Hunts.On) { if (e.Target == Hunts.Hero) Hunts.Taken += e.Result; else if (e.Initiator == Hunts.Hero) Hunts.Dealt += e.Result; } if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
         public void OnEventAboutToTrigger(RuleHealDamage e) { }
         public void OnEventDidTrigger(RuleHealDamage e) { if (Mine(e.Target) && e.Value > 0) Line($"{N(e.Target)} healed {e.Value} ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP {e.Target.HPLeft}"); }
         public void OnEventAboutToTrigger(RuleCastSpell e) { }
-        public void OnEventDidTrigger(RuleCastSpell e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
+        public void OnEventDidTrigger(RuleCastSpell e) { if (Hunts.On && e.Initiator == Hunts.Hero) { var k = B(e.Spell.Blueprint); Hunts.Casts[k] = Hunts.Casts.TryGetValue(k, out var n) ? n + 1 : 1; } if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
+        public void OnEventAboutToTrigger(RuleSpellResistanceCheck e) { }
+        public void OnEventDidTrigger(RuleSpellResistanceCheck e) { if (Mine(e.Initiator) && e.IsSpellResisted) Line($"{N(e.Target)} RESISTS {B(e.Ability)}: spell resistance {e.SpellResistance}, roll {e.Roll}"); }
         public void OnEventAboutToTrigger(RuleSavingThrow e) { }
         public void OnEventDidTrigger(RuleSavingThrow e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} save {e.Type} {e.RollResult} v DC {e.DifficultyClass}: {(e.IsPassed ? "passed" : "FAILED")} ({B(e.Reason.Ability?.Blueprint)})"); }
         public void HandleBuffDidAdded(Buff b) { if (Mine(b.Owner)) Line($"{N(b.Owner)} +buff {b.Blueprint.name}"); }
@@ -649,7 +681,7 @@ namespace DuelTest {
         }
         static void Enter(UnitEntityData unit) => Owner = unit;
         static void Leave() => Owner = null;
-        static bool NoSave() => !Duel.Active;
+        static bool NoSave() => !Duel.Active && !Hunts.On;
         static bool RealTimeOnly() => !Turns.On;
 
         // A spell by the key that the rules files use: guid@Llevel#metamagic.
@@ -678,7 +710,7 @@ namespace DuelTest {
             AccessTools.Property(type, "TickIntervalSeconds").SetValue(mine, 0.5f);
             (AccessTools.Property(type, "GlobalRules").GetValue(mine) as IList)?.Clear();
             // When the host falls, the mod takes the fight for over and thinks only every 2 seconds, for the guest too. In memory, until the next save is loaded:
-            AccessTools.Property(type, "OutOfCombatTickIntervalSeconds").SetValue(mine, AccessTools.Property(type, "TickIntervalSeconds").GetValue(mine));
+            if (Duel.Active) AccessTools.Property(type, "OutOfCombatTickIntervalSeconds").SetValue(mine, AccessTools.Property(type, "TickIntervalSeconds").GetValue(mine));
             AccessTools.Method(T("Engine.TacticsEvaluator"), "Reset")?.Invoke(null, null);
             Duel.Log($"rules of {side.Name}: " + string.Join(", ", team.Select(u => $"{u.CharacterName} {(to.Contains(u.UniqueId) ? ((IList)to[u.UniqueId]).Count : 0)}")) + (otherFile == null ? "" : " from " + Path.GetFileName(otherFile)));
         }
@@ -806,10 +838,10 @@ namespace DuelTest {
 
     // When a fight is over, the game lets every fallen character get up again after 9 seconds. That is no ability of the build: only a return of her or his own counts.
     [HarmonyPatch(typeof(UnitReturnToConsciousController), nameof(UnitReturnToConsciousController.MakeUnitConscious))]
-    static class NoGiftOfLife { static bool Prefix(UnitEntityData unit) => !Duel.IsDuelist(unit); }
+    static class NoGiftOfLife { static bool Prefix(UnitEntityData unit) => !Duel.IsDuelist(unit) && !Hunts.Known(unit); }
 
     [HarmonyPatch(typeof(SaveManager), nameof(SaveManager.IsSaveAllowed))]
-    static class NoSaving { static void Postfix(ref bool __result) { if (Duel.Active) __result = false; } }
+    static class NoSaving { static void Postfix(ref bool __result) { if (Duel.Active || Hunts.On) __result = false; } }
 
     [HarmonyPatch(typeof(RuleDealDamage), "ApplyDifficultyModifiers")]
     static class FairDamage {

@@ -17,6 +17,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 
 [Fan Dragon](../../gold-dragon-oracle-fan-dragon.md) against Fan Lich on the same day, in [real time](#fan-dragon-against-fan-lich): 20 duels, **Fan Dragon won 20**, Fan Lich 0.
 
+[Fan Legend](../../legend-archer-fan-legend.md), a Legend archer from outside the ranking, against Fan Dragon in the evening, in [real time](#fan-legend-against-fan-dragon): 20 duels, **Fan Legend won 20**, Fan Dragon 0.
+
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
 
 A trial on the same day, which does not count for the ranking: Fan Swarm with all six bodies against Fan Lich, in real time. **Fan Lich won all 6** ([details](#fan-swarm-against-fan-lich)).
@@ -113,7 +115,7 @@ The plans, the limit for a likely win (75%) and the number of duels were fixed b
 
 ### Fan Dragon against Fan Lich
 
-20 duels in real time on 2026-12-25 between 17:47 and 18:10, with version 0.4.0. Her rules are [rules-dragon.json](rules-dragon.json), the same as in the game. His are the [better rules](#the-better-rules) made against the Angel, because he dealt the most damage with them in the trials. Both characters wear the gear of their ready saves, he with the haramaki.
+20 duels in real time on 2026-12-25 between 17:47 and 18:10, with version 0.4.0. Her rules were [rules-dragon.json](rules-dragon.json) without its second rule, "Just back from death", which was added in the evening after trial F had been prepared; it can only fire after a death, and nobody came back from death in these duels. His are the [better rules](#the-better-rules) made against the Angel, because he dealt the most damage with them in the trials. Both characters wear the gear of their ready saves, he with the haramaki.
 
 | # | Host | Winner | Length | Her first breath | He is in Last Stand from | He dies at | Damage he deals | Her lowest HP | Potions |
 |---:|---|---|---:|---|---:|---:|---:|---:|---:|
@@ -150,6 +152,7 @@ The plan was fixed before duel 1, as for the Angel: 20 duels, 10 as each host, a
 | D2 | His rules in the game | 2 | 2 | 17.3 and 17.2 s | 318 and 329 |
 | D3 | [Made against her](make-lich-dragon-rules.js): every spell a Feast of Blood, Deadly Magic from the first second | 2 | 2 | 15.3 s both | 277 and 373 |
 | E | [The same with a heal](rules-lich-dragon-heal.json): Restore Undead with the Greater Quicken Rod in the last seconds of his Last Stand | 4 | 4 | 17.1 to 17.2 s | 208 to 312 |
+| F, 19:33 to 19:38, version 0.5.0 | Better rules against the Angel. **She was not allowed to attack before her first death,** to see her return | 2 | 2 | 98.8 and 83.0 s | 1842 and 1850 |
 
 ### Fan Swarm against Fan Lich
 
@@ -182,6 +185,56 @@ These fights of the same trial do not count:
 | 14:21, 14:28, 14:34 | both | none | Stopped to correct these faults |
 
 Not tested: the rules that Fan Lich has in the game, a duel without Incorporeal Form, and a Swarm that moves.
+
+### Fan Legend against Fan Dragon
+
+20 duels in real time on 2026-12-25 between 22:02 and 22:37, with version 0.6.0. His rules were [rules-legend.json](rules-legend.json), hers [rules-dragon-archer.json](rules-dragon-archer.json). The game ran in the background at about 60 frames a second.
+
+| # | Host | Winner | Length | Her Last Stand | She dies at | His Last Stand | He dies at | His lowest HP | His bow | Burning on him | Other damage to him | Heals his / hers | Failed saves |
+|---:|---|---|---:|---:|---|---:|---|---:|---:|---|---:|---|---:|
+| 1 | Fan Dragon | Fan Legend | 55.6 s | 14.5 s | 26.5 and 55.6 s | — | — | 313 | 3758 in 62 hits | 333 + 333 + 327 + 193 + 192 | 0 | 7 / 4 | 0 |
+| 2 | Fan Legend | Fan Legend | 63.7 s | 20.8 s | 33.4 and 63.7 s | — | — | 224 | 4375 in 70 hits | 317 + 188 + 324 + 323 + 200 + 185 | 253 | 8 / 6 | 1 |
+| 3 | Fan Dragon | Fan Legend | 51.0 s | 14.5 s | 28.6 and 51 s | — | — | 184 | 3080 in 52 hits | 313 + 333 + 326 + 329 | 0 | 6 / 1 | 0 |
+| 4 | Fan Legend | Fan Legend | 51.2 s | 14.6 s | 29 and 51.2 s | — | — | 225 | 3060 in 52 hits | 306 + 317 + 308 + 334 | 0 | 7 / 1 | 0 |
+| 5 | Fan Dragon | Fan Legend | 57.1 s | 14.2 s | 35.8 and 57.1 s | — | — | 172 | 4043 in 65 hits | 329 + 328 + 327 + 185 + 327 | 0 | 7 / 4 | 0 |
+| 6 | Fan Legend | Fan Legend | 46.4 s | 14.2 s | 26.5 and 46.4 s | — | — | 352 | 3120 in 47 hits | 314 + 317 + 323 | 0 | 6 / 1 | 0 |
+| 7 | Fan Dragon | Fan Legend | 54.7 s | 20.9 s | 33.3 and 54.7 s | — | — | 321 | 3682 in 58 hits | 318 + 193 + 324 + 314 + 185 | 0 | 7 / 3 | 0 |
+| 8 | Fan Legend | Fan Legend | 52.3 s | 15.5 s | 28.6 and 52.3 s | — | — | 325 | 3610 in 56 hits | 326 + 333 + 322 + 190 | 0 | 7 / 2 | 0 |
+| 9 | Fan Dragon | Fan Legend | 55.5 s | 20.8 s | 33.1 and 55.5 s | — | — | 296 | 4174 in 61 hits | 317 + 192 + 329 + 324 + 194 | 260 | 7 / 4 | 1 |
+| 10 | Fan Legend | Fan Legend | 51.7 s | 14.8 s | 28 and 51.7 s | — | — | 210 | 3444 in 52 hits | 331 + 343 + 334 + 182 | 498 | 8 / 2 | 2 |
+| 11 | Fan Dragon | Fan Legend | 56.1 s | 20.5 s | 34.2 and 56.1 s | 9.2 s | — | -45 | 3676 in 58 hits | 333 + 311 + 319 | 564 | 7 / 4 | 1 |
+| 12 | Fan Legend | Fan Legend | 50.1 s | 15.8 s | 29.5 and 50.1 s | — | — | 161 | 3323 in 51 hits | 332 + 329 + 334 + 193 | 0 | 7 / 2 | 0 |
+| 13 | Fan Dragon | Fan Legend | 54.9 s | 14 s | 26.2 and 54.9 s | — | — | 173 | 3916 in 59 hits | 314 + 336 + 333 + 191 + 194 | 0 | 7 / 4 | 0 |
+| 14 | Fan Legend | Fan Legend | 52.3 s | 14.5 s | 26.6 and 52.3 s | — | — | 190 | 3611 in 55 hits | 317 + 326 + 323 + 331 + 199 | 0 | 8 / 3 | 1 |
+| 15 | Fan Dragon | Fan Legend | 35.4 s | 14.9 s | — | — | — | 177 | 2566 in 39 hits | 326 + 329 + 324 + 183 | 0 | 7 / 1 | 0 |
+| 16 | Fan Legend | Fan Legend | 55.9 s | 13.4 s | 25.5 s | — | — | 324 | 2987 in 50 hits | 341 + 339 + 329 + 184 + 203 | 0 | 8 / 1 | 0 |
+| 17 | Fan Dragon | Fan Legend | 63.4 s | 15 s | 33.5 s | 15.6 s | — | -290 | 3930 in 62 hits | 334 + 334 + 185 + 196 | 954 | 8 / 4 | 1 |
+| 18 | Fan Legend | Fan Legend | 49.5 s | 14.7 s | 27.8 and 49.5 s | — | — | 334 | 3383 in 53 hits | 326 + 322 + 324 + 199 | 0 | 7 / 1 | 1 |
+| 19 | Fan Dragon | Fan Legend | 56.7 s | 14.4 s | 32.9 and 56.7 s | — | — | 171 | 4249 in 64 hits | 327 + 329 + 329 + 183 + 197 | 0 | 7 / 4 | 0 |
+| 20 | Fan Legend | Fan Legend | 49.1 s | 14 s | 26.1 and 49.1 s | — | — | 343 | 3731 in 52 hits | 332 + 313 + 318 + 184 | 0 | 6 / 3 | 0 |
+
+- **"Failed saves"** are Reflex saves on which he rolled a 1. "Other damage" is what those let through.
+- **Duels 15, 16 and 17** ended with her unconscious and not dead. In 16 and 17 that was her second life. In 15 it was the first: her return from death needs a death, and he does not shoot at somebody who is down, so `DeadSeconds` (18) decided the duel. The table shows no death for her there.
+- **Test duels before the series, not counted:** 2 with [rules-dragon.json](rules-dragon.json) and 2 with earlier versions of the rules above; he won all 4. Two more were stopped to change her rules.
+
+What it means is on [his page](../../legend-archer-fan-legend.md#what-was-seen-in-the-duels).
+
+**His rules changed after this series.** It was fought with rules 5 to 9 of today's [rules-legend.json](rules-legend.json) and with Deadly Aim always on. Rules 1 to 4 came with the trial against Fan Lich.
+
+### Fan Legend against Fan Lich
+
+A trial of 6 duels in real time on 2026-12-25 between 22:56 and 23:07, which does not count for the ranking. **Fan Lich won all 6.** The planned series of 20 was not fought: the arrows miss, and no gear, buff or rule changes that ([why](../../legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up)).
+
+| # | Host | His rules | The Lich's rules | Winner | Length |
+|---:|---|---|---|---|---:|
+| 1 | Fan Legend | The five of the series, and Smite Evil | [All Feasts](rules-lich-dragon.json) | Fan Lich | 40.3 s |
+| 2 | Fan Lich | The same | The same | Fan Lich | 45.2 s |
+| 3 | Fan Legend | [All nine](rules-legend.json) | [All Feasts](rules-lich-dragon.json) | Fan Lich | 39.6 s |
+| 4 | Fan Lich | The same | The same | Fan Lich | 45.2 s |
+| 5 | Fan Legend | The same | [Better rules](rules-lich-better.json) | Fan Lich | 35.8 s |
+| 6 | Fan Lich | The same | The same | Fan Lich | 52.9 s |
+
+In duels 3 to 6 33 of 190 arrows hit, for 61 damage each. In 1 and 2, with Deadly Aim on, 4 of 75 did.
 
 ### Dropped duels
 
@@ -275,6 +328,65 @@ The game was not made for two characters who run from each other, so the mod set
 
 Summons were used by neither side, in turns or in real time.
 
+## Fights against monsters
+
+Since version 0.5.0 the mod also tests the rules a character uses in normal play. The word `hunts` in `order.txt` starts it: side A meets each group listed under `Hunts` in `duel.json`, and the log says how the fight went. [Fan Dragon's](../../gold-dragon-oracle-fan-dragon.md#automatic-rules) rules against monsters were made this way on 2026-12-25.
+
+- **How a fight begins.** The mod loads the save with the buffs up, empties the arena and puts the monsters side by side on an arc 12 m in front of her. She walks up until one side notices the other. From there on the rules of Wrath Tactics play her and the game's own AI plays the monsters.
+- **Nothing is made equal here:** the monsters have the strength of Unfair, their buffs and their spells. The monsters come from the game itself; the strongest have a challenge rating of 31.
+- **Every group meets a fresh character,** except "six groups in a row": there she fights six groups one after the other, 8 seconds apart, with no rest and no new buffs.
+- **If she falls,** the mod keeps the game from ending, so that her return from death can be seen. The log says when the game would have been lost without the mod.
+
+**The final rules, 2026-12-25, 19:09 to 19:26:** 21 fights with 17 different set-ups, all won, and she never fell. In two of the four fights against the Memitims she went down to 1 HP, which is her Last Stand. The HP of the enemies are the ones before their buffs: a Memitim with 954 has 1,638 in the fight.
+
+| Group | Enemies | Won after | Her lowest HP | Damage she took | Damage she dealt | She cast |
+|---|---|---:|---:|---:|---:|---|
+| Memitim | 2 × CR 27, 954 HP | 17.2 s | 1 | 1884 | 3513 | Dragon Might 2, Dragon Wrath 2, Breath 3 |
+| Memitim | 2 × CR 27, 954 HP | 8.8 s | 369 | 278 | 3509 | Dragon Might 1, Dragon Wrath 1, Breath 2 |
+| Memitim | 2 × CR 27, 954 HP | 17.3 s | 1 | 2300 | 3934 | Dragon Might 1, Dragon Wrath 2, Breath 3 |
+| Memitim | 2 × CR 27, 954 HP | 9.3 s | 297 | 350 | 3487 | Dragon Might 1, Dragon Wrath 2, Breath 2, Heal 1 |
+| Painajai and Mythic Vrock | 1 × CR 26, 662 HP; 1 × CR 28, 1117 HP | 20.6 s | 601 | 46 | 2381 | Dragon Might 1, Dragon Wrath 2, Breath 4 |
+| Painajai and Mythic Vrock | 1 × CR 26, 662 HP; 1 × CR 28, 1117 HP | 14.6 s | 533 | 116 | 1954 | Dragon Might 1, Dragon Wrath 2, Breath 3 |
+| six groups in a row, group 1 | 3 × CR 23, 647 HP | 3.3 s | 613 | 34 | 4341 | Dragon Storm 1, Breath 1, Sunburst 1 |
+| six groups in a row, group 2 | 1 × CR 23, 500 HP; 2 × CR 23, 530 HP; 1 × CR 23, 506 HP | 7.7 s | 616 | 0 | 3615 | Dragon Storm 1, Breath 2 |
+| six groups in a row, group 3 | 1 × CR 28, 1531 HP; 2 × CR 27, 637 HP; 1 × CR 17, 816 HP | 8.7 s | 616 | 0 | 4403 | Dragon Might 1, Dragon Wrath 1, Fire Storm 1, Breath 2 |
+| six groups in a row, group 4 | 2 × CR 25, 680 HP; 2 × CR 24, 640 HP | 3.0 s | 616 | 0 | 4399 | Dragon Might 1, Dragon Wrath 1, Breath 1 |
+| six groups in a row, group 5 | 2 × CR 26, 553 HP | 8.0 s | 584 | 32 | 1374 | Breath 2 |
+| six groups in a row, group 6 | 1 × CR 30, 1060 HP | 20.2 s | 86 | 468 | 1807 | Dragon Might 1, Breath 4 |
+| skeletons | 3 × CR 23, 647 HP | 8.6 s | 541 | 106 | 3117 | Dragon Storm 1, Breath 2, Sunburst 1 |
+| undead casters | 2 × CR 25, 680 HP; 2 × CR 24, 640 HP | 2.9 s | 616 | 0 | 4154 | Dragon Storm 1, Breath 1 |
+| Vavakia group | 1 × CR 28, 1531 HP; 2 × CR 27, 637 HP; 1 × CR 17, 816 HP | 8.0 s | 616 | 0 | 4324 | Dragon Might 1, Dragon Storm 1, Dragon Wrath 1, Breath 2 |
+| Raveneers | 2 × CR 31, 1041 HP | 3.3 s | 616 | 0 | 4051 | Dragon Might 1, Dragon Storm 1, Breath 1 |
+| Balor | 1 × CR 30, 1060 HP | 2.6 s | 616 | 0 | 1432 | Dragon Might 1, Dragon Wrath 1, Breath 1 |
+| Kolyaruts | 2 × CR 26, 553 HP | 2.6 s | 616 | 0 | 1461 | Dragon Storm 1, Breath 1 |
+| Axiomites | 1 × CR 23, 500 HP; 2 × CR 23, 530 HP; 1 × CR 23, 506 HP | 2.8 s | 616 | 0 | 2952 | Dragon Storm 1, Breath 1 |
+| shadow demons | 3 × CR 26, 565 HP | 2.9 s | 616 | 0 | 2202 | Dragon Storm 1, Breath 1 |
+| golems | 2 × CR 23, 693 HP | 1.0 s | 616 | 0 | 1560 | Dragon Storm 1 |
+| Devastator | 1 × CR 29, 663 HP | 4.6 s | 616 | 0 | 1650 | Dragon Wrath 2, Breath 1 |
+| Nightcrawler | 1 × CR 27, 1079 HP | 3.1 s | 616 | 14 | 1939 | Dragon Might 1, Dragon Wrath 1, Breath 1 |
+| adventurers | 1 × CR 20, 396 HP; 1 × CR 20, 376 HP; 1 × CR 20, 416 HP; 1 × CR 20, 336 HP; 1 × CR 20, 356 HP; 1 × CR 20, 256 HP | 8.6 s | 616 | 0 | 3821 | Dragon Storm 1, Fire Storm 1, Breath 2 |
+| crowd | 5 × CR 16, 421 HP; 4 × CR 18, 379 HP | 2.8 s | 616 | 0 | 6940 | Dragon Storm 1, Breath 1 |
+| archers far | 2 × CR 27, 734 HP; 2 × CR 22, 530 HP | 3.5 s | 616 | 0 | 4763 | Dragon Might 1, Dragon Wrath 1, Breath 1 |
+
+What the fights showed, and what became of it in the rules:
+
+- **After a return from death the free spell of the mask is missing for about 3 seconds.** The rules took it for spent, ordered Dragon Might and lost the free spell with it, so Dragon Pride did not come. In a test in which she had to die first (`guard`) that cost her the fight against 2 Kolyaruts. The rule "Just back from death" waits for it now; with it she won all 4 such fights, 2 against a Balor and 2 against the Kolyaruts. It was added after the fights of the table; it can only fire after a death, and nobody died in them.
+- **The game's own AI has to be off.** `Manual_63` still had it on. The game then ordered weapon attacks between the spells and ran her into melee. The order `aioff` made the ready save with it switched off.
+- **A breath aimed at a point in front of an enemy who stands beside her goes backwards** and hits nobody; aimed at an enemy in a cloud, she walks up to him first. So there are two rules for the breath, one for each case.
+- **Dragon Storm is for groups.** Whoever passes the Reflex save takes half, and with Evasion nothing. Against two Memitims (Reflex 43 and 46, Ring of Evasion) both Storms of the day did nothing at all.
+- **Dragon Wrath is the spell against bosses:** 3 rays at every enemy within 9 m, no save, no spell resistance. Measured: 300 damage a ray, 450 with Dragon Might, 900 to 1,350 if all three hit. Each ray needs a ranged touch attack. It was not in the rules before, nor in the calculations of the duels.
+- **Fire Storm and Sunburst rarely get through** to enemies with spell resistance 39 to 42, because she has caster level 20 and nothing on top. They are cast only from a chance of 40% up, or when she is in need.
+- **Heal and Dragon Might compete for the swift action.** With the rod rule as it was, Wrath Tactics cast the Heal as a standard action after a Dragon Might, and in two fights against the Memitims the breath came 6 seconds late.
+- **No Heal while her Last Stand runs.** She cannot die for those 12 seconds, so every action goes into damage. Heals at that time were lost: the next hits took her back to 1 HP.
+- **A summoned dragon does not help.** Summon Dragon III as the first spell was tried once: the archer went on shooting at her, the dragon did no damage, and Dragon Wrath came 18 seconds later.
+- **Dragon Pride lasts for one hard fight.** It takes 10 hits, and an archer uses it up in about 6 seconds. After that an arrow of the Memitim deals about 200 instead of 68. Press Normal Buffs again before the next hard fight.
+
+`node make-dragon-monster-rules.js <file>` writes the rules, `node summarize-hunts.js duels.log` prints the table. In `duel.json` a group is a list of blueprint ids:
+
+```
+"Hunts": [ { "Name": "Balor", "Rules": "rules-dragon-monsters.json", "Waves": [ [ "c33d66055f934b66b60e3a4d61757baa" ] ], "Distance": 12, "MaxSeconds": 180 } ]
+```
+
 ## What is made equal
 
 The game treats an enemy differently from a character of the player. For the two duelists the mod switches these differences off:
@@ -318,7 +430,7 @@ Each character still hosts half of the fights, because small differences can rem
 
 ## Playing a duel
 
-1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it. It takes the three source files `DuelTest.cs`, `Turns.cs` and `Ground.cs`.
+1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it. It takes the four source files `DuelTest.cs`, `Hunts.cs`, `Turns.cs` and `Ground.cs`.
 2. Copy `DuelTest.dll`, `Info.json`, `duel.json` and the two files with the better rules to a new folder `DuelTest` in the `Mods` folder of the game. Unity Mod Manager and Wrath Tactics have to be installed.
 3. Make a save of each character with the buffs up: load the ready save, press Important Buffs and Normal Buffs, for Fan Lich Incorporeal Form as well (slot 14 of the action bar), and save to a new slot at once. Then write the two saves into `duel.json`, where `NN` stands now: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
 4. Start the game, load any save, press `Ctrl+F10` and open the options of Duel Test:
@@ -356,9 +468,18 @@ The duels between Fan Angel and Fan Lich were played with version 0.2.0. They we
 **For Fan Dragon against Fan Lich** copy [duel-dragon.json](duel-dragon.json) over `duel.json`, and [rules-dragon.json](rules-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. `node summarize-dragon.js duels.log` prints one table row per duel. Two scripts made the rules of these duels:
 
 ```
-node make-dragon-rules.js <game>/Mods/DuelTest/rules-dragon.json
+node make-dragon-rules.js <game>/Mods/DuelTest/rules-dragon.json [guard]
 node make-lich-dragon-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-5630ca76f8d642d0ae185d55b0ff4207.json <game>/Mods/DuelTest/rules-lich-dragon.json [heal]
 ```
+
+**For Fan Legend against Fan Dragon** copy [duel-legend.json](duel-legend.json) over `duel.json`, and [rules-legend.json](rules-legend.json) and [rules-dragon-archer.json](rules-dragon-archer.json) into the same folder. `node summarize-legend.js duels.log` prints one table row per duel. Two scripts made the rules:
+
+```
+node make-legend-rules.js <game>/Mods/DuelTest/rules-legend.json
+node make-dragon-archer-rules.js <game>/Mods/DuelTest/rules-dragon-archer.json
+```
+
+**For Fan Legend against Fan Lich** copy [duel-legend-lich.json](duel-legend-lich.json) over `duel.json`, and [rules-legend.json](rules-legend.json), [rules-lich-dragon.json](rules-lich-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. For this fight put Holy instead of Brilliant Energy on his bow. The order `trials` starts the pairs.
 
 ### Orders from a file
 
@@ -369,6 +490,15 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 | `prepare` | Makes the two saves with the buffs up: loads the save named in `Ready` for each side, presses Important Buffs and Normal Buffs, casts the ability in `LastCast` (Incorporeal Form of Fan Lich) and saves to a new slot. The names are in `duels.log`; write them into `duel.json` as `Save` |
 | `trials`, `series` | Like the two buttons |
 | `a`, `b` | One fight in the game of A or of B |
+| `hunts` | Since 0.5.0: side A fights the groups of monsters listed under `Hunts` ([below](#fights-against-monsters)) |
+| `aioff` | Since 0.5.0: loads the ready save of side A, switches the game's own AI off for the character and saves to a new slot |
+| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. It adds no item. Example: [gear-legend.json](gear-legend.json) |
+| `walk`, `walk 2`, `walk 10.5 0 -33` | Since 0.6.0: writes the exits of the area into the log; walks to exit 2; walks to that place. Normal pace, and everything on the way happens |
+| `enter 2` | Since 0.6.0: goes through exit 2 when it is within 6 m |
+| `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |
+| `rest` | Since 0.6.0: the rest the game uses where the story gives one. Spells and daily uses come back; the log shows them before and after |
+| `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY" |
+| `reload` | Since 0.5.0: Unity Mod Manager loads the mod again after it was compiled |
 | `stop` | Ends the series |
 
 The game goes on when its window is behind others or minimized. After every fight the log says how many frames a second it had.

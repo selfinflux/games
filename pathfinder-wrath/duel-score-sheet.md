@@ -9,14 +9,14 @@ A score answers one question: of the 7 duels against the other builds, how many 
 | Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon | With the Diviner Swarm in the field | With the undead Gold Dragon in the field |
 |---:|---|---:|---:|---:|---:|---:|
 | 1 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 6.0 | **8.6** | 7.5 | 8.9 | 6.1 (undead version) |
-| 2 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 5.75 | **8.2** | 7.1 | 8.6 | 8.6 |
+| 2 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 5.75 | **8.2** | 7.9 | 8.6 | 8.6 |
 | 3 | [Angel Oracle](angel-oracle.md) | 4.75 | **6.8** | 6.4 | 7.1 | 7.9 |
 | 4 | [Divination Wizard / Lich](lich-divination-wizard.md) | 4.5 | **6.4** | 5.4 | 6.4 | 6.4 |
 | 5 | [Swarm Sword Saint](swarm-sword-saint.md), for comparison | 4.0 | **5.7** | 4.6 | — | 6.4 |
-| 6 | [Swarm Diviner](swarm-diviner.md), for comparison | 3.0 | **4.3** | — | 4.3 | — |
-| 7 | [Undying Azata](azata-paladin.md) (Paladin) | 1.0 | **1.4** | 6.8 | 1.8 | 1.8 |
-| 7 | [Aeon Wizard](aeon-divination-wizard.md) | 1.0 | **1.4** | 1.4 | 1.4 | 1.4 |
-| 7 | [Trickster Sword Saint](trickster-sword-saint.md) | 1.0 | **1.4** | 0.7 | 1.4 | 1.4 |
+| 6 | [Swarm Diviner](swarm-diviner.md), for comparison | 3.25 | **4.6** | — | 4.6 | — |
+| 7 | [Trickster Sword Saint](trickster-sword-saint.md) | 1.25 | **1.8** | 0.7 | 1.8 | 1.8 |
+| 8 | [Aeon Wizard](aeon-divination-wizard.md) | 1.0 | **1.4** | 1.4 | 1.4 | 1.4 |
+| 9 | [Undying Azata](azata-paladin.md) (Paladin) | 0.75 | **1.1** | 6.1 | 1.1 | 1.4 |
 
 The field has eight seats, and one of them belongs to a Swarm. The main score puts the Sword Saint there, the next-to-last column the [Diviner](#the-divination-wizard-swarm). Each Swarm is scored against the same seven opponents. The last column gives the Gold Dragon's seat to an [undead version](#the-undead-gold-dragon), made to beat a Lich. The Gold Dragon and the Angel wear the [Living Fortress](#living-fortress), and the bodies of a Swarm [stand apart](#how-a-swarm-stands) (both since 2026-12-23). The Angel is the build of 2026-12-24, who acts before the Undead Sorcerer ([her page](angel-oracle.md)). Every number with her or a Lich in it was calculated again after the test in game. **The Gold Dragon is an Oracle since 2026-12-25;** until then a Wizard had the seat, and his numbers rested on [three mistakes](#what-moved-from-the-first-version). Later that day she was built in the game as [Fan Dragon](gold-dragon-oracle-fan-dragon.md); her HP, saves, breath and burning are read there, less the Accord of Balance and the favored class.
 
@@ -28,9 +28,9 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **One duel separates the two Lich builds:** their own. The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. Everything else comes out the same for both. The Sorcerer beats the Sword Saint Swarm in every run, however it stands, but without Incorporeal Form only in 87%, so that win counts as likely, like the Wizard's.
 - **What the first place rests on:** Dragon Pride and the second life. Without Pride the Angel beats her (76%), the Wizard Lich is even with her (56%), and the Sorcerer has 25%. Without the return the Swarm beats her (90%) and the Wizard Lich gets close (67%). Pride was seen working in every duel in the game. She never needed the return there, so it has not been seen for her.
 - **The margin between the first two is a quarter of a point,** the size of one verdict. If she lost the likely win over the Angel or the Swarm, she would be level with him at 8.2. The duel of the two in the game counts as likely and not as clear, because the calculation does not hold in its check run (75% without Dragon Pride, 82% without the return); as a clear win it would give her 8.9 and him 7.9.
-- **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it gives the Sword Saint 5.7 instead of 4.6, and in a whole circle 6.1, because the duel with the Gold Dragon gets close there. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds: in a [trial in the game](#the-lich-against-the-two-swarms) he won all 6 duels. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel, the Gold Dragon and the Azata.
-- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of nine Legends scores 6.3 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
-- **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 8.9 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
+- **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it gives the Sword Saint 5.7 instead of 4.6, and in a whole circle 6.1, because the duel with the Gold Dragon gets close there. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds: in a [trial in the game](#the-lich-against-the-two-swarms) he won all 6 duels. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Gold Dragon.
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. **But one of them beats her one on one:** the archer Oracle 20 / Paladin 20 won 20 of 20 [duels in the game](legend-archer-fan-legend.md#what-was-seen-in-the-duels) against the Gold Dragon. He is a guest, so no place changes, and over the whole field he stays at 6.3; Fan Lich won all 6 [trial duels](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) against him. The best of eleven Legends, an archer with Ranger 20 / Oracle 20 and all points in DEX, scores 6.9, the Kinetic Sharpshooter on the Aeon path 2.5 ([calculation](#legends-and-the-kinetic-sharpshooter)). **Of the Demons the Oracle comes closest:** she is ahead of the Sorcerer Lich in 65% of the runs, but scores only 5.3 ([Demons and Devils](#demons-devils-and-the-oracle-on-other-paths)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
+- **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel and the Sorcerer Lich in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 7.9. Her numbers fell on 2026-12-25, because Razmir's Mask sends her Smite Evil back ([what moved](#what-moved-from-the-first-version)). One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
 
@@ -41,9 +41,9 @@ Points that each build in the first column takes from the build at the top:
 | Angel | 0.25 | 0.25 | — | 0.5 | 0.75 | 1 | 1 | 1 | **4.75** |
 | Wizard Lich | 0 | 0.25 | 0.5 | — | 0.75 | 1 | 1 | 1 | **4.5** |
 | Swarm | 0.25 | 0.25 | 0.25 | 0.25 | — | 1 | 1 | 1 | **4.0** |
-| Azata | 0 | 0 | 0 | 0 | 0 | — | 0.75 | 0.25 | **1.0** |
+| Azata | 0 | 0 | 0 | 0 | 0 | — | 0.75 | 0 | **0.75** |
 | Aeon | 0 | 0 | 0 | 0 | 0 | 0.25 | — | 0.75 | **1.0** |
-| Trickster | 0 | 0 | 0 | 0 | 0 | 0.75 | 0.25 | — | **1.0** |
+| Trickster | 0 | 0 | 0 | 0 | 0 | 1 | 0.25 | — | **1.25** |
 
 ## How a score is made
 
@@ -70,13 +70,13 @@ Seconds until the other side is down: main character, clones and pets, each with
 | Angel – Sorcerer Lich | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work | 58%, 29 against 34 s | Close by the calculation; **likely for the Sorcerer** [in the game](#the-duel-in-the-game) |
 | Gold Dragon – Sorcerer Lich | 24 (18–42) | 119 (52–245) | 98% | No Dragon Pride | 75%, 32 against 42 s | Likely, and **likely** [in the game](#the-gold-dragon-against-the-lich-in-the-game) |
 | Sorcerer Lich – Swarm | 25 (23–29) | 91 (50–111) | 100% | Incorporeal Form does not work | 87%, 25 against 44 s | Likely |
-| Sorcerer Lich – Azata | 14 (13–16) | 113 (54–142) | 100% | The skeleton does nothing | 100%, 24 against 110 s | Clear |
+| Sorcerer Lich – Azata | 14 (13–16) | 408 (284–588) | 100% | The skeleton does nothing | 100%, 26 against 381 s | Clear |
 | Sorcerer Lich – Aeon | 17 (16–17) | 154 (112–187) | 100% | Restore Undead does not work | 100%, 16 against 73 s | Clear |
 | Sorcerer Lich – Trickster | 16 (16–17) | 99 (50–138) | 100% | Restore Undead does not work | 100%, 16 against 47 s | Clear |
 | Wizard Lich – Angel | 34 (27–41) | 45 (27–59) | 69% | Deadly Magic does not silence her | 1%, 46 against 20 s | Close |
 | Gold Dragon – Wizard Lich | 37 (26–48) | 170 (40–271) | 93% | No second life | 33%, 27 against 26 s | Likely |
 | Wizard Lich – Swarm | 25 (22–30) | 46 (35–67) | 95% | Restore Undead does not work | 75%, 25 against 34 s | Likely |
-| Wizard Lich – Azata | 14 (13–16) | 43 (35–53) | 99% | The skeleton does nothing | 95%, 18 against 39 s | Clear |
+| Wizard Lich – Azata | 14 (13–16) | 62 (47–82) | 100% | The skeleton does nothing | 100%, 25 against 62 s | Clear |
 | Wizard Lich – Aeon | 14 (13–14) | 82 (64–116) | 100% | Restore Undead does not work | 100%, 14 against 63 s | Clear |
 | Wizard Lich – Trickster | 14 (13–14) | 59 (47–77) | 100% | Restore Undead does not work | 100%, 14 against 46 s | Clear |
 | Gold Dragon – Angel | 89 (60–139) | never (77–never) | 92% | No Dragon Pride | 24%, 96 against 44 s | Likely |
@@ -88,11 +88,11 @@ Seconds until the other side is down: main character, clones and pets, each with
 | Gold Dragon – Azata | 24 (22–29) | 73 (61–86) | 100% | No second life | 100%, 24 against 50 s | Clear |
 | Gold Dragon – Aeon | 17 (16–19) | 146 (122–175) | 100% | No second life | 100%, 17 against 102 s | Clear |
 | Gold Dragon – Trickster | 14 (13–16) | 66 (51–83) | 100% | No second life | 100%, 14 against 39 s | Clear |
-| Swarm – Azata | 17 (16–18) | 105 (81–141) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 52 s | Clear |
+| Swarm – Azata | 17 (16–18) | 121 (92–160) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 64 s | Clear |
 | Swarm – Aeon | 18 (16–21) | 40 (29–53) | 100% | The bodies stand together | 100%, 18 against 29 s | Clear |
 | Swarm – Trickster | 16 (16–17) | 37 (30–44) | 100% | The smaller kit of the Swarm guide | 100%, 17 against 33 s | Clear |
-| Azata – Aeon | 28 (24–32) | 44 (34–58) | 97% | The regeneration rule fails | 64%, 28 against 32 s | Likely |
-| Trickster – Azata | 20 (16–22) | 21 (20–25) | 77% | The regeneration rule fails | 80%, 20 against 21 s | Likely |
+| Azata – Aeon | 33 (28–43) | 45 (34–62) | 87% | The regeneration rule fails | 48%, 33 against 33 s | Likely |
+| Trickster – Azata | 20 (16–23) | 32 (26–44) | 98% | The regeneration rule fails | 98%, 20 against 32 s | Clear |
 | Aeon – Trickster | 20 (19–22) | 40 (34–54) | 100% | Zero State does nothing | 99%, 20 against 27 s | Likely |
 
 The percentages count runs of this calculation. They say how much the inputs may be wrong before the answer changes, nothing about how often a player wins. Many first numbers lie between 14 and 19 seconds for the same reason: a few seconds of waiting, one burst that triggers Last Stand, 12 seconds of Last Stand, and the next hit.
@@ -109,15 +109,15 @@ The [Diviner](swarm-diviner.md) in the seat of the Sword Saint. Its HP, saves, s
 | Sorcerer Lich – Diviner Swarm | 25 (23–35) | 158 (126–212) | 100% | The bodies form a whole circle | 100%, 41 against 144 s | Clear |
 | Angel – Diviner Swarm | 23 (18–24) | never (never–never) | 100% | The bodies form a whole circle | 100%, 23 against never s | Clear |
 | Gold Dragon – Diviner Swarm | 30 (24–43) | 168 (126–204) | 100% | No second life | 97%, 30 against 72 s | Clear |
-| Diviner Swarm – Azata | 24 (23–456) | 434 (238–never) | 81% | Only 1 plain spell a round from each body | 75%, 24 against 426 s | Likely |
+| Diviner Swarm – Azata | 24 (23–29) | 450 (257–never) | 99% | Only 1 plain spell a round from each body | 99%, 24 against 450 s | Clear |
 | Diviner Swarm – Aeon | 15 (14–15) | 47 (34–65) | 100% | Only 1 plain spell a round from each body | 99%, 17 against 48 s | Clear |
 | Diviner Swarm – Trickster | 15 (15–16) | 174 (115–270) | 100% | Only 1 plain spell a round from each body | 100%, 18 against 173 s | Clear |
 | Diviner Swarm – Sword Saint Swarm | 18 (16–18) | 45 (32–54) | 100% | Only 1 plain spell a round from each body | 100%, 23 against 36 s | Clear |
 
-- **Points:** 0.25 + 0 + 0 + 0 + 0.75 + 1 + 1 = 3.0 of 7, a score of 4.3 against 5.7 for the Sword Saint. The difference is the Sorcerer, the Angel and the Gold Dragon, whom it cannot hurt enough, and the Azata, whom it beats less surely. The duel of the two Swarms is not in any score.
+- **Points:** 0.25 + 0 + 0 + 0 + 1 + 1 + 1 = 3.25 of 7, a score of 4.6 against 5.7 for the Sword Saint. The difference is the Sorcerer, the Angel and the Gold Dragon, whom it cannot hurt enough. The duel of the two Swarms is not in any score.
 - **The Wizard Lich depends on three things here.** If Deadly Magic does not silence the bodies, he is ahead in 57% of the runs, in 44% if they also form a whole circle. If Restore Undead fails, he has 65%. If nothing keeps him on his feet when Tsunami hits, he loses (8%), so his kit has Boots of Outbreak and a Scroll of Freedom of Movement.
 - **The Sorcerer does not:** in Incorporeal Form Tsunami does nothing to him, and Meteor Swarm only half of its fire. The Swarm's best answer is **Sunburst**, 87 divine damage to an undead, 225 with the Grandmaster's Rod. The character in the save has not learned it. With 5 on every body he is still ahead in 100% of the runs, and in 97% if the silence fails too.
-- **The character in the test game has no lawful weapon.** The table gives the main the Axiomatic Bleed Heavy Crossbow +5 in the second set. Without it the Azata is ahead in 61% of the runs.
+- **The character in the test game has no lawful weapon.** The table gives the main the Axiomatic Bleed Heavy Crossbow +5 in the second set. Without it the Azata is ahead in 57% of the runs.
 
 ### How a Swarm stands
 
@@ -138,7 +138,7 @@ The shares are estimates from the distances, not measured in game. Share of the 
 | Angel | 0% | 0% | 0% | 0% | 0% | 0% |
 | Gold Dragon | 0% | 15% | 37% | 0% | 0% | 0% |
 | Undead Gold Dragon | 61% | 91% | 97% | 13% | 61% | 81% |
-| **Score** | **4.6** | **5.7** | **6.1** | **3.9** | **4.3** | **5.0** |
+| **Score** | **4.6** | **5.7** | **6.1** | **4.3** | **4.6** | **5.4** |
 
 - **It matters most against the Gold Dragon.** Her storms hit all six bodies if they stand side by side, and two or three in a half circle. The 28 swings a round use Dragon Pride up in about 5 seconds, but she comes back from death with a new one. Only the whole circle makes the duel close.
 - **It does not beat the Sorcerer.** One Feast with the rod deals 684 to a body with about 415 HP, so he needs no groups: 25 seconds instead of 19, while the Swarm needs 91. [In the game](#the-lich-against-the-two-swarms) each Feast hit a single body of the half circle, and he still won all 6 duels.
@@ -297,7 +297,7 @@ A [Gold Dragon with ten Bloodseeker levels](gold-dragon-wizard.md#the-undead-gol
 | Angel – Undead Gold Dragon | 34 (22–40) | 495 (202–never) | 100% | No Robe of Runes | 100%, 34 against 497 s | Clear |
 | Gold Dragon – Undead Gold Dragon | 72 (54–91) | 491 (459–never) | 100% | No Dragon Pride | 100%, 30 against 394 s | Clear |
 | Swarm – Undead Gold Dragon | 19 (18–23) | 30 (22–43) | 91% | The bodies stand together | 61%, 20 against 23 s | Likely |
-| Undead Gold Dragon – Azata | 24 (23–29) | 32 (29–40) | 94% | No Dragon Pride | 83%, 24 against 29 s | Likely |
+| Undead Gold Dragon – Azata | 24 (23–30) | 38 (31–47) | 98% | No Dragon Pride | 95%, 24 against 35 s | Likely |
 | Undead Gold Dragon – Aeon | 16 (15–21) | 93 (77–106) | 100% | No Dragon Pride | 100%, 16 against 70 s | Clear |
 | Undead Gold Dragon – Trickster | 14 (13–15) | 35 (28–45) | 100% | No Dragon Pride | 100%, 14 against 29 s | Clear |
 | Diviner Swarm – Undead Gold Dragon | 26 (18–42) | 31 (25–43) | 61% | The bodies stand together | 13%, 42 against 25 s | Close |
@@ -321,48 +321,52 @@ Each build was tried with and without it, one at a time, while the others kept t
 | Angel | 6.8 | **6.8** | Yes. Divine spells do not fail in armor. It is worth 1 or 2 of 100 runs against the Sorcerer, the Wizard and the Gold Dragon; no verdict hangs on it |
 | Swarm Sword Saint (main) | 5.7 | 5.7 | No, it changes no verdict, and it costs 2 feats, Canny Defense and the haramaki |
 | Aeon | 1.4 | 1.8 | No. It loses the same duels; one of them a little less clearly, for 3 feats |
-| Diviner Swarm (main), Trickster | 4.3, 1.4 | 4.3, 1.4 | No, it changes nothing |
+| Diviner Swarm (main), Trickster | 4.6, 1.8 | 4.6, 1.8 | No, it changes nothing |
 | Undead Sorcerer / Lich | **8.2** | 7.1 (calculated) | No. 35% of his spells fail |
 | Wizard Lich | **6.4** | 5.7 | No, for the same reason |
-| Azata | 1.4 | — | Cannot. Her song needs Indomitable Life in the same slot |
+| Azata | 1.1 | — | Cannot. Her song needs Indomitable Life in the same slot |
 
 If the Swarm and the Aeon wore it too, no place would change. What it costs is in the numbers: about 7 AC for the Gold Dragon, 14 for the undead one and 4 for the Angel, a slower walk, and 35% failure on spells from an arcane class book. The command line takes the wearers as `armor=`, for example `node kill-clock.js 4000 armor=none`.
 
 ### Legends and the Kinetic Sharpshooter
 
-Calculated on 2026-12-24 as guests: each meets all eight seats of the field, so their score is points ÷ 8 × 10, with 1,500 runs a pair (8,000 where a result was on the edge of a verdict). The check run is the same duel without the [Living Fortress](#living-fortress), which all of them except the Legend Sorcerer wear. **None of them is ahead of the Undead Sorcerer / Lich, and none reaches his score;** three of them get close to him one on one. Since the Gold Dragon was measured on 2026-12-25 her column is calculated again: the two shooters with Oracle 20 are the only guests or builds that are ahead of her (87% and 93%), both with inputs at the upper end. The three with Oracle 20 come back once after their death, which counts here as it does for the [Angel](duel-rules-and-mechanics.md#duel-rules). Their inputs are estimates, meant to be at the upper end of what the rules allow, not finished builds: no level-by-level route exists and nothing was tested in game. That makes a lost duel here a safe result and a won one a rough result.
+Calculated on 2026-12-24 as guests, and again on 2026-12-25 with what the duels of [Fan Legend](legend-archer-fan-legend.md) showed: each meets all eight seats of the field, so their score is points ÷ 8 × 10, with 4,000 runs a pair. The check run is the same duel without the [Living Fortress](#living-fortress), which all of them except the Legend Sorcerer wear. **None of them is ahead of the Undead Sorcerer / Lich, and none reaches his score.** The three shooters with Oracle 20 are the only guests that are clearly ahead of the Gold Dragon (87 to 100%). The four with Oracle 20 come back once after their death, which counts here as it does for the [Angel](duel-rules-and-mechanics.md#duel-rules). Their inputs are estimates, meant to be at the upper end of what the rules allow, not finished builds. Only the archer Oracle 20 / Paladin 20 has a level-by-level route and has been [built and tested in the game](legend-archer-fan-legend.md), and his numbers are read from there; the others have neither. The two archers with Ranger 20 and DEX 44 are worked out from his numbers. **For all other weapon Legends the clock lets 93% of the hits land. Against the Sorcerer Lich with his AC of 70 that is far too many,** so their results against him are upper limits. That makes a lost duel here a safe result and a won one a rough result.
 
 | Guest | Against the Sorcerer Lich | Against the Wizard Lich | Points in 8 duels | **Score** |
 |---|---|---|---:|---:|
+| **Legend: Ranger 20 / Oracle 20, archer, DEX 44** | 17%, 74 against 47 s | 71%, 30 against 40 s | 5.5 | **6.9** |
 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | 31%, 46 against 41 s | 24%, 51 against 36 s | 5.0 | **6.3** |
-| Legend: Oracle 20 / Paladin 20, archer | 37%, 41 against 41 s | 15%, 51 against 34 s | 4.75 | **5.9** |
+| Legend: Oracle 20 / Paladin 20, archer ([Fan Legend](legend-archer-fan-legend.md), measured) | 0%, 192 against 39 s | 21%, 54 against 34 s | 5.0 | **6.3** |
 | Legend: Sword Saint 20 / Oracle 20 | 1%, 82 against 41 s | 23%, 74 against 40 s | 4.25 | **5.3** |
-| Legend: Kinetic Sharpshooter 20 / Paladin 20 | 33%, 23 against 19 s | 12%, 24 against 15 s | 4.0 | **5.0** |
-| Legend: Sword Saint 20 / Paladin 20 | 0%, 45 against 19 s | 8%, 43 against 22 s | 3.5 | **4.4** |
+| Legend: Kinetic Sharpshooter 20 / Paladin 20 | 18%, 28 against 19 s | 7%, 30 against 15 s | 3.75 | **4.7** |
+| Legend: Ranger 20 / Fighter 20, archer, DEX 44, one life | 11%, 31 against 19 s | 25%, 20 against 16 s | 3.25 | **4.1** |
+| Legend: Sword Saint 20 / Paladin 20 | 0%, 51 against 19 s | 1%, 52 against 19 s | 3.25 | **4.1** |
 | Legend: Bloodseeker / Cleric 20, undead in Carrion Form | 1%, 350 against 23 s | 14%, 59 against 32 s | 3.25 | **4.1** |
-| Legend: Ranger 20 / Paladin 20, archer | 21%, 26 against 19 s | 3%, 30 against 15 s | 3.0 | **3.8** |
+| Legend: Ranger 20 / Paladin 20, archer | 10%, 33 against 19 s | 1%, 37 against 15 s | 3.0 | **3.8** |
 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker, undead in Carrion Form, with Incorporeal Form | 0%, never against 124 s | 69%, 102 against 133 s | 2.5 | **3.1** |
 | Legend: Cleric 20 and 20 levels that raise the same book | 0%, 62 against 22 s | 0%, 43 against 15 s | 2 | **2.5** |
-| Kinetic Sharpshooter 20 / Aeon | 0%, 51 against 17 s | 0%, 44 against 14 s | 1.75 | **2.2** |
+| Kinetic Sharpshooter 20 / Aeon | 0%, 51 against 17 s | 0%, 44 against 14 s | 2.0 | **2.5** |
 
 The first number is how often the guest is ahead, then the seconds the guest needs against the seconds the Lich needs. Points against the whole field:
 
 | Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Legend Ranger / Oracle, DEX** | 0.25 | 0.5 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | Legend Sharpshooter / Oracle | 0.5 | 0.25 | 0.5 | 0.75 | 0 | 1 | 1 | 1 |
-| Legend Oracle / Paladin | 0.5 | 0.25 | 0.5 | 0.75 | 0 | 1 | 0.75 | 1 |
+| Legend Oracle / Paladin | 0 | 0.25 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | Legend Sword Saint / Oracle | 0 | 0.25 | 0.25 | 0.5 | 0.25 | 1 | 1 | 1 |
-| Legend Sharpshooter / Paladin | 0.5 | 0.25 | 0 | 0.5 | 0 | 1 | 0.75 | 1 |
-| Legend Sword Saint / Paladin | 0 | 0.25 | 0 | 0.25 | 0 | 1 | 1 | 1 |
-| Legend Archer | 0.25 | 0 | 0 | 0.5 | 0 | 1 | 0.25 | 1 |
+| Legend Sharpshooter / Paladin | 0.25 | 0.25 | 0 | 0.5 | 0 | 1 | 0.75 | 1 |
+| Legend Ranger / Fighter, DEX | 0.25 | 0.25 | 0 | 0.5 | 0 | 1 | 0.25 | 1 |
+| Legend Sword Saint / Paladin | 0 | 0 | 0 | 0.25 | 0 | 1 | 1 | 1 |
+| Legend Archer (Ranger / Paladin) | 0.25 | 0 | 0 | 0.5 | 0 | 1 | 0.25 | 1 |
 | Legend Bloodseeker / Cleric | 0 | 0.25 | 0 | 0 | 0 | 1 | 1 | 1 |
 | Legend Sorcerer | 0 | 0.5 | 0 | 0 | 0 | 0 | 1 | 1 |
 | Legend Cleric | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
-| Kinetic Sharpshooter / Aeon | 0 | 0 | 0 | 0 | 0 | 0 | 0.75 | 1 |
+| Kinetic Sharpshooter / Aeon | 0 | 0 | 0 | 0 | 0 | 0.25 | 0.75 | 1 |
 
 **What a Legend gets and gives up** (read from the files and the code):
 
-- Character level 40 instead of 20, at most 20 levels in one class, and +4 to all six ability scores. The spell tables go up to caster level 40 and give two slots of level 10 there. A main character still gets at most 3 extra attacks from the base attack bonus.
+- Character level 40 instead of 20, at most 20 levels in one class, and +4 to all six ability scores. The spell tables go up to caster level 40 and give two slots of level 10 there. By the code a main character gets at most 3 extra attacks from the base attack bonus; in the game [Fan Legend](legend-archer-fan-legend.md#numbers) gets 6, 10 attacks a round in all.
 - The path is offered right after Mythic Hero 2 and removes everything from MR3 on. What stays is 1 mythic ability (Last Stand) and 1 mythic feat: no mythic spells, no phylactery, no free full heal.
 - About 600 to 700 HP do not make up for that. Feast of Blood allows no save, and the Sorcerer Lich needs 19 seconds for a living Legend, about 41 for one who comes back.
 - Caster level 40 does not help against a Lich. The spells without a damage cap (Destruction, Finger of Death, Wail of the Banshee: 400) are death effects, to which undead, the Swarm, the Azata and the Aeon are immune.
@@ -370,9 +374,9 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 
 **The second life of a Legend.** At Oracle 20 the Enlightened Philosopher, the archetype of the [Angel Oracle](angel-oracle.md), comes back once a day, 1 round after the death, with full HP. That is a class feature, so the Legend path does not remove it. In the game itself a player who fights alone has lost before that ([seen with the Angel](angel-oracle-fan-angel.md#what-did-not-work-as-calculated)); it counts here by the owner's decision.
 
-- He comes back without his buffs. The clock takes away images, True Seeing, evasion, 14 AC and 11 on saves, and a quarter of his damage; the last number is an estimate.
-- It helps against the field, not against the first place: without it (`no-rebirth`) the three have 24%, 31% and 1% against the Sorcerer Lich instead of 31%, 37% and 1%.
-- All three are behind the Swarm Sword Saint: the two archers never win, the Sword Saint has 25%.
+- He comes back without his buffs. The clock takes away images, True Seeing, evasion, 14 AC, 11 on saves and 8 on the archer's attack rolls (measured), and a quarter of his damage; the last number is an estimate. The Ranger wears the Horns of Naraga, whose True Seeing a death does not take away.
+- It helps against the field, not against the Sorcerer Lich: without it (`no-rebirth`) the Sharpshooter has 24% instead of 31% against him, the Ranger 2% instead of 17%, and for the other two nothing changes.
+- All four are behind the Swarm Sword Saint: the three shooters never win, the Sword Saint has 25%.
 - The Flamewarden (Ranger 20) comes back as well, with half his HP, but the two do not add up: by the code (`DeathActions`) one death triggers and spends both.
 
 **Why a Legend falls behind the Sorcerer Lich,** on the example of the Kinetic Sharpshooter / Paladin, median times:
@@ -382,10 +386,23 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 | 4.2 | Shooting | Down for the first time; the phylactery brings him back to full HP |
 | 6.7 | About 700 HP are gone, Last Stand begins | Goes on casting Feast of Blood |
 | 9.2 | Still shooting | Last Stand begins |
-| 18.7 | Dead | Alive, 2.5 seconds of Last Stand left |
-| 22.9 | | Would be dead now |
+| 18.7 | Dead | Alive |
+| 28 | | Would be dead now |
 
-So damage is not what he lacks but a life. Without the phylactery he would have 51%, without phylactery and Restore Undead 68%.
+So what he lacks is a life. Without the phylactery he would have 33%, without phylactery and Restore Undead 62%.
+
+**Is one life enough if every arrow hits?** The owner asked on 2026-12-25 whether a class that hits better needs the second life at all. The Lich needs 19 seconds for a living Legend and is himself down at the earliest after about 16, because his own Last Stand alone lasts 12. That leaves 3 seconds to spare:
+
+| Archer against the Sorcerer Lich | As calculated | If every arrow hit |
+|---|---:|---:|
+| Ranger 20 / Fighter 20, one life | 11%, 31 against 19 s | 32%, 22 against 19 s |
+| Ranger 20 / Oracle 20, two lives | 17%, 74 against 47 s | 79%, 27 against 66 s |
+| Oracle 20 / Paladin 20 (Fan Legend) | 0%, 192 against 39 s | 45%, 41 against 45 s |
+
+- **Hitting matters most, and the points are the reason why Fan Legend misses:** he put them into CHA (42) and has DEX 29. With DEX 44 and undead as the favored enemy of a Ranger (+10 to hit and on damage, not aimed at the target, so no mask sends it back) an archer has +76 instead of +58.
+- **The second life costs him no arrow that counts** and brings more than the 5 points of base attack of a Fighter.
+- **It is still not enough,** because the Lich has AC 70 and Incorporeal Form takes a third of every hit. Without the form the Ranger / Oracle would have 73%, without the silence 57%, with 30% more HP and 25% more damage 49%.
+- **Neither has been built.** Their numbers are worked out from the measured ones of Fan Legend ([details](legend-archer-fan-legend.md#an-archer-who-hits-better)).
 
 **Why the Kinetic Sharpshooter fails on his own path:**
 
@@ -394,15 +411,54 @@ So damage is not what he lacks but a life. Without the phylactery he would have 
 - **What does reach a mask wearer** is the Cloud infusion, placed on the ground: no save and no spell resistance, but half of the blast's damage, about 129 when empowered and maximized. The clock counts all of it as energy, although half is physical, in his favor. A Feast of Blood deals 313 to 456. Elemental Barrage does not add to it, because it only works with spells.
 - **Without any mask in the field** (`no-masks`) he would still lose to both Liches: 8% against the Sorcerer and 0% against the Wizard.
 - **On the Gold Dragon path** the breath (342) is stronger than any of his blasts, and he brings no second life, so the [Oracle](gold-dragon-wizard.md) uses that path better ([class comparison](classes-and-archetypes.md#the-best-class-for-a-gold-dragon)).
-- **His best use is as a Legend:** a full volley and one quickened Cloud a round. With Oracle 20 beside him he is the best Legend of the nine. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
+- **His best use is as a Legend:** a full volley and one quickened Cloud a round. With Oracle 20 beside him he is the second best of the eleven Legends. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
 
-**Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Oracle / Paladin has 72% against the Sorcerer Lich, the Sharpshooter 63% with Oracle 20 and 59% with Paladin 20, the archer 51% and every other guest at most 12%. So a duel against the best Legends is open if their real numbers are better than estimated; the score over the field is not.
+**Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Sharpshooter has 63% against the Sorcerer Lich with Oracle 20 and 44% with Paladin 20, the Ranger / Oracle 49%, the Ranger / Fighter 32%, the Ranger / Paladin 28%, the Oracle / Paladin 4% and every other Legend at most 12%.
+
+**Are the shooters really ahead of the Gold Dragon?** Calculated on 2026-12-25 with less weapon damage too:
+
+| Guest against the Gold Dragon Oracle | Full damage | 20% less | 40% less |
+|---|---:|---:|---:|
+| Oracle 20 / Paladin 20, archer (measured) | 100%, 54 against never | 100%, 66 against never | 100%, 84 against never |
+| Kinetic Sharpshooter 20 / Oracle 20 | 87%, 60 against 106 s | 76%, 72 against 104 s | 57%, 85 against 103 s |
+
+- **Dragon Pride is the reason:** it halves 10 hits, and an archer shoots 11 arrows in 6 seconds. In the [fights against monsters](gold-dragon-oracle-fan-dragon.md#against-monsters) archers were her hardest opponents as well.
+- **The duel has been played: he won 20 of 20** on 2026-12-25 ([what was seen](legend-archer-fan-legend.md#what-was-seen-in-the-duels)), after a median of 53.5 seconds. With his numbers from the game the clock says 54.
+- **Over the whole field he stays behind** (6.3), because he never beats the Swarm and hardly ever hits the Sorcerer Lich.
+- **He can be made in the Inevitable Excess DLC,** and was on 2026-12-25: Legend is offered at MR3 in the first hall, and the character then goes up to level 40 ([Fan Legend](legend-archer-fan-legend.md)).
+- **What the calculation does not count:** Winds of Vengeance on his target, which makes half of all arrows miss. He needs a Scroll of Echolocation against it ([how](legend-archer-fan-legend.md#seeing-through-winds-of-vengeance)).
 
 The commands are `node kill-clock.js 1500 guests` for all of them and, for one pair, for example `node kill-clock.js 1500 only=LegendOracleSharpshooter-Sorcerer`. The guests do not change the main table.
 
+### Demons, Devils and the Oracle on other paths
+
+Calculated on 2026-12-25, because the owner asked where the Demon and the Devil were. They are guests like the Legends: 8 duels, 4,000 runs a pair, the check run without the [Living Fortress](#living-fortress). Their inputs come from the game files and are at the upper end; none has been built. The cells show how often the guest is ahead.
+
+| Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster | Points | **Score** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Oracle 20, Enlightened Philosopher / Demon** | **65%** | 0% | 0% | 0% | 100% | 88% | 100% | 100% | 4.25 | **5.3** |
+| Divination Wizard 20 / Demon | 0% | 0% | 0% | 0% | 51% | 56% | 100% | 100% | 3.0 | **3.8** |
+| Paladin 20 / Demon, archer | 0% | 4% | 0% | 7% | 0% | 100% | 80% | 100% | 3.0 | **3.8** |
+| The same Oracle / Azata | 2% | 0% | 0% | 0% | 42% | 32% | 100% | 96% | 3.0 | **3.8** |
+| The same Oracle / Aeon | 1% | 0% | 0% | 0% | 71% | 14% | 100% | 99% | 2.75 | **3.4** |
+
+- **The Demon Oracle is the only one with a real chance against the Sorcerer Lich:** 30 against 35 seconds, and 58% in the check run. She lives on her second life; without it she has 0%. The Wizard Lich, the Angel and the Gold Dragon beat her in every run.
+- **What a Demon brings:** Demonic Rage costs nothing and lasts the whole fight (+4 on attack, damage, caster level and DCs at MR10). Of the aspects, Coloxus gives one spell a round as a move action, Areshkagal a miss chance of 50% that True Seeing does not remove, Socothbenoth makes enemies roll every save twice and take the worse one, Incubus adds 3 to DCs and Nabasu 4 to saves.
+- **What holds a Demon back:** Abyssal Storm, the best area, stops at 20 dice, a Reflex save halves it, and the Brimorak's bonus does not apply, because the spell has no energy descriptor. The Angel's storms and the dragon's breath deal more.
+- **The Devil** is 3 levels at MR8 on top of an Azata or an Aeon. His best power is **Decree of Hell's Fires:** a swift action, supernatural, so no silence stops it, an area of 50 feet that is aimed at nobody, 20d10 without a save, half fire and half unholy, 10 times a day. Below 100 HP a target has to pass a Fortitude save or dies. The check `devil` counts it and lets the character keep everything else, which is more than the game gives:
+
+| With Decree of Hell's Fires | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Oracle / Azata / Devil | 2% | 0% | 0% | 0% | 84% | 62% | 99% | 98% |
+| Oracle / Aeon / Devil | 0% | 0% | 1% | 0% | 39% | 20% | 99% | 96% |
+| [Undying Azata](azata-paladin.md) / Devil | 0% | 1% | 0% | 0% | 0% | — | 70% | 4% |
+| [Aeon Wizard](aeon-divination-wizard.md) / Devil | 0% | 0% | 0% | 0% | 0% | 30% | — | 100% |
+
+- **So no Devil gets near the first four.** 110 damage a round, half of it fire, is a quarter of one Feast of Blood.
+
 ### Can a weapon build reach the top?
 
-Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 5.7, and the best Legend has 6.3. Three things hold them back:
+Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 5.7, and the best Legend has 6.9. Three things hold them back:
 
 - **Fewer actions.** A caster has a free, a quick and a standard spell every 6 seconds. With his rods the Sorcerer Lich deals about 1,100 in such a round: Feasts of Blood of 456, 313 and 342. A weapon build has one full attack. The four hits of the Trickster deal 310 to 350, if all of them land and none is critical.
 - **More ways to fail.** Feast of Blood asks for no attack roll and deals its full damage after a successful save. A weapon has to hit, Incorporeal Form halves the damage of an enchanted one, and almost every opponent is immune to critical hits.
@@ -414,19 +470,20 @@ Not by this calculation, made on 2026-12-25 because the owner asked why casters 
 |---|---:|---:|---:|---:|---:|---|
 | [Swarm Sword Saint](swarm-sword-saint.md) | 5.7 | 4.6 | **7.5** | 0% | 68% | Angel (13%) |
 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | 6.3 | 6.3 | 7.5 | 31% | 78% | Swarm (0%) |
-| Legend: Oracle 20 / Paladin 20, archer | 5.9 | 6.3 | 7.5 | 37% | 78% | Swarm (0%) |
-| Legend: Sword Saint 20 / Paladin 20 | 4.4 | 4.1 | 6.6 | 0% | 46% | Swarm (2%) |
-| Legend: Ranger 20 / Paladin 20, archer | 3.8 | 3.4 | 4.7 | 21% | 71% | Swarm (0%), Aeon (1%) |
-| [Undying Azata](azata-paladin.md) | 1.4 | 1.8 | 2.5 | 0% | 3% | All of the first five |
-| [Trickster Sword Saint](trickster-sword-saint.md) | 1.4 | 1.1 | 1.8 | 0% | 0% | All of the first five |
+| Legend: Ranger 20 / Oracle 20, archer, DEX 44 | 6.9 | 6.9 | **8.1** | 17% | 92% | Swarm (0%) |
+| Legend: Oracle 20 / Paladin 20, archer | 6.3 | 6.3 | 6.9 | 0% | 4% | Swarm (0%), Sorcerer Lich (4%) |
+| Legend: Sword Saint 20 / Paladin 20 | 4.1 | 3.8 | 6.3 | 0% | 29% | Swarm (2%) |
+| Legend: Ranger 20 / Paladin 20, archer | 3.8 | 3.4 | 4.7 | 10% | 66% | Swarm (0%), Aeon (1%) |
+| [Undying Azata](azata-paladin.md) | 1.1 | 1.1 | 2.5 | 0% | 0% | All of the first five |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 1.8 | 1.4 | 1.8 | 0% | 0% | All of the first five |
 
 The rough score leaves the check runs out: ahead in at least 95% of the runs gives a full point, in 75% three quarters, in more than 25% half a point, in more than 5% a quarter.
 
 - **Not even the Swarm would reach the first two.** Its duels with the Sorcerer Lich (68%) and the Gold Dragon (64%) would be close. The Sorcerer Lich would then have 7.9 and she 8.2.
-- **The two Legends with Oracle 20 would beat him one on one, but never the Swarm:** half of their shots miss it.
-- **The path decides, not the class.** The same Sword Saint has 5.7 as a Swarm and 1.4 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and ordinary weapons do nothing to it.
+- **Two Legends with Oracle 20, the Sharpshooter and the Ranger, would beat him one on one, but never the Swarm:** half of their shots miss it. The Paladin archer would not even then, because he hits the Lich too rarely.
+- **The path decides, not the class.** The same Sword Saint has 5.7 as a Swarm and 1.8 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and ordinary weapons do nothing to it.
 
-Of these pairs only one has been tried in the game: [the Swarm against the Sorcerer Lich](#the-lich-against-the-two-swarms), with its real damage. He won all 6 duels, and Incorporeal Form did halve every weapon hit. The inputs of the Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
+Of these pairs two have been tried in the game, with their real damage: [the Swarm against the Sorcerer Lich](#the-lich-against-the-two-swarms) and [Fan Legend against him](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up). He won all 6 duels of each, and Incorporeal Form did halve every weapon hit. The inputs of the other Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
 
 The command for one build is `node kill-clock.js 1500 only=Swarm weapon=Swarm:3`, for a Legend for example `node kill-clock.js 1500 only=LegendOraclePaladin weapon=LegendOraclePaladin:3`.
 
@@ -439,7 +496,7 @@ The command for one build is `node kill-clock.js 1500 only=Swarm weapon=Swarm:3`
 | Diviner Swarm (measured in game) | 487 and five clones of 467 to 487; 20 a round each | 1 standard spell a round from each body, 1 free one from the main, 3 quickened ones from each of clones 1 to 4: Tsunami ×30 for 84/42, Meteor Swarm ×12 for 112/56 that burns through fire immunity, 6 of these spells with a Grandmaster's Rod for 216/108 and 288/144; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; no critical hits, fire or negative energy; damage reduction 20 |
 | Gold Dragon (HP, saves and breath read in game, less the Accord of Balance and the favored class) | 576 + 32; 6 quickened Heals of 225, 6 Potions of Heal; comes back once after her death with full HP and without buffs, saves 12 lower (1 round dead, 1 round out of reach; a silence runs on) | Dragon Storm 780/390 twice, Reflex DC 44; breath 342/171 a round, DC 61, double against undead, and a burning of 268 a round until a Reflex save; Fire Storm or, against undead, Sunburst 390/195, 4 each; half as much again with Dragon Might. All of it is holy damage | Dragon Pride: 10 hits, not renewable while a charge is left, then 1 minute of cooldown, and new after her return; with the Living Fortress a quarter of the damage is left, without charges three quarters; saves 66/61/57, 10 more for 1 minute after a storm; no critical hits |
 | Swarm (measured in game, plus the Bracers of Slaughter on the main) | 428 and five clones of about 415; 20 a round each | 28 weapon attacks a round, about 45 + 2d6 force each; six auras of about 66 a round | No damage from ordinary weapons; area damage ×1.5; Scroll of Death Ward on every body; Magic Nullification against the Angel |
-| Azata | 314; 45 a round, Lay On Hands 60 as the swift action | 6 attacks a round, +54/+54/+54/+49/+44/+39, about 90 + 3d10 force each; without smite (Gold Dragon, Angel) +43 and about 67 | Regeneration until a lawful hit; area damage halved; damage reduction 5 to 15; Death Ward; saves rolled twice |
+| Azata | 314; 45 a round, Lay On Hands 60 as the swift action | 6 attacks a round, +54/+54/+54/+49/+44/+39, about 90 + 3d10 force each; without smite +43 and about 67. That is every main character of the field, because Razmir's Mask sends Smite Evil back; it only works on clones and pets | Regeneration until a lawful hit; area damage halved; damage reduction 5 to 15; Death Ward; saves rolled twice |
 | Aeon | 352 with Perfect Form, + 20; 6 Potions of Heal | Supernova ×3 for 34 a round each (57 with the rod), Tsunami 84/42 (216/108 with the rod), summons 40-110 a round; a second standard cast a round once Aeon's Bane runs, which takes his first or second swift action | 2 casts that are Edicts of Invulnerability (30 s each) or Black Holes; Zero State twice; no critical hits |
 | Trickster | 293 + 20 | 4 attacks a round, about 55 + 2d6 + 3d10 force, critical hits ×6 | Trick Fate 18 s, three times; no critical hits |
 
@@ -470,7 +527,7 @@ Left out: terrain and exact positions (the [stance of a Swarm](#how-a-swarm-stan
 | What if the Sorcerer's Incorporeal Form does not work at all? | 98% against the Wizard, 99% against the Diviner Swarm, and the same as before against everybody else except the Sword Saint Swarm: 87%, 25 against 44 s. That is why this win counts as likely only. That the form halves the damage of enchanted weapons was read from the code, not seen |
 | What if the Sorcerer has no Heighten Spell, like the character in the test game? | His slots of levels 9 and 10 then hold no Feast and no Restore Undead. 35% instead of 36% against the Angel, 1% instead of 2% against the Gold Dragon, 46% instead of 52% against the undead one, and still at least 100% against all others. His score does not change, and in the [duels in the game](#the-duel-in-the-game) he fought without it |
 | What if the favored class counts, 20 HP more for every build without it? | Only the two Swarms have it in their numbers. With it no verdict changes: the Sorcerer has 2% against the Gold Dragon, 50% against the undead one and 37% against the Angel |
-| Which verdicts sit on the line? | Wizard Lich – Angel (69%): 75% would make it likely. Angel – Sorcerer Lich (64% calculated) was decided [in the game](#the-duel-in-the-game). Wizard Lich – Azata: in the check run he is ahead in 94.9 to 96.0% with different random numbers, and 95% is the limit; a likely win only would give him 6.1. Trickster – Azata (77%) and Swarm – Aeon (in the check run the Aeon needs 29 s, and 27 is the limit) could fall the other way too. However they fall, the last three stay the last three and the first two the first two; places 3 to 5 can change order |
+| Which verdicts sit on the line? | Wizard Lich – Angel (69%): 75% would make it likely. Angel – Sorcerer Lich (64% calculated) was decided [in the game](#the-duel-in-the-game). Swarm – Aeon (in the check run the Aeon needs 29 s, and 27 is the limit) could fall the other way too. However they fall, the last three stay the last three and the first two the first two; places 3 to 5 can change order |
 | What if the Gold Dragon casts no Heal, or no Fire Storm and Sunburst? | Nothing changes against the Liches (2% and 6% without Heal, 2% and 7% without the two spells). Without Heal the Angel gets 27% instead of 8%, without the two spells the Swarm 45% instead of 15%: both duels would be close, and she would be level with the Sorcerer |
 | What if a silence on the Gold Dragon never ended? | `silent-forever`: she goes on with the breath and the potions. The Sorcerer has 6% instead of 2%, the Wizard 14% instead of 7% |
 | What if the 25% of the Living Fortress multiplies with Dragon Pride instead of adding up? | By the code it adds up. If not, no verdict changes: she is ahead of the Sorcerer in 93%, of the Wizard Lich in 82%, of the Angel in 83% and of the Swarm in 83%. Nothing changes for the undead one against a Lich, because the armor does nothing in the form |
@@ -481,14 +538,14 @@ The [duel rules](duel-rules-and-mechanics.md#duel-rules) fix each kit before the
 
 | Build | What it carries | Against the Azata with it | Without it |
 |---|---|---|---|
-| Both Lich builds | Deadeye for the skeleton; Axiomatic Bleed Heavy Crossbow +5 for True Strike and 1 shot | Clear win: 14 against 113 s (Sorcerer), 14 against 43 s (Wizard) | Likely loss: 192 against 102 s and 185 against 48 s |
+| Both Lich builds | Deadeye for the skeleton; Axiomatic Bleed Heavy Crossbow +5 for True Strike and 1 shot | Clear win: 14 against 408 s (Sorcerer), 14 against 62 s (Wizard) | Sorcerer: likely win, 197 against 328 s, ahead in 95%. Wizard: likely loss, 182 against 70 s |
 | Angel | The same crossbow | Clear win: 23 against 226 s | Likely win: ahead in 95%, 16 against 223 s, because her Word spells kill through regeneration |
 | Gold Dragon | The same crossbow | Clear win: 24 against 73 s | Likely loss |
-| Swarm | One clone with Tidebringer (+5 axiomatic trident) or the Axiomatic Holy Glaive +5 | Clear win: 17 against 105 s | Likely loss |
-| Aeon | The same crossbow | Likely loss: 43 against 28 s | Likely loss |
-| Trickster | Tidebringer in the second set, for the last hit | Likely win: 20 against 21 s, ahead in 77% of the runs | Likely loss |
+| Swarm | One clone with Tidebringer (+5 axiomatic trident) or the Axiomatic Holy Glaive +5 | Clear win: 17 against 121 s | Likely loss |
+| Aeon | The same crossbow | Likely loss: 45 against 33 s | Likely loss |
+| Trickster | Tidebringer in the second set, for the last hit | Clear win: 20 against 32 s, ahead in 98% of the runs | Likely loss |
 
-Without such a weapon every build in this table except the Angel is behind her in every run. The verdict is still "likely", because the check run, in which the regeneration rule fails, turns most of these duels around. The column "If nobody brings a lawful weapon" in the [results](#results) shows the scores if nobody had thought of it: only the points against the Azata change. Copies and sources are in [item availability](item-availability.md); the full list of counters is on [her page](azata-paladin.md#what-beats-it).
+Without such a weapon every build in this table except the Angel and the Sorcerer Lich is behind her in every run. The verdict is still "likely", because the check run, in which the regeneration rule fails, turns most of these duels around. The column "If nobody brings a lawful weapon" in the [results](#results) shows the scores if nobody had thought of it: only the points against the Azata change. Copies and sources are in [item availability](item-availability.md); the full list of counters is on [her page](azata-paladin.md#what-beats-it).
 
 ## Attempts to refute the Sorcerer Lich
 
@@ -557,6 +614,8 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-25, the Sword Saint Swarm tried in the game:** Fan Lich won 6 of 6 duels against all six bodies of Fan Swarm ([what was seen](#the-lich-against-the-two-swarms)). It was a trial, not a series. No score, verdict or place changes.
 - **2026-12-25, the Gold Dragon is an Oracle:** the owner asked whether a Wizard is the best class for the path. It is not ([class comparison](classes-and-archetypes.md#the-best-class-for-a-gold-dragon)), and the check found three mistakes in his numbers. Dragon Pride was renewed while charges were left, which the code does not allow; his saves were counted 7 or 8 too low; and the items that raise a spell DC were left out for Dragon Storm (DC 33 instead of 44). The Enlightened Philosopher with CON as the main ability took the seat, and every duel with a Gold Dragon was calculated again. Gold Dragon from 6.4 to 7.9, from fourth to second. The others lose what she wins: Sorcerer from 8.6 to 8.2, Angel from 7.5 to 7.1, Wizard Lich from 6.8 to 6.4, Swarm Sword Saint from 6.4 to 6.1, Diviner from 5.4 to 4.6. The undead version keeps 6.1, the last three keep 1.4. With the first two corrected the Wizard still has 6.4, with all three 6.8; `dragon=wizard` and `dragon=wizard-dc` calculate him.
 - **2026-12-25, the Gold Dragon built, measured and played in the game:** [Fan Dragon](gold-dragon-oracle-fan-dragon.md). Her character sheet has more than the sums on paper: 41 HP and 4 to 7 points on every save, and 61 instead of 55 as the DC of the breath. The burning of Scorching Breath is holy damage like everything she deals, so the immunity of the Liches and the Angel to fire does not stop it. In the other direction, Dragon Storm accepts no metamagic, so it deals 780 and not 900, and the breath 342 and not 375. With these inputs she is the likely winner against the Angel (92% instead of 67%) and the Swarm (85% instead of 62%). Then she won 20 of 20 duels against the Undead Sorcerer ([what was seen](#the-gold-dragon-against-the-lich-in-the-game)). Gold Dragon from 7.9 to 8.6, **from second to first**. The Sorcerer keeps 8.2. Angel from 7.1 to 6.8, Swarm Sword Saint from 6.1 to 5.7, Diviner from 4.6 to 4.3, best Legend from 6.6 to 6.3.
+- **2026-12-25, a Legend archer built and played:** [Fan Legend](legend-archer-fan-legend.md), Oracle 20 / Paladin 20, won 20 of 20 duels against Fan Dragon. The calculation had said 93%. He is a guest of the field: no score, verdict or place changes.
+- **2026-12-25, Razmir's Mask sends Smite Evil back:** seen in the trial duels of [Fan Legend against Fan Lich](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up). Until then the clock let the Azata, two Angels and three Legends smite opponents who wear the mask. The AC of the Sorcerer Lich in his form is 70, as read in the duels, not 64. The Trickster is now a clear winner against the Azata and has 1.8 instead of 1.4, the Diviner Swarm too and has 4.6 instead of 4.3, and the Azata falls from 1.4 to 1.1, to the last place. The first five keep their scores. The check `smite-works` shows the old way.
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon 2.5 and Trickster 0.8.
 
@@ -586,13 +645,11 @@ Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 |---|---|
 | Other Lich merges: Arcanist, Witch, Exploiter Wizard, Crossblooded Sorcerer, Overwhelming Mage | The same two spells decide, so they land close behind. Only an Undead-bloodline Sorcerer with all 20 levels has Incorporeal Form, open slots and a second full bloodline together. The Arcanist has flexible slots and metamagic at normal speed, but no Incorporeal Form, and he needs INT and CHA. The Crossblooded Sorcerer gets 1 power of the two bloodlines at each level, knows fewer spells and has −2 on Will saves. The Overwhelming Mage only adds spell penetration, which Feast of Blood does not need |
 | Geomancer (Undead bloodline) / Lich | Not behind but about equal: extra damage with every spell in 4 of 6 terrains, 3 feats less. There he is ahead of the Gold Dragon in 18% instead of 5% of the runs (calculated before she was measured in game), which changes no verdict ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)) |
-| Divination Wizard / Demon | Its best area (Abyssal Storm) deals far less than the areas of the first four; targeted spells come back from masks; no second life |
 | Dual-Cursed Oracle / Angel, and every other Oracle archetype | Only the Enlightened Philosopher adds Charisma twice to every save. Without that, and without the return after death, the same Angel gets half a point of the 7 less ([all Angels compared](angel-oracle.md#all-angels-compared)) |
 | Magic Deceiver / Azata with Aivu | Its fused targeted spells are turned back. It could use the Azata's song, but in banded mail it risks arcane spell failure, and its saves are weak: the Paladin does the same better |
 | Any other class / Gold Dragon | The same breath and storms, but no second life with full HP. Nine classes were calculated ([comparison](classes-and-archetypes.md#the-best-class-for-a-gold-dragon)); the next best is the Flamewarden Ranger, who loses to the Angel. Some shares of the Oracle rest on measured values that the others do not have yet. A form with ten Bloodseeker levels is the [undead Gold Dragon](#the-undead-gold-dragon) |
 | Ghost Rider 14 (Cavalier) in front of any path | The only other regeneration a player can have. Spiritual Bond has no counter, but the mount pays for it: every hit that would take the rider below 1 HP comes out of the mount's 200 to 300 HP, and the same areas hit the mount. One more life for 14 class levels |
 | Other Kineticists | Blasts and the damage of a kinetic blade come back from masks. The [Kinetic Sharpshooter](#legends-and-the-kinetic-sharpshooter) is calculated |
-| Devil, taken at MR8 on top of Azata or Aeon | Keeps the Azata's song but loses Incredible Might and the last superpower; its own powers are targeted or mind-affecting |
 | Other classes with the Azata's song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
 
-These verdicts come from reading path features, spell lists and item effects; apart from the Geomancer and the Gold Dragons none of these builds was put through the kill clock. Nine Legends and the Kinetic Sharpshooter were, on 2026-12-24 ([results](#legends-and-the-kinetic-sharpshooter)).
+These verdicts come from reading path features, spell lists and item effects; apart from the Geomancer and the Gold Dragons none of these builds was put through the kill clock. Eleven Legends and the Kinetic Sharpshooter were ([results](#legends-and-the-kinetic-sharpshooter)), and three Demons and the Devil too ([results](#demons-devils-and-the-oracle-on-other-paths)).
