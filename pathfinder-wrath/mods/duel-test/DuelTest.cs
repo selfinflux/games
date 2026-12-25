@@ -29,6 +29,7 @@ using Kingmaker.RuleSystem.Rules;
 using Kingmaker.RuleSystem.Rules.Abilities;
 using Kingmaker.RuleSystem.Rules.Damage;
 using Kingmaker.UnitLogic;
+using Kingmaker.UnitLogic.Abilities;
 using Kingmaker.UnitLogic.Abilities.Components;
 using Kingmaker.UnitLogic.ActivatableAbilities;
 using Kingmaker.UnitLogic.Buffs;
@@ -60,6 +61,12 @@ namespace DuelTest {
         public float MaxGameSeconds = 300f;
         public float DeadSeconds = 18f;     // a fighter who stays dead this long has lost
         public bool BringPets = true;
+        public bool TurnBased;              // true: the duel is fought in the game's turn-based mode (see Turns.cs), whatever the player's own setting is
+        public bool AngelStays;             // turn-based only, to compare: she stands her ground and drinks instead of keeping away
+        public float Speed = 1f;            // turn-based only: how many times as fast the duel is shown, 3 at most
+        public bool LichHurries;            // turn-based only, to compare: he kills her as soon as he can instead of waiting for a long silence
+        public bool LichSpent;              // turn-based only, for a test: from her return to life on he has no Deadly Magic
+        public float MaxRealMinutes = 30f;  // turn-based only: the clock of the game stands still during a turn
         public List<Trial> Trials = new List<Trial>();
     }
 
@@ -132,7 +139,7 @@ namespace DuelTest {
 
         public static void End() {
             if (recorder != null) { EventBus.Unsubscribe(recorder); recorder = null; }
-            Active = false; Guests.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
+            Turns.Finish(); Active = false; Guests.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
         }
 
         static SaveInfo FindSave(string name) {
@@ -216,12 +223,13 @@ namespace DuelTest {
             while (Now - calm < 1.2f || (Now - calm < 7f && !(MaskReady(Host) && MaskReady(Guest)))) yield return title + " - auras";
             Log($"free spell of the mask after {Now - calm:F1} s: host {MaskReady(Host)}, guest {MaskReady(Guest)}");
             Game.Instance.IsPaused = true; Guest.Passive.Release();
+            AngelPlan.Stays = c.AngelStays; Odds.Hasty = c.LichHurries; LichPlan.Spent = c.LichSpent; Turns.Speed = Mathf.Clamp(c.Speed, 1f, 3f); if (c.TurnBased) Turns.Begin();
             recorder = new Recorder();
             EventBus.Subscribe(recorder); Recorder.T0 = Now;
             Recorder.State("start", Host); foreach (var g in Guests) Recorder.State("start", g);
             float t0 = Now; Recorder.T0 = t0;
             Game.Instance.IsPaused = false;
-            float hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; bool looked = false;
+            float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; bool looked = false;
             string result = null;
             while (result == null) {
                 yield return title + $" - {Now - t0:F0} s";
@@ -229,6 +237,7 @@ namespace DuelTest {
                     if (pausedAt < 0) pausedAt = Time.realtimeSinceStartup;
                     if (Time.realtimeSinceStartup - pausedAt > 1) { Game.Instance.IsPaused = false; pausedAt = -1; }
                 }
+                Turns.Tick();
                 float t = Now;
                 if (!looked && t - t0 > 1.5f) {
                     looked = true;
@@ -244,7 +253,7 @@ namespace DuelTest {
                 if (h && guestDead < 0) result = guest.Name;
                 else if (g && hostDead < 0) result = host.Name;
                 else if (h && g) result = "draw";
-                else if (t - t0 > c.MaxGameSeconds) result = "time limit";
+                else if (t - t0 > c.MaxGameSeconds || Turns.On && Time.realtimeSinceStartup - began > c.MaxRealMinutes * 60) result = "time limit";
             }
             Recorder.State("end", Host); Recorder.State("end", Guest);
             score[result] = score.TryGetValue(result, out var k) ? k + 1 : 1;
@@ -499,6 +508,8 @@ namespace DuelTest {
             h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "EvaluateUnit"),
                 prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Enter)), finalizer: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Leave)));
             h.Patch(AccessTools.Method(T("Engine.CommandDiagnostics"), "Relevant"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(GuestToo)));
+            h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "Tick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(RealTimeOnly)));
+            findSpell = AccessTools.Method(T("Engine.ActionValidator"), "FindAbility");
             h.Patch(AccessTools.Method(T("Persistence.ConfigManager"), "Save"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NoSave)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
@@ -518,6 +529,11 @@ namespace DuelTest {
         static void Enter(UnitEntityData unit) => Owner = unit;
         static void Leave() => Owner = null;
         static bool NoSave() => !Duel.Active;
+        static bool RealTimeOnly() => !Turns.On;
+
+        // A spell by the key that the rules files use: guid@Llevel#metamagic.
+        static MethodInfo findSpell;
+        public static AbilityData FindSpell(UnitEntityData u, string key) => (AbilityData)findSpell.Invoke(null, new object[] { u, key });
 
         // When a command of one of our own has ended, the rules are read again at once instead of at the next half second: for the guest's commands too.
         static void GuestToo(UnitCommand command, ref bool __result) {

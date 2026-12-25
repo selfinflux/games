@@ -21,7 +21,7 @@ A score answers one question: of the 7 duels against the other builds, how many 
 The field has eight seats, and one of them belongs to a Swarm. The main score puts the Sword Saint there, the next-to-last column the [Diviner](#the-divination-wizard-swarm). Each Swarm is scored against the same seven opponents. The last column gives the Gold Dragon's seat to his [undead version](#the-undead-gold-dragon), who was made to beat a Lich. The Gold Dragon and the Angel wear the [Living Fortress](#living-fortress), and the bodies of a Swarm [stand apart](#how-a-swarm-stands) (both since 2026-12-23). The Angel is the build of 2026-12-24, who acts before the Undead Sorcerer ([her page](angel-oracle.md)). Every number with her or a Lich in it was calculated again after the test in game.
 
 - **The strongest build is a Lich, and the best Lich is the Undead Sorcerer.** He leads the Angel by three quarters of a point of the 7 and is first in every column. Feast of Blood allows no save against its damage, ignores spell resistance, hits whole groups and, clicked on the ground, is not turned back by Razmir's Mask. Restore Undead heals them to full, free every 6 seconds.
-- **The Angel is second.** Their own duel is the only one that has been played in the game, 20 times: he won 19 of 20, she won 1 ([what was seen](#the-duel-in-the-game)). That makes it a likely win for him. The calculation had her ahead in 64% of the runs, 32 against 37 s. An Aasimar Oracle with the Battle mystery, she rolls the best of three d20 + 44 for initiative, casts three spells before the Sorcerer can silence her, and beats everybody except the two Liches. The Wizard Lich, third, is ahead of her in 69%.
+- **The Angel is second.** Their own duel is the only one that has been played in the game, 20 times: he won 19 of 20, she won 1 ([what was seen](#the-duel-in-the-game)). [In turn-based mode](#the-same-duel-in-turns), 40 more duels, he won 35 of 40. That makes it a likely win for him. The calculation had her ahead in 64% of the runs, 32 against 37 s. An Aasimar Oracle with the Battle mystery, she rolls the best of three d20 + 44 for initiative, casts three spells before the Sorcerer can silence her, and beats everybody except the two Liches. The Wizard Lich, third, is ahead of her in 69%.
 - **Three findings of the test in game are in her numbers** ([what was seen](angel-oracle-fan-angel.md#test-results)). Her Word spells do kill. A Phoenix Gift cast before the fight is wasted during Last Stand, unless she saves with the buffs up and loads that save; then it is a full life. And a player who fights alone loses 3 seconds after she falls, before she comes back; **the owner decided on 2026-12-24 that the return counts all the same** ([duel rules](duel-rules-and-mechanics.md#duel-rules)). Without the return the Sorcerer would be ahead of her in 74% of the calculated runs and the Wizard in 91%, and she would have 7.1. One of her wins could still move up: if the Grandmaster's Rod passes the Swarm's Magic Nullification, she has 7.9.
 - **First over the field does not mean first in every duel.** The Gold Dragon in the [Living Fortress](#living-fortress) is a little ahead of the Sorcerer, in 54% of the runs (25 against 29 s), and of the Wizard in 55%. That counts as close. **Only one build beats both Liches: an [Angel who turns undead](angel-oracle.md#the-undead-angel), in 98% and 97% of the runs.** The [Gold Dragon who turns undead](#the-undead-gold-dragon) beats the Wizard (85%) and is even with the Sorcerer (43%). None of them takes the first place: both dragons lose to the Angel and to both Swarms, and the undead Angel loses to both dragons and is behind the Azata.
 - **One duel separates the two Lich builds:** their own. The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. Everything else comes out the same for both. The Sorcerer beats the Sword Saint Swarm in every run, however it stands, but without Incorporeal Form only in 87%, so that win counts as likely, like the Wizard's.
@@ -217,6 +217,44 @@ These duels replace a first series of 2026-12-24 (17 wins for him, 3 draws). In 
 - **The best possible rules.** His were corrected more often than hers, because the tests showed more faults in them, and they were tuned against exactly her rules. Other rules on her side could cost him more.
 - **Any other pair.**
 - **The gear of today.** Fan Lich fought with an empty armor slot. Since 2026-12-25 a [haramaki](undead-sorcerer-fan-lich.md#gear) fills it: +4 AC and +4 on every save, which can only help him.
+
+#### The same duel in turns
+
+On 2026-12-25 the owner asked for the same duel in the game's turn-based mode. Turns compare two builds more evenly than real time, because nobody wins there by half a second. Wrath Tactics cannot play turns, so each side followed a [plan](mods/duel-test/README.md#the-plans) written for this duel. The plans, the limit for a likely win and the number of duels were fixed before duel 1: 20 duels, and 20 more if the first 20 end near the limit. They ended 16 : 4, so 20 more followed with nothing changed, and these ended 19 : 1. Every duel is on [the page of the mod](mods/duel-test/README.md#in-turns).
+
+| Duels | Lich wins | Draws | Angel wins | Length |
+|---:|---:|---:|---:|---:|
+| 40 | **35 (88%)** | 0 | **5** | 48 to 102 s |
+
+**A likely win for the Undead Sorcerer in turns as well** (95% interval 74 to 95%). She won 5 of 40 here and 1 of 20 in real time. That difference can be chance.
+
+**How a duel goes.** One round is 6 seconds, and she has the first turn in every duel:
+
+| When | What happens |
+|---|---|
+| Her first turn | Two Storms of Justice, 936 and 515 to 676, use up Your Phylactery and start his Last Stand. It lasts through her second turn, so her third is the first in which she could kill him. Then she runs 49 m and jumps 9 m more |
+| His first turn | He walks back into reach. A Feast of Blood under Deadly Magic silences her, and a quick one uses up her Phoenix Gift. From here on he does not let the silence end |
+| 12 s | Two more Feasts start her Last Stand |
+| 30 s | Her Last Stand is over, and she can die. He waits for a silence that lasts long enough: she fell at 30 s in 12 duels, at 36 or 42 s in 26, at 48 and at 60 s in one each |
+| 6 s later | She comes back with full HP. After 6 more seconds she can act |
+
+**His five rounds of Deadly Magic decide the duel.** Each silence lasts 1 to 3 rounds. Only one of 3 rounds, cast in the turn in which she dies, still runs when she can act again. So he keeps her alive on few HP and rolls again, until the 3 comes or his rounds run low.
+
+| When she can act after her return | Duels | Lich wins | Angel wins |
+|---|---:|---:|---:|
+| She is still silenced | 29 | **29** | 0 |
+| She can cast a new Phoenix Gift. The silence from his last round of Deadly Magic then lasts 3 rounds | 5 | **5** | 0 |
+| The same, but that silence lasts only 1 or 2 rounds, or he has no round left | 6 | 1 | **5** |
+
+When his Deadly Magic is used up and she can cast, nothing stops her any more: one Storm of Justice with the Grandmaster's Rod kills him, and he can only run. In the five duels that she won she caught him 36 to 60 seconds after her return.
+
+**What this shows.** The winner and the reason are the same in both modes: he wins as long as his silence holds. Turns do not help her, although she has the first turn and can get up to 58 m away from him in each of the next ones.
+
+**What this does not show:**
+
+- **How two players would do.** Both plans are fixed. They come from the same hand and were corrected in 34 trial duels, which are [listed with the result](mods/duel-test/README.md#in-turns) and do not count.
+- **Summons.** Neither side used any.
+- **An equal comparison with the 20 duels in real time.** He now wears a haramaki in the slot that was empty there. It did not save him from anything that was seen: the first Storm still took 936 from him in every duel. And Wrath Tactics had let her drink potions without any action, which the game does not allow in a fight.
 
 ### The undead Gold Dragon
 
@@ -444,6 +482,7 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-24, the first duels played in the game:** Undead Sorcerer against Angel, 20 duels: he won 17 of 20, 3 were draws, she won none ([what was seen](#the-duel-in-the-game)). The pair goes from close to likely for him: Sorcerer from 8.2 to 8.6, Angel from 7.9 to 7.5. Nobody changes places.
 - **2026-12-25, the duels in the game played again:** an audit found that the first 20 rested on a fault: neither of the two walked, although she can leave the reach of his Feasts. The arena, the equal treatment of host and guest and both sets of rules were corrected, and 20 new duels were played: he won 19 of 20, she won 1 ([what was seen](#the-duel-in-the-game), [what was wrong](mods/duel-test/README.md#dropped-duels)). The verdict stays likely for him, and so do all scores.
 - **2026-12-25, full gear for the Lich:** a haramaki in his empty armor slot (+4 AC, +4 on all saves) and ten more pieces on his skeleton ([gear](undead-sorcerer-fan-lich.md#gear)). The scores were not calculated again: he is first already. The haramaki would fit the Wizard Lich, the Aeon and the Trickster as well.
+- **2026-12-25, the same duel in turns:** the owner asked for it as an additional test. He won 35 of 40 and she won 5 ([what was seen](#the-same-duel-in-turns)). No score, verdict or place changes.
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon 2.5 and Trickster 0.8.
 

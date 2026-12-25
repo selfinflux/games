@@ -22,6 +22,8 @@
   "MaxGameSeconds": 300,
   "DeadSeconds": 18,
   "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
   "Watch": false,
   "Trials": [
     {

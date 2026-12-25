@@ -2,13 +2,24 @@
 
 A small mod for *Pathfinder: Wrath of the Righteous – Enhanced Edition* that lets the main characters of two saves fight each other. Written on 2026-12-24 for [Fan Angel](../../angel-oracle-fan-angel.md) against [Fan Lich](../../undead-sorcerer-fan-lich.md), because no mod for a duel between two own characters was found.
 
-One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. Both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), in real time. Nobody presses a key.
+One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. In real time both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), [in turns](#turn-based-mode) each has a plan in the mod itself. Nobody presses a key.
 
 **No save is changed.** Saving is blocked while a duel runs, and the last step loads the save named in `AfterSeries`.
 
 ## Results
 
-Fan Angel against Fan Lich on 2026-12-25, both with the [better rules](#the-better-rules): **Fan Lich 19, draws 0, Fan Angel 1.** What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
+Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
+
+| Mode | Duels | Fan Lich wins | Draws | Fan Angel wins |
+|---|---:|---:|---:|---:|
+| [Real time](#in-real-time) | 20 | **19** | 0 | **1** |
+| [Turns](#in-turns) | 40 | **35** | 0 | **5** |
+
+What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
+
+### In real time
+
+Both with the [better rules](#the-better-rules).
 
 | # | Host | Winner | Length | She is silenced from | She falls at | He falls at |
 |---:|---|---|---:|---:|---|---|
@@ -37,9 +48,68 @@ The rules of both sides, the limit for a likely win (75%) and the plan were fixe
 
 A few duels under automatic rules show how these rules do against each other, not how two players would do who pause and choose.
 
+### In turns
+
+Each side followed its [plan](#the-plans), with the gear of 2026-12-25: Fan Lich wears a haramaki in the armor slot that was empty in real time. The column "Back in the fight she is" tells whether the silence still ran when she could act again, 12 seconds after her first death.
+
+| # | Host | Winner | Length | She falls at | Back in the fight she is | He falls at | Silences | Potions |
+|---:|---|---|---:|---|---|---|---:|---:|
+| 1 | Fan Angel | Fan Lich | 48.1 s | 36 s, 48.1 s | silenced | — | 7 | 3 |
+| 2 | Fan Lich | Fan Lich | 66.1 s | 48 s, 66.1 s | silenced | — | 5 | 5 |
+| 3 | Fan Angel | Fan Lich | 72.2 s | 42 s, 72.2 s | able to cast | — | 7 | 6 |
+| 4 | Fan Lich | Fan Lich | 48.2 s | 30 s, 48.2 s | silenced | — | 6 | 2 |
+| 5 | Fan Angel | Fan Lich | 66.2 s | 36 s, 66.2 s | able to cast | — | 7 | 5 |
+| 6 | Fan Lich | Fan Lich | 60.2 s | 36 s, 60.2 s | able to cast | — | 7 | 3 |
+| 7 | Fan Angel | Fan Lich | 54.1 s | 36 s, 54.1 s | silenced | — | 6 | 3 |
+| 8 | Fan Lich | Fan Lich | 48.2 s | 30 s, 48.2 s | silenced | — | 4 | 2 |
+| 9 | Fan Angel | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 3 | 2 |
+| 10 | Fan Lich | Fan Lich | 54.1 s | 36 s, 54.1 s | silenced | — | 6 | 3 |
+| 11 | Fan Angel | Fan Angel | 102.2 s | 60 s | able to cast | 102.2 s | 6 | 6 |
+| 12 | Fan Lich | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 5 | 2 |
+| 13 | Fan Angel | Fan Lich | 54.2 s | 36 s, 54.2 s | silenced | — | 5 | 3 |
+| 14 | Fan Lich | Fan Angel | 96.2 s | 30 s | able to cast | 96.2 s | 9 | 4 |
+| 15 | Fan Angel | Fan Lich | 54.2 s | 36 s, 54.2 s | silenced | — | 4 | 3 |
+| 16 | Fan Lich | Fan Lich | 48.2 s | 30 s, 48.2 s | silenced | — | 3 | 2 |
+| 17 | Fan Angel | Fan Lich | 66.2 s | 36 s, 66.2 s | able to cast | — | 6 | 5 |
+| 18 | Fan Lich | Fan Angel | 102.1 s | 36 s | able to cast | 102.1 s | 7 | 3 |
+| 19 | Fan Angel | Fan Lich | 60.1 s | 42 s, 60.1 s | silenced | — | 5 | 4 |
+| 20 | Fan Lich | Fan Angel | 102.1 s | 36 s | able to cast | 102.1 s | 7 | 5 |
+| 21 | Fan Angel | Fan Lich | 60.2 s | 42 s, 60.2 s | silenced | — | 6 | 4 |
+| 22 | Fan Lich | Fan Lich | 60.1 s | 36 s, 60.1 s | able to cast | — | 7 | 3 |
+| 23 | Fan Angel | Fan Lich | 54.2 s | 36 s, 54.2 s | silenced | — | 3 | 3 |
+| 24 | Fan Lich | Fan Lich | 48.2 s | 30 s, 48.2 s | silenced | — | 4 | 2 |
+| 25 | Fan Angel | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 5 | 2 |
+| 26 | Fan Lich | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 4 | 2 |
+| 27 | Fan Angel | Fan Lich | 60.1 s | 42 s, 60.1 s | silenced | — | 5 | 4 |
+| 28 | Fan Lich | Fan Lich | 60.2 s | 42 s, 60.2 s | silenced | — | 3 | 4 |
+| 29 | Fan Angel | Fan Lich | 54.1 s | 36 s, 54.1 s | silenced | — | 6 | 3 |
+| 30 | Fan Lich | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 6 | 2 |
+| 31 | Fan Angel | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 3 | 2 |
+| 32 | Fan Lich | Fan Angel | 102.1 s | 36 s | able to cast | 102.1 s | 8 | 3 |
+| 33 | Fan Angel | Fan Lich | 60.2 s | 42 s, 60.2 s | silenced | — | 6 | 4 |
+| 34 | Fan Lich | Fan Lich | 54.2 s | 36 s, 54.2 s | silenced | — | 5 | 3 |
+| 35 | Fan Angel | Fan Lich | 48.1 s | 30 s, 48.1 s | silenced | — | 3 | 2 |
+| 36 | Fan Lich | Fan Lich | 60.2 s | 42 s, 60.2 s | silenced | — | 5 | 4 |
+| 37 | Fan Angel | Fan Lich | 72.1 s | 42 s, 72.1 s | able to cast | — | 7 | 6 |
+| 38 | Fan Lich | Fan Lich | 60.2 s | 42 s, 60.2 s | silenced | — | 4 | 4 |
+| 39 | Fan Angel | Fan Lich | 54.1 s | 36 s, 54.1 s | silenced | — | 5 | 3 |
+| 40 | Fan Lich | Fan Lich | 60.1 s | 42 s, 60.1 s | silenced | — | 4 | 4 |
+
+The plans, the limit for a likely win (75%) and the number of duels were fixed before duel 1, as in real time: 20 duels, and 20 more if the first 20 end near the limit (12 to 17 wins for him). The first 20 ended 16 : 4, so there are 40. Nothing was changed in between, and the second 20 ended 19 : 1. None was left out. He won 16 of 20 in his own game and 19 of 20 in hers.
+
+**Whenever she was still silenced on her return, he won: 29 of 29.** When she could cast, he won 6 and she won 5, and each time she won, his Deadly Magic was used up. More on this is in the [duel score sheet](../../duel-score-sheet.md#the-same-duel-in-turns).
+
+34 duels in turns were begun before these, to write the plans and to correct them. They do not count:
+
+| Begun on 2026-12-25 at | Duels | Lich | Angel | Stopped | Why they do not count |
+|---|---:|---:|---:|---:|---|
+| 03:34 to 05:02, first trials | 20 | 15 | 2 | 3 | The plans were still being written. In both that she won, a fault kept him from casting: a Dimension Door that was ordered 40 times and never took place, and a walk that ended 0.9 m out of reach |
+| 05:07, a first series | 3 | 2 | 0 | 1 | It was meant to count, but in duel 3 his Deadly Magic was used up, and the way that the game found to him ended at a gap in the ground. She ran to and fro there for 40 rounds. The fault was to her disadvantage, and neither plan had good rules for this end game |
+| 05:23 to 05:46, trials of that end game | 11 | 1 | 6 | 4 | He had no Deadly Magic from her return on (`"LichSpent"`). He won the one in which she was still silenced, she won the other six |
+
 ### Dropped duels
 
-The first series was published here on 2026-12-24 at 18:47. An audit within the hour found that it rested on a fault. The duels below do not count. They are listed because they show how much depends on the rules: **with a silence that comes half a second late, or without Deadly Magic, the Angel wins.**
+These are the dropped duels in real time; those in turns are [above](#in-turns). The first series was published here on 2026-12-24 at 18:47. An audit within the hour found that it rested on a fault. The duels below do not count. They are listed because they show how much depends on the rules: **with a silence that comes half a second late, or without Deadly Magic, the Angel wins.**
 
 | Begun on 2026-12-24 at | Duels | Lich | Draws | Angel | Why they do not count |
 |---|---:|---:|---:|---:|---|
@@ -55,7 +125,7 @@ Between two series only rules, the arena and the [equal treatment](#what-is-made
 
 ## The better rules
 
-The rules in the game were written for fights against monsters, and both sides threw actions away with them. For the duels both got a changed copy, in memory only. The rules in the game stay as they are.
+The rules in the game were written for fights against monsters, and both sides threw actions away with them. For the duels in real time both got a changed copy, in memory only. The rules in the game stay as they are.
 
 | Side | Change | Why |
 |---|---|---|
@@ -77,6 +147,49 @@ The rules in the game were written for fights against monsters, and both sides t
 | Fan Lich | A mark for himself: if his free spell is back 10 seconds after her return, he switches off "accept Inspired Rage", which does nothing without a Skald in the party. Then the second quick spell and the standard cast after it come earlier | His free spell comes back with the round of the fight, 11.5 seconds after her return, or 10 if she lived one spell longer in her first life, and no condition of Wrath Tactics shows which. The first spell after that is the free one, whatever it is: a standard cast begun too late takes the place of a Feast with 322 damage |
 | Fan Lich | While she comes back from death he goes more than 20 m away, in two parts, and returns when she can be hit | Next to her he would be hit by her first Storm, which kills him. In one go he ran into a hollow of the terrain 16.6 m from her, and died there |
 
+## Turn-based mode
+
+`"TurnBased": true` in `duel.json` lets the two fight in the game's own turn-based mode. Only the duel is turn-based: the setting of the game is not touched, and after the last duel everything is in real time again. `"Speed": 3` shows it 3 times as fast, which changes nothing else, because turns know only actions and metres.
+
+**Wrath Tactics cannot play turns.** Its clock is the time of the game, and that stands still during a turn. So each side has a plan in the mod itself ([Turns.cs](Turns.cs)), which is asked for the next action whenever the last one has taken effect. The code that walks, aims and casts is the same for both, and the ground comes from the game's own map of squares ([Ground.cs](Ground.cs)). A plan uses what a player can see as well: HP, buffs with the time they have left, charges and distances.
+
+### What is different in turns
+
+| | In real time | In turns |
+|---|---|---|
+| Who is first | Her initiative is 45 and his 25, so she acts at second 1 and he at second 6 | The same: she always has the first turn |
+| Spells | One free (Razmir's Mask), one quick and one standard every 6 seconds, and he follows her while he casts quick ones | One turn has a free spell, a swift action, and either a standard action and one move or two moves. Whoever walks more than 24 m has no standard spell left |
+| Distance | Nobody gets away: both walk 8.1 m/s | In her turn she runs up to 49 m and jumps 9 m more with the Cloak of Morta, while he stands still. How many spells he has in his next turn depends on that: three up to about 43 m, two up to 67 m, one with a Dimension Door before it, or none |
+| Silence of 1 to 3 rounds | Half a second too late is enough for a Storm of Justice | It counts her turns: a roll of 2 takes two turns from her |
+| Deadly Magic, 5 rounds a day | Every 6 seconds cost one, used or not | Only a turn in which it is switched on costs one, however many spells he casts in it |
+| Potions of Heal | Wrath Tactics drank from the pack without any action, as fast as it could. The game itself forbids that in a fight, so **the real-time duels helped her here, and he still won 19 of 20** | From the belt, as a move action or as the free spell |
+
+### The plans
+
+| Side | Plan |
+|---|---|
+| Fan Angel | First turn: Storm of Justice with the Grandmaster's Rod as the free spell, a second one with the Greater Quicken Rod. They use up Your Phylactery and start his Last Stand, so that he can be killed two turns later. Then she runs |
+| Fan Angel | While she is silenced or he cannot die, she goes to the place at which he can cast the fewest spells in his next turn, round corners and across gaps, with the Cloak of Morta as the last step. She avoids dead ends. If he can cast three spells wherever she goes, she drinks instead |
+| Fan Angel | The free action is a Potion of Heal, except while her Last Stand lasts beyond his next turn: he would take the HP away again |
+| Fan Angel | As soon as she can cast and he can die: Storms, all that the turn allows, walking into reach if that is needed. If he is out of reach: a new Phoenix Gift, a Heal, and a place out of his reach but as near as that allows |
+| Fan Angel | Back from death she calls the Sword of Heaven again. It works while she is silenced and brings Haste back |
+| Fan Angel | When his Deadly Magic is used up and she can cast, she goes after him, but no nearer than to where he could bring her down in his next turn: that takes him three spells while she has a Phoenix Gift, two without it |
+| Fan Lich | He walks into reach and casts under Deadly Magic until the silence is long enough. A small calculation over the turns to come weighs his rounds of Deadly Magic against the length of the silence |
+| Fan Lich | **He does not kill her as soon as he can.** She comes back 6 seconds after her death with full HP and can act 6 seconds later. Only a silence of 3 rounds, cast in the turn in which she dies, lasts until then. So he keeps her silenced and nearly dead, rolls again every turn with Slow, which costs no rod, and kills her when the 3 comes or his rounds run low |
+| Fan Lich | Feasts of Blood are aimed at the ground next to her, because Razmir's Mask turns back every spell aimed at her. Draven's Hat goes with the Grandmaster's Rod into the quick Feast that needs it most |
+| Fan Lich | While her Last Stand lasts he heals with Restore Undead and comes as near as he can, with a Dimension Door if the way is long |
+| Fan Lich | If she can cast in her next turn, he leaves the reach of her Storms, but stays near enough to silence her in the turn after |
+| Fan Lich | When his Deadly Magic is used up and she can cast, he only keeps away. He looks 3 turns ahead for dead ends and spends a Dimension Door only where a walk does not do. He attacks when the three spells of this turn bring her down, through a new Phoenix Gift if need be |
+
+### Two rules of these duels
+
+The game was not made for two characters who run from each other, so the mod sets two rules, the same for both:
+
+- **Hiding does not end the fight.** The game ends a fight when the two have not seen each other for 9 seconds, and then every buff of the fight and the order of turns would begin anew.
+- **A teleport goes where the caster himself can see.** The game asks what the player's party sees, and the guest would depend on the eyes of the host.
+
+Summons were used by neither side, in turns or in real time.
+
 ## What is made equal
 
 The game treats an enemy differently from a character of the player. For the two duelists the mod switches these differences off:
@@ -86,7 +199,7 @@ The game treats an enemy differently from a character of the player. For the two
 | Unfair: enemies hurt the player more, in HP and in ability scores | Normal damage in both directions |
 | Unfair: +4 on the DC of an enemy's spells | None |
 | Enemies see 8.5 m, the player 11.7 m | 11.7 m for both |
-| The game's own Artificial Intelligence plays enemies | Off; only the rules of Wrath Tactics |
+| The game's own Artificial Intelligence plays enemies | Off; only the rules of Wrath Tactics, or in turns the plans |
 | An enemy is not his own ally, so Restore Undead does not heal him | The guest counts as his own ally |
 | Outside a fight only the auras of the player's party work, so the guest rolled a lower initiative than on the character sheet | The auras of the guest work too: both roll with their full number |
 | Rods: the game switches the oldest one off, by a clock that differs between two saves | The clock of the guest is reset |
@@ -106,17 +219,17 @@ Each character still hosts half of the fights, because small differences can rem
 ## The rules of a fight
 
 - An open place in the Threshold, 10 m apart, in sight of each other. The mod takes away everybody else, the traps and the zones of the story, so that whoever walks meets only the other one.
-- **Both walk.** She may run away and he may follow; how is part of [their rules](#the-better-rules).
-- Both have all their buffs up: each fights from a save made right after the two buff buttons. The two saves of the 20 duels went to the Recycle Bin on 2026-12-25 with all other test saves; [step 3](#playing-a-duel) makes new ones.
+- **Both walk.** She may run away and he may follow; how is part of [their rules](#the-better-rules) or [plans](#the-plans).
+- Both have all their buffs up: each fights from a save made right after the two buff buttons, and Fan Lich is in Incorporeal Form too. The saves of both series went to the Recycle Bin on 2026-12-25 with all other test saves; [step 3](#playing-a-duel) makes new ones.
 - Last Stand stands behind Phoenix Gift and Your Phylactery, as in both guides ([why](../../angel-oracle-fan-angel.md)). Loading a save shuffles that order, so the mod puts it right.
 - No pets: `BringPets` is off, so the Skeletal Marksman of Fan Lich does not take part.
 - Whoever lies on the ground for 18 seconds has lost. A return to life by an own ability within that time counts.
 
 ## Playing a duel
 
-1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it.
+1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it. It takes the three source files `DuelTest.cs`, `Turns.cs` and `Ground.cs`.
 2. Copy `DuelTest.dll`, `Info.json`, `duel.json` and the two files with the better rules to a new folder `DuelTest` in the `Mods` folder of the game. Unity Mod Manager and Wrath Tactics have to be installed.
-3. Make a save of each character with the buffs up: load the ready save, press Important Buffs and Normal Buffs, save to a new slot at once. Then write the two saves into `duel.json`, where `NN` stands now: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
+3. Make a save of each character with the buffs up: load the ready save, press Important Buffs and Normal Buffs, for Fan Lich Incorporeal Form as well (slot 14 of the action bar), and save to a new slot at once. Then write the two saves into `duel.json`, where `NN` stands now: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
 4. Start the game, load any save, press `Ctrl+F10` and open the options of Duel Test:
 
 | Button | Does |
@@ -127,7 +240,9 @@ Each character still hosts half of the fights, because small differences can rem
 | Trials | The fights listed under `Trials`, with other rules for A, B or both, in memory only |
 | Stop | Ends the series. Load a save afterwards, and do not save before that |
 
-A fight takes about a minute and a half with loading. `duels.log` in the mod's folder has every spell, hit, save and buff, and once a round where both stand; `results.csv` has one line per fight. `node summarize-log.js duels.log` prints one line per fight.
+**For duels in turns** set `"TurnBased": true` and `"Pairs": 10` in `duel.json` before the game starts, or press Reload in the mod's window afterwards, and use the button Series. The files with rules are not used then. `"Speed"` can be 1 to 3. Three more switches are only for tests: `"AngelStays"` (she stands and drinks instead of running), `"LichHurries"` (he kills her as soon as he can) and `"LichSpent"` (no Deadly Magic from her return to life on).
+
+A fight takes about a minute and a half with loading, in turns about 2 minutes at speed 3. `duels.log` in the mod's folder has every spell, hit, save and buff, and once a round where both stand; `results.csv` has one line per fight. `node summarize-log.js duels.log` prints one line per fight, `node summarize-turns.js duels.log` does it for duels in turns.
 
 The two files with the [better rules](#the-better-rules) are in this folder: [Fan Angel](rules-angel-better.json), [Fan Lich](rules-lich-better.json). Two scripts made them; they only read the rules in the game:
 

@@ -9,7 +9,7 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
 | Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), and [Fan Angel](angel-oracle-fan-angel.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
-| [Duel Test](mods/duel-test/README.md) | 0.1.0, written here on 2026-12-24 | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
+| [Duel Test](mods/duel-test/README.md) | 0.2.0, written here on 2026-12-24, with turn-based duels since 2026-12-25 | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
