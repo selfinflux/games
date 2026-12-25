@@ -7,7 +7,7 @@ All 26 base classes with their **197 archetypes**, and the 13 prestige classes, 
 | Archetype | Why it matters |
 |---|---|
 | **Enlightened Philosopher** (Oracle) | The only one who returns from death with full HP. Best class for the [Angel](angel-oracle.md) and for the [Gold Dragon](#the-best-class-for-a-gold-dragon) |
-| No archetype, Undead bloodline (Sorcerer) | The [first place](undead-sorcerer-lich.md): Incorporeal Form and the Lich's merged spellbook. **Geomancer** (DLC) is about level with him |
+| No archetype, Undead bloodline (Sorcerer) | The [second place](undead-sorcerer-lich.md): Incorporeal Form and the Lich's merged spellbook. **Geomancer** (DLC) is about level with him |
 | No archetype, Divination (Wizard) | Acts early in every fight: [Wizard Lich](lich-divination-wizard.md), [Aeon](aeon-divination-wizard.md), [Swarm Diviner](swarm-diviner.md) |
 | **Sword Saint** (Magus) | The best weapon class: [Swarm](swarm-sword-saint.md), [Trickster](trickster-sword-saint.md) |
 | **Bloodseeker** (Slayer, DLC) | Truly undead in Carrion Form, so Feast of Blood does nothing |
@@ -29,16 +29,16 @@ As a Gold Dragon (1,500 runs a pair, the share in which the Dragon is ahead; `dr
 
 | Version | Undead Sorcerer Lich | Wizard Lich | Angel | Swarm |
 |---|---:|---:|---:|---:|
-| Razmiri Infiltrator, opponent wastes his first spell of the round | 96% | 76% | 17% | 0% |
-| Razmiri Infiltrator, opponent baits it with a weak spell | 94% | 61% | 0% | 0% |
-| Time Manipulator | 72% | 23% | 0% | 23% |
-| Any class without a special power, for comparison | 72% | 22% | 0% | 1% |
+| Razmiri Infiltrator, opponent wastes his first spell of the round | 98% | 75% | 24% | 1% |
+| Razmiri Infiltrator, opponent baits it with a weak spell | 97% | 72% | 1% | 1% |
+| Time Manipulator | 78% | 28% | 1% | 23% |
+| Any class without a special power, for comparison | 81% | 30% | 1% | 1% |
 
 As a Lich with a spellbook of its own it stays far behind: the Undead Sorcerer is ahead in 93% of the runs or more, the Angel in 85 to 90%, and the Gold Dragon in every run (`deceiver-lich`).
 
 ### Shadowcaster
 
-The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) makes the caster incorporeal, so most damage is halved, and gives the *immunities* of the undead. It does **not** give the undead *type*, and Feast of Blood asks for the type, so a Lich still hurts him. The form also switches worn armor off. As a Gold Dragon he loses to both Liches (he is ahead in 16% of the runs against the Sorcerer and in none against the Wizard). As a Wizard Lich he does a little better against the Sorcerer than the usual one (22% instead of 0%) and worse against the Angel (46% instead of 69%), so he scores about the same.
+The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) makes the caster incorporeal, so most damage is halved, and gives the *immunities* of the undead. It does **not** give the undead *type*, and Feast of Blood asks for the type, so a Lich still hurts him. The form also switches worn armor off. As a Gold Dragon he loses to both Liches (he is ahead in 17% of the runs against the Sorcerer and in none against the Wizard). As a Wizard Lich he does a little better against the Sorcerer than the usual one (22% instead of 0%) and worse against the Angel (46% instead of 69%), so he scores about the same.
 
 ## The best class for a Gold Dragon
 
@@ -46,35 +46,34 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 
 | Class 20 / Gold Dragon MR10 | Undead Sorcerer Lich | Wizard Lich | Angel | Swarm | Azata, Aeon, Trickster |
 |---|---:|---:|---:|---:|---:|
-| **Oracle, Enlightened Philosopher, Battle mystery, CON as main ability** (`oracle`) | **94%** | **82%** | **67%** | **62%** | 100% |
-| The same Oracle with CHA as main ability (`oracle-cha`) | 89% | 70% | 77% | 49% | 100% |
-| Flamewarden Ranger, returns with half HP (`flamewarden`) | 89% | 71% | 1% | 41% | 100% |
-| Cleric (`cleric`) | 75% | 23% | 19% | 5% | 100% |
-| Paladin (`paladin`) | 75% | 30% | 21% | 1% | 100% |
-| Sorcerer (`sorcerer`) | 72% | 24% | 1% | 1% | 100% |
-| Kineticist (`kineticist`) | 72% | 24% | 0% | 1% | 100% |
-| Wizard, Divination, with items that raise the DC (`wizard-dc`) | 63% | 79% | 0% | 0% | 100% |
-| Wizard, Divination, with the gear of the old page (`wizard`) | 56% | 56% | 1% | 3% | 100% |
+| **Oracle, Enlightened Philosopher, Battle mystery, CON as main ability** (`oracle`) | **98%** | **93%** | **92%** | **85%** | 100% |
+| The same Oracle with CHA as main ability (`oracle-cha`) | 95% | 81% | 77% | 53% | 100% |
+| Flamewarden Ranger, returns with half HP (`flamewarden`) | 94% | 83% | 2% | 43% | 100% |
+| Cleric (`cleric`) | 78% | 29% | 23% | 5% | 100% |
+| Paladin (`paladin`) | 81% | 37% | 21% | 2% | 100% |
+| Sorcerer (`sorcerer`) | 82% | 29% | 1% | 1% | 100% |
+| Kineticist (`kineticist`) | 78% | 29% | 0% | 2% | 100% |
+| Wizard, Divination, with items that raise the DC (`wizard-dc`) | 69% | 85% | 1% | 0% | 100% |
+| Wizard, Divination, with the gear of the old page (`wizard`) | 63% | 71% | 2% | 3% | 100% |
 
-- **Why the Oracle:** War Sight rolls three times for initiative, and Final Revelation brings her back with full HP 1 round after the first death, with a new Dragon Pride. Without that return she is ahead of the Wizard Lich in 22% of the runs only, and of the Swarm in 5%.
-- **Why CON:** the path adds up to 8 to the ability with the highest base value. With CON she has about 535 HP instead of 395. No ability score raises the DC of the Dragon's own spells, and none falls below 18.
-- **What could turn it:** without Dragon Pride she falls to 46% against the Sorcerer and to 2% against the Angel.
+- **The first line was measured, the others are sums on paper.** Built in the game, the Oracle with CON has 41 HP, 4 to 7 points on every save and 6 on the DC of the breath more than her sums had ([Fan Dragon](gold-dragon-oracle-fan-dragon.md)). The other lines would gain a part of that too. With her old sums, on the same terms as the others, she had 94%, 82%, 67% and 62% and was already the best.
+- **Why the Oracle:** War Sight rolls three times for initiative, and Final Revelation brings her back with full HP 1 round after the first death, with a new Dragon Pride. Without that return she is ahead of the Wizard Lich in 33% of the runs only, and of the Swarm in 10%.
+- **Why CON:** the path adds up to 8 to the ability with the highest base value. With CON she has 576 HP; the sums for CHA give 395. No ability score raises the DC of the Dragon's own spells, and none falls below 18.
+- **What could turn it:** without Dragon Pride she falls to 75% against the Sorcerer, 44% against the Wizard Lich and 24% against the Angel.
 
-**Verdicts by the [scoring rule](duel-score-sheet.md#how-a-score-is-made):** Clear against Azata, Aeon and Trickster, Likely against both Liches, Close against the Angel and the Swarm. That is 5.5 points of 7, **7.9 of 10**. What she changed in the [score sheet](duel-score-sheet.md#results) when she took the Wizard's seat on 2026-12-25:
+**Verdicts by the [scoring rule](duel-score-sheet.md#how-a-score-is-made):** Clear against Azata, Aeon and Trickster, Likely against both Liches, the Angel and the Swarm. That is 6.0 points of 7, **8.6 of 10** and the first place. What she changed in the [score sheet](duel-score-sheet.md#results) when she took the Wizard's seat on 2026-12-25, first with the sums on paper, then with the numbers measured in game:
 
-| Place | Build | Score with the Oracle in the field | Score before, with the Wizard |
-|---:|---|---:|---:|
-| 1 | Undead Sorcerer / Lich | **8.2** | 8.6 |
-| 2 | **Enlightened Philosopher Oracle / Gold Dragon** | **7.9** | – (Wizard: 6.4) |
-| 3 | Angel Oracle | 7.1 | 7.5 |
-| 4 | Divination Wizard / Lich | 6.4 | 6.8 |
-| 5 | Swarm Sword Saint | 6.1 | 6.4 |
-| 6 | Swarm Diviner, for comparison | 4.6 | 5.4 |
-| 7 | Azata, Aeon, Trickster | 1.4 each | 1.4 each |
+| Place | Build | Score with the measured Oracle | With the Oracle on paper | Before, with the Wizard |
+|---:|---|---:|---:|---:|
+| 1 | **Enlightened Philosopher Oracle / Gold Dragon** | **8.6** | 7.9 | – (Wizard: 6.4) |
+| 2 | Undead Sorcerer / Lich | **8.2** | 8.2 | 8.6 |
+| 3 | Angel Oracle | 6.8 | 7.1 | 7.5 |
+| 4 | Divination Wizard / Lich | 6.4 | 6.4 | 6.8 |
+| 5 | Swarm Sword Saint | 5.7 | 6.1 | 6.4 |
+| 6 | Swarm Diviner, for comparison | 4.3 | 4.6 | 5.4 |
+| 7 | Azata, Aeon, Trickster | 1.4 each | 1.4 each | 1.4 each |
 
-She is likely to win the duel against the first place and still comes second, because the score counts all 7 duels.
-
-**Not tested in game.** The same program once gave the Angel 64% against the Undead Sorcerer, and in the game he won 19 of 20 ([the duel in the game](duel-score-sheet.md#the-duel-in-the-game)). Only a duel in the game can settle it.
+**Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). None of the other classes was built, and her duels with the other builds were not played.
 
 The comparison also found three mistakes in the numbers of the Wizard; they are corrected and listed on [the page of the build](gold-dragon-wizard.md#the-wizard-version).
 

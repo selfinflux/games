@@ -1,0 +1,39 @@
+{
+  "A": {
+    "Name": "Fan Dragon",
+    "Ready": "Manual_63_Fan_Dragon_READY_Tidy_Pack",
+    "Save": "Manual_NN_Fan_Dragon_buffed_test",
+    "UnitId": "8e5d4ccd-b265-4abe-9915-076a7375c8f6",
+    "GameId": "774551d86e0b43d697bfd5eec779b364"
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Ready": "Manual_58_Fan_Lich_SOLO_READY",
+    "LastCast": "853b5266404060f4f8afd9cf7859ef1f",
+    "Save": "Manual_NN_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207"
+  },
+  "AfterSeries": null,
+  "Pairs": 10,
+  "Arena": [
+    134.5,
+    60.1,
+    71.8
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "SERIES Fan Dragon v Fan Lich, 20 duels",
+      "RulesA": "rules-dragon.json",
+      "RulesB": "rules-lich-better.json",
+      "Pairs": 10
+    }
+  ]
+}

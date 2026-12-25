@@ -1,12 +1,12 @@
 # Oracle 20 / Angel MR10 — solo duel build
 
-Third place in the [duel score sheet](duel-score-sheet.md) with 7.1, behind the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2 and the [Gold Dragon](gold-dragon-wizard.md) with 7.9, who is the same kind of Oracle on another path. None of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 scores higher. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 19 of 20, she won 1, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) (31%) and the Gold Dragon (33%) it is close. She beats everybody else.
+Third place in the [duel score sheet](duel-score-sheet.md) with 6.8, behind the [Gold Dragon](gold-dragon-wizard.md) with 8.6, who is the same kind of Oracle on another path, and the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2. Of the other [eleven Angels](#all-angels-compared) calculated on 2026-12-24 none is clearly better. She acts before him, hits an undead for up to 936 without a save, kills the living with words that do not ask for their HP, and comes back once after her death. **She loses to the Undead Sorcerer:** in 20 [duels played in the game](duel-score-sheet.md#the-duel-in-the-game) he won 19 of 20, she won 1, although the calculation has her ahead in 64% of the runs. With the [Wizard Lich](lich-divination-wizard.md) (31%) it is close, and the Gold Dragon is the likely winner against her (92%). She beats everybody else.
 
 **Built and tested in game on 2026-12-24** as the character [Fan Angel](angel-oracle-fan-angel.md): the save, automatic play, real numbers and test results are on that page. The numbers held, the words kill. The test also showed in which order the lives of both sides are used, and a way not to waste her Phoenix Gift ([what changed](#what-the-test-changed)).
 
 **She is an Aasimar of human height,** because the owner does not want a small character. The first version of this page was a Halfling with 2 more initiative and the same score ([race](#race)).
 
-**Changed on 2026-12-25:** the field's Gold Dragon is an Oracle now, no longer a Wizard ([why](duel-score-sheet.md#what-moved-from-the-first-version)). That cost the Angel a quarter of a point and the second place; her own numbers are the same.
+**Changed on 2026-12-25:** the field's Gold Dragon is an Oracle now, no longer a Wizard ([why](duel-score-sheet.md#what-moved-from-the-first-version)). That cost the Angel a quarter of a point and the second place. The Oracle was then [built in the game](gold-dragon-oracle-fan-dragon.md), and her measured numbers cost the Angel another quarter: 6.8 instead of 7.1. The Angel's own numbers are the same.
 
 **She does not take the first place.** Deadly Magic silences her, and nothing she can prepare before the fight prevents that ([answers to the Lich](#answers-to-the-lich)). One other Angel beats both Liches, in 98% and 97% of the runs: the [undead Angel](#the-undead-angel). But the undead one loses to both Gold Dragons and mostly to the Azata.
 
@@ -181,7 +181,7 @@ Every item is within the copies one playthrough gives ([item availability](item-
 | Quick slots | 2 **Grandmaster's Rods**, 2 **Greater Quicken** rods, 6 Potions of Heal | 1 / 2, 3 / 4, 6 or more | 6 casts empowered and maximized that ignore spell immunity; 6 quickened spells; 110 HP a potion |
 | Before the fight | Potion of Heroism, Greater | 10 or more | +4 on saves and attacks, immunity to fear, 11 temporary HP |
 
-**One swap is a matter of taste: Wind Breath (1 copy) or an Amulet of Quick Draw (3 copies) in place of the Heartstone.** It gives 4 initiative and costs 3 DC and 7 AC. Against the Wizard Lich she is then ahead in 52% instead of 31%, against the Gold Dragon in 22% instead of 33%, which makes that duel a likely loss and costs her a quarter of a point (`wind-breath` in the calculation). The Heartstone is the pick for an unknown opponent.
+**One swap is a matter of taste: Wind Breath (1 copy) or an Amulet of Quick Draw (3 copies) in place of the Heartstone.** It gives 4 initiative and costs 3 DC and 7 AC. Against the Wizard Lich she is then ahead in 52% instead of 31%, against the Gold Dragon in 5% instead of 8%; no verdict changes (`wind-breath` in the calculation). The Heartstone is the pick for an unknown opponent.
 
 Two others were calculated and rejected. The Bound of Possibility, whose Angel form gives the Sword of Heaven 4 extra dice instead of 2, changes little against either Lich and costs saves and DC against the Gold Dragon. The Sin Mage's Staff gives 3 caster levels but takes the hands of the two DC weapons, and the Storm already does enough damage.
 
@@ -285,7 +285,7 @@ He now silences her, usually 3 to 5 seconds after contact, brings her to her Las
 
 | Opponent | Free | Swift | Standard |
 |---|---|---|---|
-| [Gold Dragon](gold-dragon-wizard.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Key 3. Her Will save of 53 stops the words at first, so use up Dragon Pride with Storms and end her first life. When she comes back, 1 round after her death, she has no buffs and 12 less on the saves: now Robe of Runes and **key 5**, before she casts another storm |
+| [Gold Dragon](gold-dragon-wizard.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Key 3. Her Will save of 57 stops the words at first, so use up Dragon Pride with Storms and end her first life. When she comes back, 1 round after her death, she has no buffs and 12 less on the saves: now Robe of Runes and **key 5**, before she casts another storm |
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) | Robe of Runes, then **key 4** | Key 6 | Key 6. The same plan with Holy Word |
 | [Swarm Sword Saint](swarm-sword-saint.md) | Grandmaster's Rod, **key 1** on as many bodies as possible | Key 6 | Grandmaster's Rod, key 3. All six rod charges go here, because [Magic Nullification](swarm-sword-saint.md#magic-nullification) stops every other Storm. Then the robe and keys 4 and 6 |
 | [Diviner Swarm](swarm-diviner.md) | Grandmaster's Rod, **key 1** | Greater Quicken rod, key 2 | Key 3. Its Tsunami does nothing to her in Sun Form |
@@ -309,7 +309,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 |---|---:|---:|---:|---|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 32 (18–54) | 37 (30–49) | 64% | Phoenix Gift does not work: 58%; no return after death: 26% | Close by the calculation; **in the game he won [19 of 20](duel-score-sheet.md#the-duel-in-the-game): a likely loss** |
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 45 (27–59) | 34 (27–41) | 31% | No return after death: 9%. Deadly Magic does not silence her: 99% | Close |
-| [Gold Dragon](gold-dragon-wizard.md) | never (52–never) | 239 (114–never) | 33% | Words do not kill: 8%; no Robe of Runes: 16%. The dragon without Dragon Pride: 98% | Close |
+| [Gold Dragon](gold-dragon-wizard.md) | never (77–never) | 89 (60–139) | 8% | Words do not kill: 0%; no Robe of Runes: 3%. The dragon without Dragon Pride: 76% | Likely loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 23 (22–29) | 216 (160–290) | 100% | Magic Nullification stops the rods too: 77% | Likely win |
 | [Azata](azata-paladin.md) | 23 (21–37) | 226 (154–345) | 100% | Words do not kill: 99% | Clear win |
 | [Aeon](aeon-divination-wizard.md) | 16 (16–23) | 149 (116–205) | 100% | Phoenix Gift does not work: 100% | Clear win |
@@ -317,7 +317,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock), 4,000 runs a pair
 | [Diviner Swarm](swarm-diviner.md), in the Swarm's seat | 23 (18–24) | never | 100% | The bodies form a whole circle: 100% | Clear win |
 | [Undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon), in the Gold Dragon's seat | 34 (22–40) | 515 (232–never) | 100% | No Robe of Runes: 100% | Clear win |
 
-**Points:** 0.25 + 0.5 + 0.5 + 0.75 + 1 + 1 + 1 = 5.0 of 7, a score of **7.1**. The Undead Sorcerer has 5.75 points, 8.2, the Gold Dragon 5.5, 7.9. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 7.5.
+**Points:** 0.25 + 0.5 + 0.25 + 0.75 + 1 + 1 + 1 = 4.75 of 7, a score of **6.8**. The Gold Dragon has 6.0 points, 8.6, the Undead Sorcerer 5.75, 8.2. If a test confirms that the rods get through Magic Nullification, the duel with the Swarm becomes a clear win and she has 7.1.
 
 ### What the test changed
 
@@ -328,7 +328,7 @@ The calculation was corrected with what the [test in game](angel-oracle-fan-ange
 | **The return after death** comes too late for a player who fights alone: the game ends the fight 3 seconds after she falls | It counted | It still counts, by the owner's decision. Without it the Sorcerer would be ahead in 74% and the Wizard in 91%, and she would have 6.8 (the Gold Dragon would lose her return too) |
 | **A Phoenix Gift cast before the fight goes off during Last Stand** and is mostly wasted | It counted as a full life after Last Stand | With [save and load](#before-contact) it goes off before Last Stand and is a full life. Without that trick she would be ahead in 57% and 27% instead of 64% and 31%, with the same verdicts |
 | **A Lich's phylactery goes off before his Last Stand,** and a kill word goes past it | It went off after Last Stand and stopped a kill too | He gets fewer seconds out of the same lives. It is worth 2 of 100 runs to her against the Sorcerer and 2 against the Wizard, and changes no verdict |
-| **Holy Word and Blasphemy do kill** level-20 characters | An open question | Confirmed. The undead Gold Dragon is a clear win. Against the living one the words are her main way to win: without them she would have 8% instead of 33% |
+| **Holy Word and Blasphemy do kill** level-20 characters | An open question | Confirmed. The undead Gold Dragon is a clear win. Against the living one the words are her main way to win: without them she would have 0% instead of 8% |
 | AC and saves are a little higher, Heal and the DC cut a little lower, than calculated | | Changes no verdict |
 
 The first one applies to every Enlightened Philosopher, also to the [Legends with Oracle 20](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter), the second one to every Angel who has Phoenix Gift. The commands are `no-rebirth`, `no-reload` and `late-phylactery`.
@@ -363,24 +363,24 @@ Checked and rejected, because it does nothing or he passes it:
 
 ## All Angels compared
 
-Twelve ways to build an Angel, with the same rules and item counts and gear of their own, against the seven other builds of the score sheet: 2,000 to 4,000 runs a pair, all calculated again on 2026-12-24 with the [findings of the test](#what-the-test-changed), and the column of the Gold Dragon on 2026-12-25 for the Oracle (1,500 runs). The cells show how often the Angel is ahead. The points follow the [verdicts](duel-score-sheet.md#how-a-score-is-made) with a check run each; every win of a Lich over a living Angel counts as likely only, because it hangs on the silence. The first three and the one with another archetype are the same Oracle with one thing changed. The inputs of the other eight are rough and at the upper end of what the rules allow.
+Twelve ways to build an Angel, with the same rules and item counts and gear of their own, against the seven other builds of the score sheet: 2,000 to 4,000 runs a pair, all calculated again on 2026-12-24 with the [findings of the test](#what-the-test-changed), and the column of the Gold Dragon on 2026-12-25 for the Oracle as measured in game (1,500 runs). The cells show how often the Angel is ahead. The points follow the [verdicts](duel-score-sheet.md#how-a-score-is-made) with a check run each; every win of a Lich over a living Angel counts as likely only, because it hangs on the silence. The first three and the one with another archetype are the same Oracle with one thing changed. The inputs of the other eight are rough and at the upper end of what the rules allow.
 
 | Angel | Sorcerer Lich | Wizard Lich | Gold Dragon | Swarm | Azata | Aeon | Trickster | Points | Score |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Oracle 20, Enlightened Philosopher, Battle, Aasimar (Musetouched)** | 64% | 31% | 33% | 100% | 100% | 100% | 100% | **5.25** | **7.5** |
-| The same as a Halfling (Hasty) | 63% | 43% | 32% | 100% | 100% | 100% | 100% | 5.25 | 7.5 |
-| The same as an Aasimar (Idyllkin) | 66% | 25% | 29% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
-| Paladin 20 with a two-handed weapon | 35% | 11% | 21% | 100% | 100% | 99% | 100% | 5.0 | 7.1 |
-| The first one with another Oracle archetype | 26% | 9% | 13% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
+| **Oracle 20, Enlightened Philosopher, Battle, Aasimar (Musetouched)** | 64% | 31% | 8% | 100% | 100% | 100% | 100% | **5.0** | **7.1** |
+| The same as a Halfling (Hasty) | 63% | 43% | 9% | 100% | 100% | 100% | 100% | 5.0 | 7.1 |
+| The same as an Aasimar (Idyllkin) | 66% | 25% | 8% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
+| Paladin 20 with a two-handed weapon | 35% | 11% | 6% | 100% | 100% | 99% | 100% | 5.0 | 7.1 |
+| The first one with another Oracle archetype | 26% | 9% | 1% | 100% | 100% | 100% | 100% | 4.75 | 6.8 |
 | [Undead Angel](#the-undead-angel): Slayer (Bloodseeker) 10 / Magus (Sword Saint) 7 / Wizard (Divination) 3 | **98%** | **97%** | 0% | 89% | 27% | 99% | 100% | 4.75 | 6.8 |
-| Paladin (Divine Hunter) 20 with a bow | 13% | 1% | 33% | 100% | 100% | 99% | 100% | 4.75 | 6.8 |
+| Paladin (Divine Hunter) 20 with a bow | 13% | 1% | 6% | 100% | 100% | 99% | 100% | 4.5 | 6.4 |
 | Cleric 18 / Inquisitor 2 | 26% | 11% | 0% | 100% | 98% | 100% | 100% | 4.5 | 6.4 |
-| Oracle 20, Enlightened Philosopher, Nature (the former build of this page) | 9% | 12% | 1% | 100% | 95% | 100% | 100% | 4.25 | 6.1 |
+| Oracle 20, Enlightened Philosopher, Nature (the former build of this page) | 9% | 12% | 0% | 100% | 95% | 100% | 100% | 4.25 | 6.1 |
 | Undead Angel: Slayer (Bloodseeker) 10 / Oracle 10, merged | 86% | 80% | 0% | 95% | 20% | 97% | 99% | 4.25 | 6.1 |
 | Druid 20 or Shaman 20 | 24% | 0% | 0% | 93% | 94% | 100% | 100% | 4.0 | 5.7 |
 | Wizard (Divination) 20 | 20% | 19% | 0% | 89% | 47% | 100% | 100% | 3.5 | 5.0 |
 
-**The one of this page is the recommendation:** in this calculation only she and her Halfling twin reach 7.5, and her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 7.1; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
+**The one of this page is the recommendation:** in this calculation only she, her Halfling twin and the Paladin reach 7.1, and only her numbers were read in game. The [duels in the game](duel-score-sheet.md#the-duel-in-the-game) took her to 6.8; no other Angel has been played, and against that Lich they would hardly do better, because the silence stops all of them. The inputs of the others are rough and at the upper end. The Idyllkin has the same strength with 20 HP more and 1 initiative less; the Wizard Lich is ahead of her in 75%, right on the line between a close and a likely loss.
 
 The reason for each in one line:
 
@@ -391,7 +391,7 @@ The reason for each in one line:
 | Idyllkin | 20 HP more, 1 initiative less |
 | Another Oracle archetype | No return after death, and Charisma only once on the saves: the Wizard Lich and the Gold Dragon are likely losses |
 | Cleric 18 / Inquisitor 2 | Wisdom on initiative through the Inquisitor, and no 6-second casts, but no return after death, 9 to 18 points less on the saves and 4 dice less |
-| Paladin, two-handed | The most HP and Lay On Hands under silence, but the Paladin book does not merge: 4 Storms at caster level 20, and its Holy Word kills nobody. Behind the Gold Dragon (21%), but a clear win over the Swarm even if the rods fail there, because a weapon does the work. No return after death |
+| Paladin, two-handed | The most HP and Lay On Hands under silence, but the Paladin book does not merge: 4 Storms at caster level 20, and its Holy Word kills nobody. Behind the Gold Dragon (6%), but a clear win over the Swarm even if the rods fail there, because a weapon does the work. No return after death |
 | Divine Hunter, bow | The same with 40 HP less. In Incorporeal Form the Sorcerer takes half of what the arrows deal |
 | Undead Angel, own book | Feast of Blood does nothing to her. Two dragons and the Azata are not stopped by that. No return after death |
 | Nature mystery | Acts last (d20 + 9), so both Liches silence her before her first spell |
@@ -411,7 +411,7 @@ Not calculated one by one, because a stronger relative is in the table:
 
 ## The undead Angel
 
-The runner-up worth its own section, because she does what the best Angel cannot, and does it more surely than any other build in the score sheet: **she beats both Liches.** Feast of Blood does nothing to an undead. The [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) uses the same trick, but beats only the Wizard Lich (85%) and is even with the Sorcerer (43%). The living [Gold Dragon](gold-dragon-wizard.md) is likely to beat both as well (94% and 82%). Over the whole field the undead Angel scores 6.8, less than the best one, and her inputs are rough.
+The runner-up worth its own section, because she does what the best Angel cannot, and does it more surely than any other build in the score sheet: **she beats both Liches.** Feast of Blood does nothing to an undead. The [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) uses the same trick, but beats only the Wizard Lich (88%) and is even with the Sorcerer (48%). The living [Gold Dragon](gold-dragon-wizard.md) is likely to beat both as well (98% and 93%). Over the whole field the undead Angel scores 6.8, and her inputs are rough.
 
 | | |
 |---|---|

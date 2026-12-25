@@ -1,9 +1,10 @@
 # Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
 
-The first place of the [duel score sheet](duel-score-sheet.md), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
+The second place of the [duel score sheet](duel-score-sheet.md) (first until 2026-12-25), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
 - **Duels against [Fan Angel](angel-oracle-fan-angel.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
+- **Duels against [Fan Dragon](gold-dragon-oracle-fan-dragon.md):** he lost 20 of 20. Her first breath, 3 seconds into the fight, takes his HP, Your Phylactery and Last Stand ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
 - **Not checked:** a duel against a player who pauses and chooses, and Tsunami against Incorporeal Form. The rest of the ranking is still a calculation.
 
 ## Which save to load
@@ -317,7 +318,7 @@ Every slot is filled, in the solo and in the party save. "Copies" counts the mai
 - **Until 2026-12-25 it wore only the headband and the belt** and shot with its own Composite Longbow +3. The Deadeye, which this page listed as in use, lay in the pack: a bow dragged onto its filled weapon slot does not go there.
 - The pieces were put on with a temporary button in the [duel mod](mods/duel-test/README.md), by the game's own functions, and nothing was bought. The button is not in the published version.
 - **Checked against the saves of the day before:** picks, spells, action bars, rules and all other gear are the same.
-- The [duels](duel-score-sheet.md#the-duel-in-the-game) were played without the skeleton, and the ranking was calculated with a weaker one. More gear on the first place changes no place.
+- The [duels](duel-score-sheet.md#the-duel-in-the-game) were played without the skeleton, and the ranking was calculated with a weaker one. More gear on him changes no place.
 
 ## Level picks
 

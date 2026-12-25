@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Lich MR10 — solo duel build
 
-Fourth place in the [duel score sheet](duel-score-sheet.md) with 6.4, behind the [Gold Dragon](gold-dragon-wizard.md) and the [Angel Oracle](angel-oracle.md), although he is ahead of her one on one (69% of the runs), and ahead of both Swarms. He runs the same plan as the winner, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), but loses the duel between the two. He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds.
+Fourth place in the [duel score sheet](duel-score-sheet.md) with 6.4, behind the [Gold Dragon](gold-dragon-wizard.md) and the [Angel Oracle](angel-oracle.md), although he is ahead of her one on one (69% of the runs), and ahead of both Swarms. He runs the same plan as the better Lich, the [Undead Sorcerer / Lich](undead-sorcerer-lich.md), but loses the duel between the two. He wins with one spell: **Feast of Blood** hits every living enemy within 20 feet, allows no save against the damage, ignores spell resistance and is not turned back by Razmir's Mask. He outlasts the answer with another one: **Restore Undead** heals him to full, and with the mask it costs no action once every 6 seconds.
 
 Everything is judged in real time with pause ([duel rules](duel-rules-and-mechanics.md)). Abilities and numbers were read from the game files or calculated from them; nothing on this page has been played as a duel. The build is one natural level 1-20 progression: no class dips, no retraining, no mods.
 
@@ -14,7 +14,7 @@ Everything is judged in real time with pause ([duel rules](duel-rules-and-mechan
 | Race | Aasimar, Emberkin (Peri-Blooded) heritage |
 | Key numbers with the listed gear | HP 412; initiative 67; Feast of Blood at CL 38: 456 with a Grandmaster's Rod, 313 without; DR 10/— |
 | Opening plan | Deadly Magic on; free, quickened and standard Feast of Blood in the first pause: about 1,225 damage in 2 seconds to every living enemy in the area |
-| Main weakness | The undead: Feast of Blood does nothing to them. The Undead Sorcerer and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) beat him for that reason. In the armor [Living Fortress](duel-score-sheet.md#living-fortress) the living Gold Dragon beats him too (82% of the runs) |
+| Main weakness | The undead: Feast of Blood does nothing to them. The Undead Sorcerer and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon) beat him for that reason. In the armor [Living Fortress](duel-score-sheet.md#living-fortress) the living Gold Dragon beats him too (93% of the runs) |
 
 The [Sorcerer](undead-sorcerer-lich.md#sorcerer-or-wizard) runs the same plan and is the stronger of the two: he turns an open slot into the spell he needs, and in Incorporeal Form the Wizard has almost nothing that hurts him. The Wizard acts earlier and puts metamagic on every cast without losing time. Take him if no other Lich can be the opponent, or if you like a prepared caster more.
 
@@ -55,7 +55,7 @@ Preparing a spell from an opposition school uses two slots of that level. Abjura
 
 Total cost 25. After the five increases CHA is 24, 34 with the mask and the cloak. **Charisma comes first** because an undead Lich gets his HP and Fortitude from it, and the damage of Feast of Blood depends on caster level, not on Intelligence. Intelligence only has to reach 10 + spell level: 16 plus any headband covers every spell level on time.
 
-The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It has more slots, fewer HP and a later start, and does worse against the Angel (38% instead of 69% of the runs) and against the Gold Dragon (7% instead of 18%).
+The first version of this guide put everything into INT (24 at level 20, CHA 14, 252 HP). It has more slots, fewer HP and a later start, and does worse against the Angel (38% instead of 69% of the runs) and against the Gold Dragon (2% instead of 7%).
 
 Before the Lich transformation he is an ordinary fragile Wizard with CON 10. Stay behind the party and use summons.
 
@@ -288,7 +288,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 |---|---:|---:|---|
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | never | 40 s | Clear loss ([why](duel-score-sheet.md#the-duel-of-the-two-liches)) |
 | [Angel Oracle](angel-oracle.md) | 34 s | 45 s | Close, and he is the favorite: ahead in 69% of the runs. Without the silence she wins (99%), 20 against 46 seconds |
-| [Gold Dragon Oracle](gold-dragon-wizard.md) | 133 s | 39 s | Likely loss: the dragon is ahead in 82% of the runs. Without her return from death he would be ahead in 78%, without her [armor](duel-score-sheet.md#living-fortress) in 59% |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 170 s | 37 s | Likely loss: the dragon is ahead in 93% of the runs. Without her return from death he would be ahead in 67%, without Dragon Pride in 56%, without her [armor](duel-score-sheet.md#living-fortress) in 41% |
 | [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 46 s | Likely win: ahead in 95% of the runs, in 87% if its bodies form a whole circle, in 75% if Restore Undead fails |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 30 s | 60 s | Likely win: 92%. Without the silence he is ahead in 57% of the runs; without an answer to Tsunami's knock-down he loses (8%) |
 | [Undying Azata](azata-paladin.md) | 14 s | 43 s | Clear win with a lawful weapon (in the check without his skeleton 95%, just enough), likely loss without one |
@@ -298,15 +298,15 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 ## What beats him
 
 - **The Undead Sorcerer / Lich,** in 100% of the runs. The Wizard acts first and silences him, but he has too few spells for an undead opponent: 1 prepared Tsunami, which does nothing to an incorporeal target, and about 10 Explosive Runes.
-- **An [undead Angel](angel-oracle.md#the-undead-angel),** in 97% of the runs, **and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in 85%.
+- **An [undead Angel](angel-oracle.md#the-undead-angel),** in 97% of the runs, **and an [undead Gold Dragon](gold-dragon-wizard.md#the-undead-gold-dragon),** in 88%.
 - **An Angel whose spells are not silenced.** Her Storms of Justice deal extra damage to undead, and her Word spells can kill him on a failed Will save. Then the duel is even.
 - **A Divination Wizard Swarm that keeps casting.** If the silence fails, it wins 43% of the runs; if he can be knocked down, 92%. Wear the boots and read the scroll.
-- **A Gold Dragon in the Living Fortress,** in 82% of the runs. With Dragon Pride only a quarter of the damage gets through for 10 hits. Her breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. She comes back once after her death.
+- **A Gold Dragon in the Living Fortress,** in 93% of the runs. With Dragon Pride only a quarter of the damage gets through for 10 hits. Her breath needs no spell, deals double damage to the undead, and two of them empty the Lich from full HP. She comes back once after her death.
 - **Forgetting the lawful weapon** against an Azata: her song keeps her alive for minutes.
 - **Undead and constructs** in general: his best spell does nothing to them.
 - **Zero State** strips Bone Shield, Seamantle, True Seeing and Mirror Image. It does not touch Feast of Blood, and the Aeon has no time to use the opening.
 
-If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 98% of the runs against the Azata, the Aeon and the Trickster. The Angel, the Gold Dragon and both Swarms would win every run ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-winner)).
+If Restore Undead, the temporary HP and Deadly Magic's silence all failed at the same time, he would still be ahead in at least 98% of the runs against the Azata, the Aeon and the Trickster. The Angel, the Gold Dragon and both Swarms would win every run ([refutation attempts](duel-score-sheet.md#attempts-to-refute-the-sorcerer-lich)).
 
 ## Solo bosses on Unfair
 

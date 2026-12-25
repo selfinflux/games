@@ -1,21 +1,21 @@
 # Mods and their settings
 
-Every mod of the test game, how it is set up, and how to put the setup back. Last updated 2026-12-24.
+Every mod of the test game, how it is set up, and how to put the setup back. Last updated 2026-12-25.
 
 | Mod | Version | Used for | Settings |
 |---|---|---|---|
 | Unity Mod Manager | 0.32.4 | Loads the other mods | Nothing set |
 | ToyBox | 1.7.36 | Adding items up to the [cap](item-availability.md), and "Change Party" | [Below](#toybox) |
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
-| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), and [Fan Angel](angel-oracle-fan-angel.md), in a fight by rules | [Below](#wrath-tactics) |
+| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md) and [Fan Dragon](gold-dragon-oracle-fan-dragon.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
-| [Duel Test](mods/duel-test/README.md) | 0.2.0, written here on 2026-12-24, with turn-based duels since 2026-12-25. Version 0.3.0, which can bring the six bodies of a Swarm, is in this repo and was installed only for its trial | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
+| [Duel Test](mods/duel-test/README.md) | 0.4.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0) | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
 ## Wrath Tactics
 
-It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. When the slots for Feast of Blood are gone, Negative Eruption takes over. **Another Lich is silenced first, by the rules.** The five companions have rules too, and so has [Fan Angel](#fan-angel).
+It gives a character a list of rules: if this is true, cast that. Fan Lich then plays his whole routine alone: free, swift and standard Feast of Blood every round, the rods, Deadly Magic and the heal. Against undead and constructs, which are immune to Feast of Blood, he casts Tsunami instead, or Stormbolts when companions are with him. When the slots for Feast of Blood are gone, Negative Eruption takes over. **Another Lich is silenced first, by the rules.** The five companions have rules too, and so have [Fan Angel](#fan-angel) and [Fan Dragon](#fan-dragon).
 
 ### Playing with it
 
@@ -140,6 +140,15 @@ What the mod turned out not to be able to do, seen in its log while her rules we
 - **The mod does not know Last Stand.** Conditions on its buffs do the work. `LastStandBuffEffect` (`f419534f15255be49a4f0117bc727cad`) is on her while it runs: no healing then if a Phoenix Gift is up. `LastStandBuff` (`c5455f88975e16648b4abc47a28fa120`) is hidden and stays on her until Last Stand goes off; a rest brings it back. As long as it is there, no new Phoenix Gift is cast.
 - **A Heal takes the free spell of Razmir's Mask if that is ready,** although Speed of Light would make it a swift action anyway. A rule that needs the free spell has to stand before the healing rules ([seen in fight 3](angel-oracle-fan-angel.md#the-renewal-of-phoenix-gift)).
 
+### Fan Dragon
+
+She has 13 rules; the table is on [her page](gold-dragon-oracle-fan-dragon.md#automatic-rules). The file is [mods/wrath-tactics-fan-dragon.json](mods/wrath-tactics-fan-dragon.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-774551d86e0b43d697bfd5eec779b364.json` and load a save of hers. Her character id inside the file is `8e5d4ccd-b265-4abe-9915-076a7375c8f6`. The script [make-dragon-rules.js](mods/duel-test/make-dragon-rules.js) writes the same file.
+
+- **The breath is an ability, not a spell** (`CastAbility`), and the rule aims it at the ground beside the enemy. Aimed at him, Razmir's Mask would send it back.
+- **An order given before her turn is not lost, it waits,** and the breath then goes where the enemy stood when it was given. A rule of its own keeps her still for the first second of a duel.
+- **Dragon Pride needs two conditions:** its buff is gone and its cooldown is not running. The game refuses the cast otherwise, and the rule would try again and again.
+- **Bolstered spells** are found by a mark in the name of the spell: `#512` after the level.
+
 ### Tests of the first version on 2026-12-24
 
 Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. These fights ran with the 12 rules of the first version. The numbers come from the combat log and the mod's log.
@@ -226,6 +235,7 @@ The lists belong to the playthrough and are on the pages of the characters:
 |---|---|---|---|---|
 | Fan Lich, alone and with the party | Important, Normal | [Alone](undead-sorcerer-fan-lich.md#buffs), [party](lich-party.md#buff-buttons) | [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json) | `bi2tl-5630ca76f8d642d0ae185d55b0ff4207.json` |
 | Fan Angel | Important, Normal | [Groups](angel-oracle-fan-angel.md#buffs) | [buff-it-2-fan-angel.json](mods/buff-it-2-fan-angel.json) | `bi2tl-c5de300cb4ac42acbed715f7899fc231.json` |
+| Fan Dragon | Important, Normal | [Groups](gold-dragon-oracle-fan-dragon.md#buffs) | [buff-it-2-fan-dragon.json](mods/buff-it-2-fan-dragon.json) | `bi2tl-774551d86e0b43d697bfd5eec779b364.json` |
 | Fan, Swarm Sword Saint | Normal, Important | [Groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-sword-saint.json](mods/buff-it-2-swarm-sword-saint.json) | `bi2tl-79780339970444538bda1f8381a34737.json` |
 | Fan Diviner | Normal, Quick | [Groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-diviner.json](mods/buff-it-2-swarm-diviner.json) | `bi2tl-f80c6ef369c14edf95b9d1d5ac2eea01.json` |
 
@@ -239,16 +249,16 @@ To put a list back, copy the file to that folder under the name in the last colu
 
 ## All settings files
 
-Copies of every settings file of the test game, made on 2026-12-24. Close the game before putting one back, and keep the file it replaces.
+Copies of every settings file of the test game, made on 2026-12-24, those of Fan Dragon on 2026-12-25. Close the game before putting one back, and keep the file it replaces.
 
 | File in this repo | Holds | Goes to |
 |---|---|---|
 | [general-settings.json](mods/general-settings.json) | Every option of the game: difficulty, automatic crusade, real time, auto-pause, graphics, key bindings ([what matters and why](requirements-and-settings.md)) | `general_settings.json` in `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous` |
-| [wrath-tactics-fan-lich.json](mods/wrath-tactics-fan-lich.json), [wrath-tactics-fan-angel.json](mods/wrath-tactics-fan-angel.json) | The automatic rules, the companions of the Lich included | [Above](#putting-the-rules-back) |
-| [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json), [fan-angel](mods/buff-it-2-fan-angel.json), [swarm-sword-saint](mods/buff-it-2-swarm-sword-saint.json), [swarm-diviner](mods/buff-it-2-swarm-diviner.json) | The buff buttons | [Above](#buff-it-2-the-limit) |
+| [wrath-tactics-fan-lich.json](mods/wrath-tactics-fan-lich.json), [wrath-tactics-fan-angel.json](mods/wrath-tactics-fan-angel.json), [wrath-tactics-fan-dragon.json](mods/wrath-tactics-fan-dragon.json) | The automatic rules, the companions of the Lich included | [Above](#putting-the-rules-back) |
+| [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json), [fan-angel](mods/buff-it-2-fan-angel.json), [fan-dragon](mods/buff-it-2-fan-dragon.json), [swarm-sword-saint](mods/buff-it-2-swarm-sword-saint.json), [swarm-diviner](mods/buff-it-2-swarm-diviner.json) | The buff buttons | [Above](#buff-it-2-the-limit) |
 | [toybox-settings.xml](mods/toybox-settings.xml) | ToyBox, no cheat switched on | `Mods\0ToyBox0\Settings.xml` |
 | [toybox-key-bindings.json](mods/toybox-key-bindings.json) | Its keys | `Mods\0ToyBox0\UserSettings\bindings.json` |
-| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json) | The duels and the better rules used in them. Not installed: [duel-swarm.json](mods/duel-test/duel-swarm.json), [rules-swarm.json](mods/duel-test/rules-swarm.json) and [rules-lich-group.json](mods/duel-test/rules-lich-group.json) for the trial with the Swarm | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
+| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json); [duel-dragon.json](mods/duel-test/duel-dragon.json), [rules-dragon.json](mods/duel-test/rules-dragon.json) | The duels and the better rules used in them. In use at the moment is the set of Fan Dragon. Not installed: [duel-swarm.json](mods/duel-test/duel-swarm.json), [rules-swarm.json](mods/duel-test/rules-swarm.json) and [rules-lich-group.json](mods/duel-test/rules-lich-group.json) for the trial with the Swarm | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
 
 Puzzle Skip has no settings, and Unity Mod Manager runs with its defaults.
 

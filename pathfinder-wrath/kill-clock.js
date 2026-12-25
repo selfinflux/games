@@ -126,12 +126,15 @@ const DRAGON = (args.find(a => a.startsWith('dragon=')) || 'dragon=oracle').slic
 // Dragon Pride halves 10 hits. It cannot be cast again while a charge is left, and used up it is gone for 1 minute (corrected on 2026-12-25; before that the clock renewed it).
 // stormDC: 10 + 10 spell level + 10 MR + 4 Spell Focus + 10 from items (the Angel's). No ability score raises it. breathDC: 10 + 10 + 10 + 10 Overwhelming + the highest ability bonus.
 // fires and suns: Fire Storm and, against undead, Sunburst, both from the Dragon book. hp: 535 with CON as the main ability, 395 otherwise. buffSaves: what a death takes away.
+// The Oracle was built and measured in game on 2026-12-25 (gold-dragon-oracle-fan-dragon.md): her HP, saves, breath DC, breath damage and burning are read, less the Accord of Balance and
+// the favored class. The sums had come out 41 HP and 4 to 7 points of saves too low. The other classes are still sums of the same kind, so they look a little worse than they are.
+// Dragon Storm takes no metamagic feat at all, so it cannot be Bolstered (2d12 a level, 780 at the most); Fire Storm and Sunburst are Bolstered.
 const PATH = () => ({ init: 38 + d20(), hp: 395, temp: 11, noNegative: true, noFire: true, noAcid: true, evasion: true, fortification: 0.75, pride: CHECK.has('no-pride') ? 0 : 10, prides: 2, images: 0, sv: { F: 37, R: 38, W: 37 }, ac: 50, storms: 2, fires: CHECK.has('no-fires') ? 0 : 4, suns: CHECK.has('no-fires') ? 0 : 4, meteors: 0, caustics: 0, potions: 6, gm: GM, rods: QUICK, stormDC: 44, breathDC: 55 });
 const TOUGH = () => ({ hp: 535, sv: { F: 44, R: 38, W: 37 } }); // CON as the main ability
 const ARCANE = { images: 8, noCritical: true, arcane: true };
 const ORACLE = () => ({ init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), divine: true, rebirth: !CHECK.has('no-rebirth'), heals: CHECK.has('no-heals') ? 0 : 6, healing: CHECK.has('plain-heals') ? 150 : 225 });
 const DRAGONS = {
-  oracle: () => ({ ...PATH(), ...ORACLE(), hp: 535, sv: { F: 60, R: 54, W: 53 }, buffSaves: 12 }), // Enlightened Philosopher, Battle mystery, CON as the main ability
+  oracle: () => ({ ...PATH(), ...ORACLE(), hp: 576, temp: 32, sv: { F: 66, R: 61, W: 57 }, buffSaves: 12, breathDC: 61 }), // Enlightened Philosopher, Battle mystery, CON as the main ability
   'oracle-cha': () => ({ ...PATH(), ...ORACLE(), heals: CHECK.has('no-heals') ? 0 : 7, sv: { F: 67, R: 68, W: 67 }, buffSaves: 19 }),
   wizard: () => ({ ...PATH(), ...ARCANE, init: 72, stormDC: 34, breathDC: 58, meteors: 4, meteorDC: 39 }), // Divination school
   'wizard-dc': () => ({ ...PATH(), ...ARCANE, init: 68, meteors: 4, meteorDC: 48 }), // the same with the Angel's items for spell DCs
@@ -443,7 +446,7 @@ function duel(first, second) {
       const saved = kind && save(b, kind, dc, t);
       let damage = saved ? (b.evasion && kind === 'R' ? 0 : half) : full;
       if (wave) knockDown(b, 6);
-      if (breath && !saved && !b.noFire) b.burning = t + 6; // Scorching Breath
+      if (breath && !saved) b.burning = t + 6; // Scorching Breath. Holy like everything else under Perfect Mind, so an immunity to fire does not stop it
       if (breath && b.undead && damage > 0) damage *= save(b, 'F', dc, t) ? 1.5 : 2; // Disrupting Breath
       last = hurt(b, damage * me.power * between(0.95, 1.05) * boost, { type, area: true, living }, t) || last;
     }
@@ -819,7 +822,7 @@ function duel(first, second) {
     Carrion(b) { act.Dragon(b); },
     Dragon(b) {
       const me = b.side, boost = b.might > t ? 1.5 : 1, x = focus(me.foe);
-      if (b.cast && t >= b.cast) { b.cast = 0; area(me, 375, 187, 'R', b.breathDC || 58, 'holy', 0, { boost, breath: true }); }
+      if (b.cast && t >= b.cast) { b.cast = 0; area(me, 342, 171, 'R', b.breathDC || 58, 'holy', 0, { boost, breath: true }); }
       drink(b);
       finish(b, x);
       if (b.timeAt && t >= b.timeAt) { b.timeAt = 0; if (!(b.silenced > t)) { if (!CHECK.has('timeline-unlimited')) b.timeline--; Object.assign(b, { storms: 2, fires: 4, suns: 4, fused: 10, hp: Math.min(b.max, b.hp + 20), stormBlessing: 0 }); b.guardEnds = t + 12; } }
@@ -831,11 +834,11 @@ function duel(first, second) {
         b.free = t + 6;
         if (renew) { b.prides--; b.pride = 10; } // Dragon Pride again, once it is used up and its cooldown is over
         else if (b.heals > 0 && b.hp < 0.4 * b.max && b.rods <= 0) { b.heals--; b.hp = Math.min(b.max, b.hp + b.healing); }
-        else if (b.storms > 0) { b.storms--; b.stormBlessing = t + 60; area(me, 900 * boost, 450 * boost, 'R', b.stormDC, 'holy', 40, { gm }); }
+        else if (b.storms > 0) { b.storms--; b.stormBlessing = t + 60; area(me, 780 * boost, 390 * boost, 'R', b.stormDC, 'holy', 40, { gm }); }
         else if (b.meteors > 0) { b.meteors--; if (!fizzles(b)) area(me, 480 * boost, 240 * boost, 'R', b.meteorDC || 39, 'holy', 40, { gm }); }
         else if (b.fused > 0) { b.fused--; const f = (b.fused >= 5 ? 600 : 450) * boost; if (!fizzles(b)) area(me, f, f / 2, 'R', 42, 'electricity', 30, { gm }); }
-        else if (sun) { b.suns--; area(me, 360 * boost, 180 * boost, 'R', b.stormDC - 4, 'divine', 50, { gm }); }
-        else if (b.fires > 0) { b.fires--; area(me, 360 * boost, 180 * boost, 'R', b.stormDC - 3, 'holy', 40, { gm }); }
+        else if (sun) { b.suns--; area(me, 390 * boost, 195 * boost, 'R', b.stormDC - 4, 'divine', 50, { gm }); }
+        else if (b.fires > 0) { b.fires--; area(me, 390 * boost, 195 * boost, 'R', b.stormDC - 3, 'holy', 40, { gm }); }
         else if (b.caustics > 0) { b.caustics--; if (!fizzles(b)) area(me, 255, 127, 'R', 37, 'holy', 20, { gm }); }
       }
       if (b.layOnHands > 0 && t >= b.swift && b.hp < 0.6 * b.max) { b.layOnHands--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 90); }
@@ -886,7 +889,7 @@ function duel(first, second) {
       settle(b, t);
       if (b.incorporeal && t >= b.formEnds) { b.incorporeal = false; b.ac -= 6; }
       if (b.undead && b.carrion && t >= b.carrionEnds) Object.assign(b, { undead: false, areaTaken: 1, halfWeapon: false, noCritical: false });
-      if (b.burning && t >= b.burning && !b.dead) { hurt(b, 225 * b.side.foe.power, { type: 'fire' }, t); b.burning = save(b, 'R', b.side.foe.main.breathDC || 58, t) ? 0 : t + 6; }
+      if (b.burning && t >= b.burning && !b.dead) { hurt(b, 268 * b.side.foe.power, { type: 'holy' }, t); b.burning = save(b, 'R', b.side.foe.main.breathDC || 58, t) ? 0 : t + 6; }
       if (t < b.start || b.inPit > t || b.away || b.prone > t) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
       (b.pet ? petAct : act[b.build])(b);

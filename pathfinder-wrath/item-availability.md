@@ -138,7 +138,7 @@ Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spe
 
 ## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
-Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. What Fan Lich wears was added to the test game later ([his gear](undead-sorcerer-fan-lich.md#gear)), and on 2026-12-24 what Fan Angel wears ([her gear](angel-oracle-fan-angel.md#gear)), both within the counts below.
+Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. What Fan Lich wears was added to the test game later ([his gear](undead-sorcerer-fan-lich.md#gear)), and on 2026-12-24 what Fan Angel wears ([her gear](angel-oracle-fan-angel.md#gear)), and on 2026-12-25 what Fan Dragon wears ([her gear](gold-dragon-oracle-fan-dragon.md#gear)), all within the counts below.
 
 | Item | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|

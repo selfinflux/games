@@ -2,7 +2,7 @@
 
 A small mod for *Pathfinder: Wrath of the Righteous – Enhanced Edition* that lets the main characters of two saves fight each other. Written on 2026-12-24 for [Fan Angel](../../angel-oracle-fan-angel.md) against [Fan Lich](../../undead-sorcerer-fan-lich.md), because no mod for a duel between two own characters was found.
 
-One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. In real time both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), [in turns](#turn-based-mode) each has a plan in the mod itself. Nobody presses a key. Since version 0.3.0 (2026-12-25) a [Swarm](#fan-swarm-against-fan-lich) can take part with all six bodies, in real time.
+One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. In real time both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), [in turns](#turn-based-mode) each has a plan in the mod itself. Nobody presses a key. Since version 0.3.0 (2026-12-25) a [Swarm](#fan-swarm-against-fan-lich) can take part with all six bodies, in real time. Version 0.4.0 makes the saves with the buffs by itself and takes [orders from a file](#orders-from-a-file), so that a series runs while somebody else uses the computer.
 
 **No save is changed.** Saving is blocked while a duel runs, and the last step loads the save named in `AfterSeries`.
 
@@ -14,6 +14,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 |---|---:|---:|---:|---:|
 | [Real time](#in-real-time) | 20 | **19** | 0 | **1** |
 | [Turns](#in-turns) | 40 | **35** | 0 | **5** |
+
+[Fan Dragon](../../gold-dragon-oracle-fan-dragon.md) against Fan Lich on the same day, in [real time](#fan-dragon-against-fan-lich): 20 duels, **Fan Dragon won 20**, Fan Lich 0.
 
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
 
@@ -109,9 +111,49 @@ The plans, the limit for a likely win (75%) and the number of duels were fixed b
 | 05:07, a first series | 3 | 2 | 0 | 1 | It was meant to count, but in duel 3 his Deadly Magic was used up, and the way that the game found to him ended at a gap in the ground. She ran to and fro there for 40 rounds. The fault was to her disadvantage, and neither plan had good rules for this end game |
 | 05:23 to 05:46, trials of that end game | 11 | 1 | 6 | 4 | He had no Deadly Magic from her return on (`"LichSpent"`). He won the one in which she was still silenced, she won the other six |
 
+### Fan Dragon against Fan Lich
+
+20 duels in real time on 2026-12-25 between 17:47 and 18:10, with version 0.4.0. Her rules are [rules-dragon.json](rules-dragon.json), the same as in the game. His are the [better rules](#the-better-rules) made against the Angel, because he dealt the most damage with them in the trials. Both characters wear the gear of their ready saves, he with the haramaki.
+
+| # | Host | Winner | Length | Her first breath | He is in Last Stand from | He dies at | Damage he deals | Her lowest HP | Potions |
+|---:|---|---|---:|---|---:|---:|---:|---:|---:|
+| 1 | Fan Dragon | Fan Dragon | 15.2 s | 535 + 534 | 3.2 s | 15.2 s | 364 | 286 | 1 |
+| 2 | Fan Lich | Fan Dragon | 15.2 s | 531 + 508 | 3.2 s | 15.2 s | 359 | 276 | 1 |
+| 3 | Fan Dragon | Fan Dragon | 15.1 s | 517 + 525 | 3.1 s | 15.1 s | 362 | 288 | 1 |
+| 4 | Fan Lich | Fan Dragon | 15.2 s | 513 + 525 | 3.2 s | 15.2 s | 371 | 264 | 1 |
+| 5 | Fan Dragon | Fan Dragon | 15.2 s | 511 + 522 | 3.2 s | 15.2 s | 360 | 290 | 1 |
+| 6 | Fan Lich | Fan Dragon | 15.2 s | 523 + 253 | 3.2 s | 15.2 s | 365 | 270 | 1 |
+| 7 | Fan Dragon | Fan Dragon | 15.2 s | 507 + 526 | 3.2 s | 15.2 s | 357 | 293 | 1 |
+| 8 | Fan Lich | Fan Dragon | 15.2 s | 528 + 523 | 3.2 s | 15.2 s | 368 | 267 | 1 |
+| 9 | Fan Dragon | Fan Dragon | 23.2 s | 508 | 3.1 s | 23.2 s | 400 | 250 | 1 |
+| 10 | Fan Lich | Fan Dragon | 15.3 s | 514 + 525 | 3.2 s | 15.3 s | 446 | 189 | 2 |
+| 11 | Fan Dragon | Fan Dragon | 15.2 s | 517 + 505 | 3.2 s | 15.2 s | 369 | 281 | 1 |
+| 12 | Fan Lich | Fan Dragon | 15.2 s | 517 + 510 | 3.2 s | 15.2 s | 367 | 268 | 1 |
+| 13 | Fan Dragon | Fan Dragon | 15.2 s | 517 + 510 | 3.2 s | 15.2 s | 364 | 286 | 1 |
+| 14 | Fan Lich | Fan Dragon | 15.2 s | 520 + 507 | 3.2 s | 15.2 s | 372 | 263 | 1 |
+| 15 | Fan Dragon | Fan Dragon | 15.2 s | 532 + 507 | 3.1 s | 15.2 s | 371 | 279 | 1 |
+| 16 | Fan Lich | Fan Dragon | 15.2 s | 519 + 522 | 3.2 s | 15.2 s | 362 | 273 | 1 |
+| 17 | Fan Dragon | Fan Dragon | 15.2 s | 525 + 508 | 3.2 s | 15.2 s | 368 | 282 | 1 |
+| 18 | Fan Lich | Fan Dragon | 15.2 s | 523 + 522 | 3.2 s | 15.2 s | 374 | 261 | 1 |
+| 19 | Fan Dragon | Fan Dragon | 15.2 s | 508 + 517 | 3.2 s | 15.2 s | 372 | 278 | 1 |
+| 20 | Fan Lich | Fan Dragon | 15.2 s | 507 + 519 | 3.2 s | 15.2 s | 362 | 273 | 1 |
+
+"Her first breath" is the damage of the breath plus that of Disrupting Breath. Where only one number stands, he passed the Reflex save with a 20 and took nothing from the breath itself. His Reflex saves against the breath and its burning failed 56 times of 61.
+
+The plan was fixed before duel 1, as for the Angel: 20 duels, 10 as each host, and 20 more if the first 20 end near the limit of 75%. None was left out. The game ran in a small window behind others or minimized, at 50 to 97 frames a second; that changed nothing in the results.
+
+**Trials** before and after the series, which do not count:
+
+| Trial | Rules of Fan Lich | Duels | Fan Dragon wins | Length | Damage he deals |
+|---|---|---:|---:|---|---|
+| D1 | Better rules against the Angel | 2 | 2 | 21.2 and 15.2 s | 552 and 459 |
+| D2 | His rules in the game | 2 | 2 | 17.3 and 17.2 s | 318 and 329 |
+| D3 | [Made against her](make-lich-dragon-rules.js): every spell a Feast of Blood, Deadly Magic from the first second | 2 | 2 | 15.3 s both | 277 and 373 |
+| E | [The same with a heal](rules-lich-dragon-heal.json): Restore Undead with the Greater Quicken Rod in the last seconds of his Last Stand | 4 | 4 | 17.1 to 17.2 s | 208 to 312 |
+
 ### Fan Swarm against Fan Lich
 
-A trial on 2026-12-25 between 14:18 and 14:38, in real time: the [Swarm Sword Saint](../../swarm-sword-saint.md), the best weapon build of the ranking, with all six bodies against the first place. It had two questions: can he beat the Lich, and does Incorporeal Form really halve weapon damage? Four duels were planned, and 20 more only if they were close. They were not.
+A trial on 2026-12-25 between 14:18 and 14:38, in real time: the [Swarm Sword Saint](../../swarm-sword-saint.md), the best weapon build of the ranking, with all six bodies against the Lich, then the first place. It had two questions: can he beat the Lich, and does Incorporeal Form really halve weapon damage? Four duels were planned, and 20 more only if they were close. They were not.
 
 | # | Begun at | Host | Winner | Length | His lowest HP of 452 | Bodies in Last Stand from | Feasts of Blood | Heals |
 |---:|---|---|---|---:|---|---|---:|---:|
@@ -309,6 +351,26 @@ node make-swarm-rules.js <party.json> <any rules file of Wrath Tactics> <game>/M
 node make-lich-group-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-5630ca76f8d642d0ae185d55b0ff4207.json <game>/Mods/DuelTest/rules-lich-group.json
 ```
 
-The duels between Fan Angel and Fan Lich were played with version 0.2.0. They were not repeated with 0.3.0.
+The duels between Fan Angel and Fan Lich were played with version 0.2.0. They were not repeated with a later version.
+
+**For Fan Dragon against Fan Lich** copy [duel-dragon.json](duel-dragon.json) over `duel.json`, and [rules-dragon.json](rules-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. `node summarize-dragon.js duels.log` prints one table row per duel. Two scripts made the rules of these duels:
+
+```
+node make-dragon-rules.js <game>/Mods/DuelTest/rules-dragon.json
+node make-lich-dragon-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-5630ca76f8d642d0ae185d55b0ff4207.json <game>/Mods/DuelTest/rules-lich-dragon.json [heal]
+```
+
+### Orders from a file
+
+Since version 0.4.0 nobody has to touch the game. Write one word into a file `order.txt` in the mod's folder; the mod looks every 2 seconds, deletes the file and reads `duel.json` anew. A save has to be loaded before the first order.
+
+| Word | Does |
+|---|---|
+| `prepare` | Makes the two saves with the buffs up: loads the save named in `Ready` for each side, presses Important Buffs and Normal Buffs, casts the ability in `LastCast` (Incorporeal Form of Fan Lich) and saves to a new slot. The names are in `duels.log`; write them into `duel.json` as `Save` |
+| `trials`, `series` | Like the two buttons |
+| `a`, `b` | One fight in the game of A or of B |
+| `stop` | Ends the series |
+
+The game goes on when its window is behind others or minimized. After every fight the log says how many frames a second it had.
 
 To remove the mod, delete the folder `Mods\DuelTest`. It leaves nothing in a save.

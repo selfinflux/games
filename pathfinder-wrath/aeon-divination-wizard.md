@@ -345,7 +345,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 82 s | 14 s | Clear loss |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 154 s | 17 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | 149 s | 16 s | Clear loss |
-| [Gold Dragon Oracle](gold-dragon-wizard.md) | 141 s | 17 s | Clear loss |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 146 s | 17 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 40 s | 18 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 47 s | 15 s | Clear loss: Edict of Invulnerability stops Tsunami and Swarm Feast, not the fire of Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 44 s | 28 s | Likely loss |

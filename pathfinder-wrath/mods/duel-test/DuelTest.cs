@@ -53,6 +53,7 @@ namespace DuelTest {
     public class Side {
         public string Name; public string Save; public string UnitId; public string GameId;
         public bool? Pets;                  // do the pets and clones of this side take part? Empty: as BringPets says
+        public string Ready, LastCast;      // for the order "prepare": the save without buffs to start from, and an ability to cast after the two buff buttons (its id), such as Incorporeal Form
         public bool HalfCircle;             // a Swarm: the bodies stand in a half circle around the enemy, out of each other's way
     }
 
@@ -115,7 +116,7 @@ namespace DuelTest {
             try {
                 WrathTacticsBridge.Install(harmony);
                 job = aHosts + bHosts > 0 ? Duel.Series(ReadConfig(), aHosts, bHosts) : Duel.AllTrials(ReadConfig());
-                UnityModManager.UI.Instance?.ToggleWindow(false);
+                if (UnityModManager.UI.Instance != null && UnityModManager.UI.Instance.Opened) UnityModManager.UI.Instance.ToggleWindow(false);
             } catch (Exception ex) { Duel.Log("start failed: " + ex); status = "start failed, see duels.log"; }
         }
 
@@ -124,7 +125,26 @@ namespace DuelTest {
             job = null; Duel.End(); Duel.CurrentTrial = null; status = why;
         }
 
+        // A series can be started without touching the game, so that the computer stays free for something else: write one word into order.txt in the
+        // mod's folder (prepare, trials, series, a, b or stop). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
+        static float nextLook;
+        static void LookForOrder() {
+            if (Time.realtimeSinceStartup < nextLook) return;
+            nextLook = Time.realtimeSinceStartup + 2f;
+            var file = Path.Combine(Entry.Path, "order.txt");
+            if (!File.Exists(file)) return;
+            string order;
+            try { order = File.ReadAllText(file).Trim().ToLowerInvariant(); File.Delete(file); } catch (IOException) { return; }   // still being written
+            Duel.Log($"order.txt: {order}, status {status}");
+            if (order == "stop") { Stop("stopped by order.txt"); return; }
+            if (job != null || Game.Instance?.CurrentlyLoadedArea == null) { Duel.Log("not started: " + (job != null ? "a series is running" : "no save is loaded")); return; }
+            Application.runInBackground = true;
+            if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
+            else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
+        }
+
         static void OnUpdate(UnityModManager.ModEntry e, float dt) {
+            LookForOrder();
             if (job == null) return;
             try {
                 if (!job.MoveNext()) { job = null; Duel.End(); status = "series finished"; return; }
@@ -174,6 +194,34 @@ namespace DuelTest {
                 calm = ready ? calm + 1 : 0;
                 yield return null;
             }
+        }
+
+        // The two saves with the buffs up, which every duel starts from: loads the ready save of each side, presses Important Buffs and Normal Buffs of Buff It 2 The Limit,
+        // casts the last ability and saves to a new slot. The names of the new files are in the log and belong into duel.json as Save.
+        public static IEnumerator Prepare(Config c) {
+            var buffs = AccessTools.TypeByName("BuffIt2TheLimit.GlobalBubbleBuffer"); var press = AccessTools.Method(buffs, "Execute"); var group = AccessTools.TypeByName("BuffIt2TheLimit.BuffGroup");
+            foreach (var side in new[] { c.A, c.B }.Where(x => !string.IsNullOrEmpty(x.Ready))) {
+                Log($"--- prepare {side.Name} from {side.Ready}");
+                foreach (var x in Load(FindSave(side.Ready), side.UnitId)) yield return "preparing " + side.Name + " - loading";
+                var me = Game.Instance.Player.MainCharacter.Value;
+                foreach (var (what, seconds) in new[] { ("wait", 2f), ("Important", 19f), ("Long", 12f), ("last", 4f) }) {
+                    if (what == "last") {
+                        var ability = side.LastCast == null ? null : me.Descriptor.Abilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == side.LastCast);
+                        if (ability == null) { if (side.LastCast != null) Log("ability not found: " + side.LastCast); continue; }
+                        me.Commands.Run(UnitUseAbility.CreateCastCommand(ability.Data, new Kingmaker.Utility.TargetWrapper(me)));
+                    } else if (what != "wait") press.Invoke(null, new[] { Enum.Parse(group, what) });
+                    for (float t = Now; Now - t < seconds;) { if (Game.Instance.IsPaused) Game.Instance.IsPaused = false; yield return $"preparing {side.Name} - {what} buffs, {Now - t:F0} s"; }
+                }
+                Game.Instance.IsPaused = true;
+                Log($"{me.CharacterName}: HP {me.HPLeft}, AC {me.Stats.AC.ModifiedValue}, saves {me.Stats.SaveFortitude.ModifiedValue}/{me.Stats.SaveReflex.ModifiedValue}/{me.Stats.SaveWill.ModifiedValue}, "
+                    + "buffs with an end: " + string.Join(", ", me.Buffs.Enumerable.Where(b => !b.IsPermanent && !b.Blueprint.IsHiddenInUI).Select(b => $"{b.Name} {b.TimeLeft.TotalSeconds:F0} s")));
+                var save = Game.Instance.SaveManager.CreateNewSave(side.Name + " buffed test"); bool done = false;
+                Game.Instance.SaveGame(save, () => done = true);
+                float began = Time.realtimeSinceStartup;
+                while (!done || LoadingProcess.Instance.IsLoadingInProcess) { if (Time.realtimeSinceStartup - began > 90) throw new Exception("saving took more than 90 seconds"); yield return "preparing " + side.Name + " - saving"; }
+                Log("saved as " + Path.GetFileNameWithoutExtension(save.FolderName));
+            }
+            Log("=== prepared");
         }
 
         public static Trial CurrentTrial;                              // the trial being played, null in a normal fight
@@ -255,10 +303,13 @@ namespace DuelTest {
             foreach (var u in HostTeam.Concat(Guests)) Recorder.State("start", u);
             float t0 = Now; Recorder.T0 = t0;
             Game.Instance.IsPaused = false;
+            int frames = Time.frameCount, behind = 0; float longest = 0;   // a slow or hidden game could change a fight, so the log says how it ran
             float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; bool looked = false;
             string result = null;
             while (result == null) {
                 yield return title + $" - {Now - t0:F0} s";
+                if (!Application.isFocused) behind++;
+                longest = Mathf.Max(longest, Time.unscaledDeltaTime);
                 if (Game.Instance.IsPaused) {                          // auto-pause options would stop the series
                     if (pausedAt < 0) pausedAt = Time.realtimeSinceStartup;
                     if (Time.realtimeSinceStartup - pausedAt > 1) { Game.Instance.IsPaused = false; pausedAt = -1; }
@@ -287,6 +338,8 @@ namespace DuelTest {
             float len = (hostDead >= 0 ? hostDead : guestDead >= 0 ? guestDead : Now) - t0;
             string standing(List<UnitEntityData> team) => team.Count == 1 ? "" : $", {team.Count(u => u.Descriptor.State.IsConscious)} of {team.Count} standing";
             Log($"--- RESULT fight {n}: winner {result} after {len:F1} s (host {host.Name}{standing(HostTeam)}, guest {guest.Name}{standing(Guests)})");
+            frames = Time.frameCount - frames;
+            Log($"{frames / Mathf.Max(0.1f, Time.realtimeSinceStartup - began):F0} frames a second, the longest took {longest:F2} s; {100 * behind / Mathf.Max(1, frames)}% of them behind another window");
             File.AppendAllText(Path.Combine(Main.Entry.Path, "results.csv"),
                 string.Join(",", DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"), host.Name, guest.Name, result, len.ToString("F1", CultureInfo.InvariantCulture),
                     Host.HPLeft, Guest.HPLeft) + "\n");

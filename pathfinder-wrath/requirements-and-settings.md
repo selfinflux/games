@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2 of 10, ahead of the [Gold Dragon Oracle](gold-dragon-wizard.md) with 7.9 and the [Angel](angel-oracle.md) with 7.1. The scores are calculated, except for the duel between him and the Angel: it was [played in the game](duel-score-sheet.md#the-duel-in-the-game) with the characters [Fan Lich](undead-sorcerer-fan-lich.md) and Fan Angel, and he won 19 of 20. The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 6.1 and 4.6 ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Gold Dragon Oracle](gold-dragon-wizard.md) with 8.6 of 10, ahead of the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2 and the [Angel](angel-oracle.md) with 6.8. The scores are calculated, except for two duels that were played in the game: [Fan Lich](undead-sorcerer-fan-lich.md) won 19 of 20 [against Fan Angel](duel-score-sheet.md#the-duel-in-the-game), and [Fan Dragon](gold-dragon-oracle-fan-dragon.md) won 20 of 20 [against Fan Lich](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game). The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 5.7 and 4.3 ([scores](duel-score-sheet.md)).
 - **Companions come after the build.** A solo duel counts no companions, so they never change the ranking. For the campaign the five for Fan Lich are on the [party page](lich-party.md).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
@@ -27,17 +27,18 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22. Only where real time cannot say who is first, because two orders fall into the same moment, the order of turn-based mode decides, never a lot (2026-12-24). One additional test was asked for by the owner on 2026-12-25: the duel between Fan Angel and Fan Lich, fought once more in turns ([result](duel-score-sheet.md#the-same-duel-in-turns)). It decides no score.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-25 there are these five and no others; when the setup changes, make a new one and say which save is the latest:
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-25 there are these six; when the setup changes, make a new one and say which save is the latest:
 
 | Save | File | Character |
 |---|---|---|
+| **"Fan Dragon READY Tidy Pack"** | `Manual_63` | The Gold Dragon Oracle, first place of the duels ([page](gold-dragon-oracle-fan-dragon.md#which-save-to-load)) |
 | **"Fan Lich PARTY READY"** | `Manual_59` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
 | **"Fan Lich SOLO READY"** | `Manual_58` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
 | **"Fan Angel READY Tidy Pack"** | `Manual_53` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
 | **"Fan Swarm READY Tidy Pack"** | `Manual_57` | The Sword Saint Swarm ([page](swarm-sword-saint-how-to-play.md#which-save-to-load)) |
 | **"Fan Diviner READY Tidy Pack"** | `Manual_56` | The Diviner Swarm ([page](swarm-diviner.md#which-save-to-load)) |
 
-- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves above replaced all others.
+- Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves of the other characters replaced all others. `Manual_60` to `Manual_62` (steps on the way to Fan Dragon), `Manual_64` and `Manual_65` ("buffed test", made by the [Duel Test](mods/duel-test/README.md) mod) are working copies and can go.
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Every tested character gets the whole setup:** gear, buff buttons, rules for automatic play, and a ready save (asked for the Angel on 2026-12-24).
@@ -69,9 +70,9 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 |---|---|---|---|
 | ToyBox | 1.7.36, the newest | Enabled | Adding items, up to the cap |
 | Buff It 2 The Limit | **1.22.3** (updated from 1.21.1). On 2026-12-24 the mod window offered a newer one; not installed | Enabled | The buff buttons before a fight |
-| Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) and his [companions](lich-party.md#in-a-fight), and [Fan Angel](angel-oracle-fan-angel.md#automatic-rules), by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
+| Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) and his [companions](lich-party.md#in-a-fight), [Fan Angel](angel-oracle-fan-angel.md#automatic-rules) and [Fan Dragon](gold-dragon-oracle-fan-dragon.md#automatic-rules), by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
-| Duel Test | 0.2.0, [written here](mods/duel-test/README.md) on 2026-12-24, with turn-based duels since 2026-12-25 (0.3.0 is in this repo, not installed) | Enabled; does nothing until a duel is started | Duels between two own characters. It can be removed at any time |
+| Duel Test | 0.4.0, [written here](mods/duel-test/README.md) on 2026-12-24, with turn-based duels and orders from a file since 2026-12-25 | Enabled; does nothing until a duel is started | Duels between two own characters. It can be removed at any time |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
 
@@ -81,7 +82,7 @@ After the update of Buff It 2 The Limit its files were compared with the downloa
 
 ## Character settings
 
-This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so are the third, [Fan Lich](undead-sorcerer-fan-lich.md), and the fourth, [Fan Angel](angel-oracle-fan-angel.md).
+This is the Sword Saint. The second character, Fan Diviner, is on [its own page](swarm-diviner.md#the-character), and so are the third, [Fan Lich](undead-sorcerer-fan-lich.md), the fourth, [Fan Angel](angel-oracle-fan-angel.md), and the fifth, [Fan Dragon](gold-dragon-oracle-fan-dragon.md).
 
 | Field | Value |
 |---|---|
