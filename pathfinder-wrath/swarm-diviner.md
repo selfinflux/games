@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
-It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 5.4 against 6.4, because it does worse against the Undead Sorcerer, the Angel and the Azata. It is not the strongest duel build of this repo: both Lich builds and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
+It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 4.6 against 6.1, because it does worse against the Undead Sorcerer, the Angel, the Gold Dragon and the Azata. It is not the strongest duel build of this repo: both Lich builds, the Gold Dragon and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.
 - **Not checked:** a duel against another player or another Swarm. That ranking is still a calculation.
@@ -226,7 +226,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 60 s | 30 s | Likely loss |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 158 s | 25 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | never | 23 s | Clear loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 21 s | 40 s | Likely win: ahead in every run, side by side in 89% |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 150 s | 39 s | Likely loss: the dragon is ahead in every run, without her return from death in 94% |
 | [Undying Azata](azata-paladin.md) | 24 s | 434 s | Likely win with a lawful weapon |
 | [Aeon Wizard](aeon-divination-wizard.md) | 15 s | 47 s | Clear win |
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 174 s | Clear win |
@@ -235,7 +235,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 - **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 61% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
 - **Against a Lich,** one Feast of Blood hits every body within 20 feet for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies about 30 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then it beats the Wizard in 92% of the runs.
 - **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and if his silence fails too, he is still ahead in 97% of the runs.
-- **Against the Gold Dragon** the rods matter. With only 1 plain spell a round from each body the duel is even (he wears the [Living Fortress](duel-score-sheet.md#living-fortress)).
+- **Against the Gold Dragon** the saves are the problem: 60 / 54 / 53, so Tsunami and Meteor Swarm deal half, and Dragon Pride and the [Living Fortress](duel-score-sheet.md#living-fortress) take most of the rest. When she falls, she comes back once.
 
 ## Still open
 

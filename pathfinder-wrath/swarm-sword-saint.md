@@ -2,7 +2,7 @@
 
 A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fourth with 6.4, level with the Gold Dragon: it beats the Azata, the Aeon and the Trickster, most likely the Gold Dragon as well, and loses to the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it had 5.0.
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 6.1: it beats the Azata, the Aeon and the Trickster, has a close duel with the Gold Dragon, and loses to the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it would have 4.6.
 
 **To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
@@ -271,7 +271,7 @@ These shares are estimates from the distances, not measured. The [score](duel-sc
 
 - **Before contact** send each body to its own place, three on each side of the line to the enemy. Do not select all six and walk: they arrive side by side.
 - **In the fight** move only a body that stands next to another one, or that is out of reach. Walking costs swings.
-- **Late clones cost swings:** if they need 3 seconds to reach their places, the Swarm is ahead of a Gold Dragon in 85% of the runs instead of 97%.
+- **Late clones cost swings:** if they need 3 seconds to reach their places, the Swarm is ahead of a Gold Dragon in 27% of the runs instead of 38%.
 
 ### Opening, real time with pause
 
@@ -302,7 +302,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. On
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 46 s | 25 s | Likely loss: ahead in 5% of the runs, in a whole circle in 13%, and in 25% if his Restore Undead failed |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 91 s | 25 s | Likely loss: it never wins a run, but would win 13% if Incorporeal Form did not halve its weapon damage (16% in a whole circle, 1% side by side). In the game it lost 6 of 6, and the form did halve every hit |
 | [Angel Oracle](angel-oracle.md) | 216 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 23% of the runs |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 20 s | 30 s | Likely win: ahead in 97% of the runs, with the smaller kit in 68%, side by side in 63% |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 46 s | 43 s | Close: ahead in 38% of the runs, in a whole circle in 58%, with the smaller kit in 18%, side by side in 3% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |
 | [Undying Azata](azata-paladin.md) | 17 s | 105 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 18 s | 40 s | Clear win |
@@ -310,7 +310,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. On
 
 - **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. In a half circle it catches one or two bodies, but one Feast empties a body and the next one after its Last Stand ends it, and he casts three in the first seconds. Spreading out gains 6 seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
 - **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells are bursts around her, so they pass it: they kill any body within 40 feet of her that fails a Will save. Attack from the full 50 feet.
-- **Gold Dragon.** Dragon Pride takes 10 hits, and 28 swings a round use it up in about 5 seconds. Side by side his storms empty the bodies within 23 seconds and the duel is close; in a half circle he needs 30. With Inspirational Leader he acts before two or three of the clones, so place them before contact and do not split targets.
+- **Gold Dragon.** Dragon Pride takes 10 hits, and 28 swings a round use it up in about 5 seconds. But she is an Enlightened Philosopher: she comes back 1 round after her death with full HP and a new Pride. Side by side her storms empty the bodies within 25 seconds and the duel is lost; in a half circle she needs 43. Place the clones before contact, as wide apart as the ground allows, and keep all bodies on her when she comes back. Without the return the Swarm would win 95%.
 - **Aeon.** Do not cluster inside one Zero State burst: it strips spell buffs, not class features, Swarm size or items. While Edict of Invulnerability is up, only force and energy damage counts.
 - **Trickster Sword Saint.** Trick Fate improves his rolls, not yours, and does not get him past your weapon protection; his Bane of Spirit or a Swarmbane Clasp would. The main's Cloth of Heavy Fortification negates 75% of his critical hits; there is only one copy, so the clones have none.
 

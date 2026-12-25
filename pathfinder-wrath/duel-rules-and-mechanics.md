@@ -3,9 +3,9 @@
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
 - [Undead Sorcerer / Lich](undead-sorcerer-lich.md), first place
-- [Oracle / Angel](angel-oracle.md), second place, and [her character in the test game](angel-oracle-fan-angel.md)
-- [Divination Wizard / Lich](lich-divination-wizard.md), third place
-- [Divination Wizard / Gold Dragon](gold-dragon-wizard.md) (outline)
+- [Oracle / Gold Dragon](gold-dragon-wizard.md), second place (outline)
+- [Oracle / Angel](angel-oracle.md), third place, and [her character in the test game](angel-oracle-fan-angel.md)
+- [Divination Wizard / Lich](lich-divination-wizard.md), fourth place
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
@@ -239,7 +239,7 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Swarm Diviner, main (measured) | 20 | +10 | +4 | — | +18 | +2 | +14 | +4 | +6 | **78** |
 | Swarm Sword Saint, main | 20 | — | — | +21 | +15 | +2 | +14 | +4 | — | **76** |
-| Gold Dragon Wizard | 20 | +10 | +4 | — | +8 | +2 | +14 | +8 (both) | +6 | **72** |
+| Gold Dragon, [Wizard version](gold-dragon-wizard.md#the-wizard-version) | 20 | +10 | +4 | — | +8 | +2 | +14 | +8 (both) | +6 | **72** |
 | Gold Dragon, [undead version](gold-dragon-wizard.md#the-undead-gold-dragon) | d20 | +1 | +4 | +16 | +9 | +2 | +14 | +8 (both) | +6 | **d20 + 60** |
 | Swarm clone with its +6 kit | 20 | — | — | +19 | +14 | +2 | +14 | — | — | **69** |
 | Lich, Divination Wizard | 20 | +10 | +4 | — | +7 | +2 | +14 | +4 | +6 | **67** |
@@ -247,13 +247,13 @@ In real time a total only decides the place in the [start order](#start-of-the-f
 | Swarm clone without items | 20 | — | — | +16 | +11 | +2 | +14 | — | — | **63** |
 | Aeon, no Perfect Form | 20 | +10 | +4 | — | +8 | +2 | +14 | +4 | — | **62** |
 | Trickster Sword Saint | 20 | — | — | +11 | +6 | +2 | +14 | +4 | — | **57** |
-| [Angel Oracle](angel-oracle.md) | best of 3 d20 | +6 (curse 4, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 44**, 49 with Night Flash in hand |
+| [Angel Oracle](angel-oracle.md), [Gold Dragon Oracle](gold-dragon-wizard.md) | best of 3 d20 | +6 (curse 4, Eaglesoul 2) | — | — | +8 | +2 | +14 | +8 (ring and helmet) | +6 | **best of 3 d20 + 44**, 49 for the Angel with Night Flash in hand |
 | Lich, Undead Sorcerer | d20 | — | — | — | +8 | +2 | +14 | — | — | **d20 + 24** |
 | Azata Paladin | d20 | — | — | — | +4 | — | — | — | — | **d20 + 4** |
 
 Measured in game on 2026-12-22 with the better kits and the Accord of Balance: Swarm Sword Saint 78, clones 73, 73, 72, 71 and 71; Swarm Diviner 78, clones 78, 78, 78, 81 and 81.
 
-**Inspirational Leader** is a mythic ability that anybody can take: +6 initiative and concentration at MR10 for allies within 50 feet, the owner included. It decides who acts first between the Lich and the Gold Dragon, so both guides have it, and the Angel's too. The Ring of Guiding Star (+4, two copies) stacks with Wind Breath.
+**Inspirational Leader** is a mythic ability that anybody can take: +6 initiative and concentration at MR10 for allies within 50 feet, the owner included. The guides of the Wizard Lich, the Gold Dragon and the Angel have it. The Ring of Guiding Star (+4, two copies) stacks with Wind Breath.
 
 The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 

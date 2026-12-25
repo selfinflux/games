@@ -296,7 +296,7 @@ Perfect Form (level-7 Aeon spell, 1 round per caster level) raises your lower ab
 | Wind Breath | +4 |
 | **Total** | **65** |
 
-Without Perfect Form, DEX 26 gives +8 and the total is **62**. Perfect Form must still be active when initiative is rolled, and it can be dispelled later. In real time only the place in the [start order](duel-rules-and-mechanics.md#start-of-the-fight) counts: he starts after both Swarms, the Gold Dragon and a Lich with Inspirational Leader, and before everybody else. With that pick himself he would pass the Lich, which changes no verdict.
+Without Perfect Form, DEX 26 gives +8 and the total is **62**. Perfect Form must still be active when initiative is rolled, and it can be dispelled later. In real time only the place in the [start order](duel-rules-and-mechanics.md#start-of-the-fight) counts: he starts after both Swarms and a Lich with Inspirational Leader, and before everybody else. With that pick himself he would pass the Lich, which changes no verdict.
 
 ## Combat plan
 
@@ -345,7 +345,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, no
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 82 s | 14 s | Clear loss |
 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 154 s | 17 s | Clear loss |
 | [Angel Oracle](angel-oracle.md) | 149 s | 16 s | Clear loss |
-| [Gold Dragon Wizard](gold-dragon-wizard.md) | 94 s | 18 s | Clear loss |
+| [Gold Dragon Oracle](gold-dragon-wizard.md) | 141 s | 17 s | Clear loss |
 | [Swarm Sword Saint](swarm-sword-saint.md), all six bodies | 40 s | 18 s | Clear loss |
 | [Divination Wizard Swarm](swarm-diviner.md), all six bodies | 47 s | 15 s | Clear loss: Edict of Invulnerability stops Tsunami and Swarm Feast, not the fire of Meteor Swarm |
 | [Undying Azata](azata-paladin.md) | 44 s | 28 s | Likely loss |
