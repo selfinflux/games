@@ -28,7 +28,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **What the first place rests on:** Deadly Magic. If it does not silence, the Angel is ahead of him in every run, the Gold Dragon in 78%, and she is first. In the game it did silence, in every duel. The phylactery comes next: without it the Gold Dragon is ahead in 86%.
 - **The margin between the first two rests on the duels in the game.** By the calculation alone their pair would be close, and he would have 8.2 and she 7.9. The Wizard Lich, the Gold Dragon and the Sword Saint Swarm lie within a quarter of a point; one duel judged differently changes their order.
 - **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it turns the close duel with the Gold Dragon into a likely win and gives the Sword Saint 6.4 instead of 5.0. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Azata.
-- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of nine Legends scores 6.6 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)).
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of nine Legends scores 6.6 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 8.9 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
@@ -370,6 +370,36 @@ So damage is not what he lacks but a life. Without the phylactery he would have 
 
 The commands are `node kill-clock.js 1500 guests` for all of them and, for one pair, for example `node kill-clock.js 1500 only=LegendOracleSharpshooter-Sorcerer`. The guests do not change the main table.
 
+### Can a weapon build reach the top?
+
+Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 6.4, and the best Legend has 6.6. Three things hold them back:
+
+- **Fewer actions.** A caster has a free, a quick and a standard spell every 6 seconds. With his rods the Sorcerer Lich deals about 1,100 in such a round: Feasts of Blood of 456, 313 and 342. A weapon build has one full attack. The four hits of the Trickster deal 310 to 350, if all of them land and none is critical.
+- **More ways to fail.** Feast of Blood asks for no attack roll and deals its full damage after a successful save. A weapon has to hit, Incorporeal Form halves the damage of an enchanted one, and almost every opponent is immune to critical hits.
+- **Fewer lives.** The Lich heals to full every 6 seconds with a free spell and comes back once through Your Phylactery. The Angel has Phoenix Gift and the return of her Final Revelation. Weapon builds have Last Stand like everybody, and what the Azata and the Trickster add has a cheap answer: a lawful weapon, and damage that asks for no roll.
+
+**More damage alone does not change that.** The switch `weapon=` multiplies every weapon hit of one build. With 3 times the damage, 1,500 runs a pair:
+
+| Build | Score | Rough score now | Rough score with 3 times the damage | Ahead of the Sorcerer Lich now | With 3 times the damage | Who still stops it |
+|---|---:|---:|---:|---:|---:|---|
+| [Swarm Sword Saint](swarm-sword-saint.md) | 6.4 | 5.7 | **8.2** | 0% | 68% | Angel (13%) |
+| Legend: Kinetic Sharpshooter 20 / Oracle 20 | 6.6 | 6.6 | 7.5 | 31% | 78% | Swarm (0%) |
+| Legend: Oracle 20 / Paladin 20, archer | 6.3 | 6.6 | 7.5 | 37% | 78% | Swarm (0%) |
+| Legend: Sword Saint 20 / Paladin 20 | 4.7 | 4.7 | 6.9 | 0% | 46% | Swarm (2%) |
+| Legend: Ranger 20 / Paladin 20, archer | 4.1 | 3.8 | 5.3 | 21% | 71% | Swarm (0%), Aeon (1%) |
+| [Undying Azata](azata-paladin.md) | 1.4 | 1.8 | 2.9 | 0% | 3% | All of the first five |
+| [Trickster Sword Saint](trickster-sword-saint.md) | 1.4 | 1.1 | 1.8 | 0% | 0% | All of the first five |
+
+The rough score leaves the check runs out: ahead in at least 95% of the runs gives a full point, in 75% three quarters, in more than 25% half a point, in more than 5% a quarter.
+
+- **Only the Swarm would draw level with the Sorcerer Lich.** Their duel would be close, so he would have 8.2 as well.
+- **The two Legends with Oracle 20 would beat him one on one, but never the Swarm:** half of their shots miss it.
+- **The path decides, not the class.** The same Sword Saint has 6.4 as a Swarm and 1.4 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and ordinary weapons do nothing to it.
+
+None of these pairs has been played in the game, and the inputs of the Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
+
+The command for one build is `node kill-clock.js 1500 only=Swarm weapon=Swarm:3`, for a Legend for example `node kill-clock.js 1500 only=LegendOraclePaladin weapon=LegendOraclePaladin:3`.
+
 ### Inputs
 
 | Build | HP and recovery | Damage | Protection |
@@ -451,6 +481,7 @@ Checked against the code, the data and the clock on 2026-12-22 and, wherever the
 | An opponent who is undead too | Feast of Blood does nothing. Two kinds exist: another Lich, whom the Sorcerer beats, and a Bloodseeker in Carrion Form. As an [Angel](angel-oracle.md#the-undead-angel) she beats both Liches (98% and 97%), as a [Gold Dragon](#the-undead-gold-dragon) he beats the Wizard (85%) and is even with the Sorcerer (43%): **real gap**, but it does not cost the first place |
 | An Angel who strikes first | Added on 2026-12-24, after a comparison of twelve Angels ([her page](angel-oracle.md)). She is ahead of the Sorcerer in 64% of the runs and behind the Wizard (31%). Without her return after death he would have 74%. That was close; [in the game](#the-duel-in-the-game) he won 19 of 20: **refuted** |
 | A Legend with Oracle 20 | Added on 2026-12-24. At most 37% one on one, and at most 25% against the Swarm: [behind him](#legends-and-the-kinetic-sharpshooter), holds |
+| A weapon build with more damage | Added on 2026-12-25. Even with 3 times its damage none passes him; the Swarm Sword Saint would draw level, at 8.2 each ([calculation](#can-a-weapon-build-reach-the-top)): holds |
 
 The first place over the field is not refuted. The claim that no living opponent is ahead of him is refuted by the Gold Dragon, a little (54%, calculated). The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). Whole duels have been played only [against the Angel](#the-duel-in-the-game). What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
 
@@ -483,6 +514,7 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-25, the duels in the game played again:** an audit found that the first 20 rested on a fault: neither of the two walked, although she can leave the reach of his Feasts. The arena, the equal treatment of host and guest and both sets of rules were corrected, and 20 new duels were played: he won 19 of 20, she won 1 ([what was seen](#the-duel-in-the-game), [what was wrong](mods/duel-test/README.md#dropped-duels)). The verdict stays likely for him, and so do all scores.
 - **2026-12-25, full gear for the Lich:** a haramaki in his empty armor slot (+4 AC, +4 on all saves) and ten more pieces on his skeleton ([gear](undead-sorcerer-fan-lich.md#gear)). The scores were not calculated again: he is first already. The haramaki would fit the Wizard Lich, the Aeon and the Trickster as well.
 - **2026-12-25, the same duel in turns:** the owner asked for it as an additional test. He won 35 of 40 and she won 5 ([what was seen](#the-same-duel-in-turns)). No score, verdict or place changes.
+- **2026-12-25, weapon builds with more damage:** the owner asked whether a weapon build can reach the top. Even with 3 times the damage none passes the Sorcerer Lich ([calculation](#can-a-weapon-build-reach-the-top)). No score changes.
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon 2.5 and Trickster 0.8.
 

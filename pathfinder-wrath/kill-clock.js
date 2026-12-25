@@ -68,6 +68,7 @@
 //                             no-boots          only the Azata and the Swarms can stop a knock-down (nobody else has Boots of Outbreak or Freedom of Movement):
 //                                               Tsunami knocks down, and a Lich opens with Domain of the Hungry Flesh
 //                             half-summons      summoned creatures deal half the damage
+//                             weapon=Swarm:3    every weapon hit of one build, a guest too, deals 3 times its damage (any build, any factor)
 //         about the armor     armor-multiplies  its 25% multiplies with Dragon Pride (37.5% of the damage is left) instead of adding up (25%)
 'use strict';
 const args = process.argv.slice(2);
@@ -77,6 +78,7 @@ const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor|swarm)
 const option = (name, otherwise) => +((args.find(a => a.startsWith(name + '=')) || '=' + otherwise).split('=')[1]);
 const ARMOR = new Set((args.find(a => a.startsWith('armor=')) || 'armor=Angel,Dragon,Carrion').slice(6).split(','));
 const STANCE = (args.find(a => a.startsWith('swarm=')) || 'swarm=half').slice(6);
+const [HEAVY, TIMES] = (args.find(a => a.startsWith('weapon=')) || 'weapon=:1').slice(7).split(':');
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
 
 // Seeded random numbers: the same command prints the same table, and every check of a pair starts from the same rolls
@@ -445,6 +447,7 @@ function duel(first, second) {
     const noCritical = target.noCritical || (target.incorporeal && type === 'physical');
     if (!noCritical && rnd() < critChance * (1 - (target.fortification || 0))) damage *= critTimes;
     if (bracers) force += between(10, 23);
+    if (me.build === HEAVY) { damage *= +TIMES; force *= +TIMES; }
     hurt(target, damage, { type, weapon: true, lawful, ignoresDR: bracers }, t);
     if (force) hurt(target, force, { type: 'force', weapon: true }, t);
   }
