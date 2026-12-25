@@ -71,7 +71,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | Buff It 2 The Limit | **1.22.3** (updated from 1.21.1). On 2026-12-24 the mod window offered a newer one; not installed | Enabled | The buff buttons before a fight |
 | Wrath Tactics | **1.43.1** (installed on 2026-12-24) | Enabled | Plays [Fan Lich](undead-sorcerer-fan-lich.md#automatic-play) and his [companions](lich-party.md#in-a-fight), and [Fan Angel](angel-oracle-fan-angel.md#automatic-rules), by rules. Version 1.40.0 was removed on 2026-12-22, because the Swarm does not need it |
 | Puzzle Skip | 1.2.1, the newest | Enabled | Skipping puzzles in the story |
-| Duel Test | 0.2.0, [written here](mods/duel-test/README.md) on 2026-12-24, with turn-based duels since 2026-12-25 | Enabled; does nothing until a duel is started | Duels between two own characters. It can be removed at any time |
+| Duel Test | 0.2.0, [written here](mods/duel-test/README.md) on 2026-12-24, with turn-based duels since 2026-12-25 (0.3.0 is in this repo, not installed) | Enabled; does nothing until a duel is started | Duels between two own characters. It can be removed at any time |
 | ~~Hansen Equipment Manager~~ | 0.2.0 | **Removed** to the Recycle Bin | It only put one saved gear profile on the Angel Oracle party (Hansen), and that save already wears it. It had no rules for this character |
 | ~~Hansen Runtime Equip Fix~~ | 0.1.0 | **Removed** to the Recycle Bin | It was already switched off and had been replaced by Hansen Equipment Manager |
 

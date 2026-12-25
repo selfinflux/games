@@ -2,7 +2,7 @@
 
 A small mod for *Pathfinder: Wrath of the Righteous – Enhanced Edition* that lets the main characters of two saves fight each other. Written on 2026-12-24 for [Fan Angel](../../angel-oracle-fan-angel.md) against [Fan Lich](../../undead-sorcerer-fan-lich.md), because no mod for a duel between two own characters was found.
 
-One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. In real time both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), [in turns](#turn-based-mode) each has a plan in the mod itself. Nobody presses a key.
+One of them is the **host**: the mod loads that save. The other is the **guest**: the mod takes the character out of the other save, with level, spells, gear and running buffs, and puts the character into the host's game as an enemy. In real time both are played by their own rules of [Wrath Tactics](../../mod-setup.md#wrath-tactics), [in turns](#turn-based-mode) each has a plan in the mod itself. Nobody presses a key. Since version 0.3.0 (2026-12-25) a [Swarm](#fan-swarm-against-fan-lich) can take part with all six bodies, in real time.
 
 **No save is changed.** Saving is blocked while a duel runs, and the last step loads the save named in `AfterSeries`.
 
@@ -16,6 +16,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 | [Turns](#in-turns) | 40 | **35** | 0 | **5** |
 
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
+
+A trial on the same day, which does not count for the ranking: Fan Swarm with all six bodies against Fan Lich, in real time. **Fan Lich won all 6** ([details](#fan-swarm-against-fan-lich)).
 
 ### In real time
 
@@ -107,6 +109,38 @@ The plans, the limit for a likely win (75%) and the number of duels were fixed b
 | 05:07, a first series | 3 | 2 | 0 | 1 | It was meant to count, but in duel 3 his Deadly Magic was used up, and the way that the game found to him ended at a gap in the ground. She ran to and fro there for 40 rounds. The fault was to her disadvantage, and neither plan had good rules for this end game |
 | 05:23 to 05:46, trials of that end game | 11 | 1 | 6 | 4 | He had no Deadly Magic from her return on (`"LichSpent"`). He won the one in which she was still silenced, she won the other six |
 
+### Fan Swarm against Fan Lich
+
+A trial on 2026-12-25 between 14:18 and 14:38, in real time: the [Swarm Sword Saint](../../swarm-sword-saint.md), the best weapon build of the ranking, with all six bodies against the first place. It had two questions: can he beat the Lich, and does Incorporeal Form really halve weapon damage? Four duels were planned, and 20 more only if they were close. They were not.
+
+| # | Begun at | Host | Winner | Length | His lowest HP of 452 | Bodies in Last Stand from | Feasts of Blood | Heals |
+|---:|---|---|---|---:|---|---|---:|---:|
+| 1 | 14:24 | Fan Swarm | Fan Lich | 30.9 s | 141 at 6.0 s | 6.0 to 14.0 s | 12 | 1 |
+| 2 | 14:27 | Fan Swarm | Fan Lich | 31.0 s | 177 at 5.8 s | 6.0 to 14.1 s | 12 | 1 |
+| 3 | 14:29 | Fan Swarm | Fan Lich | 36.6 s | 198 at 5.7 s | 6.0 to 20.7 s | 12 | 2 |
+| 4 | 14:32 | Fan Swarm | Fan Lich | 30.6 s | 208 at 5.9 s | 6.0 to 14.1 s | 12 | 1 |
+| 5 | 14:35 | Fan Lich | Fan Lich | 31.9 s | 224 at 12.1 s | 6.0 to 14.1 s | 12 | 1 |
+| 6 | 14:36 | Fan Lich | Fan Lich | 31.9 s | 168 at 5.8 s | 6.0 to 14.1 s | 12 | 1 |
+
+All six bodies were down in every duel, and he never went into Last Stand.
+
+- **Incorporeal Form halves weapon damage.** The combat log of the game says it for every hit: "(Multiplied by x0.5): Incorporeal". Indestructible Bones takes 10 more off, and Fiery Body makes him immune to the fire part. The 2d6 force damage of Arcane Weapon Enhancement is not halved. About 32 damage a hit gets through.
+- **Swarm Feast deals him nothing.** Every tick says "Immune: Incorporeal".
+- **The Swarm has 6 seconds.** It acts first, and the six bodies deal 302 to 389 damage before his first spell. He has 452 HP and 78 temporary HP.
+- **One Feast, one body.** Of the 72 Feasts of Blood 67 dealt 414 to 684 to a body with 408 to 428 HP, and 5 dealt about 200. Each one gives him temporary HP. In the half circle each one hit a single body. He casts three in 6 seconds; the second Feast on a body kills it once its Last Stand has run out.
+- **It took 31 to 37 seconds**, where the [kill clock](../../duel-score-sheet.md#kill-clock) says 25. The Swarm would need 91.
+
+These fights of the same trial do not count:
+
+| Begun at | Host | Winner | Why it does not count |
+|---|---|---|---|
+| 14:18 | Fan Swarm | **Fan Swarm**, 40.9 s, all six bodies standing | Fan Lich had the [better rules](#the-better-rules), which are made for one living spellcaster. He cast only 5 Feasts in 41 seconds, besides 5 heals, a Slow and a Sunburst. **Against several bodies he needs [other rules](#rules-against-several-bodies)** |
+| 14:19 | Fan Lich | Fan Lich, 18.1 s | Only the main body came along |
+| 14:26, 14:31 | Fan Lich | Fan Lich, 27.9 and 30.8 s | As guests the bodies had lost Arcane Weapon Enhancement, and in the first one the bonus of the Ring of Guiding Star as well: 23 to 24 damage a hit instead of 32 |
+| 14:21, 14:28, 14:34 | both | none | Stopped to correct these faults |
+
+Not tested: the rules that Fan Lich has in the game, a duel without Incorporeal Form, and a Swarm that moves.
+
 ### Dropped duels
 
 These are the dropped duels in real time; those in turns are [above](#in-turns). The first series was published here on 2026-12-24 at 18:47. An audit within the hour found that it rested on a fault. The duels below do not count. They are listed because they show how much depends on the rules: **with a silence that comes half a second late, or without Deadly Magic, the Angel wins.**
@@ -146,6 +180,15 @@ The rules in the game were written for fights against monsters, and both sides t
 | Fan Lich | In her second life he uses his standard action too: a Negative Eruption if she is beyond 10 m, a Feast of Blood if she is nearer. Before the second one he stops following her for a moment, and the distance shows whether she walks | While Deadly Magic was on, his standard action used to be idle, and 6 of 20 duels ended in a draw. Negative Eruption reaches 9 m around the place where she stood when he began, a Feast only 6 m, and she walks out of that. From less than about 11 m the Negative Eruption would silence him too. All spells are aimed at the ground, because Razmir's Mask turns back every spell aimed at her |
 | Fan Lich | A mark for himself: if his free spell is back 10 seconds after her return, he switches off "accept Inspired Rage", which does nothing without a Skald in the party. Then the second quick spell and the standard cast after it come earlier | His free spell comes back with the round of the fight, 11.5 seconds after her return, or 10 if she lived one spell longer in her first life, and no condition of Wrath Tactics shows which. The first spell after that is the free one, whatever it is: a standard cast begun too late takes the place of a Feast with 322 damage |
 | Fan Lich | While she comes back from death he goes more than 20 m away, in two parts, and returns when she can be hit | Next to her he would be hit by her first Storm, which kills him. In one go he ran into a hollow of the terrain 16.6 m from her, and died there |
+
+### Rules against several bodies
+
+For the [trial against Fan Swarm](#fan-swarm-against-fan-lich) both sides got rules of their own, again in memory only.
+
+| Side | Rules |
+|---|---|
+| Fan Swarm, each of the six bodies | Arcane Accuracy whenever the swift action is free, and full attacks on the nearest enemy. The bodies begin in a [half circle](../../swarm-sword-saint.md#where-the-bodies-stand) and hit him from there without a step |
+| Fan Lich | No Deadly Magic: weapons need no voice. Every free, swift and standard action is a Feast of Blood at the nearest body that is not in Last Stand, with Grandmaster's Rod or Greater Quicken Rod. Restore Undead below 50% HP. Negative Eruption when the slots for Feasts are used up. While all bodies are in Last Stand he heals, or casts a Feast for the temporary HP |
 
 ## Turn-based mode
 
@@ -211,6 +254,11 @@ The game treats an enemy differently from a character of the player. For the two
 | After a fight the game sends enemies back to where they stood when it began | The guest stays where he is, like the host |
 | Wrath Tactics reads the rules again at once when a command of the player's party ends, but not for an enemy | At once for both |
 | Two orders at the same moment: in real time the game and Wrath Tactics carry them out in the order of a list that has nothing to do with the builds | The order of turn-based mode: the higher initiative of this fight first, then the bonus, then Dexterity |
+| Since 0.3.0: Arcane Weapon Enhancement and other enhancements with a duration end by the clock of the other game | Moved to the time of the host's game |
+| Since 0.3.0: an item that helps "party members", such as the Ring of Guiding Star, helps the player's party, whoever wears it | It helps the team of the one who wears it |
+| Since 0.3.0: the size of a Swarm is read from the player's main character, so a guest would have size 0 | Its own size counts |
+| Since 0.3.0: auras such as Swarm Feast reach the enemy before both are in place | They begin with the fight |
+| Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
 
 Each character still hosts half of the fights, because small differences can remain.
 
@@ -222,8 +270,9 @@ Each character still hosts half of the fights, because small differences can rem
 - **Both walk.** She may run away and he may follow; how is part of [their rules](#the-better-rules) or [plans](#the-plans).
 - Both have all their buffs up: each fights from a save made right after the two buff buttons, and Fan Lich is in Incorporeal Form too. The saves of both series went to the Recycle Bin on 2026-12-25 with all other test saves; [step 3](#playing-a-duel) makes new ones.
 - Last Stand stands behind Phoenix Gift and Your Phylactery, as in both guides ([why](../../angel-oracle-fan-angel.md)). Loading a save shuffles that order, so the mod puts it right.
-- No pets: `BringPets` is off, so the Skeletal Marksman of Fan Lich does not take part.
-- Whoever lies on the ground for 18 seconds has lost. A return to life by an own ability within that time counts.
+- No pets: `BringPets` is off, so the Skeletal Marksman of Fan Lich does not take part. `"Pets"` sets it for one side alone: the game treats the clones of a Swarm as pets, so Fan Swarm has it on. A side has lost only when all its bodies are down.
+- With `"HalfCircle": true` the bodies of a Swarm begin in a half circle, turned to where the arena has most room: the main body at `DistanceMeters`, the clones 14.5 m away, with 8.7 m between neighbors.
+- Whoever lies on the ground for 18 seconds has lost (`DeadSeconds`; 6 in the trial with the Swarm, where nobody can come back). A return to life by an own ability within that time counts.
 
 ## Playing a duel
 
@@ -242,7 +291,9 @@ Each character still hosts half of the fights, because small differences can rem
 
 **For duels in turns** set `"TurnBased": true` and `"Pairs": 10` in `duel.json` before the game starts, or press Reload in the mod's window afterwards, and use the button Series. The files with rules are not used then. `"Speed"` can be 1 to 3. Three more switches are only for tests: `"AngelStays"` (she stands and drinks instead of running), `"LichHurries"` (he kills her as soon as he can) and `"LichSpent"` (no Deadly Magic from her return to life on).
 
-A fight takes about a minute and a half with loading, in turns about 2 minutes at speed 3. `duels.log` in the mod's folder has every spell, hit, save and buff, and once a round where both stand; `results.csv` has one line per fight. `node summarize-log.js duels.log` prints one line per fight, `node summarize-turns.js duels.log` does it for duels in turns.
+A fight takes about a minute and a half with loading, in turns about 2 minutes at speed 3. `duels.log` in the mod's folder has every spell, hit, save and buff, and once a round where both stand; `results.csv` has one line per fight. `node summarize-log.js duels.log` prints one line per fight, `node summarize-turns.js duels.log` does it for duels in turns, and `node summarize-swarm.js duels.log` for the Swarm.
+
+**For Fan Swarm against Fan Lich** copy [duel-swarm.json](duel-swarm.json) over `duel.json`, and [rules-swarm.json](rules-swarm.json) and [rules-lich-group.json](rules-lich-group.json) into the same folder. Make the two saves as in step 3 and use the button Trials. A Swarm cannot fight in turns: the plans are written for two fighters.
 
 The two files with the [better rules](#the-better-rules) are in this folder: [Fan Angel](rules-angel-better.json), [Fan Lich](rules-lich-better.json). Two scripts made them; they only read the rules in the game:
 
@@ -250,5 +301,14 @@ The two files with the [better rules](#the-better-rules) are in this folder: [Fa
 node make-better-angel-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-c5de300cb4ac42acbed715f7899fc231.json <game>/Mods/DuelTest/rules-angel-better.json
 node make-better-lich-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-5630ca76f8d642d0ae185d55b0ff4207.json <game>/Mods/DuelTest/rules-lich-better.json
 ```
+
+The rules against several bodies come from two more scripts. `party.json` is inside the save of Fan Swarm, which is a zip file:
+
+```
+node make-swarm-rules.js <party.json> <any rules file of Wrath Tactics> <game>/Mods/DuelTest/rules-swarm.json
+node make-lich-group-rules.js <game>/Mods/WrathTactics/UserSettings/tactics-5630ca76f8d642d0ae185d55b0ff4207.json <game>/Mods/DuelTest/rules-lich-group.json
+```
+
+The duels between Fan Angel and Fan Lich were played with version 0.2.0. They were not repeated with 0.3.0.
 
 To remove the mod, delete the folder `Mods\DuelTest`. It leaves nothing in a save.

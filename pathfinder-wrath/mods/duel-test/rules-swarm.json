@@ -1,0 +1,594 @@
+{
+  "GlobalRules": [],
+  "CharacterRules": {
+    "a300a739-3922-4d77-bbb2-f3e2e7fddf8e": [
+      {
+        "Id": "26fbdb83-675d-de7f-6e86-7c139b551a15",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "903b87f3-3b1c-11b2-8990-7010aaa542a2",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "60524a06-6d88-45bb-b47c-b71cc9cd18b8": [
+      {
+        "Id": "45e5c1f5-16f8-471b-948e-2e1f834f2033",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c54c1291-41ca-0083-a818-96ad3aacbfae",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "4caa28a1-f480-4b67-896b-b9828fec415f": [
+      {
+        "Id": "860ed338-a894-41a9-6a59-09084ae68126",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "5e9dc314-605b-579a-3bcc-63e0df232058",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "22786798-6b68-43f9-8f0e-c286fd6ba0cc": [
+      {
+        "Id": "1981c542-e4c7-c6f1-479f-fd0aabc57156",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "99628c68-a921-82bb-caad-2de74d0d7595",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "e57a863a-5bba-4002-942e-6bf20a34bf32": [
+      {
+        "Id": "382d1727-e88b-292c-c3ba-e1ee902cdee1",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "11e4d3ef-8522-8095-27b2-cfad57bab5e1",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "ed1360cf-287e-4876-b079-09d510e49161": [
+      {
+        "Id": "b6caa101-5b93-c0cd-d455-348d76a91228",
+        "Name": "Swift action free: Arcane Accuracy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "1b7fb8120390ca24c9da98ce87780b7f",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "6d050647-1629-d681-40bc-09cbc9b855dc",
+        "Name": "Full attack on the nearest enemy",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ]
+  },
+  "TacticsEnabled": {
+    "a300a739-3922-4d77-bbb2-f3e2e7fddf8e": true,
+    "60524a06-6d88-45bb-b47c-b71cc9cd18b8": true,
+    "4caa28a1-f480-4b67-896b-b9828fec415f": true,
+    "22786798-6b68-43f9-8f0e-c286fd6ba0cc": true,
+    "e57a863a-5bba-4002-942e-6bf20a34bf32": true,
+    "ed1360cf-287e-4876-b079-09d510e49161": true
+  },
+  "ShowPortraitToggles": true,
+  "TickIntervalSeconds": 0.5,
+  "OutOfCombatTickIntervalSeconds": 2,
+  "DebugLogging": false,
+  "RecentBuffGuids": []
+}

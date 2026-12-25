@@ -9,7 +9,7 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
 | Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), and [Fan Angel](angel-oracle-fan-angel.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
-| [Duel Test](mods/duel-test/README.md) | 0.2.0, written here on 2026-12-24, with turn-based duels since 2026-12-25 | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
+| [Duel Test](mods/duel-test/README.md) | 0.2.0, written here on 2026-12-24, with turn-based duels since 2026-12-25. Version 0.3.0, which can bring the six bodies of a Swarm, is in this repo and was installed only for its trial | Lets the characters of two saves fight each other by their rules | [Its page](mods/duel-test/README.md) |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
@@ -88,6 +88,8 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 - General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
 
 **Against a living caster who hits as hard as [Fan Angel](angel-oracle-fan-angel.md)** rules 1 and 2 are not the best: they heal him while Last Stand still protects him, and her next spell takes the HP away again. The [better rules](mods/duel-test/README.md#the-better-rules) of the duels wait for the end of Last Stand. They were made for that one opponent and are not in use in the game.
+
+**Against several strong bodies**, such as those of a Swarm, never use the rules made for that single opponent: with them he lost to [Fan Swarm](mods/duel-test/README.md#fan-swarm-against-fan-lich). With [rules for several bodies](mods/duel-test/README.md#rules-against-several-bodies) he won 6 of 6. The rules in the game were not tested against a Swarm.
 
 ### The rules of the companions
 
@@ -246,7 +248,7 @@ Copies of every settings file of the test game, made on 2026-12-24. Close the ga
 | [buff-it-2-fan-lich.json](mods/buff-it-2-fan-lich.json), [fan-angel](mods/buff-it-2-fan-angel.json), [swarm-sword-saint](mods/buff-it-2-swarm-sword-saint.json), [swarm-diviner](mods/buff-it-2-swarm-diviner.json) | The buff buttons | [Above](#buff-it-2-the-limit) |
 | [toybox-settings.xml](mods/toybox-settings.xml) | ToyBox, no cheat switched on | `Mods\0ToyBox0\Settings.xml` |
 | [toybox-key-bindings.json](mods/toybox-key-bindings.json) | Its keys | `Mods\0ToyBox0\UserSettings\bindings.json` |
-| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json) | The duels and the better rules used in them | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
+| [duel-test/duel.json](mods/duel-test/duel.json), [rules-angel-better.json](mods/duel-test/rules-angel-better.json), [rules-lich-better.json](mods/duel-test/rules-lich-better.json) | The duels and the better rules used in them. Not installed: [duel-swarm.json](mods/duel-test/duel-swarm.json), [rules-swarm.json](mods/duel-test/rules-swarm.json) and [rules-lich-group.json](mods/duel-test/rules-lich-group.json) for the trial with the Swarm | `Mods\DuelTest` ([its page](mods/duel-test/README.md)) |
 
 Puzzle Skip has no settings, and Unity Mod Manager runs with its defaults.
 

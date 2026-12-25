@@ -1,0 +1,768 @@
+{
+  "GlobalRules": [],
+  "CharacterRules": {
+    "cb3a486d-9a35-400a-ab64-9fa6705d22c9": [
+      {
+        "Id": "9719d48f-a450-db91-884f-ab06653c92a8",
+        "Name": "Low HP: Restore Undead, free",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 0,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "a9dbff7a630003d4eafa6c9dd203cb7e@L7",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "4254a7d4-059a-92fa-be1a-a873707f0f55",
+        "Name": "Low HP: Restore Undead + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 0,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "a9dbff7a630003d4eafa6c9dd203cb7e@L7",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "ba79d8df-54d6-44d8-5979-bdc1519fbc16",
+        "Name": "Low HP, level 7 used up: Negative Eruption",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 0,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5c377ad96e3fc4f4d9b74eba9d38f4f8@L9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "9b0626a1-1644-f3bc-81b2-9f38055ad2e7",
+        "Name": "Free: Feast 3 + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "3"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L7#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "539c4bda-b4aa-8bd8-98d0-a01e14fc991e",
+        "Name": "Free: Feast 2 + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L8#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d79d7e51-6d8c-d11e-962b-a0fa6e3bdf20",
+        "Name": "Swift: Feast 2 + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L8#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b0791962-d5c1-e9fe-9a88-e1799158f844",
+        "Name": "Standard: Feast 1 + Grandmaster's Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L7",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d37c94c7-2d97-60a2-8950-93c31c359650",
+        "Name": "Standard: Feast 2, level 7 used up",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L8#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c738c23a-fccb-84d2-cabf-fa2c2d1a0ed2",
+        "Name": "Feast slots used up: Negative Eruption",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5c377ad96e3fc4f4d9b74eba9d38f4f8@L9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "46bb7cc3-52f1-715e-6002-949d95998b29",
+        "Name": "All in Last Stand: heal",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 0,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "90",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 4,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 0,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "a9dbff7a630003d4eafa6c9dd203cb7e@L7",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "747a1e71-9fe9-ddb0-2f3f-623329f4bfc6",
+        "Name": "All in Last Stand: Feast for the temporary HP",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9617ec05fda0a9c4287aa8c7acdc9352",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "3"
+              },
+              {
+                "Subject": 4,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 0,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "edf6e91ca5a468849b8326bcc9c569b2@L7",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ]
+  },
+  "TacticsEnabled": {
+    "cb3a486d-9a35-400a-ab64-9fa6705d22c9": true
+  },
+  "ShowPortraitToggles": true,
+  "TickIntervalSeconds": 0.5,
+  "OutOfCombatTickIntervalSeconds": 2,
+  "DebugLogging": false,
+  "RecentBuffGuids": []
+}

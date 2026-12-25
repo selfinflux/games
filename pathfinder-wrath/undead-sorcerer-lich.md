@@ -304,14 +304,14 @@ Aim the area at a point on the ground so that it covers everybody; it hurts only
 
 ## Match-ups
 
-Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. Only the duel with the Angel has also been [played](duel-score-sheet.md#the-duel-in-the-game), and there the game counts.
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. The duel with the Angel has also been [played](duel-score-sheet.md#the-duel-in-the-game), and there the game counts. The one with the Sword Saint Swarm was [tried](duel-score-sheet.md#the-lich-against-the-two-swarms) in 6 duels.
 
 | Opponent | He needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 40 s | never | Clear win: 100% of the runs, and 98% without Incorporeal Form |
 | [Angel Oracle](angel-oracle.md) | 37 s | 32 s | **Likely for him:** he won 19 of 20 [duels in the game](duel-score-sheet.md#the-duel-in-the-game). The calculation has her ahead in 64% of the runs. Without the silence she wins every run |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 29 s | 25 s | Close: the dragon is ahead in 54% of the runs. Without the phylactery he would have 86%, without his [Living Fortress](duel-score-sheet.md#living-fortress) only 2% |
-| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 91 s | Likely win: every run, however its bodies stand (side by side 19 s), but 87% without Incorporeal Form |
+| [Swarm Sword Saint](swarm-sword-saint.md) (all six bodies) | 25 s | 91 s | Likely win: every run, however its bodies stand (side by side 19 s), but 87% without Incorporeal Form. He won 6 of 6 [trial duels in the game](duel-score-sheet.md#the-lich-against-the-two-swarms) |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 25 s | 158 s | Clear win, also if it prepares Sunburst for the undead and the silence fails as well (97%) |
 | [Undying Azata](azata-paladin.md) | 14 s | 113 s | Clear win with a lawful weapon, likely loss without one |
 | [Aeon Wizard](aeon-divination-wizard.md) | 17 s | 154 s | Clear win |
@@ -334,11 +334,11 @@ A side note; the duel decides this ranking. Feast of Blood ignores the high save
 
 ## Limits and open questions
 
-**Settled in game on 2026-12-22** ([results](undead-sorcerer-fan-lich.md#test-results)): Feast of Blood deals 456 with the rod also after a successful save and without a roll against spell resistance; the free and the quickened cast take metamagic feats without losing time; Restore Undead works as the mask's free spell; Deadly Magic silences without a save. **On 2026-12-24,** in the [duels with the Angel](duel-score-sheet.md#the-duel-in-the-game): Restore Undead fills him while his own Last Stand runs, Your Phylactery goes off before it ([order of the lives](duel-rules-and-mechanics.md#last-stand-and-death-effects)), and a silence lasts 1d3 rounds, not 1d3+1 as the game text says: 6, 12 and 18 seconds were measured. It goes on through the death and the return of the victim.
+**Settled in game on 2026-12-22** ([results](undead-sorcerer-fan-lich.md#test-results)): Feast of Blood deals 456 with the rod also after a successful save and without a roll against spell resistance; the free and the quickened cast take metamagic feats without losing time; Restore Undead works as the mask's free spell; Deadly Magic silences without a save. **On 2026-12-24,** in the [duels with the Angel](duel-score-sheet.md#the-duel-in-the-game): Restore Undead fills him while his own Last Stand runs, Your Phylactery goes off before it ([order of the lives](duel-rules-and-mechanics.md#last-stand-and-death-effects)), and a silence lasts 1d3 rounds, not 1d3+1 as the game text says: 6, 12 and 18 seconds were measured. It goes on through the death and the return of the victim. **On 2026-12-25,** in the [trial against the Swarm](mods/duel-test/README.md#fan-swarm-against-fan-lich): Incorporeal Form halves every weapon hit except its force damage, and Swarm Feast deals him nothing.
 
 **Still open:**
 
-1. **Incorporeal Form against Tsunami:** by the code no damage at all. Alone this decides nothing (98% against the Wizard without it). That the form halves the weapon damage of a Swarm Sword Saint matters more: 87% without it.
+1. **Incorporeal Form against Tsunami:** by the code no damage at all. Alone this decides nothing (98% against the Wizard without it).
 2. **Heighten Spell** on Restore Undead and Feast of Blood in slots of levels 8 to 10. By the code it goes up to level 10.
 
 Other limits:

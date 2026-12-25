@@ -295,12 +295,12 @@ These shares are estimates from the distances, not measured. The [score](duel-sc
 
 ### Matchups
 
-Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation, not played duels. The Swarm is down only when all six bodies are down.
+Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. Only the duel with the Undead Sorcerer has been [tried in the game](duel-score-sheet.md#the-lich-against-the-two-swarms): he won all 6. The Swarm is down only when all six bodies are down.
 
 | Opponent | The Swarm needs | The opponent needs | Verdict |
 |---|---:|---:|---|
 | [Divination Wizard / Lich](lich-divination-wizard.md) | 46 s | 25 s | Likely loss: ahead in 5% of the runs, in a whole circle in 13%, and in 25% if his Restore Undead failed |
-| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 91 s | 25 s | Likely loss: it never wins a run, but would win 13% if Incorporeal Form did not halve its weapon damage (16% in a whole circle, 1% side by side) |
+| [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | 91 s | 25 s | Likely loss: it never wins a run, but would win 13% if Incorporeal Form did not halve its weapon damage (16% in a whole circle, 1% side by side). In the game it lost 6 of 6, and the form did halve every hit |
 | [Angel Oracle](angel-oracle.md) | 216 s | 23 s | Likely loss, in every stance. If Magic Nullification stopped the Grandmaster's Rod too, it would be ahead in 23% of the runs |
 | [Gold Dragon Wizard](gold-dragon-wizard.md) | 20 s | 30 s | Likely win: ahead in 97% of the runs, with the smaller kit in 68%, side by side in 63% |
 | [Divination Wizard Swarm](swarm-diviner.md) (all six bodies) | 45 s | 18 s | Clear loss ([class comparison](swarm-class-comparison.md)) |

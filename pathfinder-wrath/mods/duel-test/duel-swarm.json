@@ -1,0 +1,39 @@
+{
+  "A": {
+    "Name": "Fan Swarm",
+    "Save": "Manual_NN_Fan_Swarm_buffed_test",
+    "UnitId": "a300a739-3922-4d77-bbb2-f3e2e7fddf8e",
+    "GameId": "79780339970444538bda1f8381a34737",
+    "Pets": true,
+    "HalfCircle": true
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Save": "Manual_NN_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207",
+    "Pets": false
+  },
+  "AfterSeries": "Manual_58_Fan_Lich_SOLO_READY",
+  "Pairs": 2,
+  "Arena": [
+    134.5,
+    60.1,
+    71.8
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 6,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "Six bodies against Fan Lich",
+      "RulesA": "rules-swarm.json",
+      "RulesB": "rules-lich-group.json",
+      "Pairs": 2
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Scores for a **duel of one player against one player, in real time with pause**, under the [duel rules](duel-rules-and-mechanics.md). This is the measure that decides which build is the strongest; boss fights are only a side note on the build pages. The two characters on the Swarm path are scored with the same sheet for comparison.
 
-A score answers one question: of the 7 duels against the other builds, how many should this build win? 10 means all of them. It is calculated from the game's rules and the guides' numbers. It is not a win rate. One pair has been [played in the game](#the-duel-in-the-game), and there the result of the game counts. The winner's main spells were tested in game against monsters on 2026-12-22 and work as calculated ([results](undead-sorcerer-fan-lich.md#test-results)). The Angel was built and tested on 2026-12-24, and the scores were redone with what the test showed ([results](angel-oracle-fan-angel.md#test-results)).
+A score answers one question: of the 7 duels against the other builds, how many should this build win? 10 means all of them. It is calculated from the game's rules and the guides' numbers. It is not a win rate. One pair has been [played in the game](#the-duel-in-the-game), and there the result of the game counts. A second one was only [tried](#the-lich-against-the-two-swarms), in 6 duels. The winner's main spells were tested in game against monsters on 2026-12-22 and work as calculated ([results](undead-sorcerer-fan-lich.md#test-results)). The Angel was built and tested on 2026-12-24, and the scores were redone with what the test showed ([results](angel-oracle-fan-angel.md#test-results)).
 
 ## Results
 
@@ -27,7 +27,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **One duel separates the two Lich builds:** their own. The Sorcerer beats the Wizard in 100% of the runs ([why](#the-duel-of-the-two-liches)): an open slot is the spell he needs, and in Incorporeal Form almost nothing the Wizard has prepared hurts him. Everything else comes out the same for both. The Sorcerer beats the Sword Saint Swarm in every run, however it stands, but without Incorporeal Form only in 87%, so that win counts as likely, like the Wizard's.
 - **What the first place rests on:** Deadly Magic. If it does not silence, the Angel is ahead of him in every run, the Gold Dragon in 78%, and she is first. In the game it did silence, in every duel. The phylactery comes next: without it the Gold Dragon is ahead in 86%.
 - **The margin between the first two rests on the duels in the game.** By the calculation alone their pair would be close, and he would have 8.2 and she 7.9. The Wizard Lich, the Gold Dragon and the Sword Saint Swarm lie within a quarter of a point; one duel judged differently changes their order.
-- **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it turns the close duel with the Gold Dragon into a likely win and gives the Sword Saint 6.4 instead of 5.0. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Azata.
+- **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it turns the close duel with the Gold Dragon into a likely win and gives the Sword Saint 6.4 instead of 5.0. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds: in a [trial in the game](#the-lich-against-the-two-swarms) he won all 6 duels. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Azata.
 - **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. The best of nine Legends scores 6.6 with generous inputs, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 8.9 and the first place. One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
@@ -56,7 +56,7 @@ Points that each build in the first column takes from the build at the top:
 | **Likely** | Ahead in at least 75% of the runs, but one of the other conditions fails | 0.75 and 0.25 |
 | **Close** | Anything less | 0.5 each |
 
-4. **A pair that has been played in the game gets its verdict from there:** at least 20 duels, half of them in the game of each side, both with the best automatic rules known, and the same limit of 75% wins for likely. A clear win needs a calculation that agrees. So far this is one pair, [Angel – Sorcerer Lich](#the-duel-in-the-game).
+4. **A pair that has been played in the game gets its verdict from there:** at least 20 duels, half of them in the game of each side, both with the best automatic rules known, and the same limit of 75% wins for likely. A clear win needs a calculation that agrees. So far this is one pair, [Angel – Sorcerer Lich](#the-duel-in-the-game). A shorter [trial](#the-lich-against-the-two-swarms), Sorcerer Lich – Sword Saint Swarm, leaves the verdict to the calculation.
 5. Score = points ÷ 7 × 10.
 
 ## Kill clock
@@ -140,7 +140,7 @@ The shares are estimates from the distances, not measured in game. Share of the 
 | **Score** | **5.0** | **6.4** | **6.4** | **5.4** | **5.4** | **6.1** |
 
 - **It decides the duel with the Gold Dragon.** 28 swings a round use Dragon Pride up in about 5 seconds, and his storms then hit two or three bodies instead of six.
-- **It does not beat the Sorcerer.** One Feast with the rod deals 684 to a body with about 415 HP, so he needs no groups: 25 seconds instead of 19, while the Swarm needs 91.
+- **It does not beat the Sorcerer.** One Feast with the rod deals 684 to a body with about 415 HP, so he needs no groups: 25 seconds instead of 19, while the Swarm needs 91. [In the game](#the-lich-against-the-two-swarms) each Feast hit a single body of the half circle, and he still won all 6 duels.
 - **Against the Angel it does not help.** Magic Nullification stops her Storms of Justice except the six under the Grandmaster's Rod, but not her Word spells, which are bursts around her. If it stopped the rods too, the Sword Saint would be ahead in 23% of the runs in a half circle and in 44% in a whole one.
 - **The bodies must be in place before contact.** If the clones attack 3 seconds late (`late-clones`), the Sword Saint is ahead of the Gold Dragon in 85% of the runs instead of 97%. No other duel changes.
 - **One simplification favors the dragon:** Dragon Storm covers 40 feet around him, and the bodies stand about 48 feet away. The clock does not count the steps he has to take first.
@@ -396,7 +396,7 @@ The rough score leaves the check runs out: ahead in at least 95% of the runs giv
 - **The two Legends with Oracle 20 would beat him one on one, but never the Swarm:** half of their shots miss it.
 - **The path decides, not the class.** The same Sword Saint has 6.4 as a Swarm and 1.4 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and ordinary weapons do nothing to it.
 
-None of these pairs has been played in the game, and the inputs of the Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
+Of these pairs only one has been tried in the game: [the Swarm against the Sorcerer Lich](#the-lich-against-the-two-swarms), with its real damage. He won all 6 duels, and Incorporeal Form did halve every weapon hit. The inputs of the Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
 
 The command for one build is `node kill-clock.js 1500 only=Swarm weapon=Swarm:3`, for a Legend for example `node kill-clock.js 1500 only=LegendOraclePaladin weapon=LegendOraclePaladin:3`.
 
@@ -481,13 +481,18 @@ Checked against the code, the data and the clock on 2026-12-22 and, wherever the
 | An opponent who is undead too | Feast of Blood does nothing. Two kinds exist: another Lich, whom the Sorcerer beats, and a Bloodseeker in Carrion Form. As an [Angel](angel-oracle.md#the-undead-angel) she beats both Liches (98% and 97%), as a [Gold Dragon](#the-undead-gold-dragon) he beats the Wizard (85%) and is even with the Sorcerer (43%): **real gap**, but it does not cost the first place |
 | An Angel who strikes first | Added on 2026-12-24, after a comparison of twelve Angels ([her page](angel-oracle.md)). She is ahead of the Sorcerer in 64% of the runs and behind the Wizard (31%). Without her return after death he would have 74%. That was close; [in the game](#the-duel-in-the-game) he won 19 of 20: **refuted** |
 | A Legend with Oracle 20 | Added on 2026-12-24. At most 37% one on one, and at most 25% against the Swarm: [behind him](#legends-and-the-kinetic-sharpshooter), holds |
-| A weapon build with more damage | Added on 2026-12-25. Even with 3 times its damage none passes him; the Swarm Sword Saint would draw level, at 8.2 each ([calculation](#can-a-weapon-build-reach-the-top)): holds |
+| A weapon build with more damage | Added on 2026-12-25. Even with 3 times its damage none passes him; the Swarm Sword Saint would draw level, at 8.2 each ([calculation](#can-a-weapon-build-reach-the-top)). In the game he won 6 of 6 against it ([trial](#the-lich-against-the-two-swarms)): holds |
 
-The first place over the field is not refuted. The claim that no living opponent is ahead of him is refuted by the Gold Dragon, a little (54%, calculated). The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). Whole duels have been played only [against the Angel](#the-duel-in-the-game). What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
+The first place over the field is not refuted. The claim that no living opponent is ahead of him is refuted by the Gold Dragon, a little (54%, calculated). The parts tested in game on 2026-12-22 hold: the damage of Feast of Blood after a successful save, its metamagic, Restore Undead as the free spell and the silence ([results](undead-sorcerer-fan-lich.md#test-results)). Whole duels have been played [against the Angel](#the-duel-in-the-game) and, as a trial, [against the Sword Saint Swarm](#the-lich-against-the-two-swarms). What is still open is on the [winner's page](undead-sorcerer-lich.md#limits-and-open-questions).
 
 ## The Lich against the two Swarms
 
 For information only: the question behind this sheet was the strongest build without the Swarm path.
+
+**Tried in the game on 2026-12-25:** Fan Swarm with all six bodies against Fan Lich, in real time, all buffs up, each the host at least twice. **Fan Lich won all 6 duels**, in 31 to 37 seconds, with none of the six bodies standing and without going into Last Stand himself ([every duel](mods/duel-test/README.md#fan-swarm-against-fan-lich)). What the calculation assumed was seen: Incorporeal Form halves every weapon hit, Swarm Feast deals him nothing, one Feast empties a body, and Last Stand gives each body 12 seconds more. His lowest HP was 141 of 452, just before his first spell.
+
+- **It changes no score.** A verdict from the game needs 20 duels, and this trial was agreed not to count. The pair stays likely for him, because without Incorporeal Form he has 87%.
+- **His rules decide it.** With the rules made for the Angel he lost the first fight, which does not count: they silence and wait where he should cast one Feast after the other. Against several bodies he needs [the other set](mods/duel-test/README.md#rules-against-several-bodies).
 
 - **For the Lich:** a Feast with the rod deals 684 to a body with about 415 HP. One brings it to Last Stand, the next one after 12 seconds ends it, and he casts three in the first 2 seconds. Side by side the bodies share every Feast and he needs 19 seconds; in a half circle each Feast catches one or two of them and he needs 25.
 - **For the Swarm:** it acts first and empties him within seconds, but he has Last Stand, a full heal, temporary HP from every Feast and the phylactery. That takes 91 seconds against the Sorcerer and 46 against the Wizard, who has no Incorporeal Form. Without it the Sorcerer would hold out 44 seconds and be ahead in 87% of the runs.
@@ -515,6 +520,7 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-25, full gear for the Lich:** a haramaki in his empty armor slot (+4 AC, +4 on all saves) and ten more pieces on his skeleton ([gear](undead-sorcerer-fan-lich.md#gear)). The scores were not calculated again: he is first already. The haramaki would fit the Wizard Lich, the Aeon and the Trickster as well.
 - **2026-12-25, the same duel in turns:** the owner asked for it as an additional test. He won 35 of 40 and she won 5 ([what was seen](#the-same-duel-in-turns)). No score, verdict or place changes.
 - **2026-12-25, weapon builds with more damage:** the owner asked whether a weapon build can reach the top. Even with 3 times the damage none passes the Sorcerer Lich ([calculation](#can-a-weapon-build-reach-the-top)). No score changes.
+- **2026-12-25, the Sword Saint Swarm tried in the game:** Fan Lich won 6 of 6 duels against all six bodies of Fan Swarm ([what was seen](#the-lich-against-the-two-swarms)). It was a trial, not a series. No score, verdict or place changes.
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon 2.5 and Trickster 0.8.
 
