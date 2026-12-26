@@ -73,6 +73,8 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 | 6 | Swarm Diviner, for comparison | 4.6 | 5.0 | 5.7 |
 | 7 | Trickster, Aeon, Azata | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 |
 
+**With a bow, against archers:** five classes were calculated on 2026-12-26, and the Oracle is the only one that beats the Liches, the Angel and the two throwers and archers that were built ([table](gold-dragon-wizard.md#who-carries-the-bow)).
+
 **Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). With the measured Trickster of 2026-12-26 the last column is 98 to 100% for every class. None of the other classes was built, and of her duels with the other builds only those with the Trickster were played: she won 19 of 20, he won 1.
 
 The comparison also found three mistakes in the numbers of the Wizard; they are corrected and listed on [the page of the build](gold-dragon-wizard.md#the-wizard-version).

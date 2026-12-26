@@ -352,6 +352,8 @@ Played: the Gold Dragon, 20 of 20 won, and Fan Lich, 6 of 6 lost. The rest is ca
 
 ### What could beat him
 
+**A Gold Dragon Oracle with a bow and about 20 more AC,** by calculation: he is ahead in 4% of the runs ([the bow](gold-dragon-wizard.md#the-bow-for-archers), not built).
+
 **More AC helps the Angel, not the Gold Dragon.** In the game 91% of his arrows hit AC 46 and 17% hit AC 70. Calculated on 2026-12-26 with more AC on one side, 1,500 runs a line, both in the Living Fortress:
 
 | Extra AC | He is ahead of the Angel (AC about 54) | He is ahead of the Gold Dragon (AC 46) |

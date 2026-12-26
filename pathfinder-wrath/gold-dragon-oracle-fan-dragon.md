@@ -281,6 +281,8 @@ Seen in the game on 2026-12-25, against monsters and against Fan Lich. In these 
 
 11 rules do this by themselves: [rules-dragon-archer.json](mods/duel-test/rules-dragon-archer.json), used in all 20 duels. They are for a living opponent with Evasion; against everybody else the [duel rules above](#the-rules-for-a-duel) are the right ones.
 
+**What would beat him, by calculation:** the same Oracle with a bow and more AC, 96% instead of 0% ([the bow](gold-dragon-wizard.md#the-bow-for-archers)). It needs other abilities and feats, so she would have to be built again.
+
 **Not seen:** a duel against a living spellcaster.
 
 **How she differs from the calculation of the guide:** more HP, saves and breath DC than the sums on paper, and a Dragon Storm that cannot be Bolstered. The [score sheet](duel-score-sheet.md#what-moved-from-the-first-version) was calculated again with these numbers.

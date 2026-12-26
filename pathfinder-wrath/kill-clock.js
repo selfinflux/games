@@ -14,7 +14,7 @@
 //        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
 //        angels prints the other ways to build an Angel (angel-oracle.md) against the whole field. only=AngelUndead-Sorcerer runs one of these pairs.
 //        dragon=oracle is the default: which class walks the Gold Dragon path. Also oracle-cha, wizard, wizard-dc, sorcerer, paladin, cleric, flamewarden, kineticist, any,
-//        deceiver-time, deceiver-mask, shadowcaster (classes-and-archetypes.md). The Wizard was the field's Gold Dragon until 2026-12-25.
+//        deceiver-time, deceiver-mask, shadowcaster (classes-and-archetypes.md), and with a bow against archers oracle-bow, flamewarden-bow, fighter-bow, zen-bow, paladin-bow (gold-dragon-wizard.md). The Wizard was the field's Gold Dragon until 2026-12-25.
 //        armor=none is the table without it. The Azata cannot wear it: her song needs Indomitable Life in the same slot.
 // Every side brings the cheap answers to the whole field, because the kit is fixed before the opponent is known: a lawful weapon
 // (second weapon set, a clone or the skeleton) against the Azata's song, Scrolls of Death Ward against a Lich.
@@ -64,6 +64,8 @@
 //                             no-reload         her Phoenix Gift goes off during her own Last Stand and is mostly wasted. That happens when it is cast before the fight and the game is not loaded again:
 //                                               buffs up, save, load that save puts the Phoenix Gift first, so that both lives count (seen in game on 2026-12-24)
 //                             no-war-sight      the Angel and the Gold Dragon roll one die for initiative instead of the best of three
+//                             no-guard          a Gold Dragon with a bow without Combat Expertise and Fighting Defensively; no-mythic-armor, no-shield-scroll: without Heavy Armor (Mythic), without the scroll
+//                             dragon-shoots     she shoots at everybody instead of only at archers and axe throwers
 //                             no-robe           an Angel without the Robe of Runes (+2 DC for 2 rounds and 1 slot back, twice)
 //                             no-night-flash    the Angel holds the Word weapons from the start against the Wizard Lich too
 //                             wind-breath       the Angel wears Wind Breath instead of the Heartstone of the Night Hag Queen: 4 more initiative, 3 less on spell DCs, 7 less AC
@@ -136,7 +138,17 @@ const PATH = () => ({ init: 38 + d20(), hp: 395, temp: 11, noNegative: true, noF
 const TOUGH = () => ({ hp: 535, sv: { F: 44, R: 38, W: 37 } }); // CON as the main ability
 const ARCANE = { images: 8, noCritical: true, arcane: true };
 const ORACLE = () => ({ init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), divine: true, rebirth: !CHECK.has('no-rebirth'), heals: CHECK.has('no-heals') ? 0 : 6, healing: CHECK.has('plain-heals') ? 150 : 225 });
+// A Gold Dragon with a bow: the path sets the base attack bonus of every class to 25. Two ways to fight, never both in one round: the breath, or 9 arrows (guest archers and axe throwers only; check dragon-shoots: everybody).
+// arrows: haste, Rapid Shot, Manyshot, Hasting Expanse, then the iterative attacks. bonus and damage: Divine Power, Greater Heroism, Righteous Might and Killing Pace with 20 ranks in Mobility, before Deadly Aim (7 to hit, 21 damage).
+// ac: before Living Fortress takes 7 off; in it are a scroll of Mage Shield, Heavy Armor (Mythic) with half the STR bonus and 10 from Combat Expertise and Fighting Defensively, which cost 11 to hit. lost: what a death takes from the attack.
+const NINE = [0, 0, 0, 0, 0, -5, -10, -15, -20];
+const shooter = (bonus, damage, changes, arrows = NINE) => ({ ...PATH(), divine: true, sees: true, echo: true, mights: 4, stormDC: 38, breathDC: 59, bow: { bonus: bonus - (CHECK.has('no-guard') ? 0 : 11), damage, arrows }, ...changes, ac: (changes.ac || 74) - (CHECK.has('no-guard') ? 10 : 0) - (CHECK.has('no-mythic-armor') ? 6 : 0) - (CHECK.has('no-shield-scroll') ? 4 : 0) });
 const DRAGONS = {
+  'oracle-bow': () => shooter(46, 46, { ...ORACLE(), init: 40 + best(3), hp: 536, temp: 32, sv: { F: 61, R: 59, W: 55 }, buffSaves: 12, stormDC: 40 }), // the built Oracle with other feats and the ring Hasting Expanse
+  'flamewarden-bow': () => shooter(62, 62, { hp: 535, sv: { F: 44, R: 38, W: 37 }, rebirth: !CHECK.has('no-rebirth'), half: true, buffSaves: 4 }), // Favored Enemy + 10 in it, Outsiders count for Aasimar
+  'fighter-bow': () => shooter(65, 58, { hp: 450, ac: 76, init: 48 + d20() }), // Mutation Warrior, DEX as the main ability
+  'zen-bow': () => shooter(58, 50, { hp: 400, ac: 79, bare: true, init: 40 + d20() }, [0, 0, 0, 0, 0, 0, -5, -10, -15, -20]), // Zen Archer: WIS to hit and to AC, no armor, so nothing of the Living Fortress
+  'paladin-bow': () => shooter(46, 50, { hp: 535, layOnHands: 18, sv: { F: 60, R: 53, W: 53 } }), // Divine Hunter
   oracle: () => ({ ...PATH(), ...ORACLE(), hp: 576, temp: 32, sv: { F: 66, R: 61, W: 57 }, buffSaves: 12, breathDC: 61 }), // Enlightened Philosopher, Battle mystery, CON as the main ability
   'oracle-cha': () => ({ ...PATH(), ...ORACLE(), heals: CHECK.has('no-heals') ? 0 : 7, sv: { F: 67, R: 68, W: 67 }, buffSaves: 19 }),
   wizard: () => ({ ...PATH(), ...ARCANE, init: 72, stormDC: 34, breathDC: 58, meteors: 4, meteorDC: 39 }), // Divination school
@@ -311,7 +323,7 @@ function save(u, kind, dc, t) {
 function die(u, t) {
   if (!u.rebirth) { u.dead = true; return; }
   // Oracle or Flamewarden: every buff is gone, so is the cooldown of Dragon Pride, because no buff can be put on a dead character
-  if (u.build === 'Dragon') { Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, pride: 0, prideAt: 0, stormBlessing: 0, might: 0, images: 0, burning: 0, ac: u.ac - 9 }); for (const k in u.sv) u.sv[k] -= u.buffSaves || 0; return; }
+  if (u.build === 'Dragon') { Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, pride: 0, prideAt: 0, stormBlessing: 0, might: 0, images: 0, burning: 0, ac: u.ac - (u.bow ? 13 : 9), echo: false, second: true }); for (const k in u.sv) u.sv[k] -= u.buffSaves || 0; return; }
   Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, phoenix: false, incorporeal: false, displaced: false });
   for (const s in u.sv) u.sv[s] -= 11; // Bestow Grace of the Champion
   // A Legend loses his spell and potion effects as well; a quarter of the damage is an estimate
@@ -402,7 +414,7 @@ function side(build) {
   if (CHECK.has('favored-class') && !['Swarm', 'Diviner'].includes(build)) main.hp += 20;
   if (ARMOR.has(OTHER_ANGELS[build] ? 'Angel' : build) && WEARING[build]) {
     const { ac = 0, saves = 0, fails = false } = WEARING[build];
-    Object.assign(main, { fortress: true, fails, ac: main.ac + ac });
+    if (!main.bare) Object.assign(main, { fortress: true, fails, ac: main.ac + ac });
     for (const s in main.sv) main.sv[s] += saves;
   }
   const bodies = [main];
@@ -506,7 +518,7 @@ function duel(first, second) {
   function strike(b, number) {
     const me = b.side, foe = me.foe, target = focus(foe);
     if (target.inPit > t || target.dead) return;
-    if (!ARCHERS.includes(me.build) && CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
+    if (!ARCHERS.includes(me.build) && !b.bow && CASTERS.includes(foe.build) && rnd() < (me.build === 'Swarm' ? NEAR.lost : 0.35) * foe.kiting) return; // swings lost to a caster that walks away
     if (target.images > 0 && !b.trueSeeing && rnd() < target.images / (target.images + 1)) { target.images--; return; }
     if (target.displaced && !b.trueSeeing && rnd() < 0.5) return;
     if (target.fog && rnd() < target.fog) return;
@@ -523,6 +535,13 @@ function duel(first, second) {
       const r = d20(), marked = target.ac - 6; // the aura of the halo and Guide the Faithful
       hit = r === 20 || (r !== 1 && r + (bow ? (smite ? 52 : 46) : smite ? 54 : 43) - off >= marked);
       damage = ((bow ? (smite ? 41 : 24) : smite ? 90 : 67) + ramp) * (target.undead ? 1.5 : 1); type = 'holy'; critChance = 0.2; critTimes = 2; lawful = LAWFUL;
+    } else if (b.bow) {
+      // the Gold Dragon with a bow. echo: a scroll of Echolocation, without it Winds of Vengeance stops half of the arrows
+      if (!b.echo && rnd() < 0.5) return;
+      const storm = b.stormBlessing > t ? 10 : 0, margin = b.bow.bonus + storm - (b.second ? 11 : 0) - target.ac, aim = margin > 5, r = d20();
+      hit = r === 20 || (r !== 1 && r + margin + b.bow.arrows[number - 1] - (aim ? 7 : 0) >= 0);
+      if (hit && target.swarm && !target.main && rnd() < 0.5) hit = false;
+      damage = (b.bow.damage + storm - (b.second ? 6 : 0) + (aim ? 21 : 0)) * (b.might > t ? 1.5 : 1) * (target.incorporeal ? 0.68 : 1); type = 'holy'; critChance = 0.1; critTimes = 3; lawful = LAWFUL;
     } else if (BOWS[me.build]) {
       // Attack bonus and damage read in game. Deadly Aim is off while too many arrows would miss (a rule of Wrath Tactics does the same). Against an incorporeal target 2 thirds of the damage are left.
       const bow = BOWS[me.build], favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? 2 : 0) - target.ac, aim = margin > (bow.aimAbove || 5), off = bow.offDamage && number > bow.arrows.length - 3, r = d20();
@@ -954,6 +973,7 @@ function duel(first, second) {
     Carrion(b) { act.Dragon(b); },
     Dragon(b) {
       const me = b.side, boost = b.might > t ? 1.5 : 1, x = focus(me.foe);
+      if (b.bow && (CHECK.has('dragon-shoots') || BOWS[me.foe.build])) { act.bowDragon(b, boost, x); return; }
       if (b.cast && t >= b.cast) { b.cast = 0; area(me, 342, 171, 'R', b.breathDC || 58, 'holy', 0, { boost, breath: true }); }
       drink(b);
       finish(b, x);
@@ -978,6 +998,31 @@ function duel(first, second) {
       if (b.blast && t >= b.swift && b.storms <= 0) { b.swift = t + 6; area(me, 240, 120, 'R', 40, 'holy', 20, { breath: false }); } // a quickened blast on the ground, supernatural
       if (t >= b.swift && !(b.silenced > t)) { b.swift = t + 6; b.might = t + 6; } // Dragon Might is a spell
       if (t >= b.standard && !b.cast && !allGuarded(me.foe, 2)) { b.standard = t + 6; b.cast = t + 2; }
+    },
+    // The free spell of the mask: Dragon Storm for its blessing (+ 10 to hit, on damage and saves), Dragon Pride, Heal, Fire Storm. The swift action: Dragon Might for the arrows, otherwise a quickened Heal
+    bowDragon(b, boost, x) {
+      const me = b.side;
+      drink(b);
+      finish(b, x);
+      if (t >= b.free && !(b.silenced > t)) {
+        b.free = t + 6;
+        if (!(b.stormBlessing > t) && b.storms > 0) { b.storms--; b.stormBlessing = t + 60; area(me, 780 * boost, 390 * boost, 'R', b.stormDC, 'holy', 40); }
+        else if (b.pride <= 0 && b.prides > 0 && t >= (b.prideAt || 0) && !CHECK.has('no-pride')) { b.prides--; b.pride = 10; }
+        else if (b.heals > 0 && b.hp < 0.6 * b.max) { b.heals--; b.hp = Math.min(b.max, b.hp + b.healing); }
+        else if (b.fires > 0) { b.fires--; area(me, 390 * boost, 195 * boost, 'R', b.stormDC - 3, 'holy', 40); }
+        else b.free = t;
+      }
+      if (t >= b.standard) {
+        b.standard = t + 6;
+        if (!b.echo) b.echo = true; // back from death: the scroll again
+        else {
+          if (t >= b.swift && b.mights > 0 && !(b.silenced > t) && !allGuarded(me.foe, 3)) { b.mights--; b.swift = t + 6; b.might = t + 6; }
+          for (let i = 1; i <= b.bow.arrows.length - (b.second ? 1 : 0); i++) b.queue.push([t + i * 0.25, i]);
+          b.round++;
+        }
+      }
+      if (b.layOnHands > 0 && t >= b.swift && b.hp < 0.6 * b.max) { b.layOnHands--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + 90); }
+      if (b.heals > 0 && b.rods > 0 && t >= b.swift && !(b.silenced > t) && b.hp < 0.45 * b.max) { b.heals--; b.rods--; b.swift = t + 6; b.hp = Math.min(b.max, b.hp + b.healing); }
     },
     Aeon(b) {
       const me = b.side, foe = me.foe, target = focus(foe), melee = MELEE.includes(foe.build), physical = melee || foe.build === 'Diviner';
