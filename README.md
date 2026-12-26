@@ -8,7 +8,9 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **The build that beats the first place one on one:** [Fan Legend](pathfinder-wrath/legend-archer-fan-legend.md), a Legend archer (Paladin 20 / Oracle 20), won 20 of 20 duels against Fan Dragon in the game. Against the whole field he scores 6.3 by calculation, because he never beats the Swarm, and Fan Lich won all 6 trial duels against him.
 
-**The newest character:** [Fan Axe](pathfinder-wrath/legend-axe-thrower-fan-axe.md), a Legend with Sword Saint 20 and Inquisitor (Sacred Huntsmaster) 20 who throws the Throwing Axe of Silence, built on 2026-12-26. **He is the first weapon build that wins duels against Fan Lich in the game:** 12 of 20 trials, 8 of 10 against one set of rules and 4 of 10 against the better one. He scores 5.9, place 10 in the [ranking of all builds](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds), and has not met Fan Angel yet.
+**The newest character:** [Fan Bow Dragon](pathfinder-wrath/gold-dragon-oracle-fan-bow-dragon.md), the Gold Dragon Oracle with a longbow, built on 2026-12-26. She breathes at undead and shoots at the living, and won all 8 trial duels, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe. By calculation she scores 8.2, like Fan Dragon, and also beats the archer who beats Fan Dragon.
+
+**The axe thrower:** [Fan Axe](pathfinder-wrath/legend-axe-thrower-fan-axe.md), a Legend with Sword Saint 20 and Inquisitor (Sacred Huntsmaster) 20 who throws the Throwing Axe of Silence, built on 2026-12-26. **He is the first weapon build that wins duels against Fan Lich in the game:** 12 of 20 trials, 8 of 10 against one set of rules and 4 of 10 against the better one. He scores 5.9, place 10 in the [ranking of all builds](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds), and has not met Fan Angel yet.
 
 **Built the same day:** [Fan Trickster](pathfinder-wrath/trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, built and played in the game on 2026-12-26. Against Fan Dragon he won 1 of 20 duels, against Fan Angel and Fan Lich none of 22 trials.
 

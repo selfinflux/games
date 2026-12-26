@@ -23,6 +23,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 
 Trials on the same day, which do not count for the ranking: [Fan Axe](../../legend-axe-thrower-fan-axe.md), a Legend who throws the Throwing Axe of Silence, against Fan Lich in [real time](#fan-axe-against-fan-lich): 20 duels, **Fan Axe won 12**, Fan Lich 8.
 
+[Fan Bow Dragon](../../gold-dragon-oracle-fan-bow-dragon.md), a Gold Dragon Oracle with a longbow, in the evening of 2026-12-26: 8 trials, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe, **she won all 8** ([details](../../gold-dragon-oracle-fan-bow-dragon.md#test-results)).
+
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
 
 A trial on the same day, which does not count for the ranking: Fan Swarm with all six bodies against Fan Lich, in real time. **Fan Lich won all 6** ([details](#fan-swarm-against-fan-lich)).
@@ -541,7 +543,7 @@ Measured with `look` on 2026-12-26. The mean is the distance to the walls over a
 
 ## Playing a duel
 
-1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it. It takes the four source files `DuelTest.cs`, `Hunts.cs`, `Turns.cs` and `Ground.cs`.
+1. Compile: set the two paths in `build.ps1` to your game folder and C# compiler, then run it. It takes the six source files `DuelTest.cs`, `Hunts.cs`, `Turns.cs`, `Ground.cs`, `Gear.cs` and `Sheet.cs`.
 2. Copy `DuelTest.dll`, `Info.json`, `duel.json` and the two files with the better rules to a new folder `DuelTest` in the `Mods` folder of the game. Unity Mod Manager and Wrath Tactics have to be installed.
 3. Make a save of each character with the buffs up: load the ready save, press Important Buffs and Normal Buffs, for Fan Lich Incorporeal Form as well (slot 14 of the action bar), and save to a new slot at once. Then write the two saves into `duel.json`, where `NN` stands now: the file name of the save, the id of the character (`UniqueId` in `party.json` inside the save) and the id of the playthrough (the number in the name of the rules file, `tactics-….json`). `Arena` is the middle between the two at the start; it has to lie in the area of both saves. With `"Survey": true` the first fight writes the most open places of the area into `duels.log`.
 4. Start the game, load any save, press `Ctrl+F10` and open the options of Duel Test:
@@ -590,6 +592,12 @@ node make-legend-rules.js <game>/Mods/DuelTest/rules-legend.json
 node make-dragon-archer-rules.js <game>/Mods/DuelTest/rules-dragon-archer.json
 ```
 
+**For Fan Bow Dragon** copy [duel-dragon-bow.json](duel-dragon-bow.json) over `duel.json`, and [rules-dragon-bow.json](rules-dragon-bow.json) and the rules of the opponent into the same folder. Her gear for the order `equip` is [gear-dragon-bow.json](gear-dragon-bow.json). `node summarize-dragon-bow.js duels.log 0 "Fan Lich"` prints one line per duel against the named opponent. The rules come from a script, with `bow` she never breathes:
+
+```
+node make-dragon-bow-rules.js <game>/Mods/DuelTest/rules-dragon-bow.json [bow]
+```
+
 **For Fan Legend against Fan Lich** copy [duel-legend-lich.json](duel-legend-lich.json) over `duel.json`, and [rules-legend.json](rules-legend.json), [rules-lich-dragon.json](rules-lich-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. For this fight put Holy instead of Brilliant Energy on his bow. The order `trials` starts the pairs.
 
 ### Orders from a file
@@ -608,7 +616,8 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 | `enter 2` | Since 0.6.0: goes through exit 2 when it is within 6 m |
 | `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |
 | `rest` | Since 0.6.0: the rest the game uses where the story gives one. Spells and daily uses come back; the log shows them before and after |
-| `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY" |
+| `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY". Since 0.9.0 it first switches every rod off: the game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs |
+| `sheet` | Since 0.9.0: writes the character sheet of the main character into the log as it is at that moment, buffs included: HP, AC, saves, abilities, skills, attack bonus and damage of the weapon in hand, DCs of the breath and of the spells of level 6 and up, caster level, concentration, buffs. `prepare` does the same with all buffs up. It only reads |
 | `look` | Since 0.8.0: visits the areas listed under `Look` in `duel.json`, writes into the log the place with the most room (the distance to the nearest wall and the mean over 24 directions), saves a picture and loads the save in `AfterSeries` again |
 | `reload` | Since 0.5.0: Unity Mod Manager loads the mod again after it was compiled |
 | `stop` | Ends the series |

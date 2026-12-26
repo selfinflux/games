@@ -147,6 +147,7 @@ namespace DuelTest {
             Application.runInBackground = true;
             if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
             if (order == "rest") { Walk.Rest(); return; }
+            if (order == "sheet") { Sheet.Write(Game.Instance.Player.MainCharacter.Value); return; }
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }
             if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
@@ -216,6 +217,9 @@ namespace DuelTest {
         // "ready": the character as it stands goes into a new save, with the game's own AI off, so that only the rules play it
         public static IEnumerator Ready() {
             var me = Game.Instance.Player.MainCharacter.Value; me.IsAIEnabled = false; Game.Instance.IsPaused = true;
+            // The game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs.
+            foreach (var a in me.ActivatableAbilities.RawFacts.Where(a => a.IsOn && a.Blueprint.name.Contains("Rod"))) { a.IsOn = false; Log("switched off: " + a.Name); }
+            for (int i = 0; i < 10; i++) yield return "ready - rods off";
             foreach (var x in SaveAs(me.CharacterName + " READY")) yield return "ready - saving";
             Log("=== ready: " + me.CharacterName);
         }
@@ -236,6 +240,7 @@ namespace DuelTest {
                 Game.Instance.IsPaused = true;
                 Log($"{me.CharacterName}: HP {me.HPLeft}, AC {me.Stats.AC.ModifiedValue}, saves {me.Stats.SaveFortitude.ModifiedValue}/{me.Stats.SaveReflex.ModifiedValue}/{me.Stats.SaveWill.ModifiedValue}, "
                     + "buffs with an end: " + string.Join(", ", me.Buffs.Enumerable.Where(b => !b.IsPermanent && !b.Blueprint.IsHiddenInUI).Select(b => $"{b.Name} {b.TimeLeft.TotalSeconds:F0} s")));
+                Sheet.Write(me);
                 foreach (var x in SaveAs(side.Name + " buffed test")) yield return "preparing " + side.Name + " - saving";
             }
             Log("=== prepared");

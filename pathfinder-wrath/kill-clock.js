@@ -65,7 +65,7 @@
 //                                               buffs up, save, load that save puts the Phoenix Gift first, so that both lives count (seen in game on 2026-12-24)
 //                             no-war-sight      the Angel and the Gold Dragon roll one die for initiative instead of the best of three
 //                             no-guard          a Gold Dragon with a bow without Combat Expertise and Fighting Defensively; no-mythic-armor, no-shield-scroll: without Heavy Armor (Mythic), without the scroll
-//                             dragon-shoots     she shoots at everybody instead of only at archers and axe throwers
+//                             dragon-shoots     she shoots at everybody instead of only at archers and axe throwers; dragon-breathes: she never shoots
 //                             no-robe           an Angel without the Robe of Runes (+2 DC for 2 rounds and 1 slot back, twice)
 //                             no-night-flash    the Angel holds the Word weapons from the start against the Wizard Lich too
 //                             wind-breath       the Angel wears Wind Breath instead of the Heartstone of the Night Hag Queen: 4 more initiative, 3 less on spell DCs, 7 less AC
@@ -138,13 +138,13 @@ const PATH = () => ({ init: 38 + d20(), hp: 395, temp: 11, noNegative: true, noF
 const TOUGH = () => ({ hp: 535, sv: { F: 44, R: 38, W: 37 } }); // CON as the main ability
 const ARCANE = { images: 8, noCritical: true, arcane: true };
 const ORACLE = () => ({ init: 44 + best(CHECK.has('no-war-sight') ? 1 : 3), divine: true, rebirth: !CHECK.has('no-rebirth'), heals: CHECK.has('no-heals') ? 0 : 6, healing: CHECK.has('plain-heals') ? 150 : 225 });
-// A Gold Dragon with a bow: the path sets the base attack bonus of every class to 25. Two ways to fight, never both in one round: the breath, or 9 arrows (guest archers and axe throwers only; check dragon-shoots: everybody).
+// A Gold Dragon with a bow: the path sets the base attack bonus of every class to 25. Two ways to fight, never both in one round: the breath, or 9 arrows (guest archers and axe throwers with less than 58 AC, above that the arrows miss; checks dragon-shoots: everybody, dragon-breathes: nobody).
 // arrows: haste, Rapid Shot, Manyshot, Hasting Expanse, then the iterative attacks. bonus and damage: Divine Power, Greater Heroism, Righteous Might and Killing Pace with 20 ranks in Mobility, before Deadly Aim (7 to hit, 21 damage).
-// ac: before Living Fortress takes 7 off; in it are a scroll of Mage Shield, Heavy Armor (Mythic) with half the STR bonus and 10 from Combat Expertise and Fighting Defensively, which cost 11 to hit. lost: what a death takes from the attack.
+// ac: before Living Fortress takes 7 off; in it are a scroll of Mage Shield, Heavy Armor (Mythic) with half the STR bonus and 10 from Combat Expertise and Fighting Defensively. Only the second costs her something, 4 to hit: Combat Expertise lowers every attack but the ranged ones (`CombatExpertiseBuff`, seen in game on 2026-12-26). lost: what a death takes from the attack.
 const NINE = [0, 0, 0, 0, 0, -5, -10, -15, -20];
-const shooter = (bonus, damage, changes, arrows = NINE) => ({ ...PATH(), divine: true, sees: true, echo: true, mights: 4, stormDC: 38, breathDC: 59, bow: { bonus: bonus - (CHECK.has('no-guard') ? 0 : 11), damage, arrows }, ...changes, ac: (changes.ac || 74) - (CHECK.has('no-guard') ? 10 : 0) - (CHECK.has('no-mythic-armor') ? 6 : 0) - (CHECK.has('no-shield-scroll') ? 4 : 0) });
+const shooter = (bonus, damage, changes, arrows = NINE) => ({ ...PATH(), divine: true, sees: true, echo: true, mights: 4, stormDC: 38, breathDC: 59, bow: { bonus: bonus - (CHECK.has('no-guard') ? 0 : 4), damage, arrows }, ...changes, ac: (changes.ac || 74) - (CHECK.has('no-guard') ? 10 : 0) - (CHECK.has('no-mythic-armor') ? 6 : 0) - (CHECK.has('no-shield-scroll') ? 4 : 0) });
 const DRAGONS = {
-  'oracle-bow': () => shooter(46, 46, { ...ORACLE(), init: 40 + best(3), hp: 536, temp: 32, sv: { F: 61, R: 59, W: 55 }, buffSaves: 12, stormDC: 40 }), // the built Oracle with other feats and the ring Hasting Expanse
+  'oracle-bow': () => shooter(46, 46, { ...ORACLE(), init: 40 + best(3), hp: 576, temp: 32, sv: { F: 66, R: 59, W: 57 }, ac: 75, buffSaves: 12, stormDC: 40, breathDC: 61 }), // built and read in game on 2026-12-26 (gold-dragon-oracle-fan-bow-dragon.md), less the Accord of Balance and the favored class; Cautious Fighter instead of Dodge
   'flamewarden-bow': () => shooter(62, 62, { hp: 535, sv: { F: 44, R: 38, W: 37 }, rebirth: !CHECK.has('no-rebirth'), half: true, buffSaves: 4 }), // Favored Enemy + 10 in it, Outsiders count for Aasimar
   'fighter-bow': () => shooter(65, 58, { hp: 450, ac: 76, init: 48 + d20() }), // Mutation Warrior, DEX as the main ability
   'zen-bow': () => shooter(58, 50, { hp: 400, ac: 79, bare: true, init: 40 + d20() }, [0, 0, 0, 0, 0, 0, -5, -10, -15, -20]), // Zen Archer: WIS to hit and to AC, no armor, so nothing of the Living Fortress
@@ -973,7 +973,7 @@ function duel(first, second) {
     Carrion(b) { act.Dragon(b); },
     Dragon(b) {
       const me = b.side, boost = b.might > t ? 1.5 : 1, x = focus(me.foe);
-      if (b.bow && (CHECK.has('dragon-shoots') || BOWS[me.foe.build])) { act.bowDragon(b, boost, x); return; }
+      if (b.bow && !CHECK.has('dragon-breathes') && (CHECK.has('dragon-shoots') || (BOWS[me.foe.build] && x.ac < 58))) { act.bowDragon(b, boost, x); return; }
       if (b.cast && t >= b.cast) { b.cast = 0; area(me, 342, 171, 'R', b.breathDC || 58, 'holy', 0, { boost, breath: true }); }
       drink(b);
       finish(b, x);

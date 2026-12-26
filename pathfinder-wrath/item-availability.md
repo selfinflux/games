@@ -247,6 +247,19 @@ Worn by [Fan Trickster](trickster-sword-saint-fan-trickster.md#gear); everything
 
 **A Sword Saint knows simple weapons and his chosen one.** Tidebringer and Night Flash are no choice for him.
 
+## The Gold Dragon with a bow (2026-12-26)
+
+Worn by [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md#gear). The armor and jewelry are those of Fan Dragon; every item was counted above.
+
+| Item | Copies | Used |
+|---|---:|---:|
+| Killing Pace | 2 | 1 |
+| Hasting Expanse | 2 | 1 |
+| Greater Quicken Rod | At least 3 | 2 |
+| Grandmaster's Rod | 2 | 2 |
+| Potion of Heal | At least 6 | 6 |
+| Potion of Heroism, Greater; Scroll of Echolocation; Scroll of Shield | Vendors | 6 each |
+
 ## The Legend axe thrower (2026-12-26)
 
 Worn by [Fan Axe](legend-axe-thrower-fan-axe.md#gear). Everything except Nordic Welcome was counted above.

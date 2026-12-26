@@ -178,54 +178,54 @@ Initiative matters little: the Liches cannot kill her in their first round, and 
 
 ## The bow, for archers
 
-**Calculated on 2026-12-26, not built.** The breath does nothing to an archer with a high Reflex save and Evasion: [Fan Legend](legend-archer-fan-legend.md) won 20 of 20 duels against her. The breath depends on no feat, weapon or class, so the feats can go into a bow. **She never does both in one round:** against casters she breathes as before, against an archer she shoots.
+**Built on 2026-12-26 as [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md).** She won all 8 trial duels in the game, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe ([what was seen](gold-dragon-oracle-fan-bow-dragon.md#test-results)); longer series are running.
+
+The breath does nothing to an archer with a high Reflex save and Evasion: [Fan Legend](legend-archer-fan-legend.md) won 20 of 20 duels against Fan Dragon. The breath depends on no feat, weapon or class, so the feats can go into a bow. **She never does both in one round:** against undead she breathes as before, against an archer she shoots.
 
 **Why it works for her:** the path sets the base attack bonus of every class to 25, his AC is only 37, and what makes her spells strong counts for arrows too. Dragon Storm gives her +10 to hit and on damage for 1 minute (`DragonUltimateApsuBuff`, her mythic rank), Dragon Might adds 50% to all damage, weapons included (`DragonMightBuff`), and her weapon attacks ignore damage reduction.
 
-**More AC alone does not do it, and neither does the bow alone.** Fan Legend is ahead in 99% if she only gets 26 more AC, and in 62% if she only gets the bow. With both he has 4%.
-
 | Part | Change against [Fan Dragon](gold-dragon-oracle-fan-dragon.md) |
 |---|---|
-| Class | The same: Oracle 20, Enlightened Philosopher, Battle mystery |
-| Abilities, 25 points | DEX 17 with the racial bonus (Manyshot), INT 13 (Combat Expertise), CON 16, CHA 16. CON on every fourth level, so the path still raises CON. About 40 HP and 2 on the DC of the breath less |
-| Feats | Improved Initiative, Toughness, Point-Blank Shot, Rapid Shot, Deadly Aim, Manyshot, Combat Expertise, Dodge, Improved Critical (Longbow), Armor Focus (Heavy). The 3 of the path: Spell Focus and Greater Spell Focus (Evocation), Bolster Spell |
-| Mythic feats | **Deadly Aim** instead of Spell Focus; **Heavy Armor** (half the STR bonus to AC instead of DEX) instead of Magic Nullification |
-| Second weapon set | **Killing Pace** instead of the crossbow |
+| Class | The same: Oracle 20, Enlightened Philosopher, Battle mystery. Curse **Hellbound** instead of Powerless Prophecy, which staggers in the first round |
+| Abilities, 25 points | DEX 13 (the longbow feats), **CON 19**, INT 13 (Combat Expertise), WIS 11, CHA 16; CON on every fourth level |
+| Feats | Improved Initiative, Toughness, Point-Blank Shot, Rapid Shot, Deadly Aim, Manyshot, Combat Expertise, Spell Focus and Greater Spell Focus (Evocation), Bolster Spell. The 3 of the path: Cautious Fighter, Armor Focus (Heavy), Improved Critical (Longbow) |
+| Mythic feats | **Deadly Aim** instead of Spell Focus; **Heavy Armor: Avoidance** (half the STR bonus to AC instead of DEX) instead of Magic Nullification |
+| Weapon | **Killing Pace** |
 | Ring | **Hasting Expanse** instead of the Ring of Guiding Star: one more arrow for 4 initiative |
-| Before the fight | Scroll of Echolocation (without it Winds of Vengeance stops half of her arrows) and scroll of Mage Shield |
+| Before the fight | Scroll of Echolocation (without it Winds of Vengeance stops half of her arrows) and Scroll of Shield |
 
-**Against an archer:** hand to the bow, Deadly Aim, Combat Expertise and Fighting Defensively on. Dragon Storm as the free spell, Dragon Might as the swift action, then the full attack: 9 arrows. AC about 67 instead of 46: 6 from the armor feats, 4 from the scroll, 1 from Dodge, 7 from Combat Expertise, 3 from Fighting Defensively.
+**Combat Expertise costs a bow nothing.** Its penalty is for every type of attack but the ranged one (`CombatExpertiseBuff`), and the 7 dodge AC stay. Fighting Defensively costs 4 to hit for 5 AC.
+
+**CON or DEX first?** CON. With DEX first she is ahead of the Angel in 65% of the runs instead of 83% and of the Swarm in 60% instead of 78%; only against the Legend Ranger / Oracle DEX is better, 53% instead of 39% (calculated before she was built, 700 runs).
 
 ### Who carries the bow
 
-Share of the runs in which the Dragon is ahead, 700 to 1,500 runs a pair, everybody in the Living Fortress except the Zen Archer. `dragon=oracle-bow` and so on in the [kill clock](kill-clock.js):
+Share of the runs in which the Dragon is ahead, 700 runs a pair, everybody in the Living Fortress except the Zen Archer. `dragon=oracle-bow` and so on in the [kill clock](kill-clock.js). Calculated again on 2026-12-26 with the numbers of the finished character:
 
 | Gold Dragon | Sorcerer Lich | Wizard Lich | Angel | Swarm | [Fan Legend](legend-archer-fan-legend.md) | [Fan Axe](legend-axe-thrower-fan-axe.md) | Ranger / Oracle archer | Mutation Warrior / Oracle archer |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Oracle as built, breath only | 98% | 93% | 92% | 85% | 0% | 37% | 0% | 0% |
-| **Oracle with the bow** | **99%** | **98%** | **83%** | **78%** | **96%** | **95%** | 40% | 0% |
-| Ranger, Flamewarden | 97% | 94% | 8% | 56% | 95% | 91% | 48% | 3% |
-| Fighter, Mutation Warrior | 85% | 48% | 4% | 1% | 96% | 91% | 52% | 3% |
-| Paladin, Divine Hunter | 91% | 69% | 25% | 3% | 85% | 88% | 24% | 0% |
-| Monk, Zen Archer | 5% | 1% | 0% | 0% | 100% | 98% | 89% | 4% |
+| Oracle, breath only | 98% | 93% | 92% | 85% | 0% | 37% | 0% | 0% |
+| **Oracle with the bow, as built** | **100%** | **99%** | **91%** | **80%** | **100%** | **98%** | **73%** | 8% |
+| Ranger, Flamewarden | 97% | 94% | 8% | 56% | 97% | 91% | 53% | 5% |
+| Fighter, Mutation Warrior | 85% | 48% | 4% | 1% | 96% | 91% | 52% | 4% |
+| Paladin, Divine Hunter | 91% | 69% | 25% | 3% | 92% | 90% | 47% | 1% |
+| Monk, Zen Archer | 5% | 1% | 0% | 0% | 100% | 97% | 92% | 4% |
 
 - **Only the Oracle beats both sides.** Every other class shoots better or as well, but none of them comes back with full HP, and without that the Angel wins.
-- **Her score over the field stays 8.2:** no verdict changes. The Swarm is close to the limit of 75%.
-- **Two archers still beat her,** the Legends Ranger / Oracle and Mutation Warrior / Oracle. Nobody has built them. The second still hits AC 67 with most of his arrows.
+- **One archer still beats her,** the Legend Mutation Warrior / Oracle. Nobody has built him. He hits her AC with most of his arrows.
+- **An enemy with about 60 AC or more is a case for the breath,** even if he is alive. A Demon archer (Paladin 20) is ahead in 96% of the runs if she shoots and in 6% if she breathes.
 
 ### What the bow rests on
 
-| What if | Fan Legend | Fan Axe |
-|---|---:|---:|
-| Nothing fails | 96% | 95% |
-| No scroll of Mage Shield (it lasts 1 minute at caster level 1) | 72% | 85% |
-| Neither Combat Expertise nor Fighting Defensively | 65% | 81% |
-| No Heavy Armor (Mythic) | 57% | 80% |
-| No Dragon Pride | 85% | 84% |
-| Neither the scroll nor Dragon Pride | 52% | — |
-| Nobody wears the Living Fortress | 100% | 92% |
-
-**AC is what must not be missing.** 5 less to hit costs little, because his AC is low. The attack bonus (+46 before the storm and the two defensive modes) and the damage are sums from her sheet and from the measured arrows of Fan Legend.
+| What if | Fan Legend | Fan Axe | Angel | Sorcerer Lich |
+|---|---:|---:|---:|---:|
+| Nothing fails | 100% | 98% | 91% | 100% |
+| Neither Combat Expertise nor Fighting Defensively | 70% | 84% | 91% | 97% |
+| No Heavy Armor (Mythic) | 81% | 88% | 91% | 98% |
+| No Scroll of Shield (it lasts 1 minute) | 91% | 92% | 91% | 99% |
+| No Dragon Pride | 97% | 92% | 26% | 46% |
+| Without the second life of the Enlightened Philosopher | 100% | 95% | 73% | 61% |
+| Nobody wears the Living Fortress | 100% | 97% | 63% | 64% |
 
 **Not possible: the kinetic blade.** It would hit touch AC for the damage of a composite blast. But every hit casts the blast at the target (`KineticistController.TryHandleKineticBladeAttack` triggers `RuleCastSpell`), and [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning), which everybody wears, sends it back.
 
