@@ -100,7 +100,7 @@ Read in game on 2026-12-26 with the order `sheet` of [Duel Test](mods/duel-test/
 
 - **Seen in game:** 89 of 96 arrows hit Fan Legend (AC 37), 49 of 58 hit Fan Axe (AC 29; for part of those fights she was silenced, without Dragon Storm), 37 of 66 hit Fan Angel (AC 54) in the first trial.
 - **Against a high AC she breathes instead.** By calculation a Demon archer with AC 60 is ahead of her in 96% of the runs if she shoots and in 6% if she breathes. The rules change over by themselves above 60 AC.
-- **What counters her** is a high AC together with a high Reflex save, Evasion and strong damage: the arrows miss and the breath is dodged. The build for it is worked out: [five classes in one Legend](legend-axe-thrower-five-classes.md), ahead of her in 97% by calculation, not built.
+- **What counters her** is a high AC together with a high Reflex save, Evasion and strong damage: the arrows miss and the breath is dodged. The build for it is worked out: [five classes in one Legend](legend-axe-thrower-five-classes.md) (or, by calculation, a [Gold Dragon with throwing axes](gold-dragon-axe-thrower.md)), ahead of her in 97% by calculation, not built.
 
 ## Picks
 

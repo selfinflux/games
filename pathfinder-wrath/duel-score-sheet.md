@@ -14,37 +14,38 @@ One list for everything that was scored, Legends and Demons too, as the owner as
 |---:|---|---:|---|
 | 1 | [Gold Dragon Oracle](gold-dragon-wizard.md) | **8.2** | 20:0 against the Sorcerer Lich, 19:1 against the Trickster, 0:20 against Legend Paladin / Oracle |
 | 2 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | **8.2** | 19:1 against the Angel, 0:20 against the Gold Dragon. Trials: 6:0 against the Swarm, 6:0 against Legend Paladin / Oracle, 8:12 against Fan Axe |
-| 3 | Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer | **7.5** | calculated, not built |
-| 4 | Legend: Ranger 20 / Oracle 20, archer | **7.2** | calculated, not built |
-| 4 | [Legend: Sword Saint 19 / Mutation Warrior 15 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2](legend-axe-thrower-five-classes.md), Throwing Axe of Silence | **7.2** | calculated, not built |
-| 6 | [Angel Oracle](angel-oracle.md) | **6.8** | 1:19 against the Sorcerer Lich |
-| 7 | [Divination Wizard / Lich](lich-divination-wizard.md) | **6.4** | calculated |
-| 8 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence | **6.3** | calculated, not built |
-| 8 | [Legend: Paladin 20 / Oracle 20, archer](legend-archer-fan-legend.md) (Fan Legend) | **6.3** | 20:0 against the Gold Dragon. Trial: 0:6 against the Sorcerer Lich |
-| 8 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | **6.3** | calculated, not built |
-| 11 | [Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence](legend-axe-thrower-fan-axe.md) (Fan Axe) | **5.9** | Trials: 12:8 against the Sorcerer Lich |
-| 12 | [Swarm Sword Saint](swarm-sword-saint.md) | **5.7** | Trial: 0:6 against the Sorcerer Lich |
-| 13 | Legend: Sword Saint 20 / Oracle 20 | **5.3** | calculated, not built |
-| 13 | Demon: Oracle 20 | **5.3** | calculated, not built |
-| 15 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | calculated, not built |
-| 15 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer | **4.7** | calculated, not built |
-| 17 | [Swarm Diviner](swarm-diviner.md) | **4.6** | calculated |
-| 18 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | **4.4** | calculated, not built |
-| 18 | Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer | **4.4** | calculated, not built |
-| 20 | Legend: Ranger 20 / Fighter 20, archer | **4.1** | calculated, not built |
-| 21 | Legend: Sword Saint 20 / Paladin 20 | **3.8** | calculated, not built |
-| 21 | Legend: Bloodseeker / Cleric 20 | **3.8** | calculated, not built |
-| 21 | Demon: Divination Wizard 20 | **3.8** | calculated, not built |
-| 21 | Demon: Paladin 20, archer | **3.8** | calculated, not built |
-| 25 | Legend: Ranger 20 / Paladin 20, archer | **3.4** | calculated, not built |
-| 26 | [Trickster Sword Saint](trickster-sword-saint.md) | **2.5** | 1:19 against the Gold Dragon. Trials: 0:14 against the Angel, 0:8 against the Sorcerer Lich |
-| 26 | Azata: Oracle 20 | **2.5** | calculated, not built |
-| 26 | Aeon: Oracle 20 | **2.5** | calculated, not built |
-| 29 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker | **2.2** | calculated, not built |
-| 29 | Aeon: Kinetic Sharpshooter 20 | **2.2** | calculated, not built |
-| 31 | Legend: Cleric 20 and 20 levels that raise the same book | **1.6** | calculated, not built |
-| 32 | [Undying Azata](azata-paladin.md) (Paladin) | **1.1** | calculated |
-| 32 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | calculated |
+| 3 | [Gold Dragon: Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2](gold-dragon-axe-thrower.md), Throwing Axe of Silence | **7.8** | calculated, not built |
+| 4 | Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer | **7.5** | calculated, not built |
+| 5 | Legend: Ranger 20 / Oracle 20, archer | **7.2** | calculated, not built |
+| 5 | [Legend: Sword Saint 19 / Mutation Warrior 15 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2](legend-axe-thrower-five-classes.md), Throwing Axe of Silence | **7.2** | calculated, not built |
+| 7 | [Angel Oracle](angel-oracle.md) | **6.8** | 1:19 against the Sorcerer Lich |
+| 8 | [Divination Wizard / Lich](lich-divination-wizard.md) | **6.4** | calculated |
+| 9 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence | **6.3** | calculated, not built |
+| 9 | [Legend: Paladin 20 / Oracle 20, archer](legend-archer-fan-legend.md) (Fan Legend) | **6.3** | 20:0 against the Gold Dragon. Trial: 0:6 against the Sorcerer Lich |
+| 9 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | **6.3** | calculated, not built |
+| 12 | [Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence](legend-axe-thrower-fan-axe.md) (Fan Axe) | **5.9** | Trials: 12:8 against the Sorcerer Lich |
+| 13 | [Swarm Sword Saint](swarm-sword-saint.md) | **5.7** | Trial: 0:6 against the Sorcerer Lich |
+| 14 | Legend: Sword Saint 20 / Oracle 20 | **5.3** | calculated, not built |
+| 14 | Demon: Oracle 20 | **5.3** | calculated, not built |
+| 16 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | calculated, not built |
+| 16 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer | **4.7** | calculated, not built |
+| 18 | [Swarm Diviner](swarm-diviner.md) | **4.6** | calculated |
+| 19 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | **4.4** | calculated, not built |
+| 19 | Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer | **4.4** | calculated, not built |
+| 21 | Legend: Ranger 20 / Fighter 20, archer | **4.1** | calculated, not built |
+| 22 | Legend: Sword Saint 20 / Paladin 20 | **3.8** | calculated, not built |
+| 22 | Legend: Bloodseeker / Cleric 20 | **3.8** | calculated, not built |
+| 22 | Demon: Divination Wizard 20 | **3.8** | calculated, not built |
+| 22 | Demon: Paladin 20, archer | **3.8** | calculated, not built |
+| 26 | Legend: Ranger 20 / Paladin 20, archer | **3.4** | calculated, not built |
+| 27 | [Trickster Sword Saint](trickster-sword-saint.md) | **2.5** | 1:19 against the Gold Dragon. Trials: 0:14 against the Angel, 0:8 against the Sorcerer Lich |
+| 27 | Azata: Oracle 20 | **2.5** | calculated, not built |
+| 27 | Aeon: Oracle 20 | **2.5** | calculated, not built |
+| 30 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker | **2.2** | calculated, not built |
+| 30 | Aeon: Kinetic Sharpshooter 20 | **2.2** | calculated, not built |
+| 32 | Legend: Cleric 20 and 20 levels that raise the same book | **1.6** | calculated, not built |
+| 33 | [Undying Azata](azata-paladin.md) (Paladin) | **1.1** | calculated |
+| 33 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | calculated |
 
 - **The eight seats of the field** (the builds with their own column below) are scored against the 7 others, **everybody else against all 8.** Both scores are points ÷ duels × 10.
 - **Only a few numbers are measured.** Fan Legend and Fan Axe are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
@@ -381,6 +382,7 @@ Calculated on 2026-12-24 as guests, and again on 2026-12-25 with what the duels 
 
 | Guest | Against the Sorcerer Lich | Against the Wizard Lich | Points in 8 duels | **Score** |
 |---|---|---|---:|---:|
+| **[Gold Dragon with throwing axes](gold-dragon-axe-thrower.md)**, 20 levels, no Oracle (2026-12-26, 400 runs) | 97%, 16 against 46 s | 95%, 19 against 38 s | 6.25 | **7.8** |
 | **Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer, DEX 44** (2026-12-26) | 63%, 22 against 61 s | 73%, 30 against 40 s | 6.0 | **7.5** |
 | Legend: Ranger 20 / Oracle 20, archer, DEX 44 | 55%, 39 against 54 s | 71%, 30 against 40 s | 5.75 | **7.2** |
 | **Legend with [five classes](legend-axe-thrower-five-classes.md), Throwing Axe of Silence** (2026-12-26) | 71%, 22 against 36 s | 85%, 20 against 39 s | 5.75 | **7.2** |
@@ -405,6 +407,7 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 
 | Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Gold Dragon, axes** | 0.75 | 0.75 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | **Legend Mutation Warrior / Oracle, DEX** | 0.5 | 0.5 | 0.75 | 1 | 0.25 | 1 | 1 | 1 |
 | Legend Ranger / Oracle, DEX | 0.5 | 0.5 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | **Legend with five classes, axe** | 0.5 | 0.75 | 0.75 | 1 | 0 | 1 | 0.75 | 1 |
@@ -689,6 +692,7 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-26, a Gold Dragon with a bow:** calculated for five classes, asked for by the owner. [The Oracle with a bow](gold-dragon-wizard.md#the-bow-for-archers) keeps every verdict of the field and is ahead of Fan Legend in 96% and of Fan Axe in 95% of the runs.
 - **2026-12-26, she is built:** [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md). With her measured numbers she is ahead of Fan Legend in 100%, of Fan Axe in 98%, of the Sorcerer Lich in 100%, of the Wizard Lich in 99%, of the Angel in 91% and of the Swarm in 80% of the runs, the same verdicts as Fan Dragon and so 8.2 as well. She won 8 of 8 trial duels, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe. Corrected in the kill clock: Combat Expertise costs a bow nothing, and against more than 57 AC she breathes instead of shooting.
 - **2026-12-26, five classes in one Legend:** asked by the owner for the counter to Fan Bow Dragon. Sword Saint 19 / Mutation Warrior 15 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2 with the silence axe is ahead of her in 97% by calculation and scores 7.2 ([page](legend-axe-thrower-five-classes.md)). The Sohei thrower was corrected: no Living Fortress with Flurry of Blows.
+- **2026-12-26, the other paths for the same task:** 138 mixes of 20 levels were calculated. A [Gold Dragon with throwing axes](gold-dragon-axe-thrower.md) is ahead of Fan Bow Dragon in every run and scores 7.8, third in the ranking. A Trickster with the Ring of Evasion also beats her, but not the Liches.
 - **2026-12-26, unconscious is not beaten:** in the duels of that day somebody below 0 HP but not dead was no longer attacked. [The mod](mods/duel-test/README.md#what-is-made-equal) corrects it. In the three older series in real time, 60 duels, only one rests on it, and it belongs to a guest ([which](mods/duel-test/README.md#fan-legend-against-fan-dragon)).
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon and Trickster 1.7.

@@ -14,7 +14,9 @@ Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-
 | Swarm | 0% | – | 0% | never, 18 s |
 | Azata, Aeon, Trickster | 100%, 79%, 100% | –, 77%, – | | |
 
-2,000 runs a pair, `node kill-clock.js 2000 only=LegendAxeFive-Dragon dragon=oracle-bow`. **Score 7.2,** place 4 with the Ranger / Oracle archer and the best of all builds without an Oracle ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+2,000 runs a pair, `node kill-clock.js 2000 only=LegendAxeFive-Dragon dragon=oracle-bow`. **Score 7.2,** place 5 with the Ranger / Oracle archer and the best of all builds without an Oracle ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+**Another path does it with 20 levels:** the [Gold Dragon with throwing axes](gold-dragon-axe-thrower.md), calculated later the same day, is ahead of her in every run and scores 7.8.
 
 ## What each class is for
 
