@@ -4,6 +4,7 @@ The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built
 
 - **She won all 8 trial duels in the game,** 2 each against [Fan Lich](undead-sorcerer-fan-lich.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Axe](legend-axe-thrower-fan-axe.md) ([what was seen](#test-results)). Fan Dragon with the breath alone lost all 20 duels against Fan Legend.
 - **Longer series of 20 duels each** were running when this page was written. Until they are in, the trials do not change the [ranking](duel-score-sheet.md).
+- **She is the answer to "one build against everybody":** ahead of every seat of the field and of every other built character ([table](duel-score-sheet.md#one-build-against-everybody)).
 - **She plays by herself,** like Fan Dragon: rules cast and shoot, two buttons put the buffs on.
 - **Not tried:** fights against monsters.
 

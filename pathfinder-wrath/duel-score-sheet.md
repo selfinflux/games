@@ -50,6 +50,30 @@ One list for everything that was scored, Legends and Demons too, as the owner as
 - **The eight seats of the field** (the builds with their own column below) are scored against the 7 others, **everybody else against all 8.** Both scores are points ÷ duels × 10.
 - **Only a few numbers are measured.** Fan Legend and Fan Axe are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
 
+### One build against everybody
+
+Asked by the owner on 2026-12-26: one build that can fight every other. **It is [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md),** the Gold Dragon Oracle with a bow, and she is already built. She is ahead of every seat of the field and of every other character that exists in the game. How often each candidate is ahead:
+
+| Against | **Fan Bow Dragon** | The same, weaker numbers | [Gold Dragon with axes](gold-dragon-axe-thrower.md) | Legend: Oracle 20 / Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2, axes |
+|---|---:|---:|---:|---:|
+| Sorcerer Lich | **99%** | 98% | 97% | 71% |
+| Wizard Lich | **99%** | 96% | 95% | 71% |
+| Angel | **92%** | 72% | 100% | 90% |
+| Swarm (Sword Saint) | **79%** | 74% | **0%** | **0%** |
+| Swarm (Diviner) | **100%** | 100% | **3%** | – |
+| Azata, Aeon, Trickster | **100%** | 100% | 100% | 100% |
+| Fan Legend, Fan Axe | **100%, 97%** | 68%, 83% | – | – |
+| Demon Oracle, Demon archer | **100%, 93%** | 99%, 92% | – | – |
+| Fan Bow Dragon | – | – | 100% | 99% |
+
+150 to 400 runs a pair, `node kill-clock.js 200 only=Dragon dragon=oracle-bow`, the Diviner against the axes 60 runs. Weaker: 50 HP, 5 on saves, AC and initiative, 3 to hit, 10 damage and 2 on the DCs less.
+
+- **In the game she has won 20 of 20 against Fan Angel;** the series against Fan Lich, Fan Legend and Fan Axe are running.
+- **What beats her was made to beat her, and none of it is built:** the Gold Dragon with axes (100%), the Legend with Oracle 20 / Sword Saint 9 in the table (99%), the [five-class Legend](legend-axe-thrower-five-classes.md) (95%), the Legend archer Mutation Warrior 20 / Oracle 20 (90%). The Legend Sohei is even (57%).
+- **No build calculated so far beats all others.** The weapon builds that beat her fail against a Swarm, which is immune to weapon damage. The Gold Dragon with axes can breathe or turn the axes into holy damage, but without a second life he dies in 19 seconds: 0% to 3% either way. A higher AC does not repair that, because the Swarm makes touch attacks: 12 points more on touch AC and 10 potions bring the Gold Dragon with axes to 48% against the Sword Saint and 0% against the Diviner.
+- **Two classes give a second life in the fight:** Oracle (Enlightened Philosopher) 20 and Ranger (Flamewarden) 20. The Flamewarden as a Gold Dragon with weapons has 6% against the Swarm and 10% against her.
+- **Stormbolts would help her a little.** Fortitude for half, so neither AC nor Evasion stops it. With 10 casts a Demon with axes falls from 98% to 18%, an Aeon from 68% to 8%, a Trickster from 100% to 83%; the Gold Dragon with axes stays at 100%, because Dragon Pride eats the casts. She does not know the spell, and it is not worth a new character.
+
 ### The eight seats
 
 | Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon | With the Diviner Swarm in the field | With the undead Gold Dragon in the field |
