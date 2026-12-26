@@ -509,6 +509,7 @@ The game treats an enemy differently from a character of the player. For the two
 | Since 0.3.0: Arcane Weapon Enhancement and other enhancements with a duration end by the clock of the other game | Moved to the time of the host's game |
 | Since 0.3.0: an item that helps "party members", such as the Ring of Guiding Star, helps the player's party, whoever wears it | It helps the team of the one who wears it |
 | Since 0.10.0: a spell that asks whether its target is in the party, such as Second Breath and Heroes Never Surrender, filled up nothing for the guest: his songs ended after the first rounds | The team of the caster counts |
+| Since 0.11.1: the Accord of Balance (+2 on all six scores) is not stored in a save; the game gives it again on loading. Fan Aeon, Fan Devil and Fan Azata, whose saves have it, came in as guests without it: 20 HP and 3 points of initiative less. Their 24 guest duels before 2026-12-27 01:08 had this handicap | The guest gets it when the host has it |
 | Since 0.3.0: the size of a Swarm is read from the player's main character, so a guest would have size 0 | Its own size counts |
 | Since 0.3.0: auras such as Swarm Feast reach the enemy before both are in place | They begin with the fight |
 | Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
@@ -631,7 +632,7 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 | `a`, `b` | One fight in the game of A or of B |
 | `hunts` | Since 0.5.0: side A fights the groups of monsters listed under `Hunts` ([below](#fights-against-monsters)) |
 | `aioff` | Since 0.5.0: loads the ready save of side A, switches the game's own AI off for the character and saves to a new slot |
-| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. Since 0.10.0 a list `Give` fills the pack up to the number written there and identifies the pieces; keep to [what one playthrough gives](../../item-availability.md). Without that list it adds no item. Examples: [gear-legend.json](gear-legend.json), with `Give` [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json) and [gear-devil.json](gear-devil.json) |
+| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. Since 0.10.0 a list `Give` fills the pack up to the number written there and identifies the pieces; keep to [what one playthrough gives](../../item-availability.md). Without that list it adds no item. Since 0.11.2 `Name` may also be a pet or a clone, for example "Fan Clone 1". Examples: [gear-legend.json](gear-legend.json), with `Give` [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json) and [gear-devil.json](gear-devil.json) |
 | `walk`, `walk 2`, `walk 10.5 0 -33` | Since 0.6.0: writes the exits of the area into the log; walks to exit 2; walks to that place. Normal pace, and everything on the way happens |
 | `enter 2` | Since 0.6.0: goes through exit 2 when it is within 6 m |
 | `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |

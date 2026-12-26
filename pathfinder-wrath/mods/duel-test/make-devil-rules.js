@@ -32,6 +32,8 @@ const devil=[
   R("After the fight: Second Breath keeps the song",[notC,buff(SONGB,true),slots(5,1),has(ROUNDS,"LessThan",3),hp(10)],spell(BREATH+"@L5",null,"Self"),{CooldownRounds:1}),
   R("After the fight: Potion of Heal",[notC,buff(SONGB,true),hp(10)],potion),
   R("The enemy is in Last Stand: Potion of Heal",[inC,his(G.STAND,true),hp(80)],potion,{CooldownRounds:3})]:[]),
+ // Two or more enemies close by, a Swarm-that-Walks above all: a swarm takes half as much again from an area, about 270 for each body. Two and not more, because the plugin does not count bodies below 0 HP that still fight in Last Stand. Before the potion and before Arcane Accuracy.
+ R("Decree of Hell's Fires: two or more enemies",[inC,c("EnemyCount","WithinRange","LessOrEqual","Medium",2),has(DECREES,"GreaterOrEqual",1)],abil(DECREE,"Self"),{CooldownRounds:1}),
  // The free spell of Razmir's Mask costs no action, so the axes never stop. Any other ability takes the marker away, the decree too, so this stands above the swift actions.
  R("Free cast: Potion of Heal",[[inC,free,hp(60)],[inC,free,mute,hp(75)],[inC,free,undead,hp(75)]],potion),
  R("Free cast: Second Breath when the decrees are spent",[inC,free,voice,slots(5,song?2:1),above(75),has(DECREES,"LessThan",1)],spell(BREATH+"@L5",null,"Self"),{CooldownRounds:2}),

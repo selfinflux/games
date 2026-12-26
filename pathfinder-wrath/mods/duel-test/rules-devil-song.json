@@ -455,6 +455,56 @@
         "Uninterruptible": false
       },
       {
+        "Id": "e388ac70-25cd-78d4-61b0-5c052b3b53ab",
+        "Name": "Decree of Hell's Fires: two or more enemies",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyCount",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": "2"
+              },
+              {
+                "Subject": "Self",
+                "Property": "Resource",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "e15c47c2dfe46b344978f9a8677e14a5",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "ab481632cca3c8d47bee619b5b6b0b6f",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "445a216f-b3c8-5d03-db2b-20ed37d23cbd",
         "Name": "Free cast: Potion of Heal",
         "Enabled": true,

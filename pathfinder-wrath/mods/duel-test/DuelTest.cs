@@ -598,6 +598,10 @@ namespace DuelTest {
                 EventBus.RaiseEvent<IUnitHandler>(h => h.HandleUnitSpawned(u));
                 EventBus.RaiseEvent<IUnitSpawnHandler>(h => h.HandleUnitSpawned(u));
             }
+            // The Accord of Balance (+2 on all six scores): every character has it at home, but some saves do not hold it, because the game gives it again when they are loaded.
+            // Such a guest came in without it, 20 HP and 3 initiative short (Fan Aeon, Fan Devil, Fan Azata, until 2026-12-27).
+            var accord = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Classes.BlueprintFeature>(BlueprintGuid.Parse("4efeaad78afd422d981db536eeaefa73"));
+            if (accord != null && Host.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff") && !main.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff")) { main.AddFact(accord); Log($"{main.CharacterName}: Accord of Balance added, HP {main.Stats.HitPoints.ModifiedValue}, initiative {main.Stats.Initiative.ModifiedValue}"); }
             Guest = main;
             Log($"guest in: {main.CharacterName}, enemy={main.IsPlayersEnemy}, view={main.View != null}, items={main.Inventory.Items.Count}, "
                 + $"buffs={main.Buffs.RawFacts.Count}, spellbooks={main.Descriptor.Spellbooks.Count()}, time shift={shift}, pets={units.Count - 1}, distance={main.DistanceTo(Host):F1} m");

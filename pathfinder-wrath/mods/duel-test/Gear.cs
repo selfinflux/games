@@ -32,8 +32,9 @@ namespace DuelTest {
             Put(JsonConvert.DeserializeObject<GearList>(File.ReadAllText(file)));
         }
         public static void Put(GearList list) {
-            var unit = Game.Instance.Player.MainCharacter.Value;
-            if (unit == null || unit.CharacterName != list.Name) { Duel.Log($"equip: the main character is {unit?.CharacterName}, the list is for {list.Name}"); return; }
+            // The main character, or one of its pets and clones by name ("Fan Clone 1").
+            var unit = Game.Instance.Player.PartyAndPets.FirstOrDefault(u => u.CharacterName == list.Name);
+            if (unit == null) { Duel.Log($"equip: nobody here is called {list.Name}; the main character is {Game.Instance.Player.MainCharacter.Value?.CharacterName}"); return; }
             if (Game.Instance.Player.IsInCombat) { Duel.Log("equip: not in combat"); return; }
             var body = unit.Body;
             var pack = Game.Instance.Player.Inventory;
