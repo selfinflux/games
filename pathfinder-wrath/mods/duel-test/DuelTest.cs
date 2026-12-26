@@ -102,7 +102,7 @@ namespace DuelTest {
             harmony = new Harmony(entry.Info.Id);
             harmony.PatchAll(Assembly.GetExecutingAssembly());
             entry.OnGUI = OnGUI;
-            entry.OnUpdate = OnUpdate;
+            entry.OnUpdate = OnUpdate; Application.runInBackground = true;
             entry.OnUnload = e => { Stop("unloaded"); harmony.UnpatchAll(e.Info.Id); return true; };
             return true;
         }
@@ -148,6 +148,7 @@ namespace DuelTest {
             Duel.Log($"order.txt: {order}, status {status}");
             if (order == "stop") { Stop("stopped by order.txt"); return; }
             if (order == "reload") { Stop("reloaded by order.txt"); AccessTools.Method(typeof(UnityModManager.ModEntry), "Reload").Invoke(Entry, null); return; }
+            if (order.StartsWith("open ")) { OpenFromMenu(order.Substring(5).Trim()); return; }
             if (job != null || Game.Instance?.CurrentlyLoadedArea == null) { Duel.Log("not started: " + (job != null ? "a series is running" : "no save is loaded")); return; }
             Application.runInBackground = true;
             if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
@@ -158,6 +159,18 @@ namespace DuelTest {
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
             if (order == "ready") job = Duel.Ready(); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
+        }
+
+        // "open <file name of a save>": loads a save from the main menu, so that a series can go on after a crash without the screen and the mouse
+        static void OpenFromMenu(string name) {
+            var menu = Kingmaker.UI.MVVM.RootUIContext.Instance?.MainMenuVM;
+            if (job != null || Game.Instance?.CurrentlyLoadedArea != null || menu == null) { Duel.Log("open: only from the main menu"); return; }
+            Application.runInBackground = true;
+            try { if (UnityModManager.UI.Instance != null && UnityModManager.UI.Instance.Opened) UnityModManager.UI.Instance.ToggleWindow(false); } catch (Exception ex) { Duel.Log("open: the window of the mod manager stays: " + ex.Message); }
+            Game.Instance.SaveManager.UpdateSaveListIfNeeded();
+            foreach (var x in Game.Instance.SaveManager)
+                if (string.Equals(Path.GetFileNameWithoutExtension(x.FolderName), name, StringComparison.OrdinalIgnoreCase)) { Duel.Log("open: " + x.Name); menu.EnterLoadGame(x); return; }
+            Duel.Log("open: save not found: " + name);
         }
 
         static void OnUpdate(UnityModManager.ModEntry e, float dt) {

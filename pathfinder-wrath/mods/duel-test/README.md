@@ -621,10 +621,11 @@ node add-lawful-shot.js rules-lich-better.json cb3a486d-9a35-400a-ab64-9fa6705d2
 
 ### Orders from a file
 
-Since version 0.4.0 nobody has to touch the game. Write one word into a file `order.txt` in the mod's folder; the mod looks every 2 seconds, deletes the file and reads `duel.json` anew. A save has to be loaded before the first order.
+Since version 0.4.0 nobody has to touch the game. Write one word into a file `order.txt` in the mod's folder; the mod looks every 2 seconds, deletes the file and reads `duel.json` anew. A save has to be loaded before the first order; since 0.11.0 the order `open` does that from the main menu.
 
 | Word | Does |
 |---|---|
+| `open <file name of a save>` | From the main menu only: closes the window of the mod manager and loads that save. Added on 2026-12-27, after the game had hung on a loading screen (36%, no answer for 4 minutes, one processor core busy). The process had to be ended; after a new start this order was enough to go on without the screen or the mouse |
 | `prepare` | Makes the two saves with the buffs up: loads the save named in `Ready` for each side, presses Important Buffs and Normal Buffs, casts the ability in `LastCast` (Incorporeal Form of Fan Lich) and saves to a new slot. The names are in `duels.log`; write them into `duel.json` as `Save`. Since 0.10.0 three more fields of a side: `"Twice": true` presses both buttons a second time, because Buff It 2 skips what is there and casts what failed; `"Wear"` lists pieces of the pack to put on after the buffs, such as a heavy armor in which the character's own spells would fail; `"Cast"` lists abilities and switches, by id, to use on himself at the very end, one after the other, such as Sword of Heaven and a song |
 | `trials`, `series` | Like the two buttons |
 | `a`, `b` | One fight in the game of A or of B |
