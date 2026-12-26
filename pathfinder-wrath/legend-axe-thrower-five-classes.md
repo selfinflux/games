@@ -1,6 +1,6 @@
 # Five classes, Legend — the axe thrower against the Gold Dragon's bow
 
-Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md), with a high AC, a high Reflex save, Evasion and strong damage, from any number of classes. **Everything here is calculated from the measured numbers of [Fan Axe](legend-axe-thrower-fan-axe.md); nothing is built or seen in a duel, and there is no level-by-level route yet.**
+Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md), with a high AC, a high Reflex save, Evasion and strong damage, from any number of classes. **Everything here is calculated from the measured numbers of [Fan Axe](legend-axe-thrower-fan-axe.md); nothing is built or seen in a duel yet.** The [route](#route-level-by-level) is ready.
 
 **The answer: Magus (Sword Saint) 19 / Fighter (Mutation Warrior) 15 / Inquisitor (Sacred Huntsmaster) 2 / Paladin 2 / Monk (Scaled Fist) 2,** a Legend with the Throwing Axe of Silence. No Oracle.
 
@@ -57,6 +57,58 @@ He changes before the fight; armor cannot be changed in combat.
 **Creation:** Aasimar, heritage Musetouched (DEX +2, CHA +2), **lawful good** because of the Paladin and the Monk. 25 points: STR 7, DEX 17 + 2, CON 12, INT 14, WIS 13, CHA 14 + 2; 9 increases in DEX, 1 in WIS.
 
 **Gear** as [Fan Axe](legend-axe-thrower-fan-axe.md#gear), with Gloves of Dueling instead of the Embroidered Gloves (2 less on the saves, already taken off above).
+
+## Route, level by level
+
+**The owner chose him on 2026-12-26 as the next character to build.** Every feat was checked by script against its prerequisites, the bonus feat lists of the classes and the base attack bonus at that level: 33 picks, no problem. Not clicked through in the game yet.
+
+**Deity Iomedae:** a Paladin needs one of eight deities, she is one of them. All levels are taken as lawful good. Weapon proficiency and heavy armor come from Fighter level 1, so no feat is needed for the axe or the Living Fortress.
+
+| Level | Class | Feat | Class pick |
+|---:|---|---|---|
+| 1 | Fighter (Mutation Warrior) 1 | Point-Blank Shot | Precise Shot |
+| 2 | 2 | | Weapon Focus (Throwing Axe) |
+| 3 | 3 | Two-Weapon Fighting | Mutagen |
+| 4 | 4 | | Weapon Specialization |
+| 5 | 5 | Rapid Shot | Weapon Training: Thrown |
+| 6 | 6 | | Improved Two-Weapon Fighting |
+| 7 | 7 | Deadly Aim | Discovery: Preserve Organs |
+| 8 | 8 | | Greater Weapon Focus |
+| 9 | 9 | Improved Critical (Throwing Axe) | A second group, Thrown rises |
+| 10 | 10 | | Point-Blank Master (Throwing Axe) |
+| 11 | 11 | Greater Two-Weapon Fighting | Discovery: Spontaneous Healing |
+| 12 | 12 | | Greater Weapon Specialization |
+| 13 | 13 | Improved Precise Shot | A third group, Thrown rises |
+| 14 | 14 | | Hammer the Gap |
+| 15 | 15 | Improved Initiative | Discovery: **Greater Mutagen** (needs level 12, so this is the first chance) |
+| 16 | Magus (Sword Saint) 1 | | Chosen weapon: **Throwing Axe** |
+| 17 | 2 | **Combat Expertise** | |
+| 18 | 3 | | **Arcane Accuracy** |
+| 19 | 4 | Toughness | |
+| 20 | 5 | | Blind Fight |
+| 21 | 6 | Lightning Reflexes | Enduring Blade |
+| 23 | 8 | Improved Lightning Reflexes | |
+| 25 | 10 | Iron Will | |
+| 26 | 11 | | Improved Blind Fight |
+| 27 | 12 | Improved Iron Will | Ghost Blade |
+| 29 | 14 | Great Fortitude | |
+| 30 | 15 | | Bane Blade |
+| 31 | 16 | Improved Great Fortitude | |
+| 32 | 17 | | Greater Blind Fight |
+| 33 | 18 | Critical Focus | Devoted Blade |
+| 34 | 19 | | Perfect Reflexes: initiative always 20 |
+| 35 | Inquisitor (Sacred Huntsmaster) 1 | Double Slice | No animal companion; any domain |
+| 36 | 2 | | Cunning Initiative |
+| 37 | Paladin 1 | Clustered Shots | |
+| 38 | 2 | | Divine Grace |
+| 39 | Monk (Scaled Fist) 1 | Endurance | Dodge |
+| 40 | 2 | | Crane Style; Evasion |
+
+- **Ability increases:** DEX at levels 4 to 36, WIS at level 40.
+- **Skills:** Use Magic Device and Perception every level, the rest in Mobility. Use Magic Device carries the scrolls.
+- **Legend is his mythic path.** It raises the level cap from 20 to 40, so it has to be taken before level 21: MR1 **Last Stand**, MR2 **Two-Weapon Fighting (Mythic)**, MR3 **Legend**.
+
+**Check first in the game, before the duels:** the AC without armor (does INT and CHA count together, and Combat Expertise while throwing), the initiative (68), and Arcane Accuracy on the throws. Smite Evil from the Paladin is not in the numbers above; against Fan Lich it would add CHA to hit.
 
 ## The mixes that were compared
 
