@@ -1,10 +1,13 @@
 // Puts on the gear a new character has in the pack, without the screen and the mouse: order.txt "equip" reads gear.json in this mod's folder.
-// It uses the game's own check and its own function for each slot, so nothing can be worn that the inventory window would refuse. No item is made or changed.
+// It uses the game's own check and its own function for each slot, so nothing can be worn that the inventory window would refuse.
+// "Give" fills the pack up to a number of copies first, in place of ToyBox's item list: a test character gets the copies that item-availability.md counts, never more.
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
 using Kingmaker;
+using Kingmaker.Blueprints;
+using Kingmaker.Blueprints.Items;
 using Kingmaker.Blueprints.Root;
 using Kingmaker.Items;
 using Kingmaker.Items.Slots;
@@ -19,18 +22,28 @@ namespace DuelTest {
         public List<string> Wear = new List<string>();      // ids of the items' blueprints, one entry for each piece, quick slots in the wanted order
         public int WeaponSet;               // 0 to 3: the weapon set the weapons go to and that is then in hand
         public bool EmptyHands;             // first take off whatever is in the hands and the quick slots
+        public Dictionary<string, int> Give = new Dictionary<string, int>(); // ids of items and how many copies he should have, worn ones included; identified
         public List<string> Drop = new List<string>();      // ids of items in the pack to put down, all copies that are not worn
     }
 
     public static class Gear {
         public static void Equip(string file) {
             if (!File.Exists(file)) { Duel.Log("equip: no gear.json"); return; }
-            var list = JsonConvert.DeserializeObject<GearList>(File.ReadAllText(file));
+            Put(JsonConvert.DeserializeObject<GearList>(File.ReadAllText(file)));
+        }
+        public static void Put(GearList list) {
             var unit = Game.Instance.Player.MainCharacter.Value;
             if (unit == null || unit.CharacterName != list.Name) { Duel.Log($"equip: the main character is {unit?.CharacterName}, the list is for {list.Name}"); return; }
             if (Game.Instance.Player.IsInCombat) { Duel.Log("equip: not in combat"); return; }
             var body = unit.Body;
             var pack = Game.Instance.Player.Inventory;
+            foreach (var want in list.Give) {
+                var thing = ResourcesLibrary.TryGetBlueprint<BlueprintItem>(BlueprintGuid.Parse(want.Key));
+                var has = pack.Where(i => i.Blueprint.AssetGuid.ToString() == want.Key).Sum(i => i.Count);
+                if (thing == null) { Duel.Log($"equip: no item {want.Key}"); continue; }
+                if (has < want.Value) { pack.Add(thing, want.Value - has); Duel.Log($"equip: {thing.Name} {has} -> {want.Value}"); }
+                foreach (var i in pack.Where(i => i.Blueprint == thing && !i.IsIdentified)) i.Identify();
+            }
             if (list.EmptyHands)
                 foreach (var s in body.HandsEquipmentSets.SelectMany(h => new ItemSlot[] { h.PrimaryHand, h.SecondaryHand }).Concat(body.QuickSlots).Where(s => s.HasItem && s.CanRemoveItem()).ToList()) s.RemoveItem();
             body.CurrentHandEquipmentSetIndex = list.WeaponSet;

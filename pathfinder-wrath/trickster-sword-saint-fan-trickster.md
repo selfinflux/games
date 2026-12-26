@@ -153,6 +153,24 @@ All in real time, nobody at the keys, both sides with their best automatic rules
 - **Fan Dragon is the only one he can beat.** In the series he took her first life in 12 of 20 duels. She comes back with full HP, and he has to do it again with what he has left. Her heals and Dragon Pride keep her up, and the burning of her breath, up to 406, usually ends it.
 - **One of the two trials he won was won only because she lay there unconscious.** Under the rules of that hour nobody attacked her any more. Since then [the mod](mods/duel-test/README.md#what-is-made-equal) lets both finish an unconscious duelist; the series was fought that way.
 
+### Two weapons, on Intelligence
+
+Asked by the owner on 2026-12-26, after [Fan Azata](azata-estoc-fan-azata.md) had beaten Fan Angel. **Fan Trickster already plays on INT and already holds one weapon in both hands,** as she does. What is new is a second weapon. Calculated with 200 runs a pair; the cells show how often he is ahead:
+
+| Trickster | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Aeon | Seconds he needs for the Angel |
+|---|---:|---:|---:|---:|---:|---:|
+| As built: one heavy pick in both hands, INT 35 | 0% | 0% | 1% | 0% | 55% | 46 |
+| A heavy pick in each hand, INT 35 | 0% | 0% | 1% | 3% | **91%** | 39 |
+| **Two throwing axes, one of them of Silence, INT 35** (Sword Saint 20) | 25% | 19% | 23% | 100% | 8% | 56 |
+| The same axes on DEX (Sword Saint 9, Mutation Warrior 5, Paladin 2, Scaled Fist 2, Sacred Huntsmaster 2) | **40%** | **23%** | **24%** | **100%** | 12% | 51 |
+
+- **A second pick saves him 7 seconds, and he lacks 20.** The Angel needs 19 seconds for him.
+- **The axes help more, by their silence:** every hit has a chance of 5%, and with Trick Fate all 8 or 9 throws of a round hit.
+- **INT is no advantage with axes.** To hit he needs nothing while Trick Fate runs, and the damage of the DEX version is higher (Weapon Training, mutagen).
+- **None of them is ahead of the Liches or the Angel in half of the runs,** so no new character was built.
+
+**Why Fan Azata beats Fan Angel and he does not:** she goes on fighting below 0 HP as long as she sings, so she has a minute. He has 393 HP and one Last Stand, which last 13 to 27 seconds. His strength are critical hits, and the Living Fortress turns 75% of them into normal ones; her Destroyer of Planes ignores the armor altogether. **That was only true because the Angel left her lawful crossbow in the pack.** Since 2026-12-27 her rules use it as soon as the Azata is below 0 HP, and she wins such duels too ([results](azata-estoc-fan-azata.md#duels-in-the-round-arena)). So the Azata has no answer to her that he lacks.
+
 ### Tried and dropped
 
 | Idea | Result |

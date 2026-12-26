@@ -273,7 +273,7 @@ Base class, d8: Weapon.
 | Archetype | From | What it brings (level) | In a solo duel |
 |---|---|---|---|
 | Eldritch Scion | Base game | Bloodline (1), Eldritch Pool (1), Improved Spell Combat (14), Greater Spell Combat (18), Magus Arcana (3), Arcane Weapon (+2) (5), Arcane Weapon (+3) (9), Arcane Weapon (+4) (13), 1 more | Weapon |
-| Sword Saint | Base game | Chosen Weapon (1), Canny Defense (1), Perfect Strike (4), Fighter Training (7), Lightning Draw (7), Critical Perfection (9), Superior Reflexes (11), Lethal Focus (13), 2 more | Calculated before. The best weapon class. On the Swarm path 6.1, on the Trickster path 1.4. |
+| Sword Saint | Base game | Chosen Weapon (1), Canny Defense (1), Perfect Strike (4), Fighter Training (7), Lightning Draw (7), Critical Perfection (9), Superior Reflexes (11), Lethal Focus (13), 2 more | **The chosen weapon is a melee weapon:** the list has no Throwing Axe and no bow. No Magus Arcana at 9. Calculated before. The best weapon class. On the Swarm path 6.1, on the Trickster path 1.4. |
 | Eldritch Archer | Base game | Ranged Spell Combat (1), Ranged Spellstrike (2) | Weapon |
 | Hexcrafter | Base game | Hex Magus (4), Hex Arcana (6), Major Hexes (12), Grand Hex (18) | Weapon |
 | Armored Battlemage | Base game | Arcane Pool (1), Medium Armor (1), Armor Training (3), Arcane Armor +2 (5), Heavy Armor (7), Arcane Armor +3 (9), Arcane Armor +4 (13), Arcane Armor +5 (17) | Weapon |

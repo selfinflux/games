@@ -183,6 +183,24 @@ He has 10 rules; the table is on [his page](legend-axe-thrower-fan-axe.md#how-to
 - **`ABMinusAC`** compares the attack bonus with the armor class of the nearest enemy. His rules for Deadly Aim and Greater Bane depend on it.
 - **The game's own AI is off for him too.**
 
+### Fan Demon, Fan Aeon, Fan Devil, Fan Azata
+
+| Character | Rules | Copy to `Mods\\WrathTactics\\UserSettings\\` as |
+|---|---|---|
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | [wrath-tactics-fan-demon.json](mods/wrath-tactics-fan-demon.json) | `tactics-9182a164b5ce4d17bef545cea5aa95da.json` |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | [wrath-tactics-fan-aeon.json](mods/wrath-tactics-fan-aeon.json) | `tactics-f4dbef8ebb9e48adaa1594b4ceed31ce.json` |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | [wrath-tactics-fan-devil.json](mods/wrath-tactics-fan-devil.json) | `tactics-46b5dc43a77d470cbeb01a08a05853eb.json` |
+| [Fan Azata](azata-estoc-fan-azata.md) | [wrath-tactics-fan-azata.json](mods/wrath-tactics-fan-azata.json) | `tactics-eea6e3a4b9774d3293abbf55f3ecf789.json` |
+
+### Rules for somebody who fights with a weapon
+
+Read in the debug log of the plugin on 2026-12-27, after Fan Azata had not cast a single free spell in a duel of 49 seconds:
+
+- **The game starts the next full attack by itself,** a tenth of a second after the last one. The rule "Full attack" fires once, at the start of the fight, and conditions on it do not hold the later attacks back.
+- **Every other rule has one moment a round:** when a full attack ends, the plugin runs its list once, and what is ready then goes out. A free spell that is not ready at that moment waits 6 more seconds.
+- **So a power that fires by itself can lock the free spell out for good.** Thundering Blows takes the marker of Razmir's Mask at the first miss of every round. Against AC 70 there is a miss in every round, and her song ran out after 48.8 seconds both times. The cure is a rule without the marker as a condition: when the song is nearly over, the spell goes out in place of one full attack.
+- **Arcane Strike takes the swift action of every round** as long as it is on. Together with Arcane Accuracy the accuracy comes once, at the start, and never again. Take one of the two: Arcane Strike (+5 damage) if nearly every blow hits, Arcane Accuracy if not.
+
 ### Tests of the first version on 2026-12-24
 
 Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. These fights ran with the 12 rules of the first version. The numbers come from the combat log and the mod's log.

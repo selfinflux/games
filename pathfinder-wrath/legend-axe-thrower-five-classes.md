@@ -22,7 +22,7 @@ Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-
 
 | Levels | Class | What it brings |
 |---:|---|---|
-| 19 | Magus (Sword Saint), chosen weapon Throwing Axe | Initiative always 20 plus INT, Arcane Accuracy (INT to hit), arcane weapon, INT on AC without armor (Canny Defense) |
+| 19 | Magus (Sword Saint), chosen weapon Gore, not Throwing Axe ([why](duel-rules-and-mechanics.md#sword-saint-details-seen-in-game)) | Initiative always 20 plus INT, Arcane Accuracy (INT to hit), arcane weapon, INT on AC without armor (Canny Defense) |
 | 15 | Fighter (Mutation Warrior) | Greater Mutagen (DEX +6, CON +4, natural armor +4), Weapon Training 3, with the Gloves of Dueling 5, on hit and damage, Greater Weapon Focus and Specialization, 8 feats |
 | 2 | Inquisitor (Sacred Huntsmaster) | WIS on initiative. Without it he starts after the Wizard Lich and falls from 87% to 54% |
 | 2 | Paladin | Divine Grace: CHA on all saves |
@@ -83,7 +83,7 @@ He changes before the fight; armor cannot be changed in combat.
 | 13 | 13 | Improved Precise Shot | A third group, Thrown rises |
 | 14 | 14 | | Hammer the Gap |
 | 15 | 15 | Improved Initiative | Discovery: **Greater Mutagen** (needs level 12, so this is the first chance) |
-| 16 | Magus (Sword Saint) 1 | | Chosen weapon: **Throwing Axe** |
+| 16 | Magus (Sword Saint) 1 | | Chosen weapon: **Gore**. The list has melee weapons only, so no Throwing Axe (seen in game on 2026-12-26). With the mythic ability Close to the Abyss the gore is an additional limb, and that keeps Canny Defense for a thrower |
 | 17 | 2 | **Combat Expertise** | |
 | 18 | 3 | | **Arcane Accuracy** |
 | 19 | 4 | Toughness | |

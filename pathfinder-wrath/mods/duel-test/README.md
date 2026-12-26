@@ -508,6 +508,7 @@ The game treats an enemy differently from a character of the player. For the two
 | Two orders at the same moment: in real time the game and Wrath Tactics carry them out in the order of a list that has nothing to do with the builds | The order of turn-based mode: the higher initiative of this fight first, then the bonus, then Dexterity |
 | Since 0.3.0: Arcane Weapon Enhancement and other enhancements with a duration end by the clock of the other game | Moved to the time of the host's game |
 | Since 0.3.0: an item that helps "party members", such as the Ring of Guiding Star, helps the player's party, whoever wears it | It helps the team of the one who wears it |
+| Since 0.10.0: a spell that asks whether its target is in the party, such as Second Breath and Heroes Never Surrender, filled up nothing for the guest: his songs ended after the first rounds | The team of the caster counts |
 | Since 0.3.0: the size of a Swarm is read from the player's main character, so a guest would have size 0 | Its own size counts |
 | Since 0.3.0: auras such as Swarm Feast reach the enemy before both are in place | They begin with the fight |
 | Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
@@ -598,6 +599,24 @@ node make-dragon-archer-rules.js <game>/Mods/DuelTest/rules-dragon-archer.json
 node make-dragon-bow-rules.js <game>/Mods/DuelTest/rules-dragon-bow.json [bow]
 ```
 
+**For Fan Demon, Fan Aeon, Fan Devil and Fan Azata** the rules are [rules-demon.json](rules-demon.json), [rules-aeon.json](rules-aeon.json), [rules-devil.json](rules-devil.json) and [rules-azata.json](rules-azata.json), written by four scripts; [rules-devil-song.json](rules-devil-song.json) is the version with the Song of Defiance, and Fan Azata has three more for other enemies. [duel-aeon.json](duel-aeon.json) is an example with Fan Aeon and Fan Lich: write the names of your own two buffed saves into `Save`. The rules of the opponent go into the same folder. `node summarize-pair.js duels.log "Fan Aeon" "Fan Lich"` ([summarize-pair.js](summarize-pair.js)) prints one table row per duel for any two characters. The gear for the order `equip` is in [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json), [gear-devil.json](gear-devil.json) and [gear-azata.json](gear-azata.json) with [gear-azata-first-set.json](gear-azata-first-set.json) and [gear-azata-night-flash.json](gear-azata-night-flash.json). Every line `[swings]` at the end of a fight now also counts the attack bonuses thrown with and the armor classes met:
+
+```
+node make-demon-rules.js <game>/Mods/DuelTest/rules-demon.json
+node make-aeon-rules.js <game>/Mods/DuelTest/rules-aeon.json [zero] [jump]
+node make-devil-rules.js <game>/Mods/DuelTest/rules-devil.json [song]
+node make-azata-rules.js <game>/Mods/DuelTest/rules-azata.json [living] [holy] [robe]
+```
+
+- `living` ([rules-azata-living.json](rules-azata-living.json)): with Destroyer of Planes against the living. `holy` ([rules-azata-holy.json](rules-azata-holy.json)): against a Swarm and an Edict of Invulnerability. `robe` ([rules-azata-robe.json](rules-azata-robe.json)): against lawful weapons.
+
+**The answer to a Song of Defiance** comes on top of the rules of anybody who carries a lawful weapon, with [add-lawful-shot.js](add-lawful-shot.js): while the singer is below 0 HP, take that weapon and shoot, then go back to the first one. The weapon sets count from 0. [rules-angel-lawful.json](rules-angel-lawful.json) and [rules-lich-lawful.json](rules-lich-lawful.json) were made with it:
+
+```
+node add-lawful-shot.js rules-angel-better.json dd909f7a-b308-4b16-8b23-175f9c31762f 2 rules-angel-lawful.json 1
+node add-lawful-shot.js rules-lich-better.json cb3a486d-9a35-400a-ab64-9fa6705d22c9 1 rules-lich-lawful.json
+```
+
 **For Fan Legend against Fan Lich** copy [duel-legend-lich.json](duel-legend-lich.json) over `duel.json`, and [rules-legend.json](rules-legend.json), [rules-lich-dragon.json](rules-lich-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. For this fight put Holy instead of Brilliant Energy on his bow. The order `trials` starts the pairs.
 
 ### Orders from a file
@@ -606,17 +625,17 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 
 | Word | Does |
 |---|---|
-| `prepare` | Makes the two saves with the buffs up: loads the save named in `Ready` for each side, presses Important Buffs and Normal Buffs, casts the ability in `LastCast` (Incorporeal Form of Fan Lich) and saves to a new slot. The names are in `duels.log`; write them into `duel.json` as `Save` |
+| `prepare` | Makes the two saves with the buffs up: loads the save named in `Ready` for each side, presses Important Buffs and Normal Buffs, casts the ability in `LastCast` (Incorporeal Form of Fan Lich) and saves to a new slot. The names are in `duels.log`; write them into `duel.json` as `Save`. Since 0.10.0 three more fields of a side: `"Twice": true` presses both buttons a second time, because Buff It 2 skips what is there and casts what failed; `"Wear"` lists pieces of the pack to put on after the buffs, such as a heavy armor in which the character's own spells would fail; `"Cast"` lists abilities and switches, by id, to use on himself at the very end, one after the other, such as Sword of Heaven and a song |
 | `trials`, `series` | Like the two buttons |
 | `a`, `b` | One fight in the game of A or of B |
 | `hunts` | Since 0.5.0: side A fights the groups of monsters listed under `Hunts` ([below](#fights-against-monsters)) |
 | `aioff` | Since 0.5.0: loads the ready save of side A, switches the game's own AI off for the character and saves to a new slot |
-| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. It adds no item. Example: [gear-legend.json](gear-legend.json) |
+| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. Since 0.10.0 a list `Give` fills the pack up to the number written there and identifies the pieces; keep to [what one playthrough gives](../../item-availability.md). Without that list it adds no item. Examples: [gear-legend.json](gear-legend.json), with `Give` [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json) and [gear-devil.json](gear-devil.json) |
 | `walk`, `walk 2`, `walk 10.5 0 -33` | Since 0.6.0: writes the exits of the area into the log; walks to exit 2; walks to that place. Normal pace, and everything on the way happens |
 | `enter 2` | Since 0.6.0: goes through exit 2 when it is within 6 m |
 | `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |
 | `rest` | Since 0.6.0: the rest the game uses where the story gives one. Spells and daily uses come back; the log shows them before and after |
-| `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY". Since 0.9.0 it first switches every rod off: the game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs |
+| `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY". Since 0.9.0 it first switches every rod off: the game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs. Since 0.10.0 also Perfect Strike and Perfect Critical of a Sword Saint, which are on from the moment he learns them and [empty his arcane pool in the first round](../../duel-rules-and-mechanics.md#sword-saint-details-seen-in-game); `prepare` does the same |
 | `sheet` | Since 0.9.0: writes the character sheet of the main character into the log as it is at that moment, buffs included: HP, AC, saves, abilities, skills, attack bonus and damage of the weapon in hand, DCs of the breath and of the spells of level 6 and up, caster level, concentration, buffs. `prepare` does the same with all buffs up. It only reads |
 | `look` | Since 0.8.0: visits the areas listed under `Look` in `duel.json`, writes into the log the place with the most room (the distance to the nearest wall and the mean over 24 directions), saves a picture and loads the save in `AfterSeries` again |
 | `reload` | Since 0.5.0: Unity Mod Manager loads the mod again after it was compiled |

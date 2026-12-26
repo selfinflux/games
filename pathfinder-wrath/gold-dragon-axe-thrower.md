@@ -21,7 +21,7 @@ Asked by the owner on 2026-12-26: can another mythic path do what the [five-clas
 
 - **The path does not ask for a class.** Base attack bonus 25, saves of at least 15 and every ability score at least 18 hold for any class, and its own spellbook has caster level 20 with 3 casts of level 9 (Dragon Pride) and 2 of level 10 (Dragon Storm: +10 to hit, damage and saves for 1 minute).
 - **The bonus of 8 goes to the highest score, here DEX,** and so does the DC of the breath: about 62 without any CON or CHA build. Against a Swarm or an Edict of Invulnerability he breathes.
-- **DEX, INT and CHA add up on AC without armor** (72), through Canny Defense and Scaled Fist. She hits seldom and falls back to the breath, and that meets Reflex 60, 70 under Dragon Storm, with a second roll from Lightning Reflexes (Mythic) and with Evasion.
+- **DEX, INT and CHA add up on AC without armor** (72), through Canny Defense and Scaled Fist. Canny Defense needs the chosen weapon Gore and the mythic ability Close to the Abyss, because a Throwing Axe cannot be chosen ([seen in game](duel-rules-and-mechanics.md#sword-saint-details-seen-in-game)). She hits seldom and falls back to the breath, and that meets Reflex 60, 70 under Dragon Storm, with a second roll from Lightning Reflexes (Mythic) and with Evasion.
 - **What he lacks is a second life.** The Swarm kills him in 19 seconds, and against the Liches and the Angel the Living Fortress and Dragon Pride carry the result: without Dragon Pride he falls to about 50%.
 
 | Number, worked out | |
@@ -58,5 +58,5 @@ The Swarm is not in the table: its Sword Saint loses to her in 80% of the runs.
 ## Not checked yet
 
 - No route level by level, and the feats have not been counted against the levels.
-- Whether Canny Defense and Scaled Fist add up on a thrower, and whether Arcane Accuracy works on throws. The five-class Legend rests on the same two points.
+- **Answered on 2026-12-26** with [Fan Demon](demon-axe-thrower-fan-demon.md): Arcane Accuracy works on throws. Canny Defense adds up with Scaled Fist only while a weapon of the chosen category is there; the Throwing Axe is not on the list, the gore of Close to the Abyss is.
 - The score uses the numbers above, not a character sheet.

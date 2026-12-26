@@ -292,6 +292,8 @@ Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
 | Stash | Scroll of Freedom of Movement; Diamond Dust. Nothing else since 2026-12-25 | 1; 90 |
 | **Skeleton** | Every slot filled | [Its own table](#the-skeletons-gear) |
 
+**The crossbow is for one kind of enemy:** an Azata or a Devil who sings [Song of Defiance](duel-rules-and-mechanics.md) and fights on below 0 HP. One lawful bolt ends the regeneration. Take set 2 in hand, shoot, and go back to the staff. Until 2026-12-27 his automatic rules never did that. In duels the 3 rules for it are in [rules-lich-lawful.json](mods/duel-test/rules-lich-lawful.json); in the normal game do it by hand, because Wrath Tactics does not see an enemy below 0 HP.
+
 The scroll is used up by the Important button, one for each press after the old one has run out ([why](#buffs)). The party save holds 6, and one spare Greater Quicken rod.
 
 **Why a haramaki on a Sorcerer:** it has no spell failure and no limit on DEX. Its own armor bonus does not add to Mage Armor, but its enhancement of +4 does, and it gives +4 (sacred) on all saves. Archmage Armor asks for no empty armor slot. Until 2026-12-25 the slot was empty, because the guide said "no armor"; it was empty in the [duels against Fan Angel](duel-score-sheet.md#the-duel-in-the-game) too.

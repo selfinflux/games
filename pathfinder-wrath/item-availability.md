@@ -21,6 +21,7 @@ Counted from the blueprints of Steam build 20212986 on 2026-12-21: every vendor 
 | Sin Mage's Staff | 1 | 1 | A Dance of Masks, Razmir's dungeon (two container entries list it; only one is counted) |
 | Wind Breath | 1 | 1 | Drop: Villodus, Greybor's Act 4 quest |
 | Heartstone of the Night Hag Queen | 1 | 1 | A Dance of Masks, trophy of the arena's second tier |
+| The Priceless Woe (longsword +5, vorpal, unholy) | 1 | 1 | Carried by Nahyndri at the end of the Midnight Isles in the main campaign. Whether the body can be looted was not checked in game |
 | Bane of Spirit | 1 | 1 | Broken Phylactery relic, Act 2 crusade event. **Either** the ring **or** the scythe |
 | Death's Consonant | 1 | 1 | Ancient Map relic, Act 3 crusade event. **Either** the heavy pick **or** the bardiche |
 | Engraved Lucky Bracers | 1 | 1 | Starting item. A Lich gives them up in the Darkest Ritual for the wrist phylactery |
@@ -276,6 +277,20 @@ Worn by [Fan Axe](legend-axe-thrower-fan-axe.md#gear). Everything except Nordic 
 | Scroll of Echolocation, Potion of Greater Heroism | Vendors | 6 each |
 
 **He needs a background for the axes.** Without the proficiency the game does not let him equip them; Mwangi Hunter gives it.
+
+## The four axe and estoc builds of the other paths (2026-12-26)
+
+Worn by [Fan Demon](demon-axe-thrower-fan-demon.md#gear), [Fan Aeon](aeon-axe-thrower-fan-aeon.md#gear), [Fan Devil](devil-axe-thrower-fan-devil.md#gear) and [Fan Azata](azata-estoc-fan-azata.md#gear), each in a playthrough of his own. The three axe throwers wear what [Fan Axe](#the-legend-axe-thrower-2026-12-26) wears, so only the new pieces are listed.
+
+| Item | Copies | Used by |
+|---|---:|---|
+| Indomitable Life (Act 3, relic Plague: **either** the armor **or** Plague of Madness) | 1 | Fan Devil, Fan Azata |
+| Destroyer of Planes | 2 | Fan Azata, 1 |
+| Night Flash | 1 | Fan Azata, 1 |
+| Bane of Spirit (ring of the broken phylactery) | 1 | All four, in the pack against swarms |
+
+- **A Sword Saint can use both estocs** if Estoc is his chosen weapon. Exotic Weapon Proficiency is then not needed.
+- **Noted and not used:** Disfigured Angel and Mutilated Angel, 1 each (a chest of the Songbird Dungeon in the Midnight Isles, unclear source); Flame's Hatred, a bardiche (Act 4, relic Nemary's Stigma, **either-or**); Lifestopper has no usable source.
 
 ## What this changed in the builds (2026-12-22)
 

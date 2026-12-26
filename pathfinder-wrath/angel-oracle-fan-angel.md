@@ -232,6 +232,6 @@ As in the guide's [level](angel-oracle.md#level-by-level) and [mythic](angel-ora
 
 Exactly the [equipment table](angel-oracle.md#equipment) of the guide, added with ToyBox within the [caps](item-availability.md): Razmir's Mask, Wind Master Helmet, Heartstone of the Night Hag Queen, Cape of Morta, Living Fortress, Robe of Runes, Scorching Bracers, Embroidered Gloves, Flawless Belt of Physical Perfection +8, Boots of Outbreak, Ring of Guiding Star, Ring of Evasion.
 
-- **Weapons:** set 1 Night Flash; set 2 Destroyer of Planes and Dagger of the Betrayer; set 3 Axiomatic Bleed Heavy Crossbow +5.
+- **Weapons:** set 1 Night Flash; set 2 Destroyer of Planes and Dagger of the Betrayer; set 3 Axiomatic Bleed Heavy Crossbow +5, her answer to an Azata's or a Devil's [Song of Defiance](duel-rules-and-mechanics.md): when he fights on below 0 HP, take it in hand, shoot once, and go back to set 2. Until 2026-12-27 her automatic rules never did that, and [Fan Azata](azata-estoc-fan-azata.md) won the first 2 duels against her for that reason. In duels the 3 rules for it are in [rules-angel-lawful.json](mods/duel-test/rules-angel-lawful.json). In the normal game do it by hand, because Wrath Tactics does not see an enemy below 0 HP.
 - **Quick slots:** 2 Greater Quicken rods, 2 Grandmaster's Rods with 3 charges a day each, 1 Potion of Heal.
 - **Pack:** 5 Potions of Heal, 10 Potions of Heroism, Greater.

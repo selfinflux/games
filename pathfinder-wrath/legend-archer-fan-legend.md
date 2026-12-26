@@ -371,5 +371,5 @@ Played: the Gold Dragon, 20 of 20 won, and Fan Lich, 6 of 6 lost. The rest is ca
 ## Why these choices
 
 - **Oracle 20 beside Paladin 20** costs 5 points of base attack, 35 instead of 40, and no arrow. It brings the return from death with full HP, Heal, and CHA on all saves a second time. In the calculation the archer with Ranger 20 instead has 29% against the Gold Dragon, with Oracle 20 93%.
-- **Curse Hellbound, not Powerless Prophecy.** Powerless Prophecy staggers him in the first round of every fight: no full attack. Hellbound costs 3 points of Diplomacy and gives immunity to fire at curse level 10.
+- **Curse Hellbound, not Powerless Prophecy.** Powerless Prophecy staggers him in the first round of every fight: no full attack. Hellbound costs 3 points of Diplomacy and gives immunity to fire at curse level 10. **At curse level 15 it makes all his weapons lawful** (seen in the game on 2026-12-26): his arrows break the regeneration of the [Song of Defiance](devil-axe-thrower-fan-devil.md#the-song-of-defiance), and Fan Devil lost both trials to him.
 - **Bestow Grace of the Champion does nothing** for somebody who is a paladin already.

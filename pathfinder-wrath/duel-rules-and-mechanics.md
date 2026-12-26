@@ -12,6 +12,7 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [INT Sword Saint / Trickster](trickster-sword-saint.md), and [the character](trickster-sword-saint-fan-trickster.md)
 - [Paladin / Oracle, Legend](legend-archer-fan-legend.md), the archer
 - [Sword Saint / Sacred Huntsmaster, Legend](legend-axe-thrower-fan-axe.md), the axe thrower
+- One set of classes on 4 paths: [Demon](demon-axe-thrower-fan-demon.md), [Aeon](aeon-axe-thrower-fan-aeon.md) and [Devil](devil-axe-thrower-fan-devil.md) throw two axes, the [Azata](azata-estoc-fan-azata.md) holds one estoc in both hands
 
 How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 
@@ -88,6 +89,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Grandmaster's Rod:** 3 charges a day; the spell (level 10 or lower) is empowered and maximized and ignores spell resistance and spell immunity. Only one rod can be switched on at a time, and switching costs nothing. A rod's metamagic neither raises the spell level nor lengthens the cast.
 - **Metamagic feats and casting time:** a prepared caster and an Arcanist cast such a spell at normal speed. For a Sorcerer or an Oracle it becomes a full-round spell, unless it is the mask's free spell or a quickened one.
 - One cast cannot be both the mask's free spell and a quickened spell. A masked caster with a rod therefore gets three spells per round: free, swift and standard.
+- **A move-type ability costs more than it looks.** Used in front of a full attack it leaves one single attack instead, because a full attack needs 3 free seconds of the move action. A Demon who used Demonic Charge every round threw 5 to 15 axes in 18 seconds instead of 33 (seen in game on 2026-12-26).
 - **Greater Aeon's Bane** turns any standard ability that is not physical into a move-type one, full-round summons included: 2 seconds instead of 6 (by the code).
 - **Automatic abilities.** A right-click makes a unit use one ability without variants by itself before its attacks: a personal one, such as Arcane Accuracy, every round on its swift action, or one that is aimed at an enemy (by the code; only the personal kind was tested). It runs through the game's own Artificial Intelligence, so it stops when that is switched off and no attack is ordered. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
 
@@ -97,6 +99,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Scores:** +8 enhancement to INT, WIS and CHA, which does not stack with a +8 mental headband.
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
 - **Spell Turning** (component `SpellTurning`; seen in game on 2026-12-22 against Enslave Soul, Devour and Studied Target, [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
+- **The Devil's abilities at will are turned back,** those he gets at MR9 and MR10 and aims at one enemy (seen in a duel on 2026-12-26). Decree of Hell's Fires is an area around the Devil himself and gets through. A Demon's Demonic Charge came back in the same way.
 - **Smite Evil is turned back** (seen in game on 2026-12-25): a paladin who smites a wearer puts the mark on himself. By the code Aura of Justice, Quarry and Instant Enemy are aimed at the enemy as well. A ranger's Favored Enemy is not, so it works.
 - **Friendly spells are turned back too** (seen in game on 2026-12-22): Freedom of Movement and Heroism, Greater from an ally ended on the ally. The wearer has to cast his own single-target buffs or use scrolls; communal spells, and areas placed on the ground, reach him.
 - **An area spell is turned back too if it was clicked on the wearer** (seen in game on 2026-12-23). A Lich with Deadly Magic on cast Glitterdust at Arueshalae, who wore the mask. Clicked on her figure, the whole area went off around the Lich and his party, and nobody was silenced. Clicked on the ground beside her, it covered her: she was silenced for 3 rounds although she passed the Will save. The setting `convert-snap-logic` in `general_settings.json` decides what a click on a figure means: with `true`, as in this game, it takes the figure as the target; by the code, Ctrl then takes the ground.
@@ -108,11 +111,40 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 | Breath weapons that were **clicked on the wearer** (seen in game: the breath of a Vavakia came back at it) | A breath weapon aimed at the ground beside the wearer |
 | Kinetic blasts, the Charged Ammunition of a Kinetic Sharpshooter included (by the code), and the damage of a kinetic blade when it hits | An area centred on another unit that stands next to the wearer |
 | Sub-casts aimed at the wearer by a larger spell | Weapon attacks, auras such as Swarm Feast |
+| **Demonic Charge** (seen in game on 2026-12-26: the Lich charged the Demon instead and hit him for 64 and 65) | Abyssal Storm, a burst around the Demon |
 
+- **Two powers that fire by themselves take the free spell away as well:** Wrath of Aroden from the Legacy of the Last Azlanti, on a critical hit, and Thundering Blows of an Azata (MR9), on a miss. Rules that count on the free spell have to stand above everything else and wait for the next marker.
+- **Demonic Rage and Aeon's Bane use up the free spell when they start** (seen in game on 2026-12-26 in 6 duels). Both begin with a small hidden ability that hurts the caster himself, `MythicSelfHarmAbility`, and the mask takes it for a spell. The free spell came back after about 4 seconds. The song of an Azata, the sword of an Angel and most powers of a Devil carry the same ability in the data. If you want a free spell in the first second, cast it before.
 - **Source:** a quest choice in the A Dance of Masks DLC; Razmir's Ring is the alternative reward.
+
+## Mythic spellbooks: who can merge
+
+Asked by the owner on 2026-12-26 and read from the game files (`BlueprintFeatureSelectMythicSpellbook` exists twice in the whole game):
+
+| Path | Merges its spells with |
+|---|---|
+| **Angel** | Crusader, Cleric, Angelfire Apostle, Oracle, Shaman, Druid, Feyspeaker |
+| **Lich** | Wizard, Thassilonian Specialist, Exploiter Wizard, Sorcerer, Sage, Empyreal, Crossblooded, Accursed Witch, Ley Line Guardian, Witch, Arcanist, Unlettered Arcanist, Eldritch Font, Nature Mage |
+| **Every other path** (Demon, Aeon, Azata, Trickster, Gold Dragon, Devil, Swarm) | Nothing. The path brings its own spontaneous book on Charisma |
+
+- **A separate mythic book does not need a caster class.** Its caster level is 20 at MR10 whatever the levels are (seen on Fan Demon, who has 9 levels of a half caster). So a weapon class loses no spell of the path.
+- **Its DC** is 10 + CHA modifier + mythic rank + bonuses, for every spell level.
+- **Slots at MR10:** Demon 6/6/6/6/5 on levels 1 to 5 (seen), Aeon 5/5/5/5/5/4/3 on levels 1 to 7 (from the table).
+- [Other players say the same](https://pathfinderwrathoftherighteous.wiki.fextralife.com/Mythic+Spellbook). A [mod](https://nexusmods.com/pathfinderwrathoftherighteous/mods/209) adds more merges; it is not used here.
+
+## Sword Saint details seen in game
+
+- **Chosen weapon:** the list holds melee categories only. Throwing Axe, bows and crossbows are missing.
+- **Canny Defense for a thrower:** the game looks for the chosen category in the main hand, the off hand **and the additional limbs**. The mythic ability Close to the Abyss adds a gore, so chosen weapon Gore keeps INT on AC while he throws axes, without armor.
+- **Arcane Accuracy and the arcane weapon** work with any weapon, throws included. Perfect Strike and Critical Perfection need the chosen weapon.
+- **Switch Perfect Strike and Perfect Critical off** (seen in game on 2026-12-26). They are on from the moment they are learned and take 1 point from the arcane pool for every hit and every critical hit. With chosen weapon Gore they cost a thrower the points and give nothing: 10 points were gone after 6 to 15 seconds, and none was left for Arcane Accuracy.
+- **No Magus Arcana at Magus 9.** Ghost Blade comes through the feat Extra Arcana after that level.
+- **Combat Expertise costs a thrower nothing:** its penalty counts for melee attacks only, the +5 AC stay.
+- **35% spell failure** in plate also hits his own buffs. Put the plate on after the buffs, or press the buff buttons twice.
 
 ## Dispel checks
 
+- **Every hit under Aeon's Bane dispels** (seen in game on 2026-12-26 on [Fan Aeon](aeon-axe-thrower-fan-aeon.md#what-the-bane-takes-away)). The greater version of MR9 takes 1 more buff per hit without a check: Fan Lich went from AC 70 to 41 in 3 seconds and lost Mirror Image, Displacement and his incorporeal form.
 - **Check:** d20 + caster level + dispel bonuses against 11 + the buff's caster level. A natural 20 is not an automatic success.
 - **Bonuses that help:** Dispel Focus and Greater Dispel Focus (+2 each, they stack), Spell Specialization (+2 caster level for its spell), School Mastery (+1 caster level for its school), caster level items (Sin Mage's Staff; the Robe of the Seven Sins would add 3 more but has no counted copy), the Aeon's Caster Level gaze, and the Divination school's Foretell (+2 luck on caster level checks).
 - **Bonuses that do not:** spell DC bonuses from Spell Focus, the Save DC gaze or the Heartstone.
@@ -204,6 +236,12 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 - **Wrath Tactics gives no such order:** it sees only enemies with more than 0 HP. In the duels here [the mod corrects that](mods/duel-test/README.md#what-is-made-equal) since version 0.7.0. Monsters die at 0 HP, so it makes no difference against them.
 
 - **Regeneration (lawful)** from the Azata's Song of Defiance is suppressed only by damage that carries the lawful alignment, for about one round, and only if at least 1 point is left after damage reduction. A +5 weapon gets past alignment-based damage reduction but does not count as lawful. No spell in the game deals such damage: Order's Wrath, for example, deals plain holy damage. It comes from [axiomatic weapons](duel-score-sheet.md#lawful-weapons), a few class features that make weapons lawful ([list](azata-paladin.md#what-beats-it)), and lawful summons such as axiomites. The Inquisitor's Exploit Weakness switches regeneration off with a critical hit.
+  - **Confirmed in the game on 2026-12-26.** With Indomitable Life on and the song running, Fan Devil went on with full attacks at −340, −994 and −2117 HP against Fan Lich, Fan Angel, Fan Bow Dragon and Fan Demon.
+  - **When the song ends below 0 HP, the singer dies at once, also after the fight is won.** Twice he died 15 seconds after the enemy (one part of that was a fault of the duel mod: until 0.10.0 Second Breath did nothing for the guest). Rules that work only in combat do not refill the song then; a rule for the time after the fight has to do it.
+  - **Second Breath (Azata level 5) and Heroes Never Surrender (level 7) fill the song up again,** and every other resource of the party in range (30 and 60 feet). Heroes Never Surrender also gives back spell slots up to level 8, except those of the Azata book. A singer who faces a Lich has to cast them early: under Feast of Blood with Deadly Magic he is silenced for most of the fight, and the song goes on but cannot be refilled.
+  - **Weapons that turned out to be lawful:** those of an Oracle with the curse Hellbound from level 15 (Fan Legend), of a Magus with Devoted Blade (Fan Axe), and of every Devil from MR9. **Fan Bow Dragon has the same curse, and her arrows do not stop it:** an Azata went on at −69 to −637 HP under them. The curse makes physical damage lawful, and hers is not physical (an Edict of Invulnerability did not reduce it either).
+  - **Whoever carries a lawful weapon has to take it in hand,** and the rules have to say so. Fan Angel and Fan Lich had a crossbow of that kind in the pack in every duel and never used it until 2026-12-27.
+  - **The greater Aeon's Bane takes the song's buff away** like any other buff, after 32 to 38 seconds in two duels.
 - **Ferocity** staggers a unit while its HP is below 0. Immunity to stagger, which the Freedom of Movement spell includes, removes that.
 - **A performance ends at once** when its singer cannot act: stunned, dazed, paralysed, prone, helpless or in a pit. Nausea alone does not end it. Without it, a singer far below 0 HP dies in the same moment. Lingering Performance does not help an Azata: the code extends bardic performances only.
 - **Pits.** Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
@@ -280,7 +318,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
 6. Magic Nullification: by the code it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)).
-7. Regeneration together with Ferocity below 0 HP ([when a unit dies](#when-a-unit-dies)): by the code, the unit stays up and keeps fighting.
+7. ~~Regeneration together with Ferocity below 0 HP.~~ **Seen in the game on 2026-12-26:** [Fan Devil](devil-axe-thrower-fan-devil.md#the-song-of-defiance) fought on at −340, −994 and −2117 HP ([when a unit dies](#when-a-unit-dies)).
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.
 10. True Seeing against the mirror images of a masked opponent ([illusions](#seeing-through-illusions)): by the code, it ignores them.

@@ -26,6 +26,7 @@ using Kingmaker.Items;
 using Kingmaker.Items.Slots;
 using Kingmaker.PubSubSystem;
 using Kingmaker.RuleSystem;
+using Kingmaker.UnitLogic.Mechanics.Conditions;
 using Kingmaker.RuleSystem.Rules;
 using Kingmaker.RuleSystem.Rules.Abilities;
 using Kingmaker.RuleSystem.Rules.Damage;
@@ -55,6 +56,10 @@ namespace DuelTest {
         public string Name; public string Save; public string UnitId; public string GameId;
         public bool? Pets;                  // do the pets and clones of this side take part? Empty: as BringPets says
         public string Ready, LastCast;      // for the order "prepare": the save without buffs to start from, and an ability to cast after the two buff buttons (its id), such as Incorporeal Form
+        public bool Twice;                  // for the order "prepare": press both buff buttons again at the end. Buff It 2 skips what is there and casts what failed
+        public List<string> Wear = new List<string>();      // for the order "prepare": pieces of the pack to put on after the buffs, such as a heavy armor his own spells would fail in
+        public List<string> Cast = new List<string>();      // for the order "prepare": abilities, known spells and switches (their ids) to use on himself at the very end, one after the other, such as Sword of Heaven, a spell of 1 round a level and a song
+        public int Hand = -1;              // for the order "prepare": the weapon set (0 to 3) to take in hand before the buffs; -1 leaves the one of the save
         public bool HalfCircle;             // a Swarm: the bodies stand in a half circle around the enemy, out of each other's way
     }
 
@@ -217,11 +222,15 @@ namespace DuelTest {
         // "ready": the character as it stands goes into a new save, with the game's own AI off, so that only the rules play it
         public static IEnumerator Ready() {
             var me = Game.Instance.Player.MainCharacter.Value; me.IsAIEnabled = false; Game.Instance.IsPaused = true;
-            // The game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs.
-            foreach (var a in me.ActivatableAbilities.RawFacts.Where(a => a.IsOn && a.Blueprint.name.Contains("Rod"))) { a.IsOn = false; Log("switched off: " + a.Name); }
+            SwitchOff(me);
             for (int i = 0; i < 10; i++) yield return "ready - rods off";
             foreach (var x in SaveAs(me.CharacterName + " READY")) yield return "ready - saving";
             Log("=== ready: " + me.CharacterName);
+        }
+        // The game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs. Perfect Strike and Perfect Critical are on
+        // from the moment a Sword Saint learns them: they empty the arcane pool in the first round, and Arcane Accuracy needs it.
+        static void SwitchOff(UnitEntityData me) {
+            foreach (var a in me.ActivatableAbilities.RawFacts.Where(a => a.IsOn && (a.Blueprint.name.Contains("Rod") || a.Blueprint.name.StartsWith("SwordSaintPerfectStrike")))) { a.IsOn = false; Log("switched off: " + a.Name); }
         }
         public static IEnumerator Prepare(Config c) {
             var buffs = AccessTools.TypeByName("BuffIt2TheLimit.GlobalBubbleBuffer"); var press = AccessTools.Method(buffs, "Execute"); var group = AccessTools.TypeByName("BuffIt2TheLimit.BuffGroup");
@@ -229,13 +238,23 @@ namespace DuelTest {
                 Log($"--- prepare {side.Name} from {side.Ready}");
                 foreach (var x in Load(FindSave(side.Ready), side.UnitId)) yield return "preparing " + side.Name + " - loading";
                 var me = Game.Instance.Player.MainCharacter.Value;
-                foreach (var (what, seconds) in new[] { ("wait", 2f), ("Important", 19f), ("Long", 12f), ("last", 4f) }) {
+                SwitchOff(me); if (side.Hand >= 0) { me.Body.CurrentHandEquipmentSetIndex = side.Hand; Log("in hand: " + me.Body.PrimaryHand.MaybeItem?.Name); }
+                var steps = new List<(string, float)> { ("wait", 2f), ("Important", 19f), ("Long", 12f) }; if (side.Twice) steps.AddRange(new[] { ("Important", 8f), ("Long", 8f) }); steps.Add(("last", 4f));
+                foreach (var (what, seconds) in steps) {
                     if (what == "last") {
                         var ability = side.LastCast == null ? null : me.Descriptor.Abilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == side.LastCast);
                         if (ability == null) { if (side.LastCast != null) Log("ability not found: " + side.LastCast); continue; }
                         me.Commands.Run(UnitUseAbility.CreateCastCommand(ability.Data, new Kingmaker.Utility.TargetWrapper(me)));
                     } else if (what != "wait") press.Invoke(null, new[] { Enum.Parse(group, what) });
                     for (float t = Now; Now - t < seconds;) { if (Game.Instance.IsPaused) Game.Instance.IsPaused = false; yield return $"preparing {side.Name} - {what} buffs, {Now - t:F0} s"; }
+                }
+                if (side.Wear.Count > 0) Gear.Put(new GearList { Name = me.CharacterName, WeaponSet = me.Body.CurrentHandEquipmentSetIndex, Wear = side.Wear });
+                foreach (var id in side.Cast) {
+                    var ability = me.Descriptor.Abilities.RawFacts.SelectMany(a => new[] { a.Data }.Concat(a.Data.GetConversions())).Concat(me.Descriptor.Spellbooks.Where(b => b.Blueprint.Spontaneous).SelectMany(b => b.GetAllKnownSpells())).FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == id); var toggle = me.ActivatableAbilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == id);
+                    if (ability == null && toggle == null) { Log("ability not found: " + id); continue; }
+                    if (ability != null) me.Commands.Run(UnitUseAbility.CreateCastCommand(ability, new Kingmaker.Utility.TargetWrapper(me))); else { toggle.IsOn = true; if (!toggle.IsStarted) toggle.TryStart(); }
+                    Log("at the end: " + (ability?.Name ?? toggle.Name));
+                    for (float t = Now; Now - t < (ability == null ? 2.5f : ability.Spellbook != null ? 6.5f : 3.5f);) { if (Game.Instance.IsPaused) Game.Instance.IsPaused = false; yield return "preparing " + side.Name + " - the last casts"; }
                 }
                 Game.Instance.IsPaused = true;
                 Log($"{me.CharacterName}: HP {me.HPLeft}, AC {me.Stats.AC.ModifiedValue}, saves {me.Stats.SaveFortitude.ModifiedValue}/{me.Stats.SaveReflex.ModifiedValue}/{me.Stats.SaveWill.ModifiedValue}, "
@@ -629,13 +648,15 @@ namespace DuelTest {
 
         // How the swings of everybody ended, for the end of the log.
         static readonly SortedDictionary<string, SortedDictionary<string, int>> swings = new SortedDictionary<string, SortedDictionary<string, int>>();
-        public static void ClearSwings() => swings.Clear();
-        public static void WriteSwings() { foreach (var k in swings) Line($"[swings] {k.Key}: {k.Value.Values.Sum()} ({string.Join(", ", k.Value.Select(r => r.Key + " " + r.Value))})"); }
+        static readonly Dictionary<string, SortedDictionary<int, int>> bonuses = new Dictionary<string, SortedDictionary<int, int>>(); static readonly Dictionary<string, SortedDictionary<int, int>> classes = new Dictionary<string, SortedDictionary<int, int>>();
+        static void Count(Dictionary<string, SortedDictionary<int, int>> all, string who, int n) { if (!all.TryGetValue(who, out var d)) all[who] = d = new SortedDictionary<int, int>(); d[n] = d.TryGetValue(n, out var k) ? k + 1 : 1; }
+        public static void ClearSwings() { swings.Clear(); bonuses.Clear(); classes.Clear(); }
+        public static void WriteSwings() { foreach (var k in swings) Line($"[swings] {k.Key}: {k.Value.Values.Sum()} ({string.Join(", ", k.Value.Select(r => r.Key + " " + r.Value))}); attack bonus {string.Join(", ", bonuses[k.Key].Reverse().Select(r => $"+{r.Key} x{r.Value}"))}; against AC {string.Join(", ", classes[k.Key].Reverse().Select(r => $"{r.Key} x{r.Value}"))}"); }
         public void OnEventAboutToTrigger(RuleAttackRoll e) { }
         public void OnEventDidTrigger(RuleAttackRoll e) {
             if (!Mine(e.Initiator) || !Mine(e.Target)) return;
             if (!swings.TryGetValue(N(e.Initiator), out var his)) swings[N(e.Initiator)] = his = new SortedDictionary<string, int>();
-            var end = e.Result.ToString(); his[end] = his.TryGetValue(end, out var k) ? k + 1 : 1;
+            var end = e.Result.ToString(); his[end] = his.TryGetValue(end, out var k) ? k + 1 : 1; Count(bonuses, N(e.Initiator), e.AttackBonus); Count(classes, N(e.Initiator), e.TargetAC);
         }
 
         static string watched;
@@ -887,6 +908,16 @@ namespace DuelTest {
             foreach (var u in Duel.Guests.Contains(caster) ? Duel.Guests.ToList() : Duel.HostTeam.ToList())
                 using (context.GetDataScope(u)) __instance.Action.Run();
             return false;
+        }
+    }
+
+    // The same for a spell that asks whether its target is in the party: Second Breath and Heroes Never Surrender filled up nothing for the guest.
+    [HarmonyPatch(typeof(ContextConditionIsPartyMember), "CheckCondition")]
+    static class PartyOfTheCaster {
+        static void Postfix(ContextConditionIsPartyMember __instance, ref bool __result) {
+            var context = ContextData<MechanicsContext.Data>.Current?.Context; var caster = context?.MaybeCaster; var unit = ContextData<MechanicsContext.Data>.Current?.CurrentTarget?.Unit;
+            if (!Duel.Active || caster == null || unit == null || !Duel.IsDuelist(caster) || !Duel.IsDuelist(unit)) return;
+            __result = Duel.Guests.Contains(caster) == Duel.Guests.Contains(unit);
         }
     }
 

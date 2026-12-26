@@ -4,7 +4,7 @@ A surprise build. The Azata's Song of Defiance gives regeneration that only lawf
 
 **Smite Evil fails against a mask** (seen in the game on 2026-12-25, [duel of another paladin](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up)): Razmir's Mask sends it back, and every main character of the score sheet wears one. Against them count +43 and about 81 a hit, not the +54 and 108 of the tables below. It still works on clones, pets and everybody without a mask.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **nothing here has been seen in game yet**, and one unseen rule decides the build ([what to test first](#limits-and-open-questions)).
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). The ranking is in the [duel score sheet](duel-score-sheet.md). Everything on this page was read from the game files or calculated from them; **this character has not been built**, but the rule that decides the build was seen in the game on 2026-12-26 ([how it went](#limits-and-open-questions)).
 
 ## At a glance
 
@@ -237,7 +237,7 @@ The seconds come from the [kill clock](duel-score-sheet.md#kill-clock), a calcul
 
 ## What beats it
 
-One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she scores 1.1; without it she would score 6.1, or 7.9 once a test confirms the regeneration rule.
+One lawful weapon in the second weapon set costs an opponent nothing, so every kit in the score sheet has one ([lawful weapons](duel-score-sheet.md#lawful-weapons)). With it she scores 1.1; without it she would score 6.1, or 7.9 now that [a test has confirmed the regeneration rule](#limits-and-open-questions).
 
 - **Lawful weapon damage.** 1 point per round after damage reduction is enough, and she then dies at 44 below 0 HP. Sources a player can have:
   - an axiomatic weapon: Axiomatic Bleed Heavy Crossbow +5 (any caster; True Strike and 1 shot), Tidebringer, Deadeye or the Axiomatic Holy Glaive +5 ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22));
@@ -247,7 +247,8 @@ One lawful weapon in the second weapon set costs an opponent nothing, so every k
 - **Exploit Weakness** (Inquisitor 14): a critical hit switches regeneration off for a round.
 - **A fourth stun or daze in one day,** after Rupture Restraints is used up, while she is below 0.
 - **Black Hole** when she cannot walk away: a failed Reflex and a failed Fortitude save disintegrate her, and even inside the hole the song stops.
-- **A lapsed song.** 10 rounds pass quickly; one forgotten refill below 0 HP is the end.
+- **A lapsed song.** 10 rounds pass quickly; one forgotten refill below 0 HP is the end, also when the enemy is dead already.
+- **The Aeon's greater bane** strips the song's buff itself (seen in the game, after 32 to 38 seconds).
 - **Silence.** The refills are spells. A Lich's Deadly Magic keeps her from casting for 1 to 3 rounds with every hit, so the song runs out unless she refilled it just before.
 
 A spell never does it: no spell in the game deals lawful damage.
@@ -258,17 +259,15 @@ A side note; the duel decides this ranking. Demons deal chaotic and evil damage,
 
 ## Limits and open questions
 
-**Test this first; it decides the build.** Start the song with Indomitable Life on, let an enemy bring HP below 0, and see whether she stays up and keeps her full attack. If she falls down, the rule was read wrongly, and she loses even to opponents without a lawful weapon.
+**The rule that decides the build works** (seen in the game on 2026-12-26 with [another singer](devil-axe-thrower-fan-devil.md#the-song-of-defiance)): with the song and Indomitable Life he fought on at −340, −994 and −2117 HP, and Second Breath filled up the song. **When the song ends below 0 HP the singer dies on the spot, also after the enemy is dead.** This Paladin herself is not built; the Azata that is built is [Fan Azata](azata-estoc-fan-azata.md).
 
 Read from the code and data, not seen in game:
 
-1. Regeneration together with Ferocity below 0 HP, and Freedom of Movement removing Ferocity's stagger.
-2. The song running on while she is below 0 HP, and Second Breath refilling its rounds.
-3. Rupture Restraints acting before a stun or daze ends the song.
-4. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection.
-5. True Seeing against the images of a masked opponent.
-6. Holy Devotee's Wrath making Smite Evil work on a neutral opponent.
-7. All sums on this page: no such character has been built yet.
+1. Rupture Restraints acting before a stun or daze ends the song.
+2. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection.
+3. True Seeing against the images of a masked opponent.
+4. Holy Devotee's Wrath making Smite Evil work on a neutral opponent.
+5. All sums on this page: no such character has been built yet.
 
 ## Sources
 

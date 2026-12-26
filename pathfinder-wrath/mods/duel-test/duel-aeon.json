@@ -1,0 +1,38 @@
+{
+  "A": {
+    "Name": "Fan Aeon",
+    "Save": "Manual_128_Fan_Aeon_plate_buffed_test_1",
+    "UnitId": "fd0308b1-0484-4bd8-bce8-eb7adf93d6b8",
+    "GameId": "f4dbef8ebb9e48adaa1594b4ceed31ce"
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Save": "Manual_109_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207"
+  },
+  "AfterSeries": "Manual_126_Fan_Aeon_READY_1",
+  "Pairs": 1,
+  "Arena": [
+    33.1,
+    0,
+    -21
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "plate",
+      "RulesA": "rules-aeon.json",
+      "RulesB": "rules-lich-lawful.json",
+      "Pairs": 3
+    }
+  ],
+  "RunWithin": 0,
+  "Place": "fde61c0288804eafbf6af6f50e04fdcf"
+}
