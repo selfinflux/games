@@ -4,7 +4,7 @@ A Legend who throws two axes, one of them the Throwing Axe of Silence. Built in 
 
 - **He is about level with Fan Lich, a little ahead:** 12 of 20 trial duels in the round arena on 2026-12-26, and 10 of 16 with his final rules ([what was seen](#what-was-seen-in-the-duels)). No other weapon build has won a duel against Fan Lich in the game.
 - **It depends on the rules of the Lich.** Against the ones with nothing but Feasts of Blood at the start he won 8 of 10, against the better ones only 4 of 10.
-- **Score 5.9, place 11 of all builds** ([ranking](duel-score-sheet.md#ranking-of-all-builds)). Calculated with his measured numbers he has 66% against Fan Lich; the duels gave 60%. The first estimate was 73%.
+- **Score 5.9, place 12 of all builds** ([ranking](duel-score-sheet.md#ranking-of-all-builds)). Calculated with his measured numbers he has 66% against Fan Lich; the duels gave 60%. The first estimate was 73%.
 - **How:** he always acts first, usually 8 to 10 of his throws hit in the first 7 seconds, and every hit of the silence axe has a 5% chance to stop all casting for 1d4 rounds.
 - **The next step, not built:** the same thrower with [five classes](legend-axe-thrower-five-classes.md) scores 7.2 by calculation and beats the Gold Dragon with the bow.
 - **Not fought yet:** Fan Angel (68% by calculation), Fan Dragon (64%), the Swarm (0%).
