@@ -228,11 +228,19 @@
                 "Value2": ""
               },
               {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "37d75d4ac7604f1e9fd584843dd3908b",
+                "Value2": ""
+              },
+              {
                 "Subject": "EnemyNearest",
                 "Property": "ABMinusAC",
                 "Operator": "LessThan",
                 "CountOperator": "GreaterOrEqual",
-                "Value": "-6",
+                "Value": "-9",
                 "Value2": ""
               }
             ]
@@ -277,11 +285,71 @@
                 "Value2": ""
               },
               {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "37d75d4ac7604f1e9fd584843dd3908b",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6ffd93355fb3bcf4592a5d976b1d32a9",
+                "Value2": ""
+              },
+              {
                 "Subject": "EnemyNearest",
                 "Property": "ABMinusAC",
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
-                "Value": "2",
+                "Value": "-1",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6aaf11aa06ae0e7499a71b79725828df",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "37d75d4ac7604f1e9fd584843dd3908b",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6ffd93355fb3bcf4592a5d976b1d32a9",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "ABMinusAC",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "3",
                 "Value2": ""
               }
             ]
