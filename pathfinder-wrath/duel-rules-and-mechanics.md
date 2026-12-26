@@ -93,6 +93,15 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Greater Aeon's Bane** turns any standard ability that is not physical into a move-type one, full-round summons included: 2 seconds instead of 6 (by the code).
 - **Automatic abilities.** A right-click makes a unit use one ability without variants by itself before its attacks: a personal one, such as Arcane Accuracy, every round on its swift action, or one that is aimed at an enemy (by the code; only the personal kind was tested). It runs through the game's own Artificial Intelligence, so it stops when that is switched off and no attack is ordered. An attack ordered by hand while the swift action is on cooldown runs without it ([five test fights](swarm-sword-saint-ie-character-plan.md#automatic-arcane-accuracy-2026-12-22)).
 
+## The switch Point-Blank Shot
+
+**It can stay off.** Asked by the owner on 2026-12-27, read from the game files:
+
+- **The feat itself always works:** +1 to hit and +1 damage with a ranged weapon within 30 feet, switched on or not. The distance is measured from edge to edge, so the 10 m between two duelists still count.
+- **The switch only makes a character walk up to 30 feet** before the attack.
+- **For the axe throwers it changes nothing:** a throwing axe reaches exactly 30 feet, so they have to be that close anyway.
+- **For a bow or a crossbow (50 feet) it can matter:** switch it on if the +1 is worth walking closer. Fan Bow Dragon walks up by her own rule.
+
 ## Razmir's Mask and Spell Turning
 
 - **Slot:** glasses. It conflicts with Goggles of Pure Sight, not with a headband.
