@@ -10,8 +10,8 @@ The rules every solo duel build in this folder follows, and the game mechanics t
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
 - [INT Sword Saint / Trickster](trickster-sword-saint.md), and [the character](trickster-sword-saint-fan-trickster.md)
-- [Paladin / Oracle, Legend](legend-archer-fan-legend.md), the archer, a guest outside the ranking
-- [Sword Saint / Sacred Huntsmaster, Legend](legend-axe-thrower-fan-axe.md), the axe thrower, another guest
+- [Paladin / Oracle, Legend](legend-archer-fan-legend.md), the archer
+- [Sword Saint / Sacred Huntsmaster, Legend](legend-axe-thrower-fan-axe.md), the axe thrower
 
 How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md).
 

@@ -6,6 +6,50 @@ A score answers one question: of the 7 duels against the other builds, how many 
 
 ## Results
 
+### Ranking of all builds
+
+One list for everything that was scored, Legends and Demons too, as the owner asked on 2026-12-26. Equal scores share a place, except the first two: the Gold Dragon beats the Lich one on one.
+
+| Place | Build | **Score** | Seen in the game, wins first |
+|---:|---|---:|---|
+| 1 | [Gold Dragon Oracle](gold-dragon-wizard.md) | **8.2** | 20:0 against the Sorcerer Lich, 19:1 against the Trickster, 0:20 against Legend Paladin / Oracle |
+| 2 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | **8.2** | 19:1 against the Angel, 0:20 against the Gold Dragon. Trials: 6:0 against the Swarm, 6:0 against Legend Paladin / Oracle, 8:12 against Fan Axe |
+| 3 | Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer | **7.5** | calculated, not built |
+| 4 | Legend: Ranger 20 / Oracle 20, archer | **7.2** | calculated, not built |
+| 5 | [Angel Oracle](angel-oracle.md) | **6.8** | 1:19 against the Sorcerer Lich |
+| 6 | [Divination Wizard / Lich](lich-divination-wizard.md) | **6.4** | calculated |
+| 7 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence | **6.3** | calculated, not built |
+| 7 | [Legend: Paladin 20 / Oracle 20, archer](legend-archer-fan-legend.md) (Fan Legend) | **6.3** | 20:0 against the Gold Dragon. Trial: 0:6 against the Sorcerer Lich |
+| 7 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | **6.3** | calculated, not built |
+| 10 | [Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence](legend-axe-thrower-fan-axe.md) (Fan Axe) | **5.9** | Trials: 12:8 against the Sorcerer Lich |
+| 11 | [Swarm Sword Saint](swarm-sword-saint.md) | **5.7** | Trial: 0:6 against the Sorcerer Lich |
+| 12 | Legend: Sword Saint 20 / Oracle 20 | **5.3** | calculated, not built |
+| 12 | Demon: Oracle 20 | **5.3** | calculated, not built |
+| 14 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | calculated, not built |
+| 14 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer | **4.7** | calculated, not built |
+| 16 | [Swarm Diviner](swarm-diviner.md) | **4.6** | calculated |
+| 17 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | **4.4** | calculated, not built |
+| 17 | Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer | **4.4** | calculated, not built |
+| 19 | Legend: Ranger 20 / Fighter 20, archer | **4.1** | calculated, not built |
+| 20 | Legend: Sword Saint 20 / Paladin 20 | **3.8** | calculated, not built |
+| 20 | Legend: Bloodseeker / Cleric 20 | **3.8** | calculated, not built |
+| 20 | Demon: Divination Wizard 20 | **3.8** | calculated, not built |
+| 20 | Demon: Paladin 20, archer | **3.8** | calculated, not built |
+| 24 | Legend: Ranger 20 / Paladin 20, archer | **3.4** | calculated, not built |
+| 25 | [Trickster Sword Saint](trickster-sword-saint.md) | **2.5** | 1:19 against the Gold Dragon. Trials: 0:14 against the Angel, 0:8 against the Sorcerer Lich |
+| 25 | Azata: Oracle 20 | **2.5** | calculated, not built |
+| 25 | Aeon: Oracle 20 | **2.5** | calculated, not built |
+| 28 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker | **2.2** | calculated, not built |
+| 28 | Aeon: Kinetic Sharpshooter 20 | **2.2** | calculated, not built |
+| 30 | Legend: Cleric 20 and 20 levels that raise the same book | **1.6** | calculated, not built |
+| 31 | [Undying Azata](azata-paladin.md) (Paladin) | **1.1** | calculated |
+| 31 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | calculated |
+
+- **The eight seats of the field** (the builds with their own column below) are scored against the 7 others, **everybody else against all 8.** Both scores are points ÷ duels × 10.
+- **Only a few numbers are measured.** Fan Legend and Fan Axe are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
+
+### The eight seats
+
 | Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon | With the Diviner Swarm in the field | With the undead Gold Dragon in the field |
 |---:|---|---:|---:|---:|---:|---:|
 | 1 | [Gold Dragon Oracle](gold-dragon-wizard.md) | 5.75 | **8.2** | 7.1 | 8.6 | 5.7 (undead version) |
@@ -31,7 +75,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **What the first place rests on:** Dragon Pride and the second life. Without Pride the Angel beats her (76%), the Wizard Lich is even with her (56%), and the Sorcerer has 25%. Without the return the Swarm beats her (90%) and the Wizard Lich gets close (67%). Pride was seen working in every duel in the game. She never needed the return there, so it has not been seen for her.
 - **The first two are level at 8.2 since 2026-12-26.** Until then her win over the Trickster counted as clear. He was built and measured, and it is a likely one now: in the game she won 19 of 20, he won 1, and by the calculation without her second life he needs 1.44 times as long as she does, where a clear win asks for 1.5. She stays first because she beats the Lich one on one. If she lost the likely win over the Angel or the Swarm, she would be second. The duel of the two in the game counts as likely and not as clear, because the calculation does not hold in its check run (75% without Dragon Pride, 82% without the return); as a clear win it would give her 8.6 and him 7.9.
 - **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it gives the Sword Saint 5.7 instead of 4.6, and in a whole circle 6.1, because the duel with the Gold Dragon gets close there. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds: in a [trial in the game](#the-lich-against-the-two-swarms) he won all 6 duels. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Gold Dragon.
-- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. **But one of them beats her one on one:** the archer Oracle 20 / Paladin 20 won 20 of 20 [duels in the game](legend-archer-fan-legend.md#what-was-seen-in-the-duels) against the Gold Dragon. He is a guest, so no place changes, and over the whole field he stays at 6.3; Fan Lich won all 6 [trial duels](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) against him. The best of fifteen Legends, an archer with Fighter (Mutation Warrior) 20 / Oracle 20 and all points in DEX, scores 7.5 by calculation and is ahead of both Liches and the Angel ([comparison of all archers](legend-archer-fan-legend.md#the-strongest-archer-by-calculation), not built), the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). **Of the Demons the Oracle comes closest:** she is ahead of the Sorcerer Lich in 65% of the runs, but scores only 5.3 ([Demons and Devils](#demons-devils-and-the-oracle-on-other-paths)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. **But one of them beats her one on one:** the archer Oracle 20 / Paladin 20 won 20 of 20 [duels in the game](legend-archer-fan-legend.md#what-was-seen-in-the-duels) against the Gold Dragon. Over the whole field he stays at 6.3; Fan Lich won all 6 [trial duels](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) against him. The best of seventeen Legends, an archer with Fighter (Mutation Warrior) 20 / Oracle 20 and all points in DEX, scores 7.5 by calculation and is ahead of both Liches and the Angel ([comparison of all archers](legend-archer-fan-legend.md#the-strongest-archer-by-calculation), not built), the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). **Of the Demons the Oracle comes closest:** she is ahead of the Sorcerer Lich in 65% of the runs, but scores only 5.3 ([Demons and Devils](#demons-devils-and-the-oracle-on-other-paths)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel and the Sorcerer Lich in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 7.9. Her numbers fell on 2026-12-25, because Razmir's Mask sends her Smite Evil back ([what moved](#what-moved-from-the-first-version)). One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
@@ -338,8 +382,10 @@ Calculated on 2026-12-24 as guests, and again on 2026-12-25 with what the duels 
 |---|---|---|---:|---:|
 | **Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer, DEX 44** (2026-12-26) | 63%, 22 against 61 s | 73%, 30 against 40 s | 6.0 | **7.5** |
 | Legend: Ranger 20 / Oracle 20, archer, DEX 44 | 55%, 39 against 54 s | 71%, 30 against 40 s | 5.75 | **7.2** |
+| Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence (2026-12-26) | 62%, 28 against 40 s | 92%, 17 against 40 s | 5.0 | **6.3** |
 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | 31%, 46 against 41 s | 24%, 51 against 36 s | 5.0 | **6.3** |
 | Legend: Oracle 20 / Paladin 20, archer ([Fan Legend](legend-archer-fan-legend.md), measured) | 0%, 192 against 39 s | 21%, 54 against 34 s | 5.0 | **6.3** |
+| **Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence** ([Fan Axe](legend-axe-thrower-fan-axe.md), measured, 2026-12-26) | 66%, 22 against 34 s | 85%, 20 against 35 s | 4.75 | **5.9** |
 | Legend: Sword Saint 20 / Oracle 20 | 1%, 82 against 41 s | 23%, 74 against 40 s | 4.25 | **5.3** |
 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | 18%, 28 against 19 s | 7%, 30 against 15 s | 3.5 | **4.4** |
 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer, one life (2026-12-26) | 72%, 18 against 22 s | 31%, 19 against 16 s | 3.75 | **4.7** |
@@ -359,6 +405,8 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | **Legend Mutation Warrior / Oracle, DEX** | 0.5 | 0.5 | 0.75 | 1 | 0.25 | 1 | 1 | 1 |
 | Legend Ranger / Oracle, DEX | 0.5 | 0.5 | 0.75 | 1 | 0 | 1 | 1 | 1 |
+| Legend Sacred Huntsmaster / Sohei, axe | 0.5 | 0.75 | 0.5 | 0.5 | 0 | 1 | 0.75 | 1 |
+| Legend Sword Saint / Sacred Huntsmaster, axe | 0.5 | 0.75 | 0.5 | 0.5 | 0 | 1 | 0.5 | 1 |
 | Legend Sharpshooter / Oracle | 0.5 | 0.25 | 0.5 | 0.75 | 0 | 1 | 1 | 1 |
 | Legend Oracle / Paladin | 0 | 0.25 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | Legend Sword Saint / Oracle | 0 | 0.25 | 0.25 | 0.5 | 0.25 | 1 | 1 | 1 |
@@ -375,6 +423,8 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 | Kinetic Sharpshooter / Aeon | 0 | 0 | 0 | 0 | 0 | 0.25 | 0.75 | 0.75 |
 
 The column of the Trickster was calculated again on 2026-12-26 with his [measured numbers](#inputs); it lowered eight of these scores.
+
+**The two axe throwers** use the numbers of Fan Axe on Fan Lich: 82% of the throws hit AC 70, 86 damage with the silence axe and 45 with the other one. The Sohei is worked out from him: 2 throws more from Flurry of Blows and 1 from the base attack bonus, no Arcane Accuracy, no arcane weapon, no ghost touch, Greater Bane always on. Without the flurry he has 44% against the Sorcerer Lich and 42% against the Angel, and scores 5.9. In the game Fan Axe won 12 of 20 trials against Fan Lich, 60%, close to his 66%.
 
 **What a Legend gets and gives up** (read from the files and the code):
 
@@ -631,7 +681,8 @@ Until 2026-12-22 this sheet judged duels in turns, by counting tools on a checkl
 - **2026-12-25, a Legend archer built and played:** [Fan Legend](legend-archer-fan-legend.md), Oracle 20 / Paladin 20, won 20 of 20 duels against Fan Dragon. The calculation had said 93%. He is a guest of the field: no score, verdict or place changes.
 - **2026-12-25, Razmir's Mask sends Smite Evil back:** seen in the trial duels of [Fan Legend against Fan Lich](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up). Until then the clock let the Azata, two Angels and three Legends smite opponents who wear the mask. The AC of the Sorcerer Lich in his form is 70, as read in the duels, not 64. The Trickster is now a clear winner against the Azata and has 1.8 instead of 1.4, the Diviner Swarm too and has 4.6 instead of 4.3, and the Azata falls from 1.4 to 1.1, to the last place. The first five keep their scores. The check `smite-works` shows the old way.
 - **2026-12-26, the Trickster built, measured and played in the game:** [Fan Trickster](trickster-sword-saint-fan-trickster.md), asked for by the owner. He has more than the sums on paper: 5 attacks instead of 4, criticals ×8 instead of ×6, 60 HP and 10 initiative more, Trick Fate for 36 seconds instead of 18, and potions that cost no action. Trickster from 1.8 to 2.5; Aeon from 1.4 to 1.1, now last; Gold Dragon from 8.6 to 8.2, level with the Sorcerer Lich. Against the Gold Dragon 20 duels count: she won 19 of 20, he won 1. The column of the Trickster was calculated again for all guests and Angels, which lowered the scores of many of them.
-- **2026-12-26, a Legend with the Throwing Axe of Silence:** [Fan Axe](legend-axe-thrower-fan-axe.md) is built and won 12 of 20 trial duels against Fan Lich. No score and no place changes: he is not in the kill clock, and trials do not count.
+- **2026-12-26, a Legend with the Throwing Axe of Silence:** [Fan Axe](legend-axe-thrower-fan-axe.md) is built and won 12 of 20 trial duels against Fan Lich. With his measured numbers the kill clock gives him 5.9, and the pair Sacred Huntsmaster / Sohei 6.3. Trials do not set a verdict.
+- **2026-12-26, one ranking:** Legends and Demons stand in the [same list](#ranking-of-all-builds) as the field, asked for by the owner. No score of the field changed.
 - **2026-12-26, unconscious is not beaten:** in the duels of that day somebody below 0 HP but not dead was no longer attacked. [The mod](mods/duel-test/README.md#what-is-made-equal) corrects it. In the three older series in real time, 60 duels, only one rests on it, and it belongs to a guest ([which](mods/duel-test/README.md#fan-legend-against-fan-dragon)).
 
 Among the old four alone the scores would be Lich 9.2, Swarm 7.5, Aeon and Trickster 1.7.

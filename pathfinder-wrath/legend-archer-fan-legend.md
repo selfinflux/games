@@ -262,12 +262,12 @@ Asked by the owner on 2026-12-26: does control help a Sword Saint against the Li
 |---|---:|---:|---:|
 | **Inquisitor (Sacred Huntsmaster) / Magus (Sword Saint)** | **73%** | **65%** | **72%** |
 | The same without the silence | 34% | 22% | 16% |
-| Inquisitor (Sacred Huntsmaster) / Monk (Sohei), added later the same day | 86% | 76% | 70% |
 | Fighter (Mutation Warrior) / Magus (Sword Saint) | 61% | 63% | 69% |
 | Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | 78% | 73% | 43% |
 | Fighter (Mutation Warrior) / Oracle | 72% | 87% | 95% |
 
-- **The pair with the Sohei is as good on paper, or a little better against the Liches; it is not built.** At 20 his initiative is a fixed 20 as well, plus 10. Flurry of Blows gives him 2 more throws: he may train the group Thrown, and the check of the flurry accepts every weapon he has trained (`MonkNoArmorAndMonkWeaponFeatureUnlock`). He has no Arcane Accuracy and no ghost touch of his own. With 3 less to hit and 10 less damage it is 77%, 75%, 63%; without the flurry 73%, 72%, 52%. The duels of Fan Axe gave less than his calculation, so expect the same here.
+- **Calculated again with the numbers of [Fan Axe](legend-axe-thrower-fan-axe.md) in the game,** 4,000 runs: he has 66%, 85%, 68%, and the pair Inquisitor (Sacred Huntsmaster) / Monk (Sohei) 62%, 92%, 63%. Over the whole field that is a [score](duel-score-sheet.md#ranking-of-all-builds) of 5.9 and 6.3.
+- **The pair with the Sohei is not built.** At 20 his initiative is a fixed 20 as well, plus 10. Flurry of Blows gives him 2 more throws: he may train the group Thrown, and the check of the flurry accepts every weapon he has trained (`MonkNoArmorAndMonkWeaponFeatureUnlock`). He has no Arcane Accuracy, no arcane weapon and no ghost touch. Without the flurry it is 44%, 81%, 42%, so the flurry has to be seen in the game first.
 - **It is the only way found for a build without an Oracle to be ahead of all three.** Against the Gold Dragon the first pair has 53%, against the Swarm 0%.
 - **One copy is certain in a normal playthrough** ([count](item-availability.md)): it lies in the shrine of Desna in the Lost Chapel (Act 2) once the dialog of the vision of Arushalae there has ended. More can only come from the random loot of the Midnight Isles. One is enough for a thrower.
 - **Seen in the game on 2026-12-26:** every hit asks for the save, and a natural 1 fails it. A silenced Fan Dragon only drank a potion and used her breath, a silenced Fan Lich cast nothing. The first pair is built as [Fan Axe](legend-axe-thrower-fan-axe.md): he won 12 of 20 trial duels against Fan Lich. Fan Angel has not been fought yet.

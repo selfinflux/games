@@ -9,7 +9,7 @@
 //        In Carrion Form it does nothing: the game switches the armor slot off.
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
-//        guests prints the guests against the whole field instead of the table: three Demons (DemonOracle, DemonWizard, DemonArcher), the same Oracle on two more paths (AeonOracle, AzataOracle), fifteen Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleRanger, LegendOracleFighter, LegendFlamewardenFighter, LegendHuntsmasterFighter, LegendHuntsmasterSaint, LegendRangerFighter, LegendOracleSaint,
+//        guests prints the guests against the whole field instead of the table: three Demons (DemonOracle, DemonWizard, DemonArcher), the same Oracle on two more paths (AeonOracle, AzataOracle), seventeen Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleRanger, LegendOracleFighter, LegendFlamewardenFighter, LegendHuntsmasterFighter, LegendHuntsmasterSaint, LegendAxeSaint, LegendAxeSohei, LegendRangerFighter, LegendOracleSaint,
 //        LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
 //        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
 //        angels prints the other ways to build an Angel (angel-oracle.md) against the whole field. only=AngelUndead-Sorcerer runs one of these pairs.
@@ -218,6 +218,9 @@ const GUESTS = {
   LegendFlamewardenFighter: () => ({ ...LEGEND, init: 34 + d20(), hp: 820, sv: { F: 50, R: 40, W: 38 }, ac: 40, rebirth: !CHECK.has('no-rebirth'), half: true, oracle: true }), // Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20
   LegendHuntsmasterFighter: () => ({ ...LEGEND, init: 42 + d20(), hp: 800, sv: { F: 50, R: 40, W: 38 }, ac: 40 }), // Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20
   LegendHuntsmasterSaint: () => ({ ...LEGEND, init: 65, hp: 720, sv: { F: 50, R: 40, W: 38 }, ac: 40 }), // Inquisitor (Sacred Huntsmaster) 20 / Magus (Sword Saint) 20
+  // Throwers of the Throwing Axe of Silence. The first is Fan Axe with the numbers read in the game on 2026-12-26; the second is worked out from him and not built
+  LegendAxeSaint: () => ({ ...LEGEND, init: 68, hp: 669, sv: { F: 51, R: 47, W: 51 }, ac: 30 }), // Magus (Sword Saint) 20 / Inquisitor (Sacred Huntsmaster) 20
+  LegendAxeSohei: () => ({ ...LEGEND, init: 68, hp: 669, sv: { F: 51, R: 47, W: 51 }, ac: 30 }), // Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20
   LegendRangerFighter: () => ({ ...LEGEND, init: 24 + d20(), hp: 740, sv: { F: 49, R: 50, W: 27 }, ac: 36 }), // Ranger 20 / Fighter 20: one life
   LegendOracleSaint: () => ({ ...LEGEND, init: 70, hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK }), // Sword Saint 20 / Oracle 20: no smite
   // Slayer (Bloodseeker) 10 and more / Cleric 20: undead against a Lich, through Carrion Form
@@ -246,11 +249,11 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { ...Object.fromEntries(ANGELS.map(n => [n, 4])), Sorcerer: 2, Lich: 3, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, DemonOracle: 4, AeonOracle: 4, AzataOracle: 0, DemonWizard: 4, DemonArcher: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleRanger: 3, LegendOracleFighter: 3, LegendFlamewardenFighter: 3, LegendHuntsmasterFighter: 3, LegendHuntsmasterSaint: 3, LegendRangerFighter: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
+const SUMMONS = { ...Object.fromEntries(ANGELS.map(n => [n, 4])), Sorcerer: 2, Lich: 3, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, DemonOracle: 4, AeonOracle: 4, AzataOracle: 0, DemonWizard: 4, DemonArcher: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleRanger: 3, LegendOracleFighter: 3, LegendFlamewardenFighter: 3, LegendHuntsmasterFighter: 3, LegendHuntsmasterSaint: 3, LegendAxeSaint: 3, LegendAxeSohei: 3, LegendRangerFighter: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
 const CASTERS = ['Sorcerer', 'Lich', ...ANGELS.filter(n => n !== 'AngelPaladin'), 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'DemonOracle', 'AeonOracle', 'AzataOracle', 'DemonWizard', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
 const ORACLES = ['DemonOracle', 'AeonOracle', 'AzataOracle', 'DemonWizard', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendOracleSaint'];
-const ARCHERS = ['DemonArcher', 'LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter'];
-const MELEE = ['Azata', 'Trickster', 'Swarm', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
+const ARCHERS = ['DemonArcher', 'LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendAxeSaint', 'LegendAxeSohei', 'LegendRangerFighter'];
+const MELEE = ['Azata', 'Trickster', 'Swarm', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendAxeSaint', 'LegendAxeSohei', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
 // The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone, 50 the aura of Swarm Feast (only counted between two Swarms).
@@ -280,10 +283,13 @@ const BOWS = {
   LegendFlamewardenFighter: { bonus: 77, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30, -35], damage: 97, aim: 9, favored: 10, outsiders: 2, lost: 12, ring: true },
   LegendHuntsmasterFighter: { bonus: 75, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 103, aim: 9, favored: 8, outsiders: 2, bane: true, ring: true },
   LegendHuntsmasterSaint: { bonus: 77, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 99, aim: 9, favored: 8, outsiders: 2, ghost: true },
+  // Axes: the last 3 throws are the second axe, with offDamage and no silence. One Legend uses Arcane Accuracy (in bonus) and takes Greater Bane only if he would hit without it, the other keeps Greater Bane on. Deadly Aim costs 8 and brings 16.
+  LegendAxeSaint: { bonus: 71, arrows: [0, 0, 0, -5, -10, -15, -20, -25, 0, -5, -10], damage: 78, offDamage: 37, aim: 8, aimDamage: 16, aimAbove: 16, favored: 8, outsiders: 2, bane: 'spare', ghost: true, silence: 0.05 },
+  LegendAxeSohei: { bonus: 67, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30, 0, -5, -10], damage: 62, offDamage: 40, aim: 8, aimDamage: 16, aimAbove: 16, favored: 8, outsiders: 2, bane: 'on', silence: 0.05 },
   LegendRangerFighter: { bonus: 73, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30, -35], damage: 93, aim: 11, favored: 10 },
   DemonArcher: { bonus: 54, arrows: [0, 0, 0, 0, 0, 0, -5, -10, -15], damage: 105, aim: 6 }, // 20 levels, so fewer arrows; Demonic Rage, the Vrock, the Incubus and Pazuzu are in
 };
-const ARMORED_GUESTS = ['DemonOracle', 'AeonOracle', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
+const ARMORED_GUESTS = ['DemonOracle', 'AeonOracle', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendAxeSaint', 'LegendAxeSohei', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
 let NOW = 0;
 // Most Trusted Follower of a Magic Deceiver: 1 spell every 6 seconds from an enemy within 30 feet is lost
 const countered = b => { const m = b.side && b.side.foe && b.side.foe.main; if (!m || !m.counter || m.dead || m.away || NOW < m.start || (m.counterAt || 0) > NOW) return false;
@@ -506,7 +512,7 @@ function duel(first, second) {
     if (target.fog && rnd() < target.fog) return;
     const bracers = me.build === 'Azata' || me.build === 'Trickster' || (me.build === 'Swarm' && b.main); // Bracers of Slaughter
     const ramp = Math.min(10, 2 * b.round); // Unrelenting Assault
-    let hit, damage, force = 0, type = 'physical', lawful = false, critChance, critTimes;
+    let hit, silences = false, damage, force = 0, type = 'physical', lawful = false, critChance, critTimes;
     if (me.build === 'Azata') {
       const smite = !lawfulGood(foe) && smitable(target), bonus = (smite ? [54, 54, 54, 49, 44, 39] : [43, 43, 43, 38, 33, 28])[number - 1];
       const r = d20(), ac = SWARMS.includes(foe.build) && !target.main ? target.ac - 8 : target.ac; // Brilliant Energy against clones
@@ -519,10 +525,11 @@ function duel(first, second) {
       damage = ((bow ? (smite ? 41 : 24) : smite ? 90 : 67) + ramp) * (target.undead ? 1.5 : 1); type = 'holy'; critChance = 0.2; critTimes = 2; lawful = LAWFUL;
     } else if (BOWS[me.build]) {
       // Attack bonus and damage read in game. Deadly Aim is off while too many arrows would miss (a rule of Wrath Tactics does the same). Against an incorporeal target 2 thirds of the damage are left.
-      const bow = BOWS[me.build], favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? 2 : 0) - target.ac, aim = margin > 5, r = d20();
+      const bow = BOWS[me.build], favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? 2 : 0) - target.ac, aim = margin > (bow.aimAbove || 5), off = bow.offDamage && number > bow.arrows.length - 3, r = d20();
       hit = r === 20 || (r !== 1 && r + margin + bow.arrows[number - 1] - (aim ? bow.aim : 0) >= 0);
       if (hit && target.swarm && !target.main && rnd() < 0.5) hit = false;
-      damage = bow.damage + favored + (b.baneOn ? 16 : 0) + (aim ? 3 * bow.aim : 0); critChance = 0.1; critTimes = 3; lawful = LAWFUL;
+      damage = (off ? bow.offDamage : bow.damage + (b.baneOn ? 16 : 0)) + favored + (aim ? bow.aimDamage || 3 * bow.aim : 0); critChance = 0.1; critTimes = bow.silence ? 2 : 3; lawful = LAWFUL;
+      silences = !!bow.silence && !off && rnd() < bow.silence;
       if (target.incorporeal) { if (!(b.baneOfSpirit > t || bow.ghost)) damage *= 0.68; type = 'holy'; }
     } else if (GUESTS[me.build]) {
       const smite = !lawfulGood(foe) && (!me.main.oracle || me.main.smites) && smitable(target);
@@ -540,6 +547,7 @@ function duel(first, second) {
     }
     if (b.baneOfSpirit > t) type = 'force';
     if (!hit) return;
+    if (silences) { const x = target.side.main || target; x.silenced = Math.max(x.silenced || 0, t + 6 * (1 + Math.floor(rnd() * 4))); } // a natural 1 against Fortitude DC 14: no casting for 1d4 rounds
     damage *= me.power * between(0.9, 1.1);
     const noCritical = target.noCritical || (target.incorporeal && type === 'physical');
     if (!noCritical && rnd() < critChance * (1 - (target.fortification || 0))) damage *= critTimes;
@@ -792,13 +800,16 @@ function duel(first, second) {
     LegendOracleFighter(b) { act.spirit(b); act.oracle(b, true); act.LegendArcher(b); },
     burstArcher(b) {
       const bow = BOWS[b.build], x = focus(b.side.foe);
-      if (bow.bane && !b.baneOn && t >= b.swift && !(x.incorporeal && x.undead)) { b.baneOn = true; b.swift = t + 6; }
+      const favored = x.undead ? bow.favored || 0 : /^Angel/.test(b.side.foe.build || '') ? bow.outsiders || 0 : 0;
+      if (bow.bane && !b.baneOn && t >= b.swift && (bow.bane === 'spare' ? bow.bonus + favored - 10 - x.ac > 7 : bow.bane === 'on' || !(x.incorporeal && x.undead))) { b.baneOn = true; b.swift = t + 6; }
       if (bow.ring) act.spirit(b);
       act.LegendArcher(b);
     },
     LegendFlamewardenFighter(b) { act.burstArcher(b); },
     LegendHuntsmasterFighter(b) { act.burstArcher(b); },
     LegendHuntsmasterSaint(b) { act.burstArcher(b); },
+    LegendAxeSaint(b) { act.burstArcher(b); },
+    LegendAxeSohei(b) { act.burstArcher(b); },
     LegendRangerFighter(b) { act.spirit(b); act.LegendArcher(b); },
     LegendOracleSaint(b) { act.oracle(b, false); act.LegendMelee(b); },
     LegendSharpshooter(b) {
