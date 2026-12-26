@@ -27,6 +27,7 @@ Counted from the blueprints of Steam build 20212986 on 2026-12-21: every vendor 
 | Gloves of Enduring Wizard | 1 | 2 | Alushinyrra chest (Act 4); Inevitable Excess Arcane Weaver |
 | Goggles of Pure Sight | 1 | 2 | Drezen jeweler (Act 3, same stock in Act 5); Inevitable Excess Jewelry Trader |
 | Ring of Evasion | 2 | 2 | Assassins' Guild, Alushinyrra (Act 4); Act 5 crusade map reward. More from enemy drops |
+| Throwing Axe of Silence | 1 | 1 | Lost Chapel (Act 2), in the shrine of Desna after the dialog of the vision of Arushalae. Read on 2026-12-26. More only from the random loot of the Midnight Isles |
 | Boots of Perfect Grounding | 0 | 1 | Inevitable Excess only: chest in Iz |
 | Flawless Cloak of Resistance +7 | 0 | 1 (3 with drops) | Storyteller's Tower; drops: Axiomite caster mini-boss, Inevitable Darkness |
 | Flawless Belt of Physical Perfection +8 | 0 | 1 (3 with drops) | Threshold final dungeon; drops: Axiomite melee mini-boss, Inevitable Darkness |

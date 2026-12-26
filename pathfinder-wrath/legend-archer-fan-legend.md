@@ -4,7 +4,7 @@ The Legend archer of the [duel score sheet](duel-score-sheet.md#legends-and-the-
 
 - **Yes, and clearly: in 20 duels in the game on 2026-12-25 he won 20 and she won 0,** ten with each of them as the host, in 35 to 64 seconds ([what was seen](#what-was-seen-in-the-duels), [all duels](mods/duel-test/README.md#fan-legend-against-fan-dragon)). In one of them, number 15, she still had her return from death left when the duel was called.
 - **That does not make him the best build.** The [Undead Sorcerer / Lich](undead-sorcerer-lich.md) won all 6 trial duels against him ([why](#against-fan-lich-tried-and-given-up)), and by the calculation he never beats the Swarm ([the others](#against-the-other-builds)).
-- **An archer with other points would be better.** Fan Legend has CHA 42 and DEX 29, so he misses whoever has a high AC. With DEX 44 and Ranger 20 instead of Paladin 20 the calculation gives 6.9 instead of 6.3 ([details](#an-archer-who-hits-better)). Nobody has built that one.
+- **An archer with other points would be better.** Fan Legend has CHA 42 and DEX 29, so he misses whoever has a high AC. With DEX 44 and Fighter (Mutation Warrior) 20 instead of Paladin 20 the calculation gives 7.5 instead of 6.3, and he is ahead of both Liches and the Angel ([details](#the-strongest-archer-by-calculation)). Nobody has built that one.
 - **He plays by himself.** Two buttons put all buffs on, and 9 rules cast the heals and keep the bow shooting.
 - **A guest, not a member of the field.** His score of 6.3 is calculated, with his numbers from the game.
 
@@ -203,7 +203,76 @@ What was calculated to help him, each with True Seeing that never ends:
 
 Other items do not help: the Gloves of Precise Shot (+5) and the Ring of Raw Holy Power are only in the campaign of the fifth DLC, the Bracers of Archery (+2) would replace 3d10 force on every hit, and the Merciless Shot ring gives 1.
 
+## The strongest archer, by calculation
+
+Asked by the owner on 2026-12-26: an archer who beats the Liches and the Angel, as violent as possible, and without an Oracle if that costs little. All 45 classes and 197 archetypes in the game files were searched for what helps a bow. **Everything here is calculated from the numbers of Fan Legend; nothing is built, and there is no level-by-level route yet.**
+
+**The answer with a bow: Fighter (Mutation Warrior) 20 / Oracle (Enlightened Philosopher) 20.** Without the Oracle the Last Stand of the Sorcerer Lich comes a little faster, but no archer without an Oracle gets past the Angel, and none is ahead of the Wizard Lich. **Without an Oracle a thrower with the [Throwing Axe of Silence](#silence-for-a-weapon-build-the-throwing-axe-of-silence) does better than every bow.**
+
+Two numbers for each opponent: how often his or her Last Stand begins **within 5 seconds**, then how often the archer is ahead in the end.
+
+| Legend archer | Sorcerer Lich | Wizard Lich | Angel | Lives |
+|---|---:|---:|---:|---:|
+| **Fighter (Mutation Warrior) / Oracle** | 51%, **63%** | 2%, **73%** | 2%, **90%** | 2 |
+| Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | **66%**, 72% | 3%, 31% | 8%, 5% | 1 |
+| Ranger (Flamewarden) / Fighter (Mutation Warrior) | 64%, 69% | 2%, 35% | 1%, 4% | 2, the second with half HP |
+| Inquisitor (Sacred Huntsmaster) / Magus (Sword Saint) | 64%, 66% | 2%, 20% | **66%**, 18% | 1 |
+| Fighter (Mutation Warrior) / Inquisitor with judgments | 58%, 64% | 3%, 31% | 10%, 8% | 1 |
+| Ranger (Flamewarden) / Magus (Sword Saint) | 55%, 61% | 2%, 20% | 60%, 29% | 2, the second with half HP |
+| Fighter (Mutation Warrior) / Magus (Eldritch Archer) | 53%, 60% | 3%, 29% | 2%, 10% | 1 |
+| Fighter (Mutation Warrior) / Magus (Sword Saint) | 48%, 60% | 2%, 22% | 71%, 19% | 1 |
+| Fighter (Mutation Warrior) / Monk (Sohei) | 45%, 48% | 3%, 21% | 29%, 5% | 1 |
+| Ranger / Paladin (Divine Hunter) | 42%, 51% | 3%, 24% | 1%, 1% | 1 |
+| Fighter (Mutation Warrior) / Barbarian (Instinctual Warrior) | 41%, 54% | 1%, 28% | 5%, 2% | 1 |
+| Ranger / Slayer | 33%, 38% | 2%, 16% | 1%, 1% | 1 |
+| Kineticist (Kinetic Sharpshooter) / Fighter (Mutation Warrior) | 28%, 27% | 6%, 33% | 3%, 2% | 1 |
+| Kineticist (Kinetic Sharpshooter) / Inquisitor (Sacred Huntsmaster) | 31%, 26% | 3%, 20% | 8%, 3% | 1 |
+| Kineticist (Kinetic Sharpshooter) / Ranger (Flamewarden) | 32%, 27% | 6%, 33% | 1%, 1% | 2, the second with half HP |
+| Kineticist (Kinetic Sharpshooter) / Magus (Sword Saint) | 20%, 14% | 1%, 9% | 44%, 8% | 1 |
+
+The first four lines are guests of the [kill clock](kill-clock.js), 2,000 runs a pair (`node kill-clock.js 2000 guests last-stand only=LegendOracleFighter-Sorcerer`); the rest was compared with 500 to 600 runs, so a few points up or down mean nothing.
+
+- **Nobody forces it every time in 5 seconds.** The Sorcerer Lich has two full lives before his Last Stand, because the phylactery gives him all HP back at the first deadly hit. Whether it works depends on who acts first and on how many arrows hit. The Wizard Lich heals in between, and the Angel almost always acts first (initiative 65) unless a Sword Saint or a Sohei shoots.
+- **Why one life is not enough:** a Last Stand lasts 12 seconds. The Liches need 14 to 22 seconds for an archer with one life, so 2 to 8 seconds are left for the rest. The Angel has three lives and never falls before second 33.
+- **Why the Oracle decides:** not only the return with full HP, but the quickened Heals. The same archer with a second life and no Heals is ahead of the Angel in 8% instead of 90%.
+
+**What the classes bring to a bow:**
+
+| Class | Bonus | Against a mask |
+|---|---|---|
+| Fighter (Mutation Warrior) | Weapon Training 4, with the Gloves of Dueling 6, on hit and damage; Greater Weapon Focus and Specialization; Grand Mutagen DEX + 8, STR + 6 | Works, all of it is his own |
+| Ranger | Favored Enemy (undead) + 10 on hit and damage. The Flamewarden keeps it and returns once with half his HP | Works |
+| Inquisitor (Sacred Huntsmaster) | Favored Enemy up to + 8, Greater Bane (2 to hit, 2 and 4d6 force damage), Wisdom on initiative, Divine Power | Works |
+| Magus (Sword Saint) | Initiative always 20 plus Intelligence, Arcane Accuracy (Intelligence on every attack roll), ghost touch by Ghost Blade | Works |
+| Monk (Sohei) | Initiative always 20 plus 10, one arrow more, Weapon Training 3 | Works |
+| Paladin (Divine Hunter), Slayer, Cavalier, Hellknight, Student of War | Smite, Studied Target, Challenge, Know Your Enemy | **Sent back** by [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning), because they are aimed at the enemy |
+| Kineticist (Kinetic Sharpshooter) | Charged Ammunition, one Cloud a round, about 3 to hit | Charged arrows are **sent back**; the Cloud works but deals only about 129 |
+
+- **Favored Enemy (outsiders) also counts for an Aasimar** (read from `FavoriteEnemyOutsider`), and [Fan Angel](angel-oracle-fan-angel.md) is one. The feature can be chosen once for each kind of enemy and grows only by the rank-ups: 4 of Ranger and 3 of Sacred Huntsmaster.
+- **The ring Bane of Spirit** ([1 copy](item-availability.md)) makes the arrows force damage for a round, which Incorporeal Form does not weaken, and adds 2 to hit; it costs a swift action and 20 HP each round. By the data it is not limited to melee weapons. It was not seen with a bow in the game. Without it Mutation Warrior / Oracle has 20% against the Sorcerer Lich.
+- **The areas of a Kineticist** pass the mask, because they lie on the ground. Cloud and Deadly Earth deal half of the blast without a save, again every round for rounds equal to his Constitution bonus; Wall deals the full damage of an energy blast, but only to somebody who enters it. A new Cloud replaces the old one (`UniqueAreaEffect`), and so does a new Deadly Earth, so at most one of each burns. With both on the ground the pair with Mutation Warrior has 22% against the Sorcerer Lich, 36% against the Wizard Lich and 3% against the Angel: two swift actions that the ring would have used better.
+- **What does not help:** Dimension Strike turns only melee attacks into touch attacks. Deadly Blow of the Student of War ignores immunity to critical hits, but comes back from the mask. Nothing ignores the fortification of the Angel. Finnean's ghost touch as a bow has only an enhancement of 3.
+- **What is uncertain:** with 2 less to hit and 7 less damage he has 42% instead of 57% against the Sorcerer Lich (calculated without the 10 more initiative of the Ring of Guiding Star and Inspirational Leader, which every archer in the table has). Winds of Vengeance is not in the calculation.
+
+### Silence for a weapon build: the Throwing Axe of Silence
+
+Asked by the owner on 2026-12-26: does control help a Sword Saint against the Lich and the Angel? Most control does not reach them: a Lich is undead, what is aimed at the enemy comes back from the mask, and both are immune to Trip ([why](trickster-sword-saint-fan-trickster.md)). **One item does: the Throwing Axe of Silence,** a + 3 throwing axe. Every hit asks for a Fortitude save against DC 14, and whoever fails cannot cast for 1d4 rounds. Their saves are far above 14, but a natural 1 always fails (`RuleSavingThrow`), so each hit silences in 5% of the cases, and 7 to 9 hits a round make about a third.
+
+| Legend with the axe, calculated | Sorcerer Lich | Wizard Lich | Angel |
+|---|---:|---:|---:|
+| Fighter (Mutation Warrior) / Magus (Sword Saint) | 60% | 62% | **65%** |
+| The same without the silence | 23% | 13% | 9% |
+| Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | **74%** | 68% | 40% |
+| Fighter (Mutation Warrior) / Oracle | 71% | **80%** | **93%** |
+
+- **It is the only way found for a build without an Oracle to be ahead of all three.** Against the Gold Dragon the Sword Saint has 52%, against the Swarm 0%.
+- **One copy is certain in a normal playthrough** ([count](item-availability.md)): it lies in the shrine of Desna in the Lost Chapel (Act 2) once the dialog of the vision of Arushalae there has ended. More can only come from the random loot of the Midnight Isles. One is enough for a thrower.
+- **What has to be seen in the game first:** that the axe asks for the save on every throw, and that a silenced Lich and Angel really stop casting. Both are read from the files only.
+- **Estimated, 600 to 1,200 runs:** 10 throws in 6 seconds instead of 11 arrows, 3 less to hit and 15 less damage than with the bow. Not in the kill clock, not tried in the game.
+
 ## An archer who hits better
+
+**The first comparison, of 2026-12-25, without the ring Bane of Spirit.** The [table above](#the-strongest-archer-by-calculation) is newer.
 
 The owner's idea of 2026-12-25: a class that hits, instead of one with two lives. Calculated from the measured numbers of Fan Legend, **not built and without a level-by-level route:**
 
@@ -239,6 +308,22 @@ Played: the Gold Dragon, 20 of 20 won, and Fan Lich, 6 of 6 lost. The rest is ca
 | [Wizard Lich](lich-divination-wizard.md) | 21% | 54 s | 34 s |
 | The [Swarm Sword Saint](swarm-sword-saint.md) | 0% | never | 44 s |
 | [Azata](azata-paladin.md), [Aeon](aeon-divination-wizard.md), [Trickster](trickster-sword-saint.md) | 100% | 15, 78, 18 s | 99, 158, 86 s |
+
+### What could beat him
+
+**More AC helps the Angel, not the Gold Dragon.** In the game 91% of his arrows hit AC 46 and 17% hit AC 70. Calculated on 2026-12-26 with more AC on one side, 1,500 runs a line, both in the Living Fortress:
+
+| Extra AC | He is ahead of the Angel (AC about 54) | He is ahead of the Gold Dragon (AC 46) |
+|---:|---:|---:|
+| 0 | 83% | 100% |
+| 7 | 79% | — |
+| 16 | 56% | — |
+| 22 | 42% | — |
+| 26 | 39% | 99% |
+
+- **The Angel** needs about 20 more AC to be even. Fighting Defensively (3) and Combat Expertise (4 at her base attack) would bring 7; whether both stay on for somebody who only casts was not tested. The rest would have to come from a shield, and that costs her the caster weapons.
+- **The Gold Dragon** lives longer with it, but she cannot kill him: his Reflex save of 68 with Evasion lets everything pass except the burning of her breath, and Heal gives most of that back.
+- **Breathing and running away does not save her either** ([trials of 2026-12-26](mods/duel-test/README.md#fan-dragon-breathes-and-runs)): she lost the 2 that ended in the open camp and the 5 in a small ring or arena, where there is little room to run.
 
 ## Why these choices
 

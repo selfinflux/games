@@ -159,7 +159,7 @@ All in real time, nobody at the keys, both sides with their best automatic rules
 |---|---|
 | Spell Combat with Shocking Grasp | First hit at 9 seconds instead of 2.4, and the spell met Fan Angel's spell resistance of 42 |
 | Dimensional Hop into reach | Slower than walking |
-| Trip as control | By the code a natural 20 always succeeds, and somebody on the ground cannot act for at least 3 seconds. But each Trip costs the standard action, which is the whole full attack, and it needs Combat Expertise and Improved Trip. Not tried in game |
+| Trip as control | By the code a natural 20 always succeeds, and somebody on the ground cannot act for at least 3 seconds. But each Trip costs the standard action, which is the whole full attack, and it needs Combat Expertise and Improved Trip. The heavy flail Overthrow trips on the first hit of a full attack without that cost. **It does not matter against the two he has to beat:** Incorporeal Form makes Fan Lich immune to Trip, and Winds of Vengeance makes Fan Angel airborne, which is the same immunity (read on 2026-12-26). Not tried in game |
 | Two-weapon fighting | Estimated at a third more damage. Needs DEX 19 and 3 feats, so a new character. Enough to help against Fan Dragon, not against Fan Lich. Not built |
 | Student of War 10 | The one class that ignores immunity to criticals (Deadly Blow). Fortification still stops 75% of them, and it costs Sword Saint 11 to 20 with the fixed 20 on initiative. Not built |
 

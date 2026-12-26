@@ -9,7 +9,7 @@
 //        In Carrion Form it does nothing: the game switches the armor slot off.
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
-//        guests prints the guests against the whole field instead of the table: three Demons (DemonOracle, DemonWizard, DemonArcher), the same Oracle on two more paths (AeonOracle, AzataOracle), eleven Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleRanger, LegendRangerFighter, LegendOracleSaint,
+//        guests prints the guests against the whole field instead of the table: three Demons (DemonOracle, DemonWizard, DemonArcher), the same Oracle on two more paths (AeonOracle, AzataOracle), fifteen Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleRanger, LegendOracleFighter, LegendFlamewardenFighter, LegendHuntsmasterFighter, LegendHuntsmasterSaint, LegendRangerFighter, LegendOracleSaint,
 //        LegendMelee, LegendArcher, LegendSharpshooter, LegendPriest,
 //        LegendSorcerer, LegendCleric) and the Kinetic Sharpshooter on the Aeon path. only=Sharpshooter-Sorcerer runs one of these pairs.
 //        angels prints the other ways to build an Angel (angel-oracle.md) against the whole field. only=AngelUndead-Sorcerer runs one of these pairs.
@@ -71,6 +71,7 @@
 //                             devil             the Azata and the Aeon take 3 levels of Devil at MR8 and keep everything else they have here (an upper bound)
 //                             smite-works       Razmir's Mask does not send Smite Evil back, as this clock counted until 2026-12-25. In the game it does (seen on 2026-12-25)
 //         about the guests    no-masks          nobody wears Razmir's Mask: the Kinetic Sharpshooter shoots his blasts straight at everybody
+//                             last-stand        also prints how often the Last Stand of each side begins within 5 and 8 seconds (all pairs together: use only=)
 //                             keeps-buffs       a Legend with Oracle 20 loses no buffs and no damage when he comes back: the upper bound (the upper bound of the second life)
 //                             strong-guests     30% more HP and 25% more damage for every guest
 //         about all casters   one-rod           1 Grandmaster's Rod and 1 Greater Quicken rod instead of 2 and 2
@@ -212,6 +213,11 @@ const GUESTS = {
   // Two archers made to hit, not built yet. All points in DEX (18 + 2 race + 10 levels + 4 Legend + 8 belt + 2 = 44), Ranger 20 with undead as the favored enemy: +10 to hit and on damage, which is not aimed at the target, so a mask does not matter.
   // Everything else follows from the measured archer. sees: Horns of Naraga, True Seeing that a death does not take away
   LegendOracleRanger: () => ({ ...LEGEND, init: 24 + best(CHECK.has('no-war-sight') ? 1 : 3), hp: 800, sv: { F: 56, R: 54, W: 54 }, ac: 37, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK, sees: true }), // Ranger 20 / Oracle 20
+  LegendOracleFighter: () => ({ ...LEGEND, init: 34 + best(CHECK.has('no-war-sight') ? 1 : 3), hp: 880, sv: { F: 57, R: 49, W: 52 }, ac: 43, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK, sees: true }), // Fighter (Mutation Warrior) 20 / Oracle 20
+  // The three archers without an Oracle that force the Last Stand fastest. Initiative with a Ring of Guiding Star (4) and Inspirational Leader (6); a Sword Saint always rolls 20 and adds Intelligence, an Inquisitor adds Wisdom
+  LegendFlamewardenFighter: () => ({ ...LEGEND, init: 34 + d20(), hp: 820, sv: { F: 50, R: 40, W: 38 }, ac: 40, rebirth: !CHECK.has('no-rebirth'), half: true, oracle: true }), // Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20
+  LegendHuntsmasterFighter: () => ({ ...LEGEND, init: 42 + d20(), hp: 800, sv: { F: 50, R: 40, W: 38 }, ac: 40 }), // Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20
+  LegendHuntsmasterSaint: () => ({ ...LEGEND, init: 65, hp: 720, sv: { F: 50, R: 40, W: 38 }, ac: 40 }), // Inquisitor (Sacred Huntsmaster) 20 / Magus (Sword Saint) 20
   LegendRangerFighter: () => ({ ...LEGEND, init: 24 + d20(), hp: 740, sv: { F: 49, R: 50, W: 27 }, ac: 36 }), // Ranger 20 / Fighter 20: one life
   LegendOracleSaint: () => ({ ...LEGEND, init: 70, hp: 700, sv: { F: 50, R: 50, W: 44 }, ac: 60, rebirth: !CHECK.has('no-rebirth'), oracle: true, masses: 6, quickHeals: QUICK }), // Sword Saint 20 / Oracle 20: no smite
   // Slayer (Bloodseeker) 10 and more / Cleric 20: undead against a Lich, through Carrion Form
@@ -240,11 +246,11 @@ const PETS = {
 };
 const PET = { Sorcerer: 'skeleton', Lich: 'skeleton', Azata: 'Aivu' };
 // Summons that stand next to their owner in the start order
-const SUMMONS = { ...Object.fromEntries(ANGELS.map(n => [n, 4])), Sorcerer: 2, Lich: 3, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, DemonOracle: 4, AeonOracle: 4, AzataOracle: 0, DemonWizard: 4, DemonArcher: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleRanger: 3, LegendRangerFighter: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
+const SUMMONS = { ...Object.fromEntries(ANGELS.map(n => [n, 4])), Sorcerer: 2, Lich: 3, Azata: 0, Swarm: 0, Diviner: 0, Dragon: 4, Carrion: 3, Aeon: 4, Trickster: 4, DemonOracle: 4, AeonOracle: 4, AzataOracle: 0, DemonWizard: 4, DemonArcher: 4, LegendOracleSharpshooter: 3, LegendOraclePaladin: 3, LegendOracleRanger: 3, LegendOracleFighter: 3, LegendFlamewardenFighter: 3, LegendHuntsmasterFighter: 3, LegendHuntsmasterSaint: 3, LegendRangerFighter: 3, LegendOracleSaint: 3, LegendMelee: 3, LegendArcher: 3, LegendSharpshooter: 3, LegendPriest: 3, LegendSorcerer: 3, LegendCleric: 3, Sharpshooter: 4 };
 const CASTERS = ['Sorcerer', 'Lich', ...ANGELS.filter(n => n !== 'AngelPaladin'), 'Dragon', 'Carrion', 'Aeon', 'Diviner', 'DemonOracle', 'AeonOracle', 'AzataOracle', 'DemonWizard', 'LegendPriest', 'LegendSorcerer', 'LegendCleric', 'Sharpshooter'];
-const ORACLES = ['DemonOracle', 'AeonOracle', 'AzataOracle', 'DemonWizard', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleSaint'];
-const ARCHERS = ['DemonArcher', 'LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendRangerFighter'];
-const MELEE = ['Azata', 'Trickster', 'Swarm', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
+const ORACLES = ['DemonOracle', 'AeonOracle', 'AzataOracle', 'DemonWizard', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendOracleSaint'];
+const ARCHERS = ['DemonArcher', 'LegendArcher', 'LegendSharpshooter', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter'];
+const MELEE = ['Azata', 'Trickster', 'Swarm', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter']; // weapon attackers, against whom an Aeon casts his Edicts
 const SWARMS = ['Swarm', 'Diviner'];
 const LICHES = ['Sorcerer', 'Lich'];
 // The chance that another Swarm body stands in an area as well, by radius in feet; 0 is a cone, 50 the aura of Swarm Feast (only counted between two Swarms).
@@ -268,10 +274,16 @@ const BOWS = {
   // calculated from the measured one: DEX 44 instead of 29 is + 8; favored: against undead
   LegendOracleRanger: { bonus: 64, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 90, aim: 9, favored: 10 },
   // base attack 40 instead of 35, DEX + 9 and size + 1 without Righteous Might, weapon training 4 + 2 (Gloves of Dueling), a scroll of Divine Power (+ 2) instead of the spell (+ 6); one arrow more
+  // the Ranger's numbers without Favored Enemy; weapon training 4 + 2, Greater Weapon Focus, Grand Mutagen (DEX + 8, STR + 6, CON + 4); it ends with his first life (lost)
+  LegendOracleFighter: { bonus: 75, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 103, aim: 9, lost: 12 },
+  // favored: undead; outsiders: the feature for Outsiders also counts for an Aasimar, which the Angel is. bane: Greater Bane, a swift action once; ghost: Ghost Blade, full damage to an incorporeal body without the ring
+  LegendFlamewardenFighter: { bonus: 77, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30, -35], damage: 97, aim: 9, favored: 10, outsiders: 2, lost: 12, ring: true },
+  LegendHuntsmasterFighter: { bonus: 75, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 103, aim: 9, favored: 8, outsiders: 2, bane: true, ring: true },
+  LegendHuntsmasterSaint: { bonus: 77, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30], damage: 99, aim: 9, favored: 8, outsiders: 2, ghost: true },
   LegendRangerFighter: { bonus: 73, arrows: [0, 0, 0, 0, 0, -5, -10, -15, -20, -25, -30, -35], damage: 93, aim: 11, favored: 10 },
   DemonArcher: { bonus: 54, arrows: [0, 0, 0, 0, 0, 0, -5, -10, -15], damage: 105, aim: 6 }, // 20 levels, so fewer arrows; Demonic Rage, the Vrock, the Incubus and Pazuzu are in
 };
-const ARMORED_GUESTS = ['DemonOracle', 'AeonOracle', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
+const ARMORED_GUESTS = ['DemonOracle', 'AeonOracle', 'DemonArcher', 'LegendOracleSharpshooter', 'LegendOraclePaladin', 'LegendOracleRanger', 'LegendOracleFighter', 'LegendFlamewardenFighter', 'LegendHuntsmasterFighter', 'LegendHuntsmasterSaint', 'LegendRangerFighter', 'LegendOracleSaint', 'LegendMelee', 'LegendArcher', 'LegendSharpshooter', 'LegendPriest', 'LegendCleric', 'Sharpshooter']; // their AC already counts it
 let NOW = 0;
 // Most Trusted Follower of a Magic Deceiver: 1 spell every 6 seconds from an enemy within 30 feet is lost
 const countered = b => { const m = b.side && b.side.foe && b.side.foe.main; if (!m || !m.counter || m.dead || m.away || NOW < m.start || (m.counterAt || 0) > NOW) return false;
@@ -303,7 +315,8 @@ function die(u, t) {
 // Last Stand, Phoenix Gift and the phylactery react to the same damage in the order in which they were switched on (seen in game).
 // The phylactery and a Phoenix Gift that was up when the save was loaded come before Last Stand: they restore a full life at the first hit that would kill.
 // If Last Stand has begun before that, because less than 5% of the HP were left, they go off during it. A Phoenix Gift that is cast during Last Stand waits for its end.
-function lastStand(u, t) { Object.assign(u, { lastStand: 'active', guardEnds: t + 12, early: u.phoenix }); }
+const STANDS = {}; // when each side's Last Stand begins, for the check last-stand
+function lastStand(u, t) { (STANDS[u.build] ||= []).push(t); Object.assign(u, { lastStand: 'active', guardEnds: t + 12, early: u.phoenix }); }
 const FIRST_PHOENIX = !CHECK.has('no-reload'), FIRST_PHYLACTERY = !CHECK.has('late-phylactery');
 function refill(u, t, phoenixCounts) {
   if (u.phylactery && FIRST_PHYLACTERY) { u.phylactery = false; u.hp = u.max; return true; }
@@ -506,11 +519,11 @@ function duel(first, second) {
       damage = ((bow ? (smite ? 41 : 24) : smite ? 90 : 67) + ramp) * (target.undead ? 1.5 : 1); type = 'holy'; critChance = 0.2; critTimes = 2; lawful = LAWFUL;
     } else if (BOWS[me.build]) {
       // Attack bonus and damage read in game. Deadly Aim is off while too many arrows would miss (a rule of Wrath Tactics does the same). Against an incorporeal target 2 thirds of the damage are left.
-      const bow = BOWS[me.build], favored = target.undead && bow.favored ? bow.favored : 0, margin = bow.bonus + favored - (me.main.oracle && !me.main.rebirth ? 8 : 0) - target.ac, aim = margin > 5, r = d20();
+      const bow = BOWS[me.build], favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? 2 : 0) - target.ac, aim = margin > 5, r = d20();
       hit = r === 20 || (r !== 1 && r + margin + bow.arrows[number - 1] - (aim ? bow.aim : 0) >= 0);
       if (hit && target.swarm && !target.main && rnd() < 0.5) hit = false;
-      damage = bow.damage + favored + (aim ? 3 * bow.aim : 0); critChance = 0.1; critTimes = 3; lawful = LAWFUL;
-      if (target.incorporeal) { damage *= 0.68; type = 'holy'; }
+      damage = bow.damage + favored + (b.baneOn ? 16 : 0) + (aim ? 3 * bow.aim : 0); critChance = 0.1; critTimes = 3; lawful = LAWFUL;
+      if (target.incorporeal) { if (!(b.baneOfSpirit > t || bow.ghost)) damage *= 0.68; type = 'holy'; }
     } else if (GUESTS[me.build]) {
       const smite = !lawfulGood(foe) && (!me.main.oracle || me.main.smites) && smitable(target);
       hit = rnd() < (target.swarm && ARCHERS.includes(me.build) ? 0.47 : 0.93); // Swarm That Walks: half of the shots miss
@@ -770,8 +783,23 @@ function duel(first, second) {
     },
     LegendOracleSharpshooter(b) { act.oracle(b, false); act.LegendSharpshooter(b); },
     LegendOraclePaladin(b) { act.oracle(b, true); act.LegendArcher(b); },
-    LegendOracleRanger(b) { act.oracle(b, true); act.LegendArcher(b); },
-    LegendRangerFighter(b) { act.LegendArcher(b); },
+    // The ring Bane of Spirit, a swift action at the start of a full attack: 2 more to hit, force damage that an incorporeal body does not weaken, 20 HP. Not against an Angel: there a quickened Heal is worth more
+    spirit(b) {
+      const x = focus(b.side.foe);
+      if (!CHECK.has('no-spirit') && t >= b.swift && t + 0.01 >= b.standard && ((x.incorporeal && x.undead) || x.swarm)) { b.baneOfSpirit = t + 6; b.hp -= 20; b.swift = t + 6; settle(b, t); }
+    },
+    LegendOracleRanger(b) { act.spirit(b); act.oracle(b, true); act.LegendArcher(b); },
+    LegendOracleFighter(b) { act.spirit(b); act.oracle(b, true); act.LegendArcher(b); },
+    burstArcher(b) {
+      const bow = BOWS[b.build], x = focus(b.side.foe);
+      if (bow.bane && !b.baneOn && t >= b.swift && !(x.incorporeal && x.undead)) { b.baneOn = true; b.swift = t + 6; }
+      if (bow.ring) act.spirit(b);
+      act.LegendArcher(b);
+    },
+    LegendFlamewardenFighter(b) { act.burstArcher(b); },
+    LegendHuntsmasterFighter(b) { act.burstArcher(b); },
+    LegendHuntsmasterSaint(b) { act.burstArcher(b); },
+    LegendRangerFighter(b) { act.spirit(b); act.LegendArcher(b); },
     LegendOracleSaint(b) { act.oracle(b, false); act.LegendMelee(b); },
     LegendSharpshooter(b) {
       act.LegendArcher(b);
@@ -1016,3 +1044,4 @@ for (const [one, two] of pairs) {
   }
   console.log(`${one} - ${two}`.padEnd(CHECK.has('guests') || CHECK.has('angels') ? 32 : 22), spreadOf(firstNeeds).padEnd(18), spreadOf(secondNeeds).padEnd(18), `${(100 * ahead / RUNS).toFixed(0)}%`);
 }
+if (CHECK.has('last-stand')) for (const [name, times] of Object.entries(STANDS)) console.log(`Last Stand of ${name}: within 5 s ${Math.round(100 * times.filter(x => x <= 5).length / times.length)}%, within 8 s ${Math.round(100 * times.filter(x => x <= 8).length / times.length)}%`);

@@ -31,7 +31,7 @@ The field has eight seats, and one of them belongs to a Swarm. The main score pu
 - **What the first place rests on:** Dragon Pride and the second life. Without Pride the Angel beats her (76%), the Wizard Lich is even with her (56%), and the Sorcerer has 25%. Without the return the Swarm beats her (90%) and the Wizard Lich gets close (67%). Pride was seen working in every duel in the game. She never needed the return there, so it has not been seen for her.
 - **The first two are level at 8.2 since 2026-12-26.** Until then her win over the Trickster counted as clear. He was built and measured, and it is a likely one now: in the game she won 19 of 20, he won 1, and by the calculation without her second life he needs 1.44 times as long as she does, where a clear win asks for 1.5. She stays first because she beats the Lich one on one. If she lost the likely win over the Angel or the Swarm, she would be second. The duel of the two in the game counts as likely and not as clear, because the calculation does not hold in its check run (75% without Dragon Pride, 82% without the return); as a clear win it would give her 8.6 and him 7.9.
 - **Neither Swarm is first any more.** Every area counts one and a half times against their bodies, and the four builds above them fight with areas. Standing apart helps ([stances](#how-a-swarm-stands)): it gives the Sword Saint 5.7 instead of 4.6, and in a whole circle 6.1, because the duel with the Gold Dragon gets close there. It does not help against the Undead Sorcerer, who kills the bodies one by one in 25 seconds: in a [trial in the game](#the-lich-against-the-two-swarms) he won all 6 duels. The Diviner beats the Sword Saint in every run but scores less, because it does worse against the Sorcerer, the Angel and the Gold Dragon.
-- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. **But one of them beats her one on one:** the archer Oracle 20 / Paladin 20 won 20 of 20 [duels in the game](legend-archer-fan-legend.md#what-was-seen-in-the-duels) against the Gold Dragon. He is a guest, so no place changes, and over the whole field he stays at 6.3; Fan Lich won all 6 [trial duels](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) against him. The best of eleven Legends, an archer with Ranger 20 / Oracle 20 and all points in DEX, scores 6.9, the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). **Of the Demons the Oracle comes closest:** she is ahead of the Sorcerer Lich in 65% of the runs, but scores only 5.3 ([Demons and Devils](#demons-devils-and-the-oracle-on-other-paths)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
+- **A Legend does not reach the first place either,** and neither does a Kinetic Sharpshooter. **But one of them beats her one on one:** the archer Oracle 20 / Paladin 20 won 20 of 20 [duels in the game](legend-archer-fan-legend.md#what-was-seen-in-the-duels) against the Gold Dragon. He is a guest, so no place changes, and over the whole field he stays at 6.3; Fan Lich won all 6 [trial duels](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) against him. The best of fifteen Legends, an archer with Fighter (Mutation Warrior) 20 / Oracle 20 and all points in DEX, scores 7.5 by calculation and is ahead of both Liches and the Angel ([comparison of all archers](legend-archer-fan-legend.md#the-strongest-archer-by-calculation), not built), the Kinetic Sharpshooter on the Aeon path 2.2 ([calculation](#legends-and-the-kinetic-sharpshooter)). **Of the Demons the Oracle comes closest:** she is ahead of the Sorcerer Lich in 65% of the runs, but scores only 5.3 ([Demons and Devils](#demons-devils-and-the-oracle-on-other-paths)). No weapon build passes the Sorcerer Lich even with 3 times its damage ([why](#can-a-weapon-build-reach-the-top)).
 - **The Azata is a surprise weapon.** If no opponent carries a lawful weapon, she is ahead of everyone except the Angel and the Sorcerer Lich in every run. The column for that case still counts these as likely wins only, because one rule carries all of them that nobody has seen in game: regeneration below 0 HP. If a test confirms it, that column gives her 7.9. Her numbers fell on 2026-12-25, because Razmir's Mask sends her Smite Evil back ([what moved](#what-moved-from-the-first-version)). One lawful weapon in the second weapon set ends all this, and it costs nothing, so the main score assumes that everybody has one ([lawful weapons](#lawful-weapons)).
 
 Points that each build in the first column takes from the build at the top:
@@ -336,12 +336,16 @@ Calculated on 2026-12-24 as guests, and again on 2026-12-25 with what the duels 
 
 | Guest | Against the Sorcerer Lich | Against the Wizard Lich | Points in 8 duels | **Score** |
 |---|---|---|---:|---:|
-| **Legend: Ranger 20 / Oracle 20, archer, DEX 44** | 17%, 74 against 47 s | 71%, 30 against 40 s | 5.5 | **6.9** |
+| **Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer, DEX 44** (2026-12-26) | 63%, 22 against 61 s | 73%, 30 against 40 s | 6.0 | **7.5** |
+| Legend: Ranger 20 / Oracle 20, archer, DEX 44 | 55%, 39 against 54 s | 71%, 30 against 40 s | 5.75 | **7.2** |
 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | 31%, 46 against 41 s | 24%, 51 against 36 s | 5.0 | **6.3** |
 | Legend: Oracle 20 / Paladin 20, archer ([Fan Legend](legend-archer-fan-legend.md), measured) | 0%, 192 against 39 s | 21%, 54 against 34 s | 5.0 | **6.3** |
 | Legend: Sword Saint 20 / Oracle 20 | 1%, 82 against 41 s | 23%, 74 against 40 s | 4.25 | **5.3** |
 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | 18%, 28 against 19 s | 7%, 30 against 15 s | 3.5 | **4.4** |
-| Legend: Ranger 20 / Fighter 20, archer, DEX 44, one life | 11%, 31 against 19 s | 25%, 20 against 16 s | 3.0 | **3.8** |
+| Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer, one life (2026-12-26) | 72%, 18 against 22 s | 31%, 19 against 16 s | 3.75 | **4.7** |
+| Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer, one life (2026-12-26) | 66%, 20 against 22 s | 20%, 22 against 16 s | 3.75 | **4.7** |
+| Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer (2026-12-26) | 69%, 20 against 41 s | 35%, 35 against 33 s | 3.5 | **4.4** |
+| Legend: Ranger 20 / Fighter 20, archer, DEX 44, one life | 34%, 22 against 18 s | 25%, 20 against 16 s | 3.25 | **4.1** |
 | Legend: Sword Saint 20 / Paladin 20 | 0%, 51 against 19 s | 1%, 52 against 19 s | 3.0 | **3.8** |
 | Legend: Bloodseeker / Cleric 20, undead in Carrion Form | 1%, 350 against 23 s | 14%, 59 against 32 s | 3.0 | **3.8** |
 | Legend: Ranger 20 / Paladin 20, archer | 10%, 33 against 19 s | 1%, 37 against 15 s | 2.75 | **3.4** |
@@ -353,12 +357,16 @@ The first number is how often the guest is ahead, then the seconds the guest nee
 
 | Guest | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Legend Ranger / Oracle, DEX** | 0.25 | 0.5 | 0.75 | 1 | 0 | 1 | 1 | 1 |
+| **Legend Mutation Warrior / Oracle, DEX** | 0.5 | 0.5 | 0.75 | 1 | 0.25 | 1 | 1 | 1 |
+| Legend Ranger / Oracle, DEX | 0.5 | 0.5 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | Legend Sharpshooter / Oracle | 0.5 | 0.25 | 0.5 | 0.75 | 0 | 1 | 1 | 1 |
 | Legend Oracle / Paladin | 0 | 0.25 | 0.75 | 1 | 0 | 1 | 1 | 1 |
 | Legend Sword Saint / Oracle | 0 | 0.25 | 0.25 | 0.5 | 0.25 | 1 | 1 | 1 |
 | Legend Sharpshooter / Paladin | 0.25 | 0.25 | 0 | 0.5 | 0 | 1 | 0.75 | 0.75 |
-| Legend Ranger / Fighter, DEX | 0.25 | 0.25 | 0 | 0.5 | 0 | 1 | 0.25 | 0.75 |
+| Legend Sacred Huntsmaster / Mutation Warrior, DEX | 0.5 | 0.5 | 0 | 0.5 | 0 | 1 | 0.25 | 1 |
+| Legend Sacred Huntsmaster / Sword Saint, DEX | 0.5 | 0.25 | 0.25 | 0.5 | 0 | 1 | 0.25 | 1 |
+| Legend Flamewarden / Mutation Warrior, DEX | 0.5 | 0.5 | 0 | 0.25 | 0 | 1 | 0.25 | 1 |
+| Legend Ranger / Fighter, DEX | 0.5 | 0.25 | 0 | 0.5 | 0 | 1 | 0.25 | 0.75 |
 | Legend Sword Saint / Paladin | 0 | 0 | 0 | 0.25 | 0 | 1 | 1 | 0.75 |
 | Legend Archer (Ranger / Paladin) | 0.25 | 0 | 0 | 0.5 | 0 | 1 | 0.25 | 0.75 |
 | Legend Bloodseeker / Cleric | 0 | 0.25 | 0 | 0 | 0 | 1 | 1 | 0.75 |
@@ -375,6 +383,8 @@ The column of the Trickster was calculated again on 2026-12-26 with his [measure
 - About 600 to 700 HP do not make up for that. Feast of Blood allows no save, and the Sorcerer Lich needs 19 seconds for a living Legend, about 41 for one who comes back.
 - Caster level 40 does not help against a Lich. The spells without a damage cap (Destruction, Finger of Death, Wail of the Banshee: 400) are death effects, to which undead, the Swarm, the Azata and the Aeon are immune.
 - A Legend with ten Bloodseeker levels can turn undead and ignore Feast of Blood, but Deadly Magic silences him. If the silence failed, the Bloodseeker / Cleric would have 26% against the Sorcerer and 72% against the Wizard. The Bloodseeker / Sorcerer survives longest of all, 124 seconds, but cannot kill the Sorcerer Lich.
+
+**Since 2026-12-26 the DEX archers wear the ring Bane of Spirit** (force damage against an incorporeal undead, a swift action a round). That took the Ranger / Oracle from 17% to 55% against the Sorcerer Lich. The text and the smaller tables below are older and count without it; the check `no-spirit` gives those numbers.
 
 **The second life of a Legend.** At Oracle 20 the Enlightened Philosopher, the archetype of the [Angel Oracle](angel-oracle.md), comes back once a day, 1 round after the death, with full HP. That is a class feature, so the Legend path does not remove it. In the game itself a player who fights alone has lost before that ([seen with the Angel](angel-oracle-fan-angel.md#what-did-not-work-as-calculated)); it counts here by the owner's decision.
 
@@ -415,7 +425,7 @@ So what he lacks is a life. Without the phylactery he would have 33%, without ph
 - **What does reach a mask wearer** is the Cloud infusion, placed on the ground: no save and no spell resistance, but half of the blast's damage, about 129 when empowered and maximized. The clock counts all of it as energy, although half is physical, in his favor. A Feast of Blood deals 313 to 456. Elemental Barrage does not add to it, because it only works with spells.
 - **Without any mask in the field** (`no-masks`) he would still lose to both Liches: 8% against the Sorcerer and 0% against the Wizard.
 - **On the Gold Dragon path** the breath (342) is stronger than any of his blasts, and he brings no second life, so the [Oracle](gold-dragon-wizard.md) uses that path better ([class comparison](classes-and-archetypes.md#the-best-class-for-a-gold-dragon)).
-- **His best use is as a Legend:** a full volley and one quickened Cloud a round. With Oracle 20 beside him he is the second best of the eleven Legends. The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
+- **His best use is as a Legend:** a full volley and one quickened Cloud a round. With Oracle 20 beside him he was the second best of the first eleven Legends; as an archer without an Oracle he is behind every other pair ([comparison](legend-archer-fan-legend.md#the-strongest-archer-by-calculation)). The energy of the Cloud also gets through the Aeon's Edict of Invulnerability, which stops the plain archer.
 
 **Stress test:** with 30% more HP and 25% more damage on top (`strong-guests`) the Sharpshooter has 63% against the Sorcerer Lich with Oracle 20 and 44% with Paladin 20, the Ranger / Oracle 49%, the Ranger / Fighter 32%, the Ranger / Paladin 28%, the Oracle / Paladin 4% and every other Legend at most 12%.
 
@@ -658,4 +668,4 @@ Looked at on 2026-12-22 and left out, because none can clearly pass the Lich:
 | Other Kineticists | Blasts and the damage of a kinetic blade come back from masks. The [Kinetic Sharpshooter](#legends-and-the-kinetic-sharpshooter) is calculated |
 | Other classes with the Azata's song | Fighter: more damage, weak Reflex and Will saves, no smite, no swift healing. Archer: the Swarm makes half its shots miss. Casters: lower saves and armor |
 
-These verdicts come from reading path features, spell lists and item effects; apart from the Geomancer and the Gold Dragons none of these builds was put through the kill clock. Eleven Legends and the Kinetic Sharpshooter were ([results](#legends-and-the-kinetic-sharpshooter)), and three Demons and the Devil too ([results](#demons-devils-and-the-oracle-on-other-paths)).
+These verdicts come from reading path features, spell lists and item effects; apart from the Geomancer and the Gold Dragons none of these builds was put through the kill clock. Fifteen Legends and the Kinetic Sharpshooter were ([results](#legends-and-the-kinetic-sharpshooter)), and three Demons and the Devil too ([results](#demons-devils-and-the-oracle-on-other-paths)).

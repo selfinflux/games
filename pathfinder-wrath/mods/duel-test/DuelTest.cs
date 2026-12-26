@@ -37,6 +37,7 @@ using Kingmaker.UnitLogic.Buffs;
 using Kingmaker.UnitLogic.Commands;
 using Kingmaker.UnitLogic.Commands.Base;
 using Kingmaker.UnitLogic.Mechanics;
+using Kingmaker.Blueprints.Area;
 using Kingmaker.ElementsSystem;
 using Kingmaker.UnitLogic.Mechanics.Actions;
 using Kingmaker.UnitLogic.Mechanics.Properties;
@@ -65,8 +66,11 @@ namespace DuelTest {
         public string AfterSeries;          // save to load when the series is over
         public int Pairs = 1;               // fights with A as host and with B as host
         public float[] Arena;               // x, y, z of the middle between the two: an open place, the same for every fight
+        public string Place;                // the id of an area enter point: every duel is fought in that area instead of the one the saves stand in. Nothing of it is ever saved
+        public List<string> Look = new List<string>();                 // for the order "look": enter points of areas to measure, with a picture of each
         public bool Survey;                 // true: first write the most open places of the area into the log
         public bool Watch;                                             // a line in the log whenever one of the two starts or stops to notice the other
+        public float RunWithin = 0f;       // whoever runs from the enemy stays this many meters around the middle of the arena, out of the narrow parts of the map; 0: anywhere
         public float DistanceMeters = 10f;
         public float MaxGameSeconds = 300f;
         public float DeadSeconds = 18f;     // a fighter who stays dead this long has lost
@@ -146,7 +150,7 @@ namespace DuelTest {
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }
             if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
-            if (order == "ready") job = Duel.Ready(); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
+            if (order == "ready") job = Duel.Ready(); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
         }
 
@@ -174,6 +178,7 @@ namespace DuelTest {
             File.AppendAllText(LogPath, DateTime.Now.ToString("HH:mm:ss ") + line + "\n");
         }
         public static float Now => (float)Game.Instance.Player.GameTime.TotalSeconds;
+        public static Vector3? Middle; public static float RunWithin;
         public static bool IsDuelist(UnitEntityData u) => Active && u != null && (Guests.Contains(u) || u == Host || HostTeam.Contains(u));
         static bool Down(List<UnitEntityData> team) => team.All(u => !u.Descriptor.State.IsConscious);
 
@@ -236,6 +241,37 @@ namespace DuelTest {
             Log("=== prepared");
         }
 
+        // Goes to another area without saving. The clock of the save stays as it is.
+        static IEnumerable GoTo(string enterPoint) {
+            var point = ResourcesLibrary.TryGetBlueprint<BlueprintAreaEnterPoint>(BlueprintGuid.Parse(enterPoint)) ?? throw new Exception("no such enter point: " + enterPoint);
+            Game.Instance.LoadArea(point, AutoSaveMode.None);
+            yield return null;
+            float start = Time.realtimeSinceStartup;
+            for (int calm = 0; calm < 90;) {
+                if (Time.realtimeSinceStartup - start > 240) throw new Exception("going there took more than 4 minutes: " + point.name);
+                calm = !LoadingProcess.Instance.IsLoadingInProcess && Game.Instance.CurrentlyLoadedArea == point.Area && Game.Instance.Player.MainCharacter.Value?.View != null ? calm + 1 : 0;
+                yield return null;
+            }
+        }
+
+        // "look": how much room there is in other areas, and a picture of the most open place of each
+        public static IEnumerator Look(Config c) {
+            foreach (var place in c.Look) {
+                foreach (var x in Load(FindSave(c.AfterSeries), null)) yield return "look - loading";
+                foreach (var x in GoTo(place)) yield return "look - going there";
+                Host = Game.Instance.Player.MainCharacter.Value; Game.Instance.IsPaused = true;
+                Log($"--- look: {Game.Instance.CurrentlyLoadedArea.name}, {Host.CharacterName} at {Host.Position}"); ClearArena();
+                foreach (var x in OpenPlaces()) yield return "look - measuring";
+                if (BestPlace.HasValue) { Host.Translocate(BestPlace.Value, 180f); Game.Instance.UI.GetCameraRig()?.ScrollTo(BestPlace.Value); }
+                for (int i = 0; i < 60; i++) yield return "look - picture";
+                ScreenCapture.CaptureScreenshot(Path.Combine(Main.Entry.Path, "look-" + Game.Instance.CurrentlyLoadedArea.name + ".png"));
+                for (int i = 0; i < 20; i++) yield return "look - picture";
+            }
+            foreach (var x in Load(FindSave(c.AfterSeries), null)) yield return "look - back";
+            Log("=== looked");
+        }
+        static Vector3? BestPlace;
+
         static IEnumerable SaveAs(string name) {
             var save = Game.Instance.SaveManager.CreateNewSave(name); bool done = false;
             Game.Instance.SaveGame(save, () => done = true);
@@ -289,6 +325,7 @@ namespace DuelTest {
             bool hostPets = host.Pets ?? c.BringPets, guestPets = guest.Pets ?? c.BringPets, spread = host.HalfCircle || guest.HalfCircle;
             Log("--- " + title);
             foreach (var x in Load(FindSave(host.Save), host.UnitId)) yield return title + " - loading";
+            if (!string.IsNullOrEmpty(c.Place)) foreach (var x in GoTo(c.Place)) yield return title + " - going to the arena";
             Active = true;
             Host = Game.Instance.Player.MainCharacter.Value;
             Game.Instance.IsPaused = true;
@@ -296,6 +333,7 @@ namespace DuelTest {
             List<Vector3> stance = null; Vector3? guestPlace = null;
             var hisPets = Game.Instance.Player.PartyAndPets.Where(u => u != Host).ToList();
             HostTeam.Add(Host); if (hostPets) HostTeam.AddRange(hisPets);
+            Middle = c.Arena == null ? (Vector3?)null : new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]); RunWithin = c.RunWithin;
             if (c.Arena != null) {
                 var middle = new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]);
                 var spot = ObstacleAnalyzer.GetNearestNode(middle + Vector3.forward * (c.DistanceMeters / 2f)).position; float looks = 180f;
@@ -334,7 +372,7 @@ namespace DuelTest {
             float t0 = Now; Recorder.T0 = t0;
             Game.Instance.IsPaused = false;
             int frames = Time.frameCount, behind = 0; float longest = 0;   // a slow or hidden game could change a fight, so the log says how it ran
-            float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; bool looked = false;
+            float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; float nextJoin = 0; bool looked = false;
             string result = null;
             while (result == null) {
                 yield return title + $" - {Now - t0:F0} s";
@@ -353,6 +391,11 @@ namespace DuelTest {
                         + $"stealth={Guest.Descriptor.State.IsInStealth}/{Host.Descriptor.State.IsInStealth} peaceful={(bool)Game.Instance.LoadedAreaState.Settings.Peaceful}");
                 }
                 if (c.Watch) Recorder.Watch();
+                // Somebody who comes back from death more than 15 m away: the game has ended the fight by then, and both would stand still. The fight goes on.
+                if (t - t0 > 8f && t >= nextJoin && !Down(HostTeam) && !Down(Guests)) {
+                    nextJoin = t + 1f; Host.Group.Memory.Add(Guest); Guest.Group.Memory.Add(Host);       // the game forgets an enemy out of sight and ends the fight
+                    foreach (var u in HostTeam.Concat(Guests)) if (!u.IsInCombat && u.Descriptor.State.IsConscious) { u.JoinCombat(true); Log($"{u.CharacterName} joins the fight again"); }
+                }
                 hostDead = Down(HostTeam) ? (hostDead < 0 ? t : hostDead) : -1;
                 guestDead = Down(Guests) ? (guestDead < 0 ? t : guestDead) : -1;
                 if (t >= nextState) { nextState = t + 6; foreach (var u in HostTeam.Concat(Guests)) Recorder.State("round", u); }
@@ -389,7 +432,7 @@ namespace DuelTest {
 
         // Logs the places with the most room on all sides: how far one can walk straight on, in 24 directions, up to 60 m.
         static IEnumerable OpenPlaces() {
-            var from = Host.Position; var found = new List<(float Least, float Mean, Vector3 P)>(); int looked = 0;
+            var from = Host.Position; var found = new List<(float Least, float Mean, Vector3 P)>(); int looked = 0; BestPlace = null;
             for (int x = -180; x <= 180; x += 2) {
                 for (int z = -180; z <= 180; z += 2) for (int y = -20; y <= 20; y += 10) {
                     var want = from + new Vector3(x, y, z); var p = ObstacleAnalyzer.GetNearestNode(want).position;
@@ -405,6 +448,7 @@ namespace DuelTest {
             }
             var best = new List<(float Least, float Mean, Vector3 P)>();
             foreach (var f in found.OrderByDescending(f => f.Least)) { if (best.Count < 8 && best.All(b => (b.P - f.P).magnitude > 12f)) best.Add(f); }
+            if (best.Count > 0) BestPlace = best[0].P;
             Log($"open places ({looked} looked at): " + string.Join("; ", best.Select(b => $"({b.P.x:F1}, {b.P.y:F1}, {b.P.z:F1}) least {b.Least:F0} m, mean {b.Mean:F0} m")));
         }
 
@@ -648,7 +692,7 @@ namespace DuelTest {
         static bool Lingers(UnitEntityData u) => Duel.Active && Duel.IsDuelist(u) && u.HPLeft <= 0 && !u.Descriptor.State.IsDead;
         public static int Left(UnitEntityData u) => Lingers(u) ? 1 : u.HPLeft;
         public static int OwnLeft(UnitEntityData u) => Lingers(u) && u.Descriptor.State.IsConscious ? 1 : u.HPLeft;
-        public static bool StillFought(UnitEntityData u) => u.IsInCombat || Lingers(u);
+        public static bool StillFought(UnitEntityData u) => u.IsInCombat || Lingers(u) || Duel.Active && Duel.IsDuelist(u) && !u.Descriptor.State.IsDead;
 
         public static void Install(Harmony h) {
             if (installed) return;
@@ -672,8 +716,30 @@ namespace DuelTest {
             h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "Tick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(RealTimeOnly)));
             findSpell = AccessTools.Method(T("Engine.ActionValidator"), "FindAbility");
             h.Patch(AccessTools.Method(T("Persistence.ConfigManager"), "Save"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NoSave)));
+            h.Patch(AccessTools.Method(T("Engine.ActionValidator"), "TryGetFleeDestination"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(IntoTheOpen)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
+        }
+
+        // "Move away" of Wrath Tactics takes the farthest of 9 straight lines and so ends in a corner of the map, where she stands and is shot. A player would not do that.
+        // In a duel the way with the most room at its end is taken instead, past the enemy if need be.
+        static void IntoTheOpen(UnitEntityData owner, Vector3 anchor, float required, ref Vector3 destination, ref bool __result) {
+            if (!Duel.Active || !Duel.IsDuelist(owner)) return;
+            float Flat(Vector3 a, Vector3 b) => new Vector2(a.x - b.x, a.z - b.z).magnitude;
+            Vector3 To(Vector3 a, float angle, float far) => ObstacleAnalyzer.TraceAlongNavmesh(a, a + Quaternion.Euler(0, angle, 0) * Vector3.forward * far);
+            var from = owner.Position; float best = float.MinValue, room = 0; var to = from;
+            for (int a = 0; a < 360; a += 10) foreach (var far in new[] { 12f, 18f, 24f }) {
+                var end = To(from, a, far); float walked = Flat(end, from), apart = Flat(end, anchor);
+                if (walked < 5f) continue;
+                float open = 0; for (int b = 0; b < 360; b += 45) open += Mathf.Min(16f, Flat(To(end, b, 16f), end)) / 8f;
+                float score = Mathf.Min(apart, required + 1f) - 2f * Mathf.Max(0, 18f - apart) - 0.7f * Mathf.Max(0, apart - required - 4f) + 0.7f * open - 0.15f * walked;
+                for (int k = 1; k <= 4; k++) if (Flat(Vector3.Lerp(from, end, k / 4f), anchor) < 18f) score -= 1.5f;            // on the way he shoots too
+                if (Duel.Middle is Vector3 middle && Duel.RunWithin > 0) score -= 3f * Mathf.Max(0, Flat(end, middle) - Duel.RunWithin);
+                if (score > best) { best = score; to = end; room = open; }
+            }
+            if (best == float.MinValue) return;
+            destination = to; __result = true;
+            Duel.Log($"{owner.CharacterName} runs {Flat(to, from):F0} m to ({to.x:F0}, {to.z:F0}), {Flat(to, anchor):F0} m from the enemy, room {room:F0} m");
         }
 
         static IEnumerable<CodeInstruction> Swap(IEnumerable<CodeInstruction> code, MethodBase original) {

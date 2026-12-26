@@ -433,6 +433,20 @@ What the fights showed, and what became of it in the rules:
 "Hunts": [ { "Name": "Balor", "Rules": "rules-dragon-monsters.json", "Waves": [ [ "c33d66055f934b66b60e3a4d61757baa" ] ], "Distance": 12, "MaxSeconds": 180 } ]
 ```
 
+### Fan Dragon breathes and runs
+
+Asked by the owner on 2026-12-26: can she beat Fan Legend if she does not stand still? The idea: breathe, run out of the 15 m of his bow while he burns, come back when the breath is ready. Her rules: [rules-dragon-kite.json](rules-dragon-kite.json), made by `make-dragon-kite-rules.js`; his: [rules-legend.json](rules-legend.json). Trials, not a series. **She lost every duel that ended by the rules.**
+
+| Trial | Where | Result |
+|---|---|---|
+| Camp | The Threshold, up to 45 m away | 2 lost, after 55.5 and 80.9 seconds; a third was stopped at 42 seconds with 1 of her 616 HP and 718 of his 819 |
+| Ring | The same place, not further than 20 m from the middle | 1 lost, after 66.0 seconds |
+| Round arena | Ivory Blood Arena, walls 12 to 17 m from the middle | 4 lost, after 65.9, 67.2, 64.6 and 51.5 seconds |
+
+- **The round arena is too small to run from a bow that reaches 15 m,** so its 4 duels alone say little. The 2 in the open camp say the same, and standing still lost 20 of 20 ([series](#fan-legend-against-fan-dragon)).
+- **Running costs her breaths.** Nothing but the burning hurts him, and he heals more while she is away than one burning takes.
+- Earlier trials of the same day had faults of the mod and do not count: she ran into corners, and out of sight the game forgot the enemy and ended the fight. Version 0.8.0 mends both.
+
 ## What is made equal
 
 The game treats an enemy differently from a character of the player. For the two duelists the mod switches these differences off:
@@ -460,6 +474,8 @@ The game treats an enemy differently from a character of the player. For the two
 | Since 0.3.0: auras such as Swarm Feast reach the enemy before both are in place | They begin with the fight |
 | Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
 | Since 0.7.0: Wrath Tactics sees only units above 0 HP. Monsters die there, a character may only be unconscious, and then nobody attacked any more | A duelist below 0 HP is attacked until dead. One who is still awake there, by Ferocity, goes on by the rules |
+| Since 0.8.0: whoever runs away ("Move away from target") takes the straight line and ends in a corner | Runs to where there is most room |
+| Since 0.8.0: an enemy out of sight is forgotten after some seconds and the fight ends | Both remember each other as long as both live, and join the fight again |
 
 Each character still hosts half of the fights, because small differences can remain.
 
@@ -467,7 +483,7 @@ Each character still hosts half of the fights, because small differences can rem
 
 ## The rules of a fight
 
-- An open place in the Threshold, 10 m apart, in sight of each other. The mod takes away everybody else, the traps and the zones of the story, so that whoever walks meets only the other one.
+- An open place in the Threshold, 10 m apart, in sight of each other. Since 0.8.0 `Place` in `duel.json` names another area by the id of its entrance, with `Arena` as the place in it; nothing of the visit is saved. `RunWithin` keeps whoever runs away within that many meters of the middle; 0 is no limit. The mod takes away everybody else, the traps and the zones of the story, so that whoever walks meets only the other one.
 - **Both walk.** She may run away and he may follow; how is part of [their rules](#the-better-rules) or [plans](#the-plans).
 - Both have all their buffs up: each fights from a save made right after the two buff buttons, and Fan Lich is in Incorporeal Form too. The saves of both series went to the Recycle Bin on 2026-12-25 with all other test saves; [step 3](#playing-a-duel) makes new ones.
 - Last Stand stands behind Phoenix Gift and Your Phylactery, as in both guides ([why](../../angel-oracle-fan-angel.md)). Loading a save shuffles that order, so the mod puts it right.
@@ -475,6 +491,17 @@ Each character still hosts half of the fights, because small differences can rem
 - With `"HalfCircle": true` the bodies of a Swarm begin in a half circle, turned to where the arena has most room: the main body at `DistanceMeters`, the clones 14.5 m away, with 8.7 m between neighbors.
 - Whoever lies on the ground for 18 seconds has lost (`DeadSeconds`; 6 in the trial with the Swarm, where nobody can come back). A return to life by an own ability within that time counts.
 - **Since 0.7.0 somebody who is only unconscious is attacked until dead** (asked by the owner on 2026-12-26). Of the older series only duel 15 of [Fan Legend against Fan Dragon](#fan-legend-against-fan-dragon) ended with somebody unconscious whose return from death was still unused.
+
+### Other places
+
+Measured with `look` on 2026-12-26. The mean is the distance to the walls over all directions, from the best place:
+
+| Area | Id for `Place` | Nearest wall | Mean | |
+|---|---|---:|---:|---|
+| The Threshold (all series) | — | 10 m | 18 m | Open, with corners at the edge |
+| Ivory Blood Arena (sixth DLC) | `fde61c0288804eafbf6af6f50e04fdcf`, `Arena` 33.1, 0, -21.0 | 12 m | 15 m | Round, flat, no corners: for fights at close range |
+| Arena 1 of the sixth DLC | `11a97c8ece7f4ebea7f084a25bcda80a` | 6 m | 13 m | |
+| Arena 2 of the sixth DLC | `8e28ac3fa67745749b5ac9b614909339` | 5 m | 12 m | |
 
 ## Playing a duel
 
@@ -546,6 +573,7 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 | `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |
 | `rest` | Since 0.6.0: the rest the game uses where the story gives one. Spells and daily uses come back; the log shows them before and after |
 | `ready` | Since 0.6.0: switches the game's own AI off for the main character and saves to a new slot, "… READY" |
+| `look` | Since 0.8.0: visits the areas listed under `Look` in `duel.json`, writes into the log the place with the most room (the distance to the nearest wall and the mean over 24 directions), saves a picture and loads the save in `AfterSeries` again |
 | `reload` | Since 0.5.0: Unity Mod Manager loads the mod again after it was compiled |
 | `stop` | Ends the series |
 

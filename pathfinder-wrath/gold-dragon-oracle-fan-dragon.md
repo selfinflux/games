@@ -277,6 +277,7 @@ Seen in the game on 2026-12-25, against monsters and against Fan Lich. In these 
 - **Dragon Might counts for the burning only if it is up when the fire ticks,** so it is cast after the breath, not before it.
 - **Stay 3 to 5 m away.** From 1 m the breath goes past him.
 - **No Dragon Wrath against Razmir's Mask:** the mask sends it back.
+- **Running out of his reach between two breaths does not help.** Tried on 2026-12-26: 2 duels in the open camp and 5 in smaller places, all lost ([trials](mods/duel-test/README.md#fan-dragon-breathes-and-runs)). While she is away he heals more than one burning takes.
 
 11 rules do this by themselves: [rules-dragon-archer.json](mods/duel-test/rules-dragon-archer.json), used in all 20 duels. They are for a living opponent with Evasion; against everybody else the [duel rules above](#the-rules-for-a-duel) are the right ones.
 
