@@ -270,6 +270,24 @@ Asked by the owner on 2026-12-26: does control help a Sword Saint against the Li
 - **What has to be seen in the game first:** that the axe asks for the save on every throw, and that a silenced Lich and Angel really stop casting. Both are read from the files only.
 - **Estimated, 600 to 1,200 runs:** 10 throws in 6 seconds instead of 11 arrows, 3 less to hit and 15 less damage than with the bow. Not in the kill clock, not tried in the game.
 
+### Which Sword Saint can beat the Lich and the Angel
+
+Asked by the owner on 2026-12-26, with every class, archetype and mythic path allowed. All numbers are calculated with changed copies of the kill clock, 500 to 1,500 runs a pair; nothing here was built or fought.
+
+| Sword Saint | Sorcerer Lich | Wizard Lich | Angel | What decides it |
+|---|---:|---:|---:|---|
+| **Legend, with Fighter (Mutation Warrior) 20, Throwing Axe of Silence** | 60% | 62% | 65% | Weaker by 3 to hit and 15 damage: 53%, 55%, 50% |
+| **Legend, with Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence** | 68% | 59% | 64% | Weaker in the same way: 55%, 51%, 51%. Behind the Gold Dragon (43%; the Mutation Warrior has 52%) |
+| Legend, with Ranger (Flamewarden) 20, the axe | 68% | 60% | 43% | |
+| Demon, the axe | 10 to 48% | 20 to 39% | 20 to 54% | Aspect of Socothbenoth makes the target roll each save twice and keep the worse, so a hit silences in 9.75% of the cases. The range is 5 throws at + 50 to 7 throws at + 60 |
+| Trickster, the axe, 5 to 7 throws | 17 to 27% | 4 to 12% | 13 to 32% | Trick Fate makes every throw hit, but there are too few of them |
+| Lich, melee, silence with Slow | 19% | **93%** | 4% | He silences first and without a save, but does too little damage: the silence runs out before three lives are gone |
+| Trickster, melee ([Fan Trickster](trickster-sword-saint-fan-trickster.md)) | 0% | 0% | 0% | Dead after 13 to 17 seconds |
+
+- **Control was looked for in all classes and archetypes.** Stun, paralysis, daze and nausea need a failed save, and against a Lich most of them do nothing at all, because he is undead. What is aimed at one enemy comes back from Razmir's Mask. **The only silence without a save is Deadly Magic of the Lich path;** his own spellbook contains Slow, so any class on that path can use it.
+- **Fixed 20 on initiative:** only Sword Saint 19 and Sohei 20 have it.
+- **Damage and control are both needed.** The Lich path has the control without the damage, the melee Trickster neither. Legend has the damage of 40 levels, and its many hits are what makes the 5% of the axe count.
+
 ## An archer who hits better
 
 **The first comparison, of 2026-12-25, without the ring Bane of Spirit.** The [table above](#the-strongest-archer-by-calculation) is newer.
