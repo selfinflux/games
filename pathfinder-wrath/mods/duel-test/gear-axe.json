@@ -1,0 +1,37 @@
+{
+  "Name": "Fan Axe",
+  "EmptyHands": true,
+  "WeaponSet": 0,
+  "Wear": [
+    "e4f98e1d70d82704086ef1414aebf669",
+    "95fe7e0dabe3cec43b7ce07ba873ed15",
+    "07979e1b3309aa543af22e34012fe9f5",
+    "9338510a8d5c4b43b1284470b706128d",
+    "3c3a3a043b99422480b04940bc1edc73",
+    "92d29a84dbd54072b74ddc52c034b436",
+    "0b7a066e7a8f40aa9f58f0da1c65547e",
+    "6c8fd3c960ce4197a3aa0e86dc3a565b",
+    "ccadf79fbd028db49bc3dccf082e4297",
+    "5122fe7ea5af45aba48e8f7438f3e05d",
+    "cb9ba081b011453597a4f4dd25bad2e6",
+    "e55f0210859bb3b4883958e41c155490",
+    "b1d2843bfc4edd44cb26e4c45375a406",
+    "1b0f96cbe0ed45a291af406b3478e5e2",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "f3132b08c5942ba4db998b8dcc794409"
+  ],
+  "Drop": [
+    "afbe88d27a0eb544583e00fa78ffb2c7",
+    "ec731c55e657cf0408fd89c648ccc536",
+    "63caf94a780472b448f50d0bc183c38f",
+    "807763fd874989e4d96eb2d8e234139e",
+    "fbf7f9d21c12146479a5c261743afbde",
+    "d19662d357d752447a801951b7bec798",
+    "f01006f4204dc7a429997714196defe7",
+    "850c86ad8b953c74bb85f9bb1d1148bc",
+    "fb02b80542194b0d863269f56ce9617d",
+    "aa514dbf4c3d61f4e9c0738bd4d373cb"
+  ]
+}

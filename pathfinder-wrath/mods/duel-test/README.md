@@ -21,6 +21,8 @@ Fan Angel against Fan Lich on 2026-12-25, nobody at the keys:
 
 [Fan Trickster](../../trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, against Fan Dragon on 2026-12-26, in [real time](#fan-trickster-in-the-game): 20 duels, **Fan Dragon won 19**, Fan Trickster 1.
 
+Trials on the same day, which do not count for the ranking: [Fan Axe](../../legend-axe-thrower-fan-axe.md), a Legend who throws the Throwing Axe of Silence, against Fan Lich in [real time](#fan-axe-against-fan-lich): 20 duels, **Fan Axe won 12**, Fan Lich 8.
+
 What this means for the ranking is in the [duel score sheet](../../duel-score-sheet.md#the-duel-in-the-game).
 
 A trial on the same day, which does not count for the ranking: Fan Swarm with all six bodies against Fan Lich, in real time. **Fan Lich won all 6** ([details](#fan-swarm-against-fan-lich)).
@@ -281,6 +283,40 @@ In duels 3 to 6 33 of 190 arrows hit, for 61 damage each. In 1 and 2, with Deadl
 - **T5,** two more duels lost against Fan Angel, is not counted: a second rest had taken 2 INT from him by Abyssal Corruption.
 - **T10:** he won the second duel because she lay there unconscious and nobody attacked her. That led to [the change in version 0.7.0](#what-is-made-equal). In T14, the first trial with it, he won a duel in which she died twice.
 - **A first series was stopped** after 3 duels, all won by Fan Dragon, to put that change in.
+
+### Fan Axe against Fan Lich
+
+20 trial duels in real time on 2026-12-26 from 06:05, with version 0.7.0. All in the Ivory Blood Arena, the round arena the owner asked for. His rules are [rules-axe.json](rules-axe.json); Fan Lich had [rules-lich-better.json](rules-lich-better.json) or, with nothing but Feasts of Blood at the start, [rules-lich-dragon.json](rules-lich-dragon.json). The settings are in [duel-axe-lich.json](duel-axe-lich.json).
+
+| # | His rules; rules of Fan Lich | Host | Winner | Length | His hits, first 7 s / all | Fan Lich silenced at | Fan Lich back from 0 HP | Fan Lich Last Stand | His Last Stand | Heals his / of Fan Lich |
+|---:|---|---|---|---:|---:|---|---|---:|---:|---:|
+| 1 | First rules; better rules | Fan Axe | Fan Lich | 27.5 s | 4 / 30 | — | 11 s | 14.9 s | 9.6 s | 3 / 2 |
+| 2 | First rules; better rules | Fan Lich | **Fan Axe** | 24.8 s | 4 / 29 | 5 s | 8.3 s | 12.2 s | — | 0 / 0 |
+| 3 | First rules; all Feasts | Fan Axe | Fan Lich | 21.1 s | 5 / 23 | 8.6 s | 11.3 s | 10.8 s | 6 s | 3 / 0 |
+| 4 | First rules; all Feasts | Fan Lich | **Fan Axe** | 29.8 s | 4 / 36 | 3.2, 21.5, 23.8 s | 9.7 s | 9.1 s | 15.3 s | 2 / 1 |
+| 5 | Accuracy first; better rules | Fan Axe | **Fan Axe** | 22.5 s | 8 / 30 | 1.6 s | 4.9 s | 9.9 s | 21.2 s | 2 / 0 |
+| 6 | Accuracy first; better rules | Fan Lich | **Fan Axe** | 24.7 s | 8 / 32 | 15.3 s | 5.2 s | 12.6 s | 7.4 s | 3 / 0 |
+| 7 | Accuracy first; better rules | Fan Axe | Fan Lich | 21.8 s | 8 / 28 | — | 4.9 s | 17.5 s | 9.5 s | 3 / 1 |
+| 8 | Accuracy first; better rules | Fan Lich | **Fan Axe** | 25.5 s | 8 / 34 | 16.3 s | 9.8 s | 13.2 s | 7.4 s | 3 / 0 |
+| 9 | Accuracy first; all Feasts | Fan Axe | **Fan Axe** | 26.2 s | 8 / 36 | 2.2, 17.9 s | 6 s | 14.1 s | 8.6 s | 4 / 0 |
+| 10 | Accuracy first; all Feasts | Fan Lich | **Fan Axe** | 18.0 s | 9 / 26 | 15.8 s | 9.1 s | 5.4 s | 5.9 s | 2 / 0 |
+| 11 | Accuracy first; all Feasts | Fan Axe | **Fan Axe** | 18.5 s | 7 / 23 | 3.3 s | 8.1 s | 6 s | — | 0 / 0 |
+| 12 | Accuracy first; all Feasts | Fan Lich | **Fan Axe** | 18.2 s | 9 / 24 | 3.2, 10.1 s | 5.9 s | 5.3 s | 9.5 s | 1 / 0 |
+| 13 | Accuracy first, 11 throws; better rules | Fan Axe | Fan Lich | 23.2 s | 4 / 26 | — | 10.6 s | 16.6 s | 8.9 s | 2 / 1 |
+| 14 | Accuracy first, 11 throws; better rules | Fan Lich | Fan Lich | 20.1 s | 10 / 32 | 13.3 s | 5 s | 11.6 s | 7.4 s | 2 / 1 |
+| 15 | Accuracy first, 11 throws; better rules | Fan Axe | Fan Lich | 21.5 s | 9 / 28 | — | 5 s | 13.7 s | 8.9 s | 3 / 1 |
+| 16 | Accuracy first, 11 throws; better rules | Fan Lich | Fan Lich | 20.5 s | 9 / 27 | — | 5 s | 12.2 s | 7.4 s | 2 / 2 |
+| 17 | Accuracy first, 11 throws; all Feasts | Fan Axe | **Fan Axe** | 18.3 s | 8 / 26 | — | 10.7 s | 5.7 s | 6 s | 4 / 0 |
+| 18 | Accuracy first, 11 throws; all Feasts | Fan Lich | **Fan Axe** | 17.8 s | 9 / 28 | — | 9.3 s | 5.7 s | 6 s | 2 / 0 |
+| 19 | Accuracy first, 11 throws; all Feasts | Fan Axe | Fan Lich | 18.5 s | 8 / 27 | — | 5.7 s | 15.6 s | 6 s | 2 / 0 |
+| 20 | Accuracy first, 11 throws; all Feasts | Fan Lich | **Fan Axe** | 17.6 s | 10 / 25 | — | 5.7 s | 5.1 s | 6 s | 2 / 0 |
+
+- **Duels 1 to 4 had a first version of his rules.** Greater Bane took his first swift action, and he hit 4 to 5 times in the first 7 seconds. From duel 5 on Arcane Accuracy comes first, and he usually hits 8 to 10 times.
+- **In duels 1 to 12 he wore a second Ring of Guiding Star instead of the Hasting Expanse by mistake:** 10 throws a round instead of 11, initiative 72 instead of 68. From duel 13 on he has the gear of his ready save.
+- **A second run of the order `equip` did that:** it puts on the second copy of a ring that lies in the pack. In [gear-axe.json](gear-axe.json) the Expanse now comes last. The line `equip: pack` in the log shows what is left over.
+- **In 11 of the 20 duels Fan Lich was silenced at least once,** and Fan Axe won 9 of those; without a silence 3 of 9.
+- **A duel before these,** in the camp of Threshold, was stopped after he had killed Fan Lich. It is not in the table.
+- [summarize-axe.js](summarize-axe.js) makes this table from `duels.log`.
 
 ### Dropped duels
 

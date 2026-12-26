@@ -8,7 +8,9 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **The build that beats the first place one on one:** [Fan Legend](pathfinder-wrath/legend-archer-fan-legend.md), a Legend archer (Paladin 20 / Oracle 20), won 20 of 20 duels against Fan Dragon in the game. He is a guest outside the ranking: against the whole field he scores 6.3 by calculation, because he never beats the Swarm, and Fan Lich won all 6 trial duels against him.
 
-**The newest character:** [Fan Trickster](pathfinder-wrath/trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, built and played in the game on 2026-12-26. Against Fan Dragon he won 1 of 20 duels, against Fan Angel and Fan Lich none of 22 trials.
+**The newest character:** [Fan Axe](pathfinder-wrath/legend-axe-thrower-fan-axe.md), a Legend with Sword Saint 20 and Inquisitor (Sacred Huntsmaster) 20 who throws the Throwing Axe of Silence, built on 2026-12-26. **He is the first weapon build that wins duels against Fan Lich in the game:** 12 of 20 trials, 8 of 10 against one set of rules and 4 of 10 against the better one. He is a guest outside the ranking and has not met Fan Angel yet.
+
+**Built the same day:** [Fan Trickster](pathfinder-wrath/trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, built and played in the game on 2026-12-26. Against Fan Dragon he won 1 of 20 duels, against Fan Angel and Fan Lich none of 22 trials.
 
 For the campaign, [the party of the Lich](pathfinder-wrath/lich-party.md) lists the five companions with gear, spells, buffs, how to play them and one won test fight.
 

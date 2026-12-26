@@ -207,7 +207,7 @@ Other items do not help: the Gloves of Precise Shot (+5) and the Ring of Raw Hol
 
 Asked by the owner on 2026-12-26: an archer who beats the Liches and the Angel, as violent as possible, and without an Oracle if that costs little. All 45 classes and 197 archetypes in the game files were searched for what helps a bow. **Everything here is calculated from the numbers of Fan Legend; nothing is built, and there is no level-by-level route yet.**
 
-**The answer with a bow: Fighter (Mutation Warrior) 20 / Oracle (Enlightened Philosopher) 20.** Without the Oracle the Last Stand of the Sorcerer Lich comes a little faster, but no archer without an Oracle gets past the Angel, and none is ahead of the Wizard Lich. **Without an Oracle a thrower with the [Throwing Axe of Silence](#silence-for-a-weapon-build-the-throwing-axe-of-silence) does better than every bow.**
+**The answer with a bow: Fighter (Mutation Warrior) 20 / Oracle (Enlightened Philosopher) 20.** Without the Oracle the Last Stand of the Sorcerer Lich comes a little faster, but no archer without an Oracle gets past the Angel, and none is ahead of the Wizard Lich. **Without an Oracle a thrower with the [Throwing Axe of Silence](#silence-for-a-weapon-build-the-throwing-axe-of-silence) does better than every bow.** That thrower has been built: [Fan Axe](legend-axe-thrower-fan-axe.md).
 
 Two numbers for each opponent: how often his or her Last Stand begins **within 5 seconds**, then how often the archer is ahead in the end.
 
@@ -262,24 +262,26 @@ Asked by the owner on 2026-12-26: does control help a Sword Saint against the Li
 |---|---:|---:|---:|
 | **Inquisitor (Sacred Huntsmaster) / Magus (Sword Saint)** | **73%** | **65%** | **72%** |
 | The same without the silence | 34% | 22% | 16% |
+| Inquisitor (Sacred Huntsmaster) / Monk (Sohei), added later the same day | 86% | 76% | 70% |
 | Fighter (Mutation Warrior) / Magus (Sword Saint) | 61% | 63% | 69% |
 | Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | 78% | 73% | 43% |
 | Fighter (Mutation Warrior) / Oracle | 72% | 87% | 95% |
 
+- **The pair with the Sohei is as good on paper, or a little better against the Liches; it is not built.** At 20 his initiative is a fixed 20 as well, plus 10. Flurry of Blows gives him 2 more throws: he may train the group Thrown, and the check of the flurry accepts every weapon he has trained (`MonkNoArmorAndMonkWeaponFeatureUnlock`). He has no Arcane Accuracy and no ghost touch of his own. With 3 less to hit and 10 less damage it is 77%, 75%, 63%; without the flurry 73%, 72%, 52%. The duels of Fan Axe gave less than his calculation, so expect the same here.
 - **It is the only way found for a build without an Oracle to be ahead of all three.** Against the Gold Dragon the first pair has 53%, against the Swarm 0%.
 - **One copy is certain in a normal playthrough** ([count](item-availability.md)): it lies in the shrine of Desna in the Lost Chapel (Act 2) once the dialog of the vision of Arushalae there has ended. More can only come from the random loot of the Midnight Isles. One is enough for a thrower.
-- **What has to be seen in the game first:** that the axe asks for the save on every throw, and that a silenced Lich and Angel really stop casting. Both are read from the files only.
-- **Estimated, 400 to 1,000 runs.** An axe does 28 less damage a hit than the bow: Killing Pace adds 20 from Mobility and the axe does not, and its die is smaller. Critical 20 / ×2. 10 throws of the main hand in 6 seconds and 3 of the off hand (Greater Two-Weapon Fighting); only the main hand silences. A first version of this table took only 15 off the damage and had no second axe. Not in the kill clock, not tried in the game.
+- **Seen in the game on 2026-12-26:** every hit asks for the save, and a natural 1 fails it. A silenced Fan Dragon only drank a potion and used her breath, a silenced Fan Lich cast nothing. The first pair is built as [Fan Axe](legend-axe-thrower-fan-axe.md): he won 12 of 20 trial duels against Fan Lich. Fan Angel has not been fought yet.
+- **Estimated, 400 to 1,000 runs.** An axe does 28 less damage a hit than the bow: Killing Pace adds 20 from Mobility and the axe does not, and its die is smaller. Critical 20 / ×2. 10 throws of the main hand in 6 seconds and 3 of the off hand (Greater Two-Weapon Fighting); only the main hand silences. A first version of this table took only 15 off the damage and had no second axe. Not in the kill clock.
 - **Second axe:** Fixed Obsession or Frost Embrace (dropped by Marhevok, Act 3) or Nordic Welcome (Storyteller, Acts 4 and 5).
 - **Range 30 feet.** Winds of Vengeance on the Angel makes half of all thrown weapons miss as well; a [Scroll of Echolocation](#seeing-through-winds-of-vengeance) stops that.
 
-### Plan for the axe thrower, not built
+### Plan with the Fighter, not built
 
-Chosen by the owner on 2026-12-26: **Fighter (Mutation Warrior) 20, then Inquisitor (Sacred Huntsmaster) 20, Legend.** Every feat below was checked against its prerequisites in the game files.
+**The owner chose the Sword Saint instead,** and he exists: [Fan Axe](legend-axe-thrower-fan-axe.md). This was the first plan of 2026-12-26: **Fighter (Mutation Warrior) 20, then Inquisitor (Sacred Huntsmaster) 20, Legend.** Every feat below was checked against its prerequisites in the game files.
 
 | | |
 |---|---|
-| **Creation** | Human, STR 14, DEX 17 + 2, CON 14, INT 11, WIS 14, CHA 7. Every increase in DEX. Greater Two-Weapon Fighting needs a DEX of 19 without the + 4 of the Legend, which he has from level 1 |
+| **Creation** | Human, background Mwangi Hunter (without the proficiency the axe cannot be equipped), STR 14, DEX 17 + 2, CON 14, INT 11, WIS 14, CHA 7. Every increase in DEX. Greater Two-Weapon Fighting needs a DEX of 19 without the + 4 of the Legend, which he has from level 1 |
 | **Levels 1 to 10** | Point-Blank Shot, Precise Shot, Two-Weapon Fighting; Rapid Shot; Weapon Focus (Throwing Axe); Weapon Specialization; Deadly Aim; Improved Two-Weapon Fighting; Improved Initiative; Greater Weapon Focus; Improved Critical; Clustered Shots |
 | **Levels 11 to 20** | Greater Two-Weapon Fighting; Greater Weapon Specialization; Improved Precise Shot; Double Slice; Hammer the Gap; Point Blank Master; Toughness; Blind Fight, Improved, Greater |
 | **Levels 21 to 40** | Great Fortitude, Lightning Reflexes, Iron Will and the Improved version of each; Critical Focus, Dodge, Endurance, Diehard |
@@ -293,7 +295,7 @@ Chosen by the owner on 2026-12-26: **Fighter (Mutation Warrior) 20, then Inquisi
 
 ### Which Sword Saint can beat the Lich and the Angel
 
-Asked by the owner on 2026-12-26, with every class, archetype and mythic path allowed. All numbers are calculated with changed copies of the kill clock, 500 to 1,500 runs a pair; nothing here was built or fought.
+Asked by the owner on 2026-12-26, with every class, archetype and mythic path allowed. All numbers are calculated with changed copies of the kill clock, 500 to 1,500 runs a pair. The first line has been built since, as [Fan Axe](legend-axe-thrower-fan-axe.md), and fought Fan Lich.
 
 | Sword Saint | Sorcerer Lich | Wizard Lich | Angel | What decides it |
 |---|---:|---:|---:|---|
@@ -306,7 +308,7 @@ Asked by the owner on 2026-12-26, with every class, archetype and mythic path al
 | Trickster, melee ([Fan Trickster](trickster-sword-saint-fan-trickster.md)) | 0% | 0% | 0% | Dead after 13 to 17 seconds |
 
 - **Control was looked for in all classes and archetypes.** Stun, paralysis, daze and nausea need a failed save, and against a Lich most of them do nothing at all, because he is undead. What is aimed at one enemy comes back from Razmir's Mask. **The only silence without a save is Deadly Magic of the Lich path;** his own spellbook contains Slow, so any class on that path can use it.
-- **Fixed 20 on initiative:** only Sword Saint 19 and Sohei 20 have it.
+- **Fixed 20 on initiative:** only Sword Saint 19, Sohei 20 and the Divination school of Wizard 20 have it.
 - **Damage and control are both needed.** The Lich path has the control without the damage, the melee Trickster neither. Legend has the damage of 40 levels, and its many hits are what makes the 5% of the axe count.
 
 ## An archer who hits better

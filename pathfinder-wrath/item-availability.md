@@ -247,6 +247,23 @@ Worn by [Fan Trickster](trickster-sword-saint-fan-trickster.md#gear); everything
 
 **A Sword Saint knows simple weapons and his chosen one.** Tidebringer and Night Flash are no choice for him.
 
+## The Legend axe thrower (2026-12-26)
+
+Worn by [Fan Axe](legend-axe-thrower-fan-axe.md#gear). Everything except Nordic Welcome was counted above.
+
+| Item | Copies | Used |
+|---|---:|---:|
+| Throwing Axe of Silence | 1 | 1 |
+| Nordic Welcome (Storyteller, Acts 4 and 5) | At least 1 | 1, in the off hand |
+| Razmir's Mask, Wind Master Helmet, Living Fortress, Legacy of the Last Azlanti, Calming Warden, Bracers of Slaughter, Boots of Outbreak | At least 1 each | 1 each |
+| Ring of Guiding Star | 2 | 1, and 1 in the pack |
+| Hasting Expanse | 2 | 1 |
+| Greater Quicken Rod | At least 3 | 3 |
+| Potion of Heal | At least 6 | 6 |
+| Scroll of Echolocation, Potion of Greater Heroism | Vendors | 6 each |
+
+**He needs a background for the axes.** Without the proficiency the game does not let him equip them; Mwangi Hunter gives it.
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

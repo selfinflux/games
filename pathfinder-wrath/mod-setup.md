@@ -7,7 +7,7 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Unity Mod Manager | 0.32.4 | Loads the other mods | Nothing set |
 | ToyBox | 1.7.36 | Adding items up to the [cap](item-availability.md), and "Change Party" | [Below](#toybox) |
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
-| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Dragon](gold-dragon-oracle-fan-dragon.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Trickster](trickster-sword-saint-fan-trickster.md), in a fight by rules | [Below](#wrath-tactics) |
+| Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Dragon](gold-dragon-oracle-fan-dragon.md), [Fan Legend](legend-archer-fan-legend.md), [Fan Trickster](trickster-sword-saint-fan-trickster.md) and [Fan Axe](legend-axe-thrower-fan-axe.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
 | [Duel Test](mods/duel-test/README.md) | 0.7.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0), let one character fight groups of monsters (0.5.0), and dress a new character, walk and rest without the screen (0.6.0); since 2026-12-26 a duelist who is only unconscious is attacked until he is dead (0.7.0) | Lets the characters of two saves fight each other by their rules, and tests the rules against monsters | [Its page](mods/duel-test/README.md) |
 
@@ -166,6 +166,15 @@ He has 8 rules; the table is on [his page](trickster-sword-saint-fan-trickster.m
 - **Wrath Tactics leaves an enemy below 0 HP alone.** Monsters die at 0 HP, so it does not matter against them. A character of the player's kind may only be unconscious: order the attack again by hand ([why](duel-rules-and-mechanics.md#when-a-unit-dies)).
 - **The game's own AI is off for him too.**
 
+### Fan Axe
+
+He has 10 rules; the table is on [his page](legend-axe-thrower-fan-axe.md#how-to-play-him). The file is [mods/wrath-tactics-fan-axe.json](mods/wrath-tactics-fan-axe.json). To put it back, copy it to `Mods\WrathTactics\UserSettings\tactics-8da0bb54c4ca4add9c42e28748e0f403.json` and load a save of him.
+
+- **Only one swift action a round.** Greater Bane and Arcane Accuracy both take it, and the rule that stands higher gets it. Accuracy is worth more: 9 of 11 throws hit instead of 4 to 5.
+- **The rules wait until a full attack is over,** about 6 seconds, before they cast the free spell of Razmir's Mask or Arcane Accuracy again.
+- **`ABMinusAC`** compares the attack bonus with the armor class of the nearest enemy. His rules for Deadly Aim and Greater Bane depend on it.
+- **The game's own AI is off for him too.**
+
 ### Tests of the first version on 2026-12-24
 
 Unfair, real time with pause, Threshold, solo with the skeleton, both buff groups on. No spell was ordered by hand. These fights ran with the 12 rules of the first version. The numbers come from the combat log and the mod's log.
@@ -255,6 +264,7 @@ The lists belong to the playthrough and are on the pages of the characters:
 | Fan Dragon | Important, Normal | [Groups](gold-dragon-oracle-fan-dragon.md#buffs) | [buff-it-2-fan-dragon.json](mods/buff-it-2-fan-dragon.json) | `bi2tl-774551d86e0b43d697bfd5eec779b364.json` |
 | Fan Legend | Important, Normal | [Groups](legend-archer-fan-legend.md#buffs) | [buff-it-2-fan-legend.json](mods/buff-it-2-fan-legend.json) | `bi2tl-84be5e6440c04654aff8876dfeb396c6.json` |
 | Fan Trickster | Important, Normal | [Groups](trickster-sword-saint-fan-trickster.md#buffs) | [buff-it-2-fan-trickster.json](mods/buff-it-2-fan-trickster.json) | `bi2tl-4dfa24ac975e4ce2998fdff287edfbd5.json` |
+| Fan Axe | Important, Normal | [Groups](legend-axe-thrower-fan-axe.md#buffs) | [buff-it-2-fan-axe.json](mods/buff-it-2-fan-axe.json) | `bi2tl-8da0bb54c4ca4add9c42e28748e0f403.json` |
 | Fan, Swarm Sword Saint | Normal, Important | [Groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-sword-saint.json](mods/buff-it-2-swarm-sword-saint.json) | `bi2tl-79780339970444538bda1f8381a34737.json` |
 | Fan Diviner | Normal, Quick | [Groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-diviner.json](mods/buff-it-2-swarm-diviner.json) | `bi2tl-f80c6ef369c14edf95b9d1d5ac2eea01.json` |
 

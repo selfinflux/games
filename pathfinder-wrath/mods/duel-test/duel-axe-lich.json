@@ -1,0 +1,47 @@
+{
+  "A": {
+    "Name": "Fan Axe",
+    "Ready": "Manual_103_Fan_Axe_READY_3",
+    "Save": "Manual_104_Fan_Axe_buffed_test_2",
+    "UnitId": "af7f2dfc-d61a-48d9-bd83-f53a6d66f02a",
+    "GameId": "8da0bb54c4ca4add9c42e28748e0f403"
+  },
+  "B": {
+    "Name": "Fan Lich",
+    "Ready": "Manual_58_Fan_Lich_SOLO_READY",
+    "LastCast": "853b5266404060f4f8afd9cf7859ef1f",
+    "Save": "Manual_100_Fan_Lich_buffed_test",
+    "UnitId": "cb3a486d-9a35-400a-ab64-9fa6705d22c9",
+    "GameId": "5630ca76f8d642d0ae185d55b0ff4207"
+  },
+  "AfterSeries": "Manual_103_Fan_Axe_READY_3",
+  "Pairs": 1,
+  "Arena": [
+    33.1,
+    0,
+    -21
+  ],
+  "DistanceMeters": 10,
+  "MaxGameSeconds": 300,
+  "DeadSeconds": 18,
+  "BringPets": false,
+  "TurnBased": false,
+  "Speed": 1,
+  "Watch": false,
+  "Trials": [
+    {
+      "Name": "H1 axe with Hasting Expanse v Lich, better rules",
+      "RulesA": "rules-axe.json",
+      "RulesB": "rules-lich-better.json",
+      "Pairs": 2
+    },
+    {
+      "Name": "H2 axe with Hasting Expanse v Lich, all Feasts",
+      "RulesA": "rules-axe.json",
+      "RulesB": "rules-lich-dragon.json",
+      "Pairs": 2
+    }
+  ],
+  "RunWithin": 0,
+  "Place": "fde61c0288804eafbf6af6f50e04fdcf"
+}
