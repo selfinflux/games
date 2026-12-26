@@ -258,17 +258,38 @@ The first four lines are guests of the [kill clock](kill-clock.js), 2,000 runs a
 
 Asked by the owner on 2026-12-26: does control help a Sword Saint against the Lich and the Angel? Most control does not reach them: a Lich is undead, what is aimed at the enemy comes back from the mask, and both are immune to Trip ([why](trickster-sword-saint-fan-trickster.md)). **One item does: the Throwing Axe of Silence,** a + 3 throwing axe. Every hit asks for a Fortitude save against DC 14, and whoever fails cannot cast for 1d4 rounds. Their saves are far above 14, but a natural 1 always fails (`RuleSavingThrow`), so each hit silences in 5% of the cases, and 7 to 9 hits a round make about a third.
 
-| Legend with the axe, calculated | Sorcerer Lich | Wizard Lich | Angel |
+| Legend with the axe in the main hand and a second axe in the off hand, calculated | Sorcerer Lich | Wizard Lich | Angel |
 |---|---:|---:|---:|
-| Fighter (Mutation Warrior) / Magus (Sword Saint) | 60% | 62% | **65%** |
-| The same without the silence | 23% | 13% | 9% |
-| Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | **74%** | 68% | 40% |
-| Fighter (Mutation Warrior) / Oracle | 71% | **80%** | **93%** |
+| **Inquisitor (Sacred Huntsmaster) / Magus (Sword Saint)** | **73%** | **65%** | **72%** |
+| The same without the silence | 34% | 22% | 16% |
+| Fighter (Mutation Warrior) / Magus (Sword Saint) | 61% | 63% | 69% |
+| Fighter (Mutation Warrior) / Inquisitor (Sacred Huntsmaster) | 78% | 73% | 43% |
+| Fighter (Mutation Warrior) / Oracle | 72% | 87% | 95% |
 
-- **It is the only way found for a build without an Oracle to be ahead of all three.** Against the Gold Dragon the Sword Saint has 52%, against the Swarm 0%.
+- **It is the only way found for a build without an Oracle to be ahead of all three.** Against the Gold Dragon the first pair has 53%, against the Swarm 0%.
 - **One copy is certain in a normal playthrough** ([count](item-availability.md)): it lies in the shrine of Desna in the Lost Chapel (Act 2) once the dialog of the vision of Arushalae there has ended. More can only come from the random loot of the Midnight Isles. One is enough for a thrower.
 - **What has to be seen in the game first:** that the axe asks for the save on every throw, and that a silenced Lich and Angel really stop casting. Both are read from the files only.
-- **Estimated, 600 to 1,200 runs:** 10 throws in 6 seconds instead of 11 arrows, 3 less to hit and 15 less damage than with the bow. Not in the kill clock, not tried in the game.
+- **Estimated, 400 to 1,000 runs.** An axe does 28 less damage a hit than the bow: Killing Pace adds 20 from Mobility and the axe does not, and its die is smaller. Critical 20 / ×2. 10 throws of the main hand in 6 seconds and 3 of the off hand (Greater Two-Weapon Fighting); only the main hand silences. A first version of this table took only 15 off the damage and had no second axe. Not in the kill clock, not tried in the game.
+- **Second axe:** Fixed Obsession or Frost Embrace (dropped by Marhevok, Act 3) or Nordic Welcome (Storyteller, Acts 4 and 5).
+- **Range 30 feet.** Winds of Vengeance on the Angel makes half of all thrown weapons miss as well; a [Scroll of Echolocation](#seeing-through-winds-of-vengeance) stops that.
+
+### Plan for the axe thrower, not built
+
+Chosen by the owner on 2026-12-26: **Fighter (Mutation Warrior) 20, then Inquisitor (Sacred Huntsmaster) 20, Legend.** Every feat below was checked against its prerequisites in the game files.
+
+| | |
+|---|---|
+| **Creation** | Human, STR 14, DEX 17 + 2, CON 14, INT 11, WIS 14, CHA 7. Every increase in DEX. Greater Two-Weapon Fighting needs a DEX of 19 without the + 4 of the Legend, which he has from level 1 |
+| **Levels 1 to 10** | Point-Blank Shot, Precise Shot, Two-Weapon Fighting; Rapid Shot; Weapon Focus (Throwing Axe); Weapon Specialization; Deadly Aim; Improved Two-Weapon Fighting; Improved Initiative; Greater Weapon Focus; Improved Critical; Clustered Shots |
+| **Levels 11 to 20** | Greater Two-Weapon Fighting; Greater Weapon Specialization; Improved Precise Shot; Double Slice; Hammer the Gap; Point Blank Master; Toughness; Blind Fight, Improved, Greater |
+| **Levels 21 to 40** | Great Fortitude, Lightning Reflexes, Iron Will and the Improved version of each; Critical Focus, Dodge, Endurance, Diehard |
+| **Fighter** | Weapon Training (Thrown) first; Greater Mutagen, Grand Mutagen, Preserve Organs, Spontaneous Healing |
+| **Inquisitor** | Favored Enemy (Undead) first, and all three increases on it: + 8 against a Lich. Then Outsider. No animal companion |
+| **Spells** | Greater Magic Weapon (the axe counts as + 5), Divine Power, Righteous Might, True Seeing, Freedom of Movement, Death Ward, Stoneskin, Heal |
+| **Mythic** | Last Stand, Deadly Aim (Mythic), Legend |
+
+- **Expected:** 78% against the Sorcerer Lich, 73% against the Wizard Lich, 43% against the Angel. With 3 less to hit and 10 less damage: 66%, 70%, 32%. Against the Gold Dragon 33%, against the Swarm 0%.
+- **The same thrower with Sword Saint 20 instead of the Fighter is ahead of all three:** 73%, 65%, 72%, weaker 64%, 60%, 61%, and 53% against the Gold Dragon. His initiative always rolls 20, so he throws before the Angel acts. The Fighter mostly acts after her.
 
 ### Which Sword Saint can beat the Lich and the Angel
 
@@ -276,10 +297,10 @@ Asked by the owner on 2026-12-26, with every class, archetype and mythic path al
 
 | Sword Saint | Sorcerer Lich | Wizard Lich | Angel | What decides it |
 |---|---:|---:|---:|---|
-| **Legend, with Fighter (Mutation Warrior) 20, Throwing Axe of Silence** | 60% | 62% | 65% | Weaker by 3 to hit and 15 damage: 53%, 55%, 50% |
-| **Legend, with Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence** | 68% | 59% | 64% | Weaker in the same way: 55%, 51%, 51%. Behind the Gold Dragon (43%; the Mutation Warrior has 52%) |
-| Legend, with Ranger (Flamewarden) 20, the axe | 68% | 60% | 43% | |
-| Demon, the axe | 10 to 48% | 20 to 39% | 20 to 54% | Aspect of Socothbenoth makes the target roll each save twice and keep the worse, so a hit silences in 9.75% of the cases. The range is 5 throws at + 50 to 7 throws at + 60 |
+| **Legend, with Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence** | **73%** | **65%** | **72%** | Weaker by 3 to hit and 10 damage: 64%, 60%, 61%. The Gold Dragon: 53% |
+| Legend, with Fighter (Mutation Warrior) 20, the axe | 61% | 63% | 69% | Weaker in the same way: 56%, 57%, 55% |
+| Legend, with Ranger (Flamewarden) 20, the axe | 67% | 61% | 46% | |
+| Demon, the axe | 10 to 48% | 20 to 39% | 20 to 54% | With Fighter (Mutation Warrior) 20 instead of the Sword Saint 3 to 31%, 31 to 37%, 12 to 29%. Aspect of Socothbenoth makes the target roll each save twice and keep the worse, so a hit silences in 9.75% of the cases. The range is 5 throws at + 50 to 7 throws at + 60 |
 | Trickster, the axe, 5 to 7 throws | 17 to 27% | 4 to 12% | 13 to 32% | Trick Fate makes every throw hit, but there are too few of them |
 | Lich, melee, silence with Slow | 19% | **93%** | 4% | He silences first and without a save, but does too little damage: the silence runs out before three lives are gone |
 | Trickster, melee ([Fan Trickster](trickster-sword-saint-fan-trickster.md)) | 0% | 0% | 0% | Dead after 13 to 17 seconds |
