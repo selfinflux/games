@@ -21,6 +21,28 @@ Before a duel every character here puts on the same set of scrolls and potions, 
 | **Prayer** | Scroll: 99 | +1 luck to attack, damage and saves for 30 seconds | Anybody with Divine Power, which gives more luck |
 | **Vampiric Shadow Shield** | Scroll: 2 | Each melee hit you take costs the attacker 1d6+9 and heals you a little. Only the Swarm hits in melee here | |
 
+## In the story: let companions cast them
+
+The scrolls are only for the duels, where everybody stands alone. In normal play a companion casts most of the set, so it costs spell slots instead of scrolls and comes back with every rest.
+
+| A companion can cast it on you | From |
+|---|---|
+| Legendary Proportions | Wizard, Druid, Witch, Shaman: level 7. Each cast still takes 1 Dinosaur Bone |
+| Foresight | Wizard, Druid, Witch, Shaman: level 9 |
+| Heroic Invocation, whole party | Wizard, Witch: level 9 |
+| Freedom of Movement | Cleric, Druid, Bard, Inquisitor, Ranger, Alchemist: level 4 |
+| Barkskin | Druid, Shaman, Ranger, Alchemist: level 2 |
+| Prayer, around the caster | Cleric, Inquisitor, Paladin: level 3 |
+| Greater Heroism | Bard: level 5. Wizard, Witch: level 6 |
+| Haste | Wizard, Bard, Alchemist, Magus: level 3 |
+| True Seeing | Cleric, Inquisitor, Shaman: level 5. Wizard, Witch: level 6 |
+| Death Ward | Cleric, Paladin, Inquisitor, Alchemist, Witch: level 4 |
+| Blessing of Luck and Resolve | Cleric, Paladin, Inquisitor: level 2. The Mass version is level 4 for a Paladin, level 6 for the others |
+
+**Only on oneself:** Fiery Body, Echolocation and Vampiric Shadow Shield. No companion can give them to you, so they stay scrolls for anybody who does not cast them.
+
+The level 9 spells need a full caster of character level 17 or more, so before that the set is smaller for everybody.
+
 ## Pets
 
 **Since 2026-12-27 both sides bring their pets into every duel** (owner's decision): the Swarm has its clones and a horse, so the others get theirs too. The master reads the scrolls that may be aimed at a friend for each pet: Legendary Proportions, Foresight, Heroic Invocation, Freedom of Movement, Blessing of Luck and Resolve and Barkskin. Fiery Body, Echolocation, Vampiric Shadow Shield and the other potions only work on oneself.
