@@ -193,7 +193,7 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 
 **Fought again on 2026-12-27 with the [full buff set](duel-buffs.md#the-lichs-party) on both sides: Fan Swarm Five 4, Fan Lich's party 0,** in 19 to 21 seconds. It was much closer. The Lich killed the main body in every fight, and each time a clone raised him at once with a Scroll of Resurrection.
 
-**These 4 fights are not the last word.** Nobody raised Fan Lich, because the rules of his companions have no such order yet, while the clones have one. None of the companions has a rank in Use Magic Device, so perhaps only Staunton Vhane, with a cleric's spell list, can read the scroll, and it has to be tried whether it works on an undead. To be fought again with that rule.
+**Why nobody raised Fan Lich:** it is not possible. Raise Dead and Resurrection both refuse a target with the Undead or the Construct type (`AbilityTargetHasFact`, inverted, in both spells), and the scroll casts the same spell. He and four of his companions are undead. In the game's spells, mythic abilities and items nothing else does it for them: the spells and scrolls that raise a dead companion all have this condition. Three class abilities raise the dead without it: the Skald's Song of the Fallen, the Witch's grand hex Life Giver and the channel of the Angelfire Apostle. Nobody in this party has those classes; a Skald in the place of Galfrey's Bard would be the way to try (not tried). A living party can use the scrolls, an undead one cannot, so the result stands.
 
 **What the first duels showed, and what was changed after them** (none of them is in the table):
 
