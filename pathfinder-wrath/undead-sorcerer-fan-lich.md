@@ -1,9 +1,10 @@
 # Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
 
-Place 4 of the [duel score sheet](duel-score-sheet.md) (first until 2026-12-25), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
+The caster of the Lich path, built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
+- **Place 6 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.6 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Demon, Fan Azata and Fan Axe, each in 15 to 35 seconds. The silence axe of Fan Aeon and Fan Devil, Fan Angel and Fan Bow Dragon beat him.
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
-- **Duels against [Fan Angel](angel-oracle-fan-angel.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
+- **Duels against [Fan Angel](angel-oracle-fan-angel.md) before the full buffs,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
 - **Duels against [Fan Dragon](gold-dragon-oracle-fan-dragon.md):** he lost 20 of 20. Her first breath, 3 seconds into the fight, takes his HP, Your Phylactery and Last Stand ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
 - **Not checked:** a duel against a player who pauses and chooses, and Tsunami against Incorporeal Form. The rest of the ranking is still a calculation.
 
@@ -13,8 +14,8 @@ Two saves of the same character, with the same picks, rules and buff buttons:
 
 | Save | Use it for | Who is there |
 |---|---|---|
-| **"Fan Lich PARTY READY"** (`Manual_59`) | **Normal play** of Inevitable Excess | He, his skeleton and the [five companions](lich-party.md#which-save-to-load) |
-| **"Fan Lich SOLO READY"** (`Manual_58`) | Solo duels and tests | He and his skeleton. Only alone do his rules cast Tsunami, which would hit companions |
+| **"Fan Lich READY 6"** (`Manual_242`) | **Normal play** of Inevitable Excess | He, his skeleton and the [five companions](lich-party.md#which-save-to-load) |
+| **"Fan Lich READY 5"** (`Manual_240`) | Solo duels and tests | He and his skeleton. Only alone do his rules cast Tsunami, which would hit companions |
 
 Both: rested, every gear slot filled, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. On 2026-12-25 everything useless was taken out of the pack, and the last empty slots were filled: his armor and ten slots of the skeleton ([gear](#gear)).
 
@@ -24,7 +25,7 @@ Both: rested, every gear slot filled, action bar and buff buttons set, every rod
 
 **The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami, and Stormbolts when the slots of level 9 are gone. Another Lich is silenced first.
 
-1. Load `Manual_59` with the party or `Manual_58` alone, and save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
+1. Load `Manual_242` with the party or `Manual_240` alone, and save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
 4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
@@ -164,7 +165,24 @@ Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It 
 
 **Do not rest outdoors in Threshold for nothing.** Each rest there adds 30 Abyssal Corruption. The first penalty (stage I) comes at 90 and the solo save has 60, so the next rest reaches it. With companions Protective Rituals cut the growth by a third ([rest](lich-party.md#rest)).
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 6 of 9 with 3.6 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 1 | 0 | 17 s, before the full buffs, not repeated |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 1 | 9 | 0 | 19 to 26 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 15 to 15 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 21 to 26 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 0 | 2 | 0 | 20 to 38 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 7 | 1 | 2 | 22 to 34 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 0 | 2 | 0 | 22 to 22 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 19 to 21 s |
+
 ## Test results
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 One opening on 2026-12-22 against a Vavakia (CR 28, 2,071 HP, spell resistance 39, Fortitude +44), two Coloxus Dominators and a Kalavakus Marauder. Two of the four died in the opening. The numbers come from the combat log.
 
@@ -404,4 +422,4 @@ If the character is built again, these picks are better:
 
 ## Sources
 
-Combat log and character sheets of 2026-12-22, the save file of 2026-12-24, which `Manual_58_Fan_Lich_SOLO_READY.zks` has replaced, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).
+Combat log and character sheets of 2026-12-22, the save file of 2026-12-24, which `Manual_240_Fan_Lich_SOLO_READY.zks` has replaced, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).

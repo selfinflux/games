@@ -172,7 +172,7 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 
 - **Bracers of Slaughter:** +10 armor bonus, all damage reduction ignored, +3d10 force damage on every weapon attack. That makes them better than Bracers of Armor +8 or the Engraved Lucky Bracers for any weapon build: 1 body of the Swarm and the Trickster should wear them too. The kill clock counts them there.
 - **Tome of Ancient Perfection** (1, Razmir's dungeon in A Dance of Masks): +4 inherent to all six ability scores. It helps every main character equally, so it is in none of the numbers.
-- **Lawful weapons:** every duel kit holds one, because only lawful damage stops the Azata's regeneration ([why](duel-score-sheet.md#lawful-weapons)). One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
+- **Lawful weapons:** every duel kit holds one (Fan Aeon, Fan Bow Dragon and Fan Demon only since 17:50 on 2026-12-27), because only lawful damage stops the Azata's regeneration ([why](duel-score-sheet.md#lawful-weapons)). One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
 - **Boots of Outbreak:** immunity to prone and +20 feet speed. The Lich, the Angel, the Azata and the Gold Dragon wear them ([why](duel-rules-and-mechanics.md#knock-downs)); one pair per build is enough.
 - **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little ([matchups](swarm-sword-saint.md#matchups)).
 

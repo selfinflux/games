@@ -2,11 +2,11 @@
 
 An Aeon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for the strongest Aeon, one that beats everybody.
 
-**Place 9 in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds) with 6.6 of 10,** the best of the four characters built on this set of classes.
+**Place 2 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 8.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The strongest character with a single body: he beats all the other axe throwers, the Gold Dragon, Fan Lich (9 of 10), Fan Azata (7 of 8) and, less clearly, Fan Angel (6 of 10). Only Fan Swarm Five beats him.
 
 ## Which save to load
 
-**"Fan Aeon READY 1"** (`Manual_126`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Aeon READY 4"** (`Manual_246`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -149,6 +149,7 @@ The edicts, Relativity, Starlight, Zero State, Supernova, Black Hole and **Perfe
 | Slot | Item |
 |---|---|
 | Hands | Throwing Axe of Silence, Nordic Welcome |
+| Fourth weapon set | Axiomatic Bleed Heavy Crossbow +5: one shot kills an [Azata who sings below 0 HP](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon) |
 | Head, glasses | Wind Master Helmet, Razmir's Mask |
 | Belt, neck, cloak | Flawless Belt of Physical Perfection +8, Legacy of the Last Azlanti, Cloak of Resistance +7 |
 | Wrists, gloves, boots | Bracers of Slaughter, Gloves of Dueling, Boots of Outbreak |
@@ -159,7 +160,24 @@ The edicts, Relativity, Starlight, Zero State, Supernova, Black Hole and **Perfe
 
 All counts are within [one normal playthrough](item-availability.md). The same pieces as Fan Demon and Fan Axe; [gear-aeon.json](mods/duel-test/gear-aeon.json) lists them for the order `equip`.
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 2 of 9 with 8.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 32 to 34 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 37 to 38 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 7 | 1 | 0 | 23 to 37 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 18 to 51 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 9 | 1 | 0 | 19 to 26 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 19 to 20 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 to 17 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 to 17 s |
+
 ## Duels in the round arena
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, round arena, both sides with their automatic rules. All fights are listed, also those with a suit or weapon that was given up later.
 

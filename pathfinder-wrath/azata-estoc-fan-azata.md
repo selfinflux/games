@@ -2,11 +2,11 @@
 
 An Azata with one estoc in both hands, who fights on far below 0 HP as long as he sings. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for an Azata who can cope with all the others, and not for one more axe thrower without looking at melee weapons and spells first.
 
-**Place 27 in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds) with 3.8 of 10.** He beats the Angel and the Demon, and never beat Fan Lich in 16 duels.
+**Place 4 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 5.7 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The calculation had given him 2.5, and it was wrong: he beats the Gold Dragon with the bow (8 of 10), Fan Axe (6 of 10), the Angel, the Devil and the Demon. Fan Lich stops him with spells, Fan Aeon with a lawful crossbow (7 of 8).
 
 ## Which save to load
 
-**"Fan Azata READY"** (`Manual_134`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Azata READY 4"** (`Manual_231`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -28,8 +28,8 @@ An Azata with one estoc in both hands, who fights on far below 0 HP as long as h
 
 | Enemy | Armor | Why |
 |---|---|---|
-| Without a lawful weapon | Indomitable Life + Calming Warden | The song keeps him alive, the armor keeps him on his feet below 0 HP |
-| With a lawful weapon: Fan Axe, Fan Legend, Fan Devil, and Fan Angel and Fan Lich as soon as they use their crossbow | Haramaki of Divine Guidance + Cloth of Heavy Fortification | The song does not hold, so the higher AC of the robe counts |
+| Without a lawful weapon, or with a crossbow they first have to take in hand | Indomitable Life + Calming Warden | The song keeps him alive, the armor keeps him on his feet below 0 HP |
+| With a weapon that is always lawful: Fan Axe, Fan Legend, Fan Devil | Haramaki of Divine Guidance + Cloth of Heavy Fortification | The song does not hold, so the higher AC of the robe counts |
 
 | Rules file | For |
 |---|---|
@@ -87,7 +87,16 @@ The owner asked to compare weapons and spells first. Calculated for an Azata wit
 
 Fan Angel lost the first 2 duels against him. The owner asked at once why the Angel had no lawful weapon. **She had one all the time:** Fan Angel carries an [Axiomatic Bleed Heavy Crossbow +5](item-availability.md) as her third weapon set and Fan Lich carries the same as his second, but no rule ever took it in hand. With three more rules ([add-lawful-shot.js](mods/duel-test/add-lawful-shot.js): below 0 HP take the crossbow and shoot, then back to the first weapon) the same duels end the other way ([results](#duels-in-the-round-arena)).
 
-**So the strength of this build is a trap for whoever does not know it, and no more.** One bolt with 1 point of damage is enough, and the crossbow is a simple weapon that everybody can use.
+**Three more characters had none at all, seen by the owner on 2026-12-27:** Fan Azata stood at -5800 HP and went on hitting Fan Aeon. Fan Aeon, Fan Bow Dragon and Fan Demon now carry the same crossbow in their fourth weapon set, with the same three rules.
+
+| Opponent | Without the crossbow | With it |
+|---|---|---|
+| Fan Aeon | He lost all 4 | **He won 7 of 8.** At -529 HP the first bolt that hit killed the Azata at once |
+| Fan Bow Dragon | She lost both | She won 2 of 10. She is mostly dead before she can shoot |
+
+**A crossbow is no sure win.** Taking it in hand costs a move action and the shot a standard action. Whoever brings the Azata below 0 HP with his last action has to live another 3 to 6 seconds. Fan Angel lost both duels with the full buffs for that reason, although her rules worked.
+
+**So the strength of this build is a trap for whoever does not know it.** One bolt with 1 point of damage is enough, and the crossbow is a simple weapon that everybody can use.
 
 ### Would Dimension Strike have been better?
 
@@ -213,7 +222,24 @@ These come by themselves with the path: Field of Flowers, Ode to Miraculous Magi
 
 Destroyer of Planes is sold once by the exotic vendor of Act 5, Night Flash once by the Virlong vendor of Act 4. All counts are within [one normal playthrough](item-availability.md); [gear-azata.json](mods/duel-test/gear-azata.json) lists them for the order `equip`, and [gear-azata-night-flash.json](mods/duel-test/gear-azata-night-flash.json) puts Night Flash into set 2.
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 4 of 9 with 5.7 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 19 to 21 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 1 | 7 | 0 | 23 to 37 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 8 | 2 | 0 | 34 to 47 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 52 to 57 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 21 to 26 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 6 | 4 | 0 | 24 to 43 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 to 17 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 to 17 s |
+
 ## Duels in the round arena
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, round arena, both sides with their automatic rules. All fights are listed, also those with a suit or weapon that was given up later.
 

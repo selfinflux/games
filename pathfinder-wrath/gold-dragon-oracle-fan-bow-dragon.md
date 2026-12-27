@@ -3,15 +3,15 @@
 The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built in game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). She breathes at undead and shoots at everybody else. This page has what differs from [Fan Dragon](gold-dragon-oracle-fan-dragon.md); the path, the breath and the rest of the play are described there, the calculation in the [guide](gold-dragon-wizard.md#the-bow-for-archers).
 
 - **She won all 8 trial duels in the game,** 2 each against [Fan Lich](undead-sorcerer-fan-lich.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Axe](legend-axe-thrower-fan-axe.md) ([what was seen](#test-results)). Fan Dragon with the breath alone lost all 20 duels against Fan Legend.
-- **20 of 20 against Fan Angel and 20 of 20 against Fan Lich** in the longer series, and 4 of 4 more against Fan Legend ([what was seen](#test-results)). She has 7.5 in the [ranking](duel-score-sheet.md#ranking-of-all-builds), 8.6 before [Fan Swarm Five](swarm-five-classes.md) came into the field.
-- **Not everybody loses to her.** Fan Aeon won both duels against her; Fan Demon, Fan Devil and Fan Azata took one each. By calculation Fan Swarm Five beats her in every run.
-- **She is the best build with a single body against everybody:** ahead of every other seat of the field and of the older characters ([table](duel-score-sheet.md#one-build-against-everybody)).
+- **Place 3 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 5.8 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. She still wins every duel against Fan Lich, Fan Angel and Fan Axe.
+- **Fan Swarm Five, Fan Aeon and Fan Azata beat her.** Against Fan Demon and Fan Devil she wins most duels.
+- **By the old calculation she was the best build with a single body against everybody** ([table](duel-score-sheet.md#one-build-against-everybody)). The duels did not confirm it.
 - **She plays by herself,** like Fan Dragon: rules cast and shoot, two buttons put the buffs on.
 - **Not tried:** fights against monsters.
 
 ## Which save to load
 
-**"Fan Bow Dragon READY 1"** (`Manual_110`): rested, all gear on, the bow in hand, rods off, the game's own AI off, rules and buff buttons set, no buffs running. She stands alone in the camp of Threshold.
+**"Fan Bow Dragon READY 3"** (`Manual_250`): rested, all gear on, the bow in hand, rods off, the game's own AI off, rules and buff buttons set, no buffs running. She stands alone in the camp of Threshold.
 
 **In the pack:** 5 Potions of Heal, 6 Potions of Heroism, Greater, 6 Scrolls of Echolocation, 6 Scrolls of Shield. The starting gear was dropped.
 
@@ -154,13 +154,30 @@ CON at levels 4, 8, 12, 16 and 20. INT 13 is for Combat Expertise. Manyshot is o
 
 As [Fan Dragon](gold-dragon-oracle-fan-dragon.md#gear): Razmir's Mask, Wind Master Helmet, Heartstone of the Night Hag Queen, Cape of Morta, Living Fortress, Robe of Runes, Scorching Bracers, Embroidered Gloves, Flawless Belt of Physical Perfection +8, Boots of Outbreak, Ring of Evasion. Different:
 
-- **Weapon:** **Killing Pace**, a +5 speed composite longbow, in set 1. No other weapon.
+- **Weapon:** **Killing Pace**, a +5 speed composite longbow, in set 1. Since 2026-12-27 the **Axiomatic Bleed Heavy Crossbow +5** in set 4: one shot kills an [Azata who sings below 0 HP](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon), and her arrows cannot.
 - **Ring:** **Hasting Expanse** instead of the Ring of Guiding Star: one more arrow for 4 initiative.
 - **Quick slots:** 2 Greater Quicken Rods, 2 Grandmaster's Rods, 1 Potion of Heal.
 
 All within the [caps](item-availability.md). The list for the mod Duel Test is [gear-dragon-bow.json](mods/duel-test/gear-dragon-bow.json).
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 3 of 9 with 5.8 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 32 to 32 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 37 to 38 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 8 | 0 | 34 to 47 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 84 to 129 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 15 to 15 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 25 to 30 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 8 | 2 | 0 | 19 to 56 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 6 | 4 | 0 | 19 to 70 s |
+
 ## Test results
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Trial duels on 2026-12-26 in the round arena, real time, nobody at the keys, all buffs up on both sides, 10 m apart at the start. Each pair is one duel in her game and one in the other's.
 

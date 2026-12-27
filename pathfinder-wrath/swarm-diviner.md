@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
-**The strongest Swarm is now [Fan Swarm Five](swarm-five-classes.md)** (built on 2026-12-27): by calculation he is ahead of this one in 96% of the runs.
+**The strongest Swarm is now [Fan Swarm Five](swarm-five-classes.md)** (built on 2026-12-27): by calculation with the full buffs the two are about level, this one ahead in 57% of the runs, but against the other builds he does far better.
 
 It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 4.6 against 5.7, because it does worse against the Undead Sorcerer, the Angel and the Gold Dragon. It is not the strongest duel build of this repo: both Lich builds, the Gold Dragon and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
@@ -9,9 +9,9 @@ It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in 
 
 ## Which save to load
 
-**"Fan Diviner READY Tidy Pack"** (`Manual_56`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
+**Retired on 2026-12-27, the save is in the Recycle Bin:** [Fan Swarm Five](swarm-five-classes.md) is the better Swarm. The page stays as a record. It was "Fan Diviner READY Tidy Pack" (`Manual_56`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
 
-It is the only save of this character. On 2026-12-25 it replaced `Manual_35`: the starting weapons, four weak scrolls, a potion, a journal and the torches are gone, and everything else is the same (compared in the save files). The six earlier saves had gone to the Recycle Bin on 2026-12-22.
+It was the only save of this character. On 2026-12-25 it replaced `Manual_35`: the starting weapons, four weak scrolls, a potion, a journal and the torches are gone, and everything else is the same (compared in the save files). The six earlier saves had gone to the Recycle Bin on 2026-12-22.
 
 ## How to play it
 

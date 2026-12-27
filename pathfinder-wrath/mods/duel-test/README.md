@@ -647,6 +647,9 @@ node make-azata-rules.js <game>/Mods/DuelTest/rules-azata.json [living] [holy] [
 ```
 node add-lawful-shot.js rules-angel-better.json dd909f7a-b308-4b16-8b23-175f9c31762f 2 rules-angel-lawful.json 1
 node add-lawful-shot.js rules-lich-better.json cb3a486d-9a35-400a-ab64-9fa6705d22c9 1 rules-lich-lawful.json
+node add-lawful-shot.js rules-aeon.json fd0308b1-0484-4bd8-bce8-eb7adf93d6b8 3 rules-aeon.json
+node add-lawful-shot.js rules-dragon-bow.json 35e4766a-8f3b-48d4-a345-bf9b79ab5db1 3 rules-dragon-bow.json
+node add-lawful-shot.js rules-demon.json 4140b979-df43-4cab-941a-9e6018d3342c 3 rules-demon.json
 ```
 
 **Two Grandmaster's Rods with different charges** are two different switches. [add-second-rod.js](add-second-rod.js) gives every rule for the rod with 3 charges a twin for the one with 6. It was run on [rules-lich-better.json](rules-lich-better.json) and [rules-lich-lawful.json](rules-lich-lawful.json) on 2026-12-27.

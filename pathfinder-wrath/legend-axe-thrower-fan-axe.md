@@ -2,22 +2,22 @@
 
 A Legend who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). The owner asked for a Sword Saint who can beat Fan Lich and Fan Angel, and this pair of classes was the best one [calculated](legend-archer-fan-legend.md#which-sword-saint-can-beat-the-lich-and-the-angel).
 
-- **He is about level with Fan Lich, a little ahead:** 12 of 20 trial duels in the round arena on 2026-12-26, and 10 of 16 with his final rules ([what was seen](#what-was-seen-in-the-duels)). No other weapon build has won a duel against Fan Lich in the game.
+- **Fan Lich beats him since both have the full buffs.** Before that they were about level: 12 of 20 trial duels in the round arena on 2026-12-26, and 10 of 16 with his final rules ([what was seen](#what-was-seen-in-the-duels)). No other weapon build has won a duel against Fan Lich in the game.
 - **It depends on the rules of the Lich.** Against the ones with nothing but Feasts of Blood at the start he won 8 of 10, against the better ones only 4 of 10.
-- **Score 5.9, place 14 of all builds** ([ranking](duel-score-sheet.md#ranking-of-all-builds)). Calculated with his measured numbers he has 66% against Fan Lich; the duels gave 60%. The first estimate was 73%.
+- **Place 7 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Devil and Fan Demon and is a little behind Fan Azata (4 of 10).
 - **How:** he always acts first, usually 8 to 10 of his throws hit in the first 7 seconds, and every hit of the silence axe has a 5% chance to stop all casting for 1d4 rounds.
 - **The next step, not built:** the same thrower with [five classes](legend-axe-thrower-five-classes.md) scores 7.2 by calculation and beats the Gold Dragon with the bow.
 - **Not fought yet:** Fan Angel (68% by calculation), Fan Dragon (64%), the Swarm (0%).
 
 ## Which save to load
 
-**"Fan Axe READY 3"** (`Manual_103`): level 40, MR3, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Axe READY 1"** (`Manual_224`): level 40, MR3, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
 ## How to play him
 
-1. Load `Manual_103` and save to a new slot.
+1. Load `Manual_224` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star). Wait 19 seconds.
 3. Click **Normal Buffs** right before the fight. Wait 12 seconds.
 4. Start within 9 m (30 feet) of the enemy, the range of a thrown axe. The rules do the rest.
@@ -159,7 +159,24 @@ Added with ToyBox within the [caps](item-availability.md). The list as a file fo
 - **Belt of the Last of the First Humans** instead of the Flawless Belt would bring about 3 to hit and 8 damage, about 7% more damage, and cost 80 HP and 2 initiative. Left out.
 - **Transformation is of no use to him:** it sets the base attack bonus to 20, and he could neither cast nor use items.
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 7 of 9 with 3.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 19 to 20 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 25 to 30 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 4 | 6 | 0 | 24 to 43 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 0 | 2 | 0 | 41 to 63 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 1 | 7 | 2 | 22 to 34 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 to 24 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 19 to 23 s |
+
 ## What was seen in the duels
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, nobody at the keys, both sides with all buffs on, 10 m apart, in the round Ivory Blood Arena. All duels one by one are in the [README of the mod](mods/duel-test/README.md#fan-axe-against-fan-lich).
 

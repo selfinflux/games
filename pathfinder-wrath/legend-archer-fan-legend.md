@@ -10,7 +10,7 @@ The Legend archer of the [duel score sheet](duel-score-sheet.md#legends-and-the-
 
 ## Which save to load
 
-**"Fan Legend READY"** (`Manual_69`): level 40, rested, all gear on, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP), like the [other characters](angel-oracle-fan-angel.md#which-save-to-load).
+**Retired on 2026-12-27, the save is in the Recycle Bin:** he hits too seldom; [Fan Axe](legend-axe-thrower-fan-axe.md) is the Legend that is kept. The page stays as a record. It was "Fan Legend READY" (`Manual_69`): level 40, rested, all gear on, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP), like the [other characters](angel-oracle-fan-angel.md#which-save-to-load).
 
 ## How to play him
 

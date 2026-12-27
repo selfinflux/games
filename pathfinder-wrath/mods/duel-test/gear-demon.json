@@ -1,5 +1,8 @@
 {
   "Name": "Fan Demon",
+  "Give": {
+    "8101478b643d49fc87f73513b7225747": 1
+  },
   "EmptyHands": true,
   "WeaponSet": 0,
   "Wear": [

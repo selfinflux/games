@@ -2,19 +2,19 @@
 
 A Demon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for the strongest Demon, one that can fight everybody if possible.
 
-**Place 16 in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds) with 5.6 of 10.** Ahead of the Angel, the Gold Dragon and all weapon builds without silence in the calculation; Fan Lich beats him in most duels.
+**Place 8 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Devil; everybody else wins more duels than he does.
 - **A Demon is mainly physical.** Demonic Rage is a free action that lasts the whole fight and adds 4 to hit and damage, the aspects add damage, saves and scores. His spell book is separate, on Charisma, and reaches level 5 only ([who can merge](duel-rules-and-mechanics.md#mythic-spellbooks-who-can-merge)).
 - **An axe thrower again, because no melee weapon does it** ([794 checked](#no-melee-weapon-instead)).
 
 ## Which save to load
 
-**"Fan Demon READY 2"** (`Manual_187`): level 20, MR10, rested, light suit and all gear on, spells memorized, aspects set, the game's own AI off, Perfect Strike off, no buffs running, a demon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Demon READY 4"** (`Manual_253`): level 20, MR10, rested, light suit and all gear on, spells memorized, aspects set, the game's own AI off, Perfect Strike off, no buffs running, a demon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
 ## How to play him
 
-1. Load `Manual_187` and save to a new slot.
+1. Load `Manual_253` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
 3. **Against a caster change into the plate now,** after the buffs: Living Fortress and Calming Warden are in the pack. In plate 35% of his own spells would fail, so the buffs come first.
 4. Start within 9 m (30 feet) of the enemy. The rules do the rest.
@@ -126,6 +126,7 @@ Aasimar (Musetouched), Pickpocket, Iomedae, Lawful Good. STR 7, DEX 17 + 2, CON 
 | Slot | Item |
 |---|---|
 | Hands | Throwing Axe of Silence, Nordic Welcome |
+| Fourth weapon set | Axiomatic Bleed Heavy Crossbow +5: one shot kills an [Azata who sings below 0 HP](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon) |
 | Head, glasses | Wind Master Helmet, Razmir's Mask |
 | Belt, neck, cloak | Flawless Belt of Physical Perfection +8, Legacy of the Last Azlanti, Cloak of Resistance +7 |
 | Wrists, gloves, boots | Bracers of Slaughter, Gloves of Dueling, Boots of Outbreak |
@@ -136,7 +137,24 @@ Aasimar (Musetouched), Pickpocket, Iomedae, Lawful Good. STR 7, DEX 17 + 2, CON 
 
 All counts are within [one normal playthrough](item-availability.md).
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 9 with 2.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 to 17 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 4 | 6 | 0 | 19 to 70 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 4 | 6 | 0 | 13 to 64 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 19 to 21 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 19 to 23 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 21 to 21 s |
+
 ## Duels in the round arena
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, round arena, both sides with their automatic rules. All fights are listed, also those with a suit or weapon that was given up later.
 
@@ -173,12 +191,12 @@ Calculated again with the full buffs on 2026-12-27, with two melee weapons and t
 
 ## Demon or Devil
 
-**The Devil is the better one in a duel.** An earlier version of this page said the opposite, from a calculation that had no axes and no song in it. Both characters were then built with the same 20 levels and the same gear, and played:
+**Over the whole field they are level** (2.3 and 2.3 of 10, duels with the full buffs). They are good at different things:
 
-- **Fan Devil against Fan Lich: 10 of 10. Fan Demon: 1 of 8.** The Devil keeps the [Song of Defiance](devil-axe-thrower-fan-devil.md#the-song-of-defiance) from his Azata levels, so the Lich has to kill him twice while the axes go on.
-- **Against each other** the Devil won one duel and one was a draw.
-- **What the Demon has instead:** one path from start to end, no song that a lawful weapon can break, more damage a hit. In the calculation he is a little ahead of the Devil over the whole field (5.6 against 5.3), because most seats of the field carry a lawful weapon now.
-- **One of the two is enough.** The Devil wins the duels that matter most (both Liches, the Angel, the Gold Dragon); the Demon is the simpler character for normal play.
+- **Against each other the Demon won both duels.**
+- **The Devil beats Fan Lich** (2:0, and 10:0 before the full buffs) **and is ahead of Fan Angel** (6:4). The Demon loses to the Lich (0:2) and is behind the Angel (4:6).
+- **Neither is needed when there is [Fan Aeon](aeon-axe-thrower-fan-aeon.md):** the same classes and the same axes, and he beats both of them, Fan Lich and Fan Bow Dragon.
+- **For normal play the Demon is the simpler character:** one path from start to end, more HP, no song that a lawful weapon can break.
 
 What makes the difference:
 
@@ -188,5 +206,3 @@ What makes the difference:
 | Throws that hit Fan Lich (AC 70) | 30 of 71 | 58 of 66 |
 | Below 0 HP | Last Stand, then dead | Fights on as long as the song runs, unless the enemy has a lawful weapon |
 | HP | 434 | 312 |
-
-**So with a Devil there is no need for the Demon, not the other way round.** The Demon keeps two advantages: 122 HP more, and nothing about him has to be watched. He has no song that may run out.

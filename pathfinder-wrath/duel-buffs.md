@@ -109,15 +109,15 @@ Read in the game with all buffs up, before and after. One number means that noth
 
 | Character | HP | Temporary HP | AC | Fortitude / Reflex / Will | First attack | Weapon damage |
 |---|---:|---:|---:|---:|---:|---:|
-| [Fan Swarm Five](swarm-five-classes.md) | 467 | 29 | 78 → **82** | 73/69/75 | +51 → **+52** | 2d6+53 → **2d6+54** |
+| [Fan Swarm Five](swarm-five-classes.md) | 467 | 29 → **21** | 78 → **82** | 73/69/75 | +51 → **+52** | 2d6+53 → **2d6+54** |
 | [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 616 | 53 → **82** | 56 → **61** | 67/60/58 | +48 | 2d6+34 → **2d6+39** |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 638 → **718** | 31 → **51** | 30 → **41** | 51/47/51 → **53/50/51** | **+66** | **1d4+28** |
-| [Fan Angel](angel-oracle-fan-angel.md) | 383 → **423** | 11 → **22** | 54 → **60** | 53/55/56 → **55/57/56** | +30 → **+32** | 2d4+10 → **3d6+21** |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 312 → **352** | 25 → **33** | 34 → **44** | 42/39/32 → **45/42/33** | +51 → **+52** | 1d4+26 → **1d4+34** |
-| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 372 | 31 | 39 | 51/45/44 | +50 | 1d4+30 |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 434 | 11 | 35 | 45/43/34 | +47 | 1d4+17 |
-| [Fan Azata](azata-estoc-fan-azata.md) | 332 | 40 | 32 | 46/42/39 | +54 | 1d6+47 |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 452 | 78 | 63 | 38/38/38 | — | — |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 638 → **718** | 31 → **39** | 30 → **41** | 51/47/51 → **53/50/51** | **+66** | **1d4+28** |
+| [Fan Angel](angel-oracle-fan-angel.md) | 383 → **423** | 11 → **21** | 54 → **60** | 53/55/56 → **55/57/56** | +30 → **+28** | 2d4+10 → **3d6+17** |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 312 → **352** | 25 → **40** | 34 → **44** | 42/39/32 → **45/42/33** | +51 → **+52** | 1d4+26 → **1d4+34** |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 372 → **412** | 31 → **42** | 39 → **71** | 51/45/44 → **57/52/48** | +50 → **+51** | 1d4+30 → **1d4+37** |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 434 → **474** | 11 → **29** | 35 → **67** | 45/43/34 → **52/50/39** | +47 → **+48** | 1d4+17 → **1d4+25** |
+| [Fan Azata](azata-estoc-fan-azata.md) | 332 → **352** | 40 → **50** | 32 → **61** | 46/42/39 → **50/46/41** | +54 → **+53** | 1d6+47 → **1d6+50** |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 452 | 78 → **97** | 63 → **70** | 38/38/38 | — | — |
 
 ## Looked at and left out
 

@@ -4,15 +4,29 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **Start here:** [Project requirements and game settings](pathfinder-wrath/requirements-and-settings.md) lists what this repo is for, the item, save and repo rules, and the settings of the test game. [Mods and their settings](pathfinder-wrath/mod-setup.md) says how each mod is set up, with copies of the settings files.
 
-> The scores and records on this page come from before every character had the [full buff set](pathfinder-wrath/duel-buffs.md). The duels are being fought again since 2026-12-27.
+**Ranking of the characters in the test game,** from 148 duels on 2026-12-27 with the [full buff set](pathfinder-wrath/duel-buffs.md) and pets on both sides. Score = average share of duels won against the other eight, times 10 ([all results](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds)):
 
-**The strongest duel build: [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md),** a Swarm-that-Walks of five classes (Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2) with six quarterstaffs, built on 2026-12-27. He scores 8.6 in the [ranking of all builds](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds). In the game he has won 15 of 15 duels one against one with the final gear and rules, and 4 of 4 fights of six against six against Fan Lich with five companions.Her page has the save, all picks, the gear of the six bodies, the buffs and how to play her.
+| Place | Character | Score |
+|---:|---|---:|
+| 1 | [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md): Swarm: Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs | **10.0** |
+| 2 | [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md): Aeon: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, Throwing Axe of Silence | **8.0** |
+| 3 | [Fan Bow Dragon](pathfinder-wrath/gold-dragon-oracle-fan-bow-dragon.md): Gold Dragon: Oracle 20 with a longbow | **5.8** |
+| 4 | [Fan Azata](pathfinder-wrath/azata-estoc-fan-azata.md): Azata: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, one estoc in both hands | **5.7** |
+| 5 | [Fan Angel](pathfinder-wrath/angel-oracle-fan-angel.md): Angel: Oracle 20, caster | **4.3** |
+| 6 | [Fan Lich](pathfinder-wrath/undead-sorcerer-fan-lich.md): Lich: Undead-bloodline Sorcerer 20, caster | **3.6** |
+| 7 | [Fan Axe](pathfinder-wrath/legend-axe-thrower-fan-axe.md): Legend: Sword Saint 20 / Sacred Huntsmaster 20, Throwing Axe of Silence | **3.3** |
+| 8 | [Fan Devil](pathfinder-wrath/devil-axe-thrower-fan-devil.md): Azata, then Devil: the classes of Fan Aeon, Throwing Axe of Silence | **2.3** |
+| 8 | [Fan Demon](pathfinder-wrath/demon-axe-thrower-fan-demon.md): Demon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **2.3** |
+
+**Retired on 2026-12-27,** saves removed, pages kept: Fan Swarm, Fan Diviner, Fan Dragon, Fan Legend and Fan Trickster. A newer character does the same job better ([list](pathfinder-wrath/requirements-and-settings.md)). What this page says below about these five is history.
+
+**The strongest duel build is [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md),** a Swarm-that-Walks of five classes with six quarterstaffs, built on 2026-12-27. He has won every duel with his final gear and rules.
 
 **The buffs of a duel:** [the full set](pathfinder-wrath/duel-buffs.md) of scrolls and potions that every character puts on, what it brings, and what was looked at and left out.
 
-**The strongest character with a single body in the test game:** [Fan Bow Dragon](pathfinder-wrath/gold-dragon-oracle-fan-bow-dragon.md), the Gold Dragon Oracle with a longbow (7.5). She breathes at undead and shoots at the living, and won 20 of 20 duels against Fan Angel and 20 of 20 against Fan Lich.
+**The strongest character with a single body:** [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (8.0), an Aeon who throws the Throwing Axe of Silence. [Fan Bow Dragon](pathfinder-wrath/gold-dragon-oracle-fan-bow-dragon.md) (5.8) and [Fan Azata](pathfinder-wrath/azata-estoc-fan-azata.md) (5.7) follow.
 
-**One set of classes on four paths,** all built on 2026-12-26 and 2026-12-27: [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (6.6), [Fan Demon](pathfinder-wrath/demon-axe-thrower-fan-demon.md) (5.6) and [Fan Devil](pathfinder-wrath/devil-axe-thrower-fan-devil.md) (5.3) throw two axes, [Fan Azata](pathfinder-wrath/azata-estoc-fan-azata.md) (3.8) holds one estoc.
+**One set of classes on four paths,** all built on 2026-12-26 and 2026-12-27: [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (8.0), [Fan Demon](pathfinder-wrath/demon-axe-thrower-fan-demon.md) (2.3) and [Fan Devil](pathfinder-wrath/devil-axe-thrower-fan-devil.md) (2.3) throw two axes, [Fan Azata](pathfinder-wrath/azata-estoc-fan-azata.md) (5.7) holds one estoc.
 
 **The older first place:** the [Gold Dragon Oracle](pathfinder-wrath/gold-dragon-wizard.md), first of eight in the [duel score sheet](pathfinder-wrath/duel-score-sheet.md) from 2026-12-25 to 2026-12-27. She exists in the test game as [Fan Dragon](pathfinder-wrath/gold-dragon-oracle-fan-dragon.md), whose page has the save, how to play her, the automatic rules, and all picks, gear, spells and buffs. **In the game she won 20 of 20 duels against the [Undead Sorcerer / Lich](pathfinder-wrath/undead-sorcerer-lich.md)** ([what was seen](pathfinder-wrath/duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)), who had the first place before her; his character is [Fan Lich](pathfinder-wrath/undead-sorcerer-fan-lich.md). The third, the [Angel Oracle](pathfinder-wrath/angel-oracle.md), exists too: [Fan Angel](pathfinder-wrath/angel-oracle-fan-angel.md). The Lich won 19 of 20 [duels against her](pathfinder-wrath/duel-score-sheet.md#the-duel-in-the-game). In all these duels both sides were played by automatic rules made for the duel; the other scores are calculated from the game files. In a trial of 6 more duels he also beat all six bodies of the [Swarm Sword Saint](pathfinder-wrath/swarm-sword-saint.md), the best weapon build of the ranking, every time ([details](pathfinder-wrath/duel-score-sheet.md#the-lich-against-the-two-swarms)). The [mod for the duels](pathfinder-wrath/mods/duel-test/README.md) is in this repo.
 
@@ -30,7 +44,7 @@ The other one is [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination 
 
 ## Solo duel builds
 
-**This table is from before Fan Swarm Five,** with the eight builds of the field and their scores against each other. The current places of all builds are in the [ranking](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds).
+**This table is the old calculation, from before Fan Swarm Five and the full buffs,** with the eight builds of the field and their scores against each other. The current places of all builds are in the [ranking](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds).
 
 | Place | Build | Core | Initiative with listed gear | Score | Guide |
 |---:|---|---|---:|---:|---|

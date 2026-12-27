@@ -4,13 +4,13 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
-- **Duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
-- **Her score is 6.4 since 2026-12-27,** when [Fan Swarm Five](swarm-five-classes.md) came into the field. Before that it was 6.8 (7.1 until the [Gold Dragon](gold-dragon-oracle-fan-dragon.md) was measured in the game on 2026-12-25). The return after death counts in it by the owner's decision, although the game ends a fight she fights alone before she comes back ([below](#what-did-not-work-as-calculated)).
+- **With the full buffs and both rods she won both duels against [Fan Lich](undead-sorcerer-fan-lich.md).** Before that, both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
+- **Place 5 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The return after death counts in it by the owner's decision, although the game ends a fight she plays alone before she comes back.
 - **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
 ## Which save to load
 
-**"Fan Angel READY Tidy Pack"** (`Manual_53`): rested, all gear on, weapon set 2 in hand, one Grandmaster's Rod switched on, action bar and buff buttons set, no buffs running, the game's own Artificial Intelligence off for her. On 2026-12-25 it replaced "Fan Angel READY": only the starting gear, a Potion of Cure Light Wounds and the torches left the pack, everything else is the same (compared in the save files).
+**"Fan Angel READY 2"** (`Manual_218`): rested, all gear on, weapon set 2 in hand, one Grandmaster's Rod switched on, action bar and buff buttons set, no buffs running, the game's own Artificial Intelligence off for her. On 2026-12-25 it replaced "Fan Angel READY": only the starting gear, a Potion of Cure Light Wounds and the torches left the pack, everything else is the same (compared in the save files).
 
 A save with the buffs up is not kept: make it before the fight, as in the [steps below](#automatic-play). Loading it puts Phoenix Gift before Last Stand, and the short buffs, Sun Form among them, last only a few minutes.
 
@@ -22,7 +22,7 @@ She stands alone in the camp of Threshold. From the start of the DLC the way the
 
 The mod Wrath Tactics casts everything by itself.
 
-1. Load `Manual_53` and save to a new slot.
+1. Load `Manual_218` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star). Wait 11 seconds.
 3. Click **Normal Buffs** right before the fight. Wait 10 seconds.
 4. **Save to a new slot and load that save.** This puts Phoenix Gift before Last Stand ([why](#phoenix-gift-before-last-stand)). Time stands still while the game loads, so no buff gets shorter.
@@ -135,7 +135,24 @@ Read in game. The Accord of Balance is a story bonus of the DLC, +2 to all abili
 
 The guide's calculated numbers were right: HP 343 without the favored class, initiative 44 and 49, DC 42. Its AC had left out Eaglesoul (2), the wings (3) and Haste (1), its saves 1 point of the cape and on Reflex 1 of Haste. The Haste comes from Speed of Light, as long as the Sword of Heaven is up.
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 5 of 9 with 4.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 35 to 35 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 4 | 6 | 0 | 18 to 51 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 84 to 129 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 52 to 57 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 20 to 38 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 41 to 63 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 4 | 6 | 0 | 21 to 57 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 6 | 4 | 0 | 13 to 64 s |
+
 ## Test results
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 All fights on 2026-12-24 on Unfair, solo, in real time with pause, with both buff buttons on. The enemies except the group of the Vavakia were placed with ToyBox and are in no save.
 

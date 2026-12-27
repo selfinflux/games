@@ -2,11 +2,11 @@
 
 A Devil who throws two axes, one of them the Throwing Axe of Silence, and who fights on far below 0 HP. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for a Devil who stands up to all kinds of builds.
 
-**Place 18 in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds) with 5.3 of 10.** The game is kinder to him than the calculation: he won all 10 duels against Fan Lich and all 6 against Fan Dragon.
+**Place 8 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Lich and is a little ahead of Fan Angel; the other axe throwers, the Gold Dragon, the Azata and the Swarm beat him.
 
 ## Which save to load
 
-**"Fan Devil READY 1"** (`Manual_141`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Devil READY 3"** (`Manual_226`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -144,7 +144,24 @@ The mythic spells of the Azata, **Second Breath** among them, come by themselves
 
 All counts are within [one normal playthrough](item-availability.md); [gear-devil.json](mods/duel-test/gear-devil.json) lists them for the order `equip`.
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 9 with 2.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 to 16 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 8 | 0 | 19 to 56 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 21 to 57 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 to 22 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 17 to 24 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 0 | 2 | 0 | 21 to 21 s |
+
 ## Duels in the round arena
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, round arena, both sides with their automatic rules. All fights are listed, also those with a suit or weapon that was given up later.
 

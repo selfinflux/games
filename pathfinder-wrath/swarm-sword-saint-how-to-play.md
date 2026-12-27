@@ -15,7 +15,7 @@ Played in **real time with pause**, always.
 
 ## Which save to load
 
-**"Fan Swarm READY Tidy Pack"** (`Manual_57`): every gear slot of all six bodies filled, all spells prepared, buff buttons set, Arcane Accuracy on automatic for all six. It is the only save of this character; since 2026-12-25 its pack holds only 5 Potions of Heroism, Greater and 100 Diamond Dust.
+**Retired on 2026-12-27, the save is in the Recycle Bin:** [Fan Swarm Five](swarm-five-classes.md) is the better Swarm. The page stays as a record. It was "Fan Swarm READY Tidy Pack" (`Manual_57`): every gear slot of all six bodies filled, all spells prepared, buff buttons set, Arcane Accuracy on automatic for all six. It was the only save of this character; since 2026-12-25 its pack holds only 5 Potions of Heroism, Greater and 100 Diamond Dust.
 
 ## One fight in five steps
 

@@ -1,10 +1,10 @@
 # The strongest Swarm: five classes and six quarterstaffs (Fan Swarm Five)
 
-**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready save: `Manual_185_Fan_Swarm_Five_READY_8`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
+**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready save: `Manual_244_Fan_Swarm_Five_READY_11`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
 
 **Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
 
-**He won 15 of 15 duels in the game with the final gear and rules** ([results](#tested-in-the-game)), and he is first in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds).
+**Place 1 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 10.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He won every one of them, and 15 of 15 before the full buffs.
 
 ## Why a mix, and not 20 levels of one class
 
@@ -174,7 +174,24 @@ Two buttons of [Buff It 2 The Limit](mod-setup.md): first Important Buffs, then 
 6. **One clone keeps its action** while a body is nearly dead. When all clones attack in the same moment, nobody can read the scroll for the next 6 seconds; one duel against the Angel was lost that way.
 7. Automatic rules do all of this: [`mods/wrath-tactics-fan-swarm-five.json`](mods/wrath-tactics-fan-swarm-five.json), already installed for this character (the duels use the same rules, [`rules-swarm5.json`](mods/duel-test/rules-swarm5.json)). In this order: a clone reads the scroll if another body has 0% HP or less; Swarm Feast off and on if its reach is gone; Arcane Accuracy; a full attack on the nearest enemy. Clone 4 attacks only while no body is at 25% HP or less. ("Is dead" of Wrath Tactics does not work on Unfair, and the mod reads a scroll without the usual casting time.)
 
+## Duels with the full buffs
+
+Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 1 of 9 with 10.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+
+| Opponent | Won | Lost | Drawn | Length |
+|---|---:|---:|---:|---|
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 32 to 34 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 32 to 32 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 19 to 21 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 35 to 35 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 1 | 0 | 0 | 17 s, before the full buffs, not repeated |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 17 to 17 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 16 to 16 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 16 to 17 s |
+
 ## Tested in the game
+
+**The results in this section are from before the full buffs and do not count any more** ([current ones](#duels-with-the-full-buffs)).
 
 Real time, round arena, both sides with their automatic rules, everybody with a lawful weapon, one [rule](duel-rules-and-mechanics.md#duel-rules): the main body's death loses the fight unless a clone raises him in time. Only duels with the final gear and rules are counted.
 

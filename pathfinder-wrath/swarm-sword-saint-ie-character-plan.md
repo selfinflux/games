@@ -415,7 +415,7 @@ Set up and tested on 2026-12-22. The mod keeps these groups per campaign, not pe
 
 | Save | File | State |
 |---|---|---|
-| **Fan Swarm READY Tidy Pack** | `Manual_57_Fan_Swarm_READY_Tidy_Pack.zks` | **The only one kept.** After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested, Arcane Accuracy on automatic for all six bodies. Made on 2026-12-25 from `Manual_28`, which went to the Recycle Bin: only the pack was tidied. Compared in the save files, picks, spells, gear and action bars are the same; the Arcane Weapon Enhancement that was running has ended, and the Normal button renews it |
+| **Fan Swarm READY Tidy Pack** | `Manual_57_Fan_Swarm_READY_Tidy_Pack.zks` | **In the Recycle Bin since 2026-12-27** ([why](requirements-and-settings.md)). After the won Vavakia fight, all 72 gear slots filled, all spells prepared, not rested, Arcane Accuracy on automatic for all six bodies. Made on 2026-12-25 from `Manual_28`, which went to the Recycle Bin: only the pack was tidied. Compared in the save files, picks, spells, gear and action bars are the same; the Arcane Weapon Enhancement that was running has ended, and the Normal button renews it |
 
 ## Differences from the guide
 

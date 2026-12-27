@@ -9,7 +9,7 @@ The [Trickster Sword Saint](trickster-sword-saint.md) of the duel ranking, built
 
 ## Which save to load
 
-**"Fan Trickster READY 6"** (`Manual_88`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**Retired on 2026-12-27, the save is in the Recycle Bin:** he lost all duels against Fan Angel and Fan Lich. The page stays as a record. It was "Fan Trickster READY 6" (`Manual_88`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands alone in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption. He is at 60. At 90 he loses 2 INT and 2 WIS and 15% of his spells fail (seen on 2026-12-26).
 

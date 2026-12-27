@@ -441,6 +441,7 @@ function hurt(u, amount, how, t) {
     amount -= how.ignoresDR ? 0 : how.weapon ? u.drW || 0 : u.drO || 0;
   }
   if (how.type === 'acid' && u.noAcid) return 0;
+  if (how.type === 'electricity' && u.noElectricity) return 0;
   if ((how.type === 'negative' && u.noNegative) || (how.type === 'fire' && u.noFire)) return 0;
   if (u.incorporeal && ORDINARY.has(how.type)) amount /= 2; // holy, unholy, divine and force damage count in full
   if (u.resist) amount -= u.resist[how.type] || 0;
@@ -456,6 +457,20 @@ function hurt(u, amount, how, t) {
   u.hp -= amount;
   settle(u, t);
   return dealt;
+}
+
+// The full buff set of 2026-12-27 on top of the numbers above, as measured in the game (duel-buffs.md): HP, temporary HP, AC, saves, damage of a hit, hit bonus. no-full-buffs leaves it out
+const FULL = !CHECK.has('no-full-buffs'), GAIN = {
+  Angel: { hp: 40, temp: 11, ac: 6, F: 2, R: 2, W: 0 }, Dragon: { hp: 0, temp: 29, ac: 5, F: 0, R: 0, W: 0, damage: 5 }, DevilAxe: { hp: 20, temp: 8, ac: 8, F: 3, R: 3, W: 1, damage: 8, bonus: 1 },
+  Legend: { hp: 80, temp: 20, ac: 11, F: 2, R: 3, W: 0, damage: 7, bonus: 1 }, any: { hp: 40, temp: 15, ac: 9, F: 2, R: 3, W: 0, damage: 7, bonus: 1 }, Swarm: { hp: 0, temp: 0, ac: 4, F: 0, R: 0, W: 0 },
+};
+const gain = build => FULL ? GAIN[build === 'Diviner' ? 'Swarm' : ANGELS.includes(build) ? 'Angel' : build] || GAIN[/^Legend/.test(build) ? 'Legend' : 'any'] : { damage: 0, bonus: 0 };
+function buffed(u) { // undead cannot use Legendary Proportions, and the Lich always had Fiery Body
+  if (!FULL || u.undead) return;
+  const g = gain(u.build), fiveBuilt = u.build === 'Swarm' && NEW;
+  u.hp += g.hp; u.temp = (u.temp || 0) + g.temp; u.ac += g.ac; for (const k of 'FRW') u.sv[k] += g[k];
+  Object.assign(u, { noCritical: true, noFire: true, noElectricity: true, noStun: true });
+  if (g.hp || fiveBuilt) u.drO = Math.max(u.drO || 0, 10); // DR 10/adamantine: a +5 weapon goes through it
 }
 
 // ---------- one duel ----------
@@ -477,6 +492,7 @@ function side(build) {
   }
   if (build === 'Diviner') for (const row of DIVINERS.slice(1)) bodies.push({ build, ...diviner(row) });
   if (PET[build] && !CHECK.has('no-pet')) bodies.push({ build, pet: true, ...PETS[PET[build]]() });
+  bodies.filter(b => !b.pet).forEach(buffed);
   for (const b of bodies) {
     b.hp0 = b.hp; b.hp *= spread(); b.max = b.hp; b.ac += Math.round(between(-3, 3));
     Object.assign(b, { lastStand: b.pet ? 'none' : 'ready', queue: [], round: 0, tick: 0, inPit: 0, edict: 0, trickFate: b.trickFate || 0, suppressed: 0, silenced: 0 });
@@ -601,10 +617,10 @@ function duel(first, second) {
       const storm = b.stormBlessing > t ? 10 : 0, margin = b.bow.bonus + storm - (b.second ? 11 : 0) - target.ac, aim = margin > 5, r = d20();
       hit = r === 20 || (r !== 1 && r + margin + b.bow.arrows[number - 1] - (aim ? 7 : 0) >= 0);
       if (hit && target.swarm && !target.main && rnd() < 0.5) hit = false;
-      damage = (b.bow.damage + storm - (b.second ? 6 : 0) + (aim ? 21 : 0)) * (b.might > t ? 1.5 : 1) * (target.incorporeal ? 0.68 : 1); type = 'holy'; critChance = 0.1; critTimes = 3; lawful = LAWFUL;
+      damage = (b.bow.damage + (gain(me.build).damage || 0) + storm - (b.second ? 6 : 0) + (aim ? 21 : 0)) * (b.might > t ? 1.5 : 1) * (target.incorporeal ? 0.68 : 1); type = 'holy'; critChance = 0.1; critTimes = 3; lawful = LAWFUL;
     } else if (BOWS[me.build]) {
       // Attack bonus and damage read in game. Deadly Aim is off while too many arrows would miss (a rule of Wrath Tactics does the same). Against an incorporeal target 2 thirds of the damage are left.
-      const bow = BOWS[me.build], favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + (bow.aa && b.aaUntil > t ? bow.aa : 0) + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? (bow.baneHit || 2) - (bow.baneOff && number > bow.arrows.length - 3 ? 2 : 0) : 0) + (target.stripped || 0) + (b.build === 'DragonSaint' && b.stormBlessing > t ? 10 : 0) - (b.dimension ? Math.min(target.ac, target.ac > 60 ? 45 : 35) : target.ac), aim = margin > (bow.aimAbove || 5), off = bow.offDamage && number > bow.arrows.length - 3, r = bow.twice ? Math.max(d20(), d20()) : d20();
+      const more = gain(me.build), bow = { ...BOWS[me.build], bonus: BOWS[me.build].bonus + (more.bonus || 0), damage: BOWS[me.build].damage + (more.damage || 0), offDamage: (BOWS[me.build].offDamage || 0) + (more.damage || 0) }, favored = target.undead ? bow.favored || 0 : /^Angel/.test((target.side || {}).build || '') ? bow.outsiders || 0 : 0, margin = bow.bonus + (bow.aa && b.aaUntil > t ? bow.aa : 0) + favored - (me.main.oracle && !me.main.rebirth ? bow.lost || 8 : 0) + (b.baneOfSpirit > t ? 2 : 0) + (b.baneOn ? (bow.baneHit || 2) - (bow.baneOff && number > bow.arrows.length - 3 ? 2 : 0) : 0) + (target.stripped || 0) + (b.build === 'DragonSaint' && b.stormBlessing > t ? 10 : 0) - (b.dimension ? Math.min(target.ac, target.ac > 60 ? 45 : 35) : target.ac), aim = margin > (bow.aimAbove || 5), off = bow.offDamage && number > bow.arrows.length - 3, r = bow.twice ? Math.max(d20(), d20()) : d20();
       hit = r === 20 || (r !== 1 && r + margin + bow.arrows[number - 1] - (aim ? bow.aim : 0) >= 0);
       if (b.trickFate > t) hit = true;
       if (hit && target.swarm && !target.main && rnd() < 0.5) hit = false;
@@ -626,7 +642,7 @@ function duel(first, second) {
       if (target.incorporeal) type = 'holy'; // ghost touch: full damage
     } else {
       hit = rnd() < 0.95;
-      damage = b.damage + ramp; force = NEW ? (b.main ? 0 : 0) : 7; critChance = NEW ? 0.3 : 0.13; critTimes = NEW ? 3 : 7; if (b.ghost && target.incorporeal && rnd() < b.ghost) type = 'holy'; if (b.stuns && ANGELS.includes(foe.build) && rnd() < b.stuns) { target.stunned = t + 6; } lawful = LAWFUL && b === me.bodies[1];
+      damage = b.damage + ramp; force = NEW ? (b.main ? 0 : 0) : 7; critChance = NEW ? 0.3 : 0.13; critTimes = NEW ? 3 : 7; if (b.ghost && target.incorporeal && rnd() < b.ghost) type = 'holy'; if (b.stuns && !target.noStun && ANGELS.includes(foe.build) && rnd() < b.stuns) { target.stunned = t + 6; } lawful = LAWFUL && b === me.bodies[1];
     }
     if (b.baneOfSpirit > t) type = 'force';
     if (!hit) return;

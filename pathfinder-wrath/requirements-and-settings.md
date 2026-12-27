@@ -27,19 +27,22 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22. Only where real time cannot say who is first, because two orders fall into the same moment, the order of turn-based mode decides, never a lot (2026-12-24). One additional test was asked for by the owner on 2026-12-25: the duel between Fan Angel and Fan Lich, fought once more in turns ([result](duel-score-sheet.md#the-same-duel-in-turns)). It decides no score.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-26 there are these nine; when the setup changes, make a new one and say which save is the latest:
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-27 there are these ten; when the setup changes, make a new one and say which save is the latest:
 
 | Save | File | Character |
 |---|---|---|
-| **"Fan Dragon READY AI off 1"** | `Manual_67` | The Gold Dragon Oracle, first place of the duels ([page](gold-dragon-oracle-fan-dragon.md#which-save-to-load)) |
-| **"Fan Lich PARTY READY"** | `Manual_59` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
-| **"Fan Lich SOLO READY"** | `Manual_58` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
-| **"Fan Angel READY Tidy Pack"** | `Manual_53` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
-| **"Fan Swarm READY Tidy Pack"** | `Manual_57` | The Sword Saint Swarm ([page](swarm-sword-saint-how-to-play.md#which-save-to-load)) |
-| **"Fan Diviner READY Tidy Pack"** | `Manual_56` | The Diviner Swarm ([page](swarm-diviner.md#which-save-to-load)) |
-| **"Fan Legend READY"** | `Manual_69` | The Legend archer, Paladin 20 / Oracle 20 ([page](legend-archer-fan-legend.md#which-save-to-load)) |
-| **"Fan Trickster READY 6"** | `Manual_88` | The Trickster Sword Saint ([page](trickster-sword-saint-fan-trickster.md#which-save-to-load)) |
-| **"Fan Axe READY 3"** | `Manual_103` | The Legend axe thrower, Sword Saint 20 / Sacred Huntsmaster 20 ([page](legend-axe-thrower-fan-axe.md#which-save-to-load)) |
+| **"Fan Swarm Five READY 11"** | `Manual_244` | The Swarm of five classes, first place of the duels ([page](swarm-five-classes.md)) |
+| **"Fan Azata READY 4"** | `Manual_231` | The Azata with one estoc ([page](azata-estoc-fan-azata.md)) |
+| **"Fan Aeon READY 4"** | `Manual_246` | The Aeon axe thrower ([page](aeon-axe-thrower-fan-aeon.md)) |
+| **"Fan Bow Dragon READY 3"** | `Manual_250` | The Gold Dragon Oracle with a bow ([page](gold-dragon-oracle-fan-bow-dragon.md)) |
+| **"Fan Angel READY 2"** | `Manual_218` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
+| **"Fan Lich READY 6"** | `Manual_242` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
+| **"Fan Lich READY 5"** | `Manual_240` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
+| **"Fan Axe READY 1"** | `Manual_224` | The Legend axe thrower, Sword Saint 20 / Sacred Huntsmaster 20 ([page](legend-axe-thrower-fan-axe.md#which-save-to-load)) |
+| **"Fan Devil READY 3"** | `Manual_226` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
+| **"Fan Demon READY 4"** | `Manual_253` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
+
+**Retired on 2026-12-27** (asked by the owner: remove useless and duplicate builds; saves in the Recycle Bin, pages kept): Fan Swarm and Fan Diviner (Fan Swarm Five beats both), Fan Dragon (the same Oracle as Fan Bow Dragon, without the bow), Fan Legend (hits too seldom), Fan Trickster (lost 16 of 16 against Fan Angel and 8 of 8 against Fan Lich).
 
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves of the other characters replaced all others. On the evening of 2026-12-25 the saves made on the way to Fan Dragon and the "buffed test" saves of the [Duel Test](mods/duel-test/README.md) mod followed.
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).

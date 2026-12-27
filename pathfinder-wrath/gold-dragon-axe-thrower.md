@@ -1,6 +1,6 @@
 # Gold Dragon with throwing axes — the 20-level counter to the Dragon's bow
 
-Asked by the owner on 2026-12-26: can another mythic path do what the [five-class Legend](legend-axe-thrower-five-classes.md) does, or does it need his 40 levels? **It does not need them.** Everything here is calculated, nothing is built or seen in a duel.
+Asked by the owner on 2026-12-26: can another mythic path do what the [five-class Legend](legend-axe-thrower-five-classes.md) does, or does it need his 40 levels? **It does not need them.** Everything here is calculated, nothing is built or seen in a duel, **and since 2026-12-27 it is known that the calculation names the wrong winner in 34% of the pairs** ([comparison](duel-score-sheet.md#ranking-of-all-builds)).
 
 **The answer: Magus (Sword Saint) 9 / Fighter (Mutation Warrior) 7 / Paladin 2 / Monk (Scaled Fist) 2, Gold Dragon from MR8,** with the Throwing Axe of Silence. The mix is not sensitive: Sword Saint 9 to 13 with Mutation Warrior 3 to 8 stays within a few points, and a bow does as well as the axes.
 

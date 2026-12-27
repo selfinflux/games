@@ -13,7 +13,7 @@ The [Gold Dragon Oracle](gold-dragon-wizard.md) of the [duel score sheet](duel-s
 
 ## Which save to load
 
-**"Fan Dragon READY AI off 1"** (`Manual_67`): rested, all gear on, weapon set 1 in hand, **Perfect Mind** switched on, all rods off, the game's own AI off, action bar and buff buttons set, no buffs running.
+**Retired on 2026-12-27, the save is in the Recycle Bin:** [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) is the same Oracle with a bow and wins more. For play load her `Manual_110`. The page stays as a record. It was "Fan Dragon READY AI off 1" (`Manual_67`): rested, all gear on, weapon set 1 in hand, **Perfect Mind** switched on, all rods off, the game's own AI off, action bar and buff buttons set, no buffs running.
 
 She stands alone in the camp of Threshold, reached on the same way as [Fan Angel's](angel-oracle-fan-angel.md#which-save-to-load). The save lies outside the gate, on the upper part of the ramp, where the camp can be placed.
 
