@@ -21,6 +21,20 @@ Before a duel every character here puts on the same set of scrolls and potions, 
 | **Prayer** | Scroll: 99 | +1 luck to attack, damage and saves for 30 seconds | Anybody with Divine Power, which gives more luck |
 | **Vampiric Shadow Shield** | Scroll: 2 | Each melee hit you take costs the attacker 1d6+9 and heals you a little. Only the Swarm hits in melee here | |
 
+## Pets
+
+**Since 2026-12-27 both sides bring their pets into every duel** (owner's decision): the Swarm has its clones and a horse, so the others get theirs too. The master reads the scrolls that may be aimed at a friend for each pet: Legendary Proportions, Foresight, Heroic Invocation, Freedom of Movement, Blessing of Luck and Resolve and Barkskin. Fiery Body, Echolocation, Vampiric Shadow Shield and the other potions only work on oneself.
+
+| Character | Pets |
+|---|---|
+| Fan Swarm Five | Horse, and the 5 clones |
+| Fan Lich | Skeletal Marksman, Horse |
+| Fan Azata | Aivu the dragon, Smilodon |
+| Fan Devil, Fan Aeon, Fan Axe | Smilodon |
+| Fan Angel, Fan Demon, Fan Bow Dragon | None |
+
+The horse of the Swarm and the Smilodons have not been levelled up yet, so they count for little. The pets are played by the game's own AI.
+
 ## Order: Reduce Person last
 
 Two size changes do not add up: **the last one decides the size, and the ability points of both stay.** So an axe thrower first reads Legendary Proportions and then takes Reduce Person. He ends up Small, with the attack and AC of a Small creature, and keeps the 6 STR, 4 CON, 6 natural armor and DR of Legendary Proportions. The other way round he would be Huge: 3 less to attack and AC. The buff files do it in this order: Legendary Proportions is in Important Buffs, Reduce Person in Normal Buffs, so **press Important first**.

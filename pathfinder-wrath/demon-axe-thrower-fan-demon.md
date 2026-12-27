@@ -167,6 +167,8 @@ The owner asked on 2026-12-26 whether really none of the many melee weapons work
 
 For a **Demon** that is the end of it: with a two-handed or a vorpal melee weapon he is ahead of either Lich or the Angel in 0% to 3% of the calculated runs, against 51% to 62% with the axes. He hits harder, but nothing stops the caster, and he takes every spell.
 
+Calculated again with the full buffs on 2026-12-27, with two melee weapons and touch attacks: 0% to 4% against either Lich and the Angel, 52% to 72% with the axes. Only the Gold Dragon can [do without the axe](gold-dragon-axe-thrower.md#melee-instead-of-the-axes).
+
 **One melee build does work: [Fan Azata](azata-estoc-fan-azata.md) with an estoc in both hands.** She does not stop the caster either, but her Song of Defiance keeps her fighting below 0 HP. So the answer to the question is: the weapon alone, no; a melee weapon together with that song, yes.
 
 ## Demon or Devil

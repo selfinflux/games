@@ -35,6 +35,27 @@ Asked by the owner on 2026-12-26: can another mythic path do what the [five-clas
 | Damage | 91, the other axe 49 |
 | Breath DC | 62 |
 
+## Melee instead of the axes
+
+The owner asked on 2026-12-27 whether these builds really need the axe, because the Swarm wins with quarterstaffs and plain force. Calculated with the [full buff set](duel-buffs.md), 200 runs a pair. Melee here means two weapons with about 90 damage a hit, Dimension Strike for touch attacks, 1.5 seconds to reach the enemy, and blows lost to a caster who walks away. The numbers are how often he is ahead.
+
+| Path | Weapon | Sorcerer Lich | Wizard Lich | Angel |
+|---|---|---:|---:|---:|
+| **Gold Dragon** | **Two melee weapons** | **94%** | **90%** | **96%** |
+| | Axes | 100% | 98% | 97% |
+| | One weapon in both hands, 130 a hit | 43% | 23% | 40% |
+| Aeon | Two melee weapons | 27% | 51% | 20% |
+| | Axes | 85% | 92% | 75% |
+| Devil | Two melee weapons | 45% | 37% | 1% |
+| | Axes | 91% | 79% | 21% |
+| Demon | Two melee weapons | 4% | 1% | 0% |
+| | Axes | 66% | 72% | 52% |
+
+- **Force alone is enough on the Gold Dragon path, and only there.** Every class counts with base attack 25, and Dragon Might makes the damage one and a half times as much.
+- **The other three need the silence of the axe.** One body does not kill a caster before his next spells. The Swarm does, because six bodies strike at once, from 50 feet, against touch AC.
+- Two weapons, not one: a single two-handed weapon has too few attacks, whatever it hits for.
+- Not built, so not seen in a duel.
+
 ## Every path compared
 
 138 mixes: 16 class splits of 20 levels on 9 variants of the paths (a Lich cannot take the splits with a Paladin), 30 runs a pair, the best ones again with 60. She takes whichever of breath and bow is better for her, he the better of his two suits. The inputs of each path are at the upper end. The screening used a version of the kill clock with free inputs that is not in this folder.
