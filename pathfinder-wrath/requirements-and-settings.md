@@ -42,7 +42,9 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | **"Fan Devil READY 3"** | `Manual_226` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
 | **"Fan Demon READY 4"** | `Manual_253` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
 
-**Retired on 2026-12-27** (asked by the owner: remove useless and duplicate builds; saves in the Recycle Bin, pages kept): Fan Swarm and Fan Diviner (Fan Swarm Five beats both), Fan Dragon (the same Oracle as Fan Bow Dragon, without the bow), Fan Legend (hits too seldom), Fan Trickster (lost 16 of 16 against Fan Angel and 8 of 8 against Fan Lich).
+**Fan Devil stays,** although he is last in the ranking: the owner keeps the save to look things up.
+
+**Retired on 2026-12-27** (asked by the owner: remove useless and duplicate builds; saves in the Recycle Bin, pages kept): Fan Swarm and Fan Diviner (Fan Swarm Five does far better against the field; by calculation he is about level with Fan Diviner one on one), Fan Dragon (the same Oracle as Fan Bow Dragon, without the bow), Fan Legend (hits too seldom), Fan Trickster (lost 16 of 16 against Fan Angel and 8 of 8 against Fan Lich).
 
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves of the other characters replaced all others. On the evening of 2026-12-25 the saves made on the way to Fan Dragon and the "buffed test" saves of the [Duel Test](mods/duel-test/README.md) mod followed.
 - **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
