@@ -207,7 +207,7 @@ Real time, 2026-12-27 from 05:01, version 0.11.15 and later, Ivory Blood Arena. 
 | [Fan Devil](../../devil-axe-thrower-fan-devil.md) | 2 | 0 | 15 to 16 s | 0 of 2 | 0 |
 | [Fan Swarm](../../swarm-sword-saint.md) | 2 | 0 | 24 s | 2 of 2 | 2 |
 
-**Six against six:** Fan Swarm Five won 4 of 4 fights against Fan Lich with five companions, in 15 to 18 seconds. The Lich's side uses [rules-lich-party.json](rules-lich-party.json) (his rules, and one rule for each companion that attacks the main body first) and the plan [duel-swarm5-party.json](duel-swarm5-party.json). The save must have the five companions in the party.
+**Six against six:** Fan Swarm Five won 4 of 4 fights against Fan Lich with five companions, in 15 to 18 seconds, and 4 of 4 again on 2026-12-27 with full buffs on both sides, in 19 to 21 seconds ([with a gap in the companions' rules](../../swarm-five-classes.md)). The Lich's side uses [rules-lich-party.json](rules-lich-party.json) (his rules, and one rule for each companion that attacks the main body first) and the plan [duel-swarm5-party.json](duel-swarm5-party.json). The save must have the five companions in the party.
 
 What the duels before 05:01 showed is on the [page of the build](../../swarm-five-classes.md#tested-in-the-game).
 

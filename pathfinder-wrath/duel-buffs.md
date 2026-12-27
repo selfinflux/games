@@ -58,6 +58,19 @@ It hardly matters. Calculated with the main campaign's number (4 bodies with Fie
 
 The differences are within the scatter of the calculation. So the duels keep the same rule for everybody: the number the whole game gives.
 
+## The Lich's party
+
+Since 2026-12-27 the five companions and the Skeletal Marksman get the set as well ([buff file](mods/buff-it-2-fan-lich.json)). Before that each companion had 1 to 9 buffs. Checked in the save after the two buff buttons:
+
+| Buff | Who has it now |
+|---|---|
+| Foresight, Heroic Invocation, Freedom of Movement, True Seeing, Greater Heroism, Haste, Prayer | All six and Fan Lich, except that he needs no Prayer |
+| Legendary Proportions | Arueshalae, the only living one |
+| Echolocation | Galfrey, who has it on her own list, and the skeleton |
+| Fiery Body | Only Fan Lich |
+
+**Why no Fiery Body for the companions:** everybody has to read that scroll alone, and none of them has a rank in Use Magic Device (total 2 to 7). To change that they would need ranks in that skill. Blessing of Luck and Resolve did not stay on Arueshalae. None of the five has a pet of its own.
+
 ## Pets
 
 **Since 2026-12-27 both sides bring their pets into every duel** (owner's decision): the Swarm has its clones and a horse, so the others get theirs too. The master reads the scrolls that may be aimed at a friend for each pet: Legendary Proportions, Foresight, Heroic Invocation, Freedom of Movement, Blessing of Luck and Resolve and Barkskin. Fiery Body, Echolocation, Vampiric Shadow Shield and the other potions only work on oneself.
@@ -84,7 +97,7 @@ These are the numbers with gear and before the scrolls. **The level comes from t
 
 Gear: Barding of Life (+5 chainshirt barding, fast healing 20), Belt of Physical Perfection +8, Cloak of Resistance +7, Headband of Mental Perfection +8 and an Amulet of Mighty Fists +5. The three Smilodons of level 2 wear no barding: they have 1 feat, Toughness, and the proficiency is a second one. The Skeletal Marksman has his own gear ([list](undead-sorcerer-fan-lich.md)). The Swarm's horse gets what the clones leave over: belt and cloak +6, Headband of Inspired Wisdom +6. A pet has no slots for rings, boots, glasses, shirt or weapons.
 
-The pets are played by the game's own AI.
+The Skeletal Marksman and the Smilodon of Fan Axe have one rule: attack, the enemy's main character first. The other pets are played by the game's own AI.
 
 ## Order: Reduce Person last
 

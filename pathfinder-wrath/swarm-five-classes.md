@@ -191,6 +191,10 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 
 **Six against six,** Fan Lich with his [five companions](undead-sorcerer-fan-lich.md) (Staunton Vhane, Queen Galfrey, Delamere, Arueshalae, Kestoglyr) and the skeleton: Fan Swarm Five won 4 and lost 0, in 15 to 18 seconds. The companions die within 12 to 24 seconds: they stand in the damage aura and have a third of the main characters' HP. What they change is the first seconds, because more spells hit the main body.
 
+**Fought again on 2026-12-27 with the [full buff set](duel-buffs.md#the-lichs-party) on both sides: Fan Swarm Five 4, Fan Lich's party 0,** in 19 to 21 seconds. It was much closer. The Lich killed the main body in every fight, and each time a clone raised him at once with a Scroll of Resurrection.
+
+**These 4 fights are not the last word.** Nobody raised Fan Lich, because the rules of his companions have no such order yet, while the clones have one. None of the companions has a rank in Use Magic Device, so perhaps only Staunton Vhane, with a cleric's spell list, can read the scroll, and it has to be tried whether it works on an undead. To be fought again with that rule.
+
 **What the first duels showed, and what was changed after them** (none of them is in the table):
 
 - With Razmir's Mask on the main body: Fan Lich 3 won, 1 lost; six against six 1 won, 1 lost. The mask sent the clones' scrolls back.

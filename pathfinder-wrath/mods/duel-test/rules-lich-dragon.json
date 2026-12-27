@@ -1,6 +1,59 @@
 {
   "GlobalRules": [],
   "CharacterRules": {
+    "2738": [
+      {
+        "Id": "31206de4-0926-8431-8995-41f1efbf255c",
+        "Name": "Pet: attack, the main character first",
+        "Enabled": true,
+        "CooldownRounds": 1,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 10,
+                "Property": 1,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 10,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Long",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
     "cb3a486d-9a35-400a-ab64-9fa6705d22c9": [
       {
         "Id": "4e1952c7-23e4-1216-9c12-4cc5740d17e7",
@@ -650,6 +703,7 @@
     ]
   },
   "TacticsEnabled": {
+    "2738": true,
     "cb3a486d-9a35-400a-ab64-9fa6705d22c9": true
   },
   "ShowPortraitToggles": true,
