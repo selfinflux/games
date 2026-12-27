@@ -43,6 +43,21 @@ The scrolls are only for the duels, where everybody stands alone. In normal play
 
 The level 9 spells need a full caster of character level 17 or more, so before that the set is smaller for everybody.
 
+## Are six scrolls for the Swarm fair?
+
+The Swarm has 6 bodies and each reads its own Fiery Body and Legendary Proportions. Everybody's limit is what the whole game gives, and Gesmerha in Inevitable Excess, where all these characters live, has 99 of both. The main campaign alone has 4 scrolls of Fiery Body and 5 of Legendary Proportions, too few for 6 bodies.
+
+It hardly matters. Calculated with the main campaign's number (4 bodies with Fiery Body, 5 with Legendary Proportions), 400 fights a pair, how often the Swarm is ahead:
+
+| Against | 6 bodies with both | Main campaign's number |
+|---|---|---|
+| Sorcerer Lich | 83% | 86% |
+| Wizard Lich | 90% | 89% |
+| Angel | 71% | 67% |
+| Azata, Aeon, Gold Dragon, Trickster | 100% | 100% |
+
+The differences are within the scatter of the calculation. So the duels keep the same rule for everybody: the number the whole game gives.
+
 ## Pets
 
 **Since 2026-12-27 both sides bring their pets into every duel** (owner's decision): the Swarm has its clones and a horse, so the others get theirs too. The master reads the scrolls that may be aimed at a friend for each pet: Legendary Proportions, Foresight, Heroic Invocation, Freedom of Movement, Blessing of Luck and Resolve and Barkskin. Fiery Body, Echolocation, Vampiric Shadow Shield and the other potions only work on oneself.
