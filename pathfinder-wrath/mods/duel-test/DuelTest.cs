@@ -800,8 +800,21 @@ namespace DuelTest {
                 h.Patch(m, postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusNearest)));
             h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateEnemyPick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusPicked)));
             h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateUnitProperty"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusOnly)));
+            h.Patch(AccessTools.Method(T("Engine.MetamagicRodResolver"), "TryResolve"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(SixChargesToo)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
+        }
+
+        // There are two Grandmaster's Rods. The one with 3 charges says "Empower, Maximize" and Wrath Tactics finds it. The one with 6 charges says only "Maximize" and gets
+        // its Empower from a second component, so a rule with this rod never took it. When the first has no charge left, the second one is taken.
+        const string SixCharges = "32deec61b85a4a39921c94e94cc2554d";
+        static void SixChargesToo(UnitEntityData __0, AbilityData __1, Metamagic __2, ref ActivatableAbility __result) {
+            if (__result != null || __0 == null || __1 == null || __2 != (Metamagic.Empower | Metamagic.Maximize)) return;
+            foreach (var rod in __0.ActivatableAbilities.RawFacts) {
+                if (rod.Blueprint.AssetGuid.ToString() != SixCharges) continue;
+                var mech = rod.Blueprint.Buff?.GetComponent<Kingmaker.Designers.Mechanics.Facts.MetamagicRodMechanics>();
+                if (mech != null && mech.IsSuitableAbility(__1) && (rod.IsOn || rod.IsAvailable)) { __result = rod; return; }
+            }
         }
 
         // Against several bodies the rules see one target at a time (Duel.Focus). Rules that count enemies still count them all.

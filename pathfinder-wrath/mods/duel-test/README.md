@@ -543,6 +543,7 @@ The game treats an enemy differently from a character of the player. For the two
 | Since 0.3.0: Wrath Tactics uses the settings of the host's playthrough | Both sides are asked every 0.5 seconds, and rules for everybody are left out |
 | Since 0.7.0: Wrath Tactics sees only units above 0 HP. Monsters die there, a character may only be unconscious, and then nobody attacked any more | A duelist below 0 HP is attacked until dead. One who is still awake there, by Ferocity, goes on by the rules |
 | Since 0.8.0: whoever runs away ("Move away from target") takes the straight line and ends in a corner | Runs to where there is most room |
+| Since 0.11.19: a rule with the Grandmaster's Rod takes only the rod with 3 charges, because the one with 6 charges calls itself "Maximize" in the game's data, not "Empower, Maximize" (found on 2026-12-27: Fan Lich and Fan Angel had used 3 charges a fight) | When the first rod is empty the rule goes on with the second one, 9 charges in all. This holds in normal play too. Without this mod: copy each rule with the rod, choose Maximize as its rod, and switch it off when the rod is empty |
 | Since 0.8.0: an enemy out of sight is forgotten after some seconds and the fight ends | Both remember each other as long as both live, and join the fight again |
 
 Each character still hosts half of the fights, because small differences can remain.

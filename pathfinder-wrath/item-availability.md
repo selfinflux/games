@@ -50,7 +50,7 @@ Not checked in game: whether the A Dance of Masks arena opponents can be looted,
 | Rod | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
 | Greater Quicken | 3 | 4 | Krebus in the Flesh Market (Act 4); Return to Drezen chest and the Demonic Assault Squad lair (Act 5); Azata Island (Inevitable Excess) |
-| Grandmaster's Rod | 1 (3 charges a day) | 2 (3 and 6 charges a day) | Finnean's lab (Act 5): 3 charges. Threshold final dungeon: another rod with **6 charges**. One of each is 9 charges a day |
+| Grandmaster's Rod | 1 (3 charges a day) | 2 (3 and 6 charges a day) | Finnean's lab (Act 5): 3 charges. Threshold final dungeon: another rod with **6 charges**. One of each is 9 charges a day. Wrath Tactics 1.43.1 takes only the first one for a rule with the rod "Empower, Maximize": the rod with 6 charges calls itself "Maximize" and has Empower from a second component. [DuelTest](mods/duel-test/README.md) 0.11.19 and later lets the same rule go on with it. It works up to spell level 9, the first rod up to level 10; both pass spell resistance |
 | Extend | 1 | 1 | Storyteller's stock |
 | **Greater Extend** | **0** | **0** | Only in an unused vendor table and the standalone Midnight Isles dragon vendor |
 | **Greater Persistent** | **0** | **0** | No source anywhere in the game data |
