@@ -50,7 +50,7 @@ Not checked in game: whether the A Dance of Masks arena opponents can be looted,
 | Rod | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
 | Greater Quicken | 3 | 4 | Krebus in the Flesh Market (Act 4); Return to Drezen chest and the Demonic Assault Squad lair (Act 5); Azata Island (Inevitable Excess) |
-| Grandmaster's Rod | 1 | 2 | Finnean's lab (Act 5); Threshold final dungeon |
+| Grandmaster's Rod | 1 (3 charges a day) | 2 (3 and 6 charges a day) | Finnean's lab (Act 5): 3 charges. Threshold final dungeon: another rod with **6 charges**. One of each is 9 charges a day |
 | Extend | 1 | 1 | Storyteller's stock |
 | **Greater Extend** | **0** | **0** | Only in an unused vendor table and the standalone Midnight Isles dragon vendor |
 | **Greater Persistent** | **0** | **0** | No source anywhere in the game data |
@@ -257,7 +257,7 @@ Worn by [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md#gear). The armor a
 | Killing Pace | 2 | 1 |
 | Hasting Expanse | 2 | 1 |
 | Greater Quicken Rod | At least 3 | 2 |
-| Grandmaster's Rod | 2 | 2 |
+| Grandmaster's Rod | 2: one with 3 charges, one with 6 | 2 |
 | Potion of Heal | At least 6 | 6 |
 | Potion of Heroism, Greater; Scroll of Echolocation; Scroll of Shield | Vendors | 6 each |
 
@@ -335,6 +335,26 @@ No other build used them before 2026-12-27. They cost the head slot (Wind Master
 | Scroll of Legendary Proportions | 5 in the main campaign (4 at a scroll vendor, 1 more on the Demon path), 99 at Gesmerha in Inevitable Excess | 6 a fight, one for each body. Use Magic Device |
 | Scroll of Heroic Invocation | 1 in Act 4, 99 at Gesmerha | 1 for all six bodies |
 | Scroll of Resurrection | 99 each at the scroll vendors of Chapter 3 and Chapter 5, more elsewhere: no practical limit | 20 in the pack. A clone reads one when the main body dies |
+
+## Buff scrolls and potions for every build (2026-12-27)
+
+Counted for the [full buff set](duel-buffs.md). Gesmerha is the scroll vendor of Inevitable Excess. The numbers are the stock of the vendors in the game files.
+
+| Item | Copies | Use a duel |
+|---|---:|---|
+| Scroll of Legendary Proportions, with 1 Dinosaur Bone | 5 in the main campaign, 99 at Gesmerha | 1 a body |
+| Scroll of Fiery Body (`b68b1f51550d34a49b37b5fe4f4cfc0f`) | 4 in the main campaign, 99 at Gesmerha | 1 a body |
+| Scroll of Foresight (`28968352ed826da4e9c2af856aad7096`) | 99 at Gesmerha | 1 a body |
+| Scroll of Heroic Invocation (`5954d6c5bc2640d458423ff2ef8612f4`) | 99 at Gesmerha | 1 for the party |
+| Scroll of Freedom of Movement (`f49fc4e47cef56e42a49d561289dd500`) | 99 at vendors of the main campaign | 1 a body |
+| Scroll of Echolocation (`33770ff24b320e343bb767815f800fc4`) | 31 | 1 a body |
+| Scroll of Blessing of Luck and Resolve (`5c562d067aa09af44950a7c1a895b291`) | 14: 12 at Gesmerha, 2 in the main campaign | 1 a body |
+| Scroll of Prayer (`2f60300bc43b8df4ea136d0ed0ad5c98`) | 99 | 1 for the party |
+| Scroll of Vampiric Shadow Shield (`3578bfc28b4a9a44da660f6cda747f08`) | 2 | 1 |
+| Potion of Barkskin (`99ba9a93eb1c3cf42bfa641a59580f5b`) | 99 | 1 a body |
+| Potion of Haste (`89487c2b77a9a8d419d75af899e0f1b7`) | 99 | 1, only for a character without another source of the extra attack |
+
+**Not counted, so not used: the monster-part potions of the Midnight Isles** (Rotting Carapace, Undying Mold, Protective Slime, Enormous Bones, Stringy Sinew, Horrifying Splendor and the others). They are random rewards of the islands. Fixed copies exist only in the lair of the Darkness in the Midnight Isles (Enormous Bones, Stinging Tentacles, Caustic Mucus, 1 each) and in a loot box of A Dance of Masks (Protective Slime, 1), and each is gone after one use.
 
 ## Weapons with Disruption
 

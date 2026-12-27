@@ -627,6 +627,8 @@ node add-lawful-shot.js rules-angel-better.json dd909f7a-b308-4b16-8b23-175f9c31
 node add-lawful-shot.js rules-lich-better.json cb3a486d-9a35-400a-ab64-9fa6705d22c9 1 rules-lich-lawful.json
 ```
 
+**Two Grandmaster's Rods with different charges** are two different switches. [add-second-rod.js](add-second-rod.js) gives every rule for the rod with 3 charges a twin for the one with 6. It was run on [rules-lich-better.json](rules-lich-better.json) and [rules-lich-lawful.json](rules-lich-lawful.json) on 2026-12-27.
+
 **For Fan Legend against Fan Lich** copy [duel-legend-lich.json](duel-legend-lich.json) over `duel.json`, and [rules-legend.json](rules-legend.json), [rules-lich-dragon.json](rules-lich-dragon.json) and [rules-lich-better.json](rules-lich-better.json) into the same folder. For this fight put Holy instead of Brilliant Energy on his bow. The order `trials` starts the pairs.
 
 ### Orders from a file
@@ -642,7 +644,7 @@ Since version 0.4.0 nobody has to touch the game. Write one word into a file `or
 | `hunts` | Since 0.5.0: side A fights the groups of monsters listed under `Hunts` ([below](#fights-against-monsters)) |
 | `aioff` | Since 0.5.0: loads the ready save of side A, switches the game's own AI off for the character and saves to a new slot |
 | `regear` | Since 0.11.15: the same, and puts on what `gear.json` in the mod folder says before it saves to a new slot |
-| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. Since 0.10.0 a list `Give` fills the pack up to the number written there and identifies the pieces; keep to [what one playthrough gives](../../item-availability.md). Without that list it adds no item. Since 0.11.2 `Name` may also be a pet or a clone, for example "Fan Clone 1". Since 0.11.3 a list `SwitchOn` turns on switches that a save keeps, such as Swarm Feast, on every body of the party; since 0.11.16 `SwitchOff` turns them off. Examples: [gear-legend.json](gear-legend.json), with `Give` [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json) and [gear-devil.json](gear-devil.json) |
+| `equip` | Since 0.6.0: puts on the gear listed in `gear.json` from the pack, by the game's own check for each slot, and writes the pack and the scores into the log. Since 0.10.0 a list `Give` fills the pack up to the number written there and identifies the pieces; keep to [what one playthrough gives](../../item-availability.md). Without that list it adds no item. Since 0.11.2 `Name` may also be a pet or a clone, for example "Fan Clone 1". Since 0.11.3 a list `SwitchOn` turns on switches that a save keeps, such as Swarm Feast, on every body of the party; since 0.11.16 `SwitchOff` turns them off. Since 0.11.17 `Swap` takes a worn piece off and puts another one from the pack into the same slot, for example the rod with 3 charges against the one with 6: worn item id, then new item id. It works after `Give` and before `Drop`. Examples: [gear-legend.json](gear-legend.json), with `Give` [gear-demon.json](gear-demon.json), [gear-aeon.json](gear-aeon.json) and [gear-devil.json](gear-devil.json) |
 | `walk`, `walk 2`, `walk 10.5 0 -33` | Since 0.6.0: writes the exits of the area into the log; walks to exit 2; walks to that place. Normal pace, and everything on the way happens |
 | `enter 2` | Since 0.6.0: goes through exit 2 when it is within 6 m |
 | `talk`, `talk 1` | Since 0.6.0: writes the open dialog and its answers into the log; gives answer 1 |

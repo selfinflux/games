@@ -24,6 +24,7 @@ namespace DuelTest {
         public bool EmptyHands;             // first take off whatever is in the hands and the quick slots
         public Dictionary<string, int> Give = new Dictionary<string, int>(); // ids of items and how many copies he should have, worn ones included; identified
         public List<string> Drop = new List<string>();      // ids of items in the pack to put down, all copies that are not worn
+        public Dictionary<string, string> Swap = new Dictionary<string, string>(); // id of a worn item -> id of the one from the pack that takes its place, for the last slot that holds the first
         public List<string> SwitchOn = new List<string>();  // ids of switches (activatable abilities) to turn on, as with a click in the action bar, on every body of the party that has them
         public List<string> SwitchOff = new List<string>(); // the same, to turn off
     }
@@ -64,6 +65,13 @@ namespace DuelTest {
                 var done = slot.InsertItem(item);
                 if (done) filled.Add(slot);
                 Duel.Log($"equip: {item.Name} -> {slot.GetType().Name}{(before == null ? "" : " instead of " + before)}: {(done ? "worn" : "REFUSED")}");
+            }
+            foreach (var sw in list.Swap) {
+                var slot = body.EquipmentSlots.LastOrDefault(s => s.HasItem && s.Item.Blueprint.AssetGuid.ToString() == sw.Key);
+                var item = pack.FirstOrDefault(i => i.HoldingSlot == null && i.Blueprint.AssetGuid.ToString() == sw.Value);
+                if (slot == null || item == null) { Duel.Log($"equip: swap {sw.Key} not possible, slot {slot != null}, item {item != null}"); continue; }
+                var before = slot.Item.Name; slot.RemoveItem(); var done = slot.InsertItem(item);
+                Duel.Log($"equip: {item.Name} [{sw.Value}] instead of {before}: {(done ? "worn" : "REFUSED")}");
             }
             foreach (var item in pack.Where(i => i.HoldingSlot == null && list.Drop.Contains(i.Blueprint.AssetGuid.ToString())).ToList())
                 Duel.Log($"equip: put down {item.Name} x{item.Count}: {pack.DropItem(item)}");

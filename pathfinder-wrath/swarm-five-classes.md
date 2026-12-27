@@ -71,12 +71,36 @@ The first 20 points of the main body's saves are the **Mask of Nothing**.
 | 6 | Weapon Specialization (Mythic) |
 | 7 | Ever Ready |
 | 8 | **Swarm That Walks**; Improved Critical (Mythic) |
-| 9 | Magic Nullification |
+| 9 | **Always a Chance** for the next build; the save of 2026-12-27 still has Magic Nullification ([why it goes](#mythic-rank-9-no-magic-nullification)) |
 | 10 | Toughness (Mythic) |
 
 **Magus spells known:** 1: Shield, Enlarge Person, Reduce Person, Magic Missile, Vanish, True Strike, Grease, Expeditious Retreat. 2: Mirror Image, Blur, Invisibility, Glitterdust, Web, Scorching Ray. 3: Haste, Displacement, Greater Magic Weapon, Dispel Magic, Slow, Fireball. Inquisitor 1: Shield of Faith, Divine Favor, Doom.
 
 **Memorized by each body:** Shield 3, Enlarge Person 3, Vanish 2 / Mirror Image 5, Invisibility 2 / Haste 2, Displacement 4. Memorized spells are only there after a rest.
+
+### Mythic Rank 9: no Magic Nullification
+
+Decided on 2026-12-27 after [the test in the game](swarm-sword-saint.md#magic-nullification-tested-in-the-game): spells under the Grandmaster's Rod go straight through Magic Nullification, and both the Lich and the Angel keep that rod on for their main spells. It also removes his own spell buffs. It stays off in every duel, so the pick is wasted.
+
+**Always a Chance** (a 1 on the attack roll is no automatic miss) is the best of the other mythic abilities for him: his touch attacks miss on a 1 only. Calculated, 1500 runs a pair:
+
+| He is ahead of | Now | With Always a Chance |
+|---|---:|---:|
+| Undead Sorcerer / Lich | 84% | 88% |
+| Divination Wizard / Lich | 91% | 93% |
+| Angel | 76% | 75% (no change) |
+
+Even against a caster with four spells a round, the calculated Demon Oracle, it changes nothing: she carries both Grandmaster's Rods as well, 9 charges ([one of the two has 6](item-availability.md#unique-and-rare-items)). She is ahead in 40% of the runs without Magic Nullification and in 37% with it.
+
+**The calculated Demon Oracle against him.** She was never built. Her Stormbolts and Abyssal Storm are bursts of 30 and 40 feet **around herself**, and his bodies stand about 48 feet away, so she has to walk to each new target (calculated with 1.2 seconds; an earlier calculation left the walk out and gave her 79%). A Stormbolts under the rod deals 360, and a Swarm takes 1.5 times the damage of an area: 540 against bodies of 455 HP.
+
+| | She is ahead in |
+|---|---:|
+| Half circle, no preparation | 40% |
+| Protection from Electricity (108 absorbed) and Resist Electricity 20 on every body | 25% |
+| Whole circle around her | 13% |
+| Both | 8% |
+| Without her second life, the Final Revelation of an Enlightened Philosopher | 1% |
 
 ## Why quarterstaffs, also for the clones
 
@@ -176,7 +200,7 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 | Gold Dragon Oracle (breath) | 12% | **100%** | |
 | Divination Wizard Swarm (with clasps) | | **75%** | |
 | Aeon, Azata, Trickster | 100% | **100%** | |
-| Demon Oracle (caster) | | 77% with Magic Nullification, 31% without | |
+| Demon Oracle (caster) | | 60% | |
 | Demon Wizard (caster) | | 84% | |
 | Legend Mutation Warrior / Oracle, archer | | 68% | |
 | Legend Ranger / Oracle, archer | | 87% | |

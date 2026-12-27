@@ -27,6 +27,7 @@ How they compare, pair by pair, is in the [duel score sheet](duel-score-sheet.md
 - **The kit is fixed before the opponent is known:** gear, prepared spells and feats are chosen for any opponent, not for this one. The [score sheet](duel-score-sheet.md) says separately what changes when an opponent prepares for exactly one build.
 - Owned units may fight: legal self-summons, path companions, class pets and Swarm clones. Declare each one before contact with its resources, gear and position. They start on their controller's side of the gap; no surrounding the opponent and no hostile actions before combat. Each acts with its own cooldowns. A summon does not automatically interrupt a cast, hit or block a teleport.
 - Not allowed: outside teammates, an imported army of captured enemies (Repurpose), unlimited rest or preparation loops, repeated combat resets, more copies of an item than one playthrough gives ([equipment access](#equipment-access)). Each side has one rest's prepared and daily resources plus a declared, finite consumable inventory.
+- **Both sides carry the [full buff set](duel-buffs.md)** (owner's decision of 2026-12-27): a duel of a character who misses buffs that anybody can read from a scroll says nothing about the build. Results from before 2026-12-27 06:00 were fought without the whole set and do not count for the scores.
 - Natural progression: every selection must meet its prerequisites and come from the right menu when it is taken. Delaying a level-up or a mythic pick until its prerequisite exists is allowed. No respec at the end, and no ToyBox or other mod for the progression.
 - A Swarm must declare a fixed Swarm Size, a legal clone count and real gear for every clone.
 
@@ -86,7 +87,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Razmir's Mask free spell.** Every 6 seconds the wearer gets a marker that makes the next Spell-type ability a free action. It still uses the spell slot, and spell-like abilities (domain powers) do not qualify. Using another ability takes the marker away, so cast the intended free spell first. **A spell that is still being cast when the marker comes takes it away too** (seen in the log of 2026-12-24). A standard cast every 6 seconds can lose the free spell this way in every round; wait once until the marker is there, cast the free spell, then the standard one. When in the fight the marker comes differs from fight to fight.
 - **The mask also makes a full-round Summon Monster free and instant** (by the code: the free action type replaces the full round). Not seen in game.
 - **Quickening.** A Greater Quicken Metamagic Rod turns a spell of level 9 or lower into a swift action and uses a charge; Draven's Hat does the same once per day (and always quickens Haste and Slow). Neither works on a level-10 spell such as Absolute Death. While the swift action is on cooldown, a quickened spell is cast as a normal standard action.
-- **Grandmaster's Rod:** 3 charges a day; the spell (level 10 or lower) is empowered and maximized and ignores spell resistance and spell immunity. Only one rod can be switched on at a time, and switching costs nothing. A rod's metamagic neither raises the spell level nor lengthens the cast.
+- **Grandmaster's Rod:** there are two, [one with 3 charges a day and one with 6](item-availability.md#metamagic-rods), so a caster with both has 9; the spell (level 10 or lower) is empowered and maximized and ignores spell resistance and spell immunity. Only one rod can be switched on at a time, and switching costs nothing. A rod's metamagic neither raises the spell level nor lengthens the cast.
 - **Metamagic feats and casting time:** a prepared caster and an Arcanist cast such a spell at normal speed. For a Sorcerer or an Oracle it becomes a full-round spell, unless it is the mask's free spell or a quickened one.
 - One cast cannot be both the mask's free spell and a quickened spell. A masked caster with a rod therefore gets three spells per round: free, swift and standard.
 - **A move-type ability costs more than it looks.** Used in front of a full attack it leaves one single attack instead, because a full attack needs 3 free seconds of the move action. A Demon who used Demonic Charge every round threw 5 to 15 axes in 18 seconds instead of 33 (seen in game on 2026-12-26).
@@ -175,10 +176,11 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). **With
 
 ## Critical immunity
 
-- Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count.
+- Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count. **Everybody here has Fiery Body from a [scroll](duel-buffs.md)**, so no build can live from critical hits.
 - Natural 20s, automatic confirmation (Sword Saint Weapon Mastery), Dimension Strike and critical feats do not override it. Ordinary weapon damage still lands.
 - **Cloth of Heavy Fortification** (body slot, the default for every build here once the Robe of the Seven Sins is out) negates a critical hit or sneak attack 75% of the time. It is an item, so dispels do not remove it, but it is not immunity. The roll comes after the confirmation, and nothing in the game bypasses it. In the duels of [Fan Trickster](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels), who confirms every critical, about 24% got through.
-- **Deadly Blow of the Student of War** (level 10) is the one thing found that ignores critical immunity. It does not touch fortification (read from the files).
+- **Deadly Blow of the Student of War** (level 10) is the one class feature found that ignores critical immunity, and damage reduction as well. It does not touch fortification (read from the files), and it costs ten levels.
+- **Taking the immunity away does not pay either.** A dispel aimed at a wearer of Razmir's Mask comes back to its caster. An Aeon's Zero State can end the buff. A weapon build therefore has to win with hit chance, number of attacks and base damage.
 
 ## Damage reduced by a percentage
 
@@ -278,6 +280,10 @@ A prone unit cannot act for at least 3 seconds and loses its cast, its queued at
 |---|---|---|
 | **Tsunami** (Wizard, level 9) | d20 + the target's Mobility or Athletics against the spell's DC, also after a successful Fortitude save. On a failure pushed 40 feet and prone for 6 seconds | The **Freedom of Movement** spell, also from a scroll; Boots of Freest Rein or Free Rein. Immunity to prone stops the knock-down, not the push. The Cape of Morta's freedom of movement does not count |
 | **Domain of the Hungry Flesh** (Lich, level 8) | d20 + caster level + casting modifier, about d20 + 46, against the combat maneuver defense: at once and again every 6 seconds, 20-foot radius, no save | Only immunity to prone or to combat maneuvers: **Boots of Outbreak** (2 copies, also +20 feet speed). Every body of a Swarm has it |
+
+## Size changes
+
+**Two size changes do not add up: the last one decides the size, and the ability bonuses of both stay** (checked in game on 2026-12-27). An axe thrower who reads Legendary Proportions first and takes Reduce Person after it ends up Small, with the attack and AC of a Small creature, and keeps the +6 STR, +4 CON, +6 natural armor and DR 10/adamantine. In the other order he would be Huge and lose 3 on attack and AC.
 
 ## Bonus stacking
 

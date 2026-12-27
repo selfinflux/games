@@ -4,6 +4,8 @@ Scores for a **duel of one player against one player, in real time with pause**,
 
 A score answers one question: of the 7 duels against the other builds, how many should this build win? 10 means all of them. It is calculated from the game's rules and the guides' numbers. It is not a win rate. Three pairs have been played in the game, [Angel – Sorcerer Lich](#the-duel-in-the-game), [Gold Dragon – Sorcerer Lich](#the-gold-dragon-against-the-lich-in-the-game) and [Gold Dragon – Trickster](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels), and there the result of the game counts. Three more were only tried: [Swarm – Sorcerer Lich](#the-lich-against-the-two-swarms) in 6 duels, Trickster – Angel in 14 and Trickster – Sorcerer Lich in 8. The winner's main spells were tested in game against monsters on 2026-12-22 and work as calculated ([results](undead-sorcerer-fan-lich.md#test-results)). The Angel was built and tested on 2026-12-24, and the scores were redone with what the test showed ([results](angel-oracle-fan-angel.md#test-results)). The Gold Dragon was built and measured on 2026-12-25, and every duel with her was calculated again ([what moved](#what-moved-from-the-first-version)).
 
+> **Being fought again since 2026-12-27.** The scores and duel records below come from before every character had the [full buff set](duel-buffs.md). They stay here until the new duels are done and do not count any more.
+
 ## Results
 
 ### Ranking of all builds
