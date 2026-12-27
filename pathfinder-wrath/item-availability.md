@@ -292,6 +292,62 @@ Worn by [Fan Demon](demon-axe-thrower-fan-demon.md#gear), [Fan Aeon](aeon-axe-th
 - **A Sword Saint can use both estocs** if Estoc is his chosen weapon. Exotic Weapon Proficiency is then not needed.
 - **Noted and not used:** Disfigured Angel and Mutilated Angel, 1 each (a chest of the Songbird Dungeon in the Midnight Isles, unclear source); Flame's Hatred, a bardiche (Act 4, relic Nemary's Stigma, **either-or**); Lifestopper has no usable source.
 
+## The Swarm of five classes (2026-12-27)
+
+Worn by [Fan Swarm Five](swarm-five-classes.md#gear), six bodies. The other copies he uses are counted in the tables above.
+
+### Quarterstaffs
+
+| Item | Copies | Where |
+|---|---:|---|
+| Fiery Spell Weaver, +5 flaming burst | 1 | Assassins' Guild quest of Greybor |
+| Phantasmal Guide, +5 ghost touch | 1 | Krebus, the slave trader, Act 4 |
+| Elder Greater Shock Quarterstaff +5 | 1 | Scroll vendor, Act 5 |
+| Elder Caustic Necrotic Quarterstaff +5 | 1 | Crusade project |
+| Anarchic Construct Bane Quarterstaff +5 | 1 | Crusade event |
+| Spirit Thrasher, +4 axiomatic (**lawful**) | 1 | Storyteller, Act 4 |
+
+### Robes for the armor slot
+
+They [count as no armor](duel-rules-and-mechanics.md#robes-in-the-armor-slot-are-not-armor), so a monk can wear them.
+
+| Item | Copies | Where |
+|---|---:|---|
+| Robe of Consciousness | 2 | Vendor in Act 2; a drop in the Midnight Isles |
+| Robe of Transmutation | 1 | Vendor in Act 4 |
+| Robe of Fire, Robe of Air, Robe of Water | 1 each | Vendor of the Midnight Isles, tier 2 |
+| Robe of False Death, Dark Master's Robe | not counted | Only random chests of the Midnight Isles |
+| Protector's, Prankster's, True Master, Censor's, Envy of the Master, Integrity | 0 | Only in dungeon loot tables that no normal playthrough opens |
+
+### Two masks for the head slot
+
+| Item | Copies | What it does | Where |
+|---|---:|---|---|
+| **Mask of Nothing** | 1 | 20 insight to all saves and a 50% miss chance that True Seeing does not remove. Only the player character can wear it; cursed | Areshkagal's dungeon, or the Storyteller |
+| **Mask of the Most Worthy** | 1 | 20 insight to all saves, damage reduction 5, fast healing 2 | Storyteller |
+
+No other build used them before 2026-12-27. They cost the head slot (Wind Master Helmet, headbands).
+
+### Scrolls and materials
+
+| Item | Copies | Use |
+|---|---:|---|
+| Scroll of Legendary Proportions | 5 in the main campaign (4 at a scroll vendor, 1 more on the Demon path), 99 at Gesmerha in Inevitable Excess | 6 a fight, one for each body. Use Magic Device |
+| Scroll of Heroic Invocation | 1 in Act 4, 99 at Gesmerha | 1 for all six bodies |
+| Scroll of Resurrection | 99 each at the scroll vendors of Chapter 3 and Chapter 5, more elsewhere: no practical limit | 20 in the pack. A clone reads one when the main body dies |
+
+## Weapons with Disruption
+
+[Useless against a Lich with Iron Will (Mythic)](duel-rules-and-mechanics.md#disruption-weapons-and-natural-1).
+
+| Item | Copies | Where |
+|---|---:|---|
+| Greatclub of Sacred Cinders +5 | 1 | Chest in the main campaign |
+| Holy Disruption Heavy Mace +3 | 1 | Crusade event |
+| Disruption Thundering Heavy Flail +2 | 1 | Weapon vendor of the Midnight Isles, tier 2 |
+| Disruption Nunchaku +1 | 3 | War camp vendor in Act 2; two vendors of the Midnight Isles |
+| Potion of Disrupting Weapon | 1 | Second quest of Greybor, Act 4 |
+
 ## What this changed in the builds (2026-12-22)
 
 | Item with no counted copy | Was used by | Now |

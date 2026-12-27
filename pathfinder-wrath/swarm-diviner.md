@@ -1,5 +1,7 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
+**The strongest Swarm is now [Fan Swarm Five](swarm-five-classes.md)** (built on 2026-12-27): by calculation he is ahead of this one in 96% of the runs.
+
 It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 4.6 against 5.7, because it does worse against the Undead Sorcerer, the Angel and the Gold Dragon. It is not the strongest duel build of this repo: both Lich builds, the Gold Dragon and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.

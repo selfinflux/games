@@ -24,6 +24,8 @@ namespace DuelTest {
         public bool EmptyHands;             // first take off whatever is in the hands and the quick slots
         public Dictionary<string, int> Give = new Dictionary<string, int>(); // ids of items and how many copies he should have, worn ones included; identified
         public List<string> Drop = new List<string>();      // ids of items in the pack to put down, all copies that are not worn
+        public List<string> SwitchOn = new List<string>();  // ids of switches (activatable abilities) to turn on, as with a click in the action bar, on every body of the party that has them
+        public List<string> SwitchOff = new List<string>(); // the same, to turn off
     }
 
     public static class Gear {
@@ -65,6 +67,9 @@ namespace DuelTest {
             }
             foreach (var item in pack.Where(i => i.HoldingSlot == null && list.Drop.Contains(i.Blueprint.AssetGuid.ToString())).ToList())
                 Duel.Log($"equip: put down {item.Name} x{item.Count}: {pack.DropItem(item)}");
+            foreach (var u in Game.Instance.Player.PartyAndPets) {
+                foreach (var a in u.ActivatableAbilities.RawFacts.Where(a => !a.IsOn && list.SwitchOn.Contains(a.Blueprint.AssetGuid.ToString()))) { a.IsOn = true; Duel.Log($"equip: {u.CharacterName}, switched {(a.IsOn ? "on" : "NOT on")}: {a.Name}"); }
+                foreach (var a in u.ActivatableAbilities.RawFacts.Where(a => a.IsOn && list.SwitchOff.Contains(a.Blueprint.AssetGuid.ToString()))) { a.IsOn = false; Duel.Log($"equip: {u.CharacterName}, switched {(a.IsOn ? "NOT off" : "off")}: {a.Name}"); } }
             Duel.Log("equip: pack " + string.Join(", ", pack.Where(i => i.HoldingSlot == null).Select(i => $"{i.Name} x{i.Count} [{i.Blueprint.AssetGuid}]")));
             var st = unit.Descriptor.Stats;
             Duel.Log($"equip: {unit.CharacterName} HP {st.HitPoints.ModifiedValue}, AC {st.AC.ModifiedValue}, saves {st.SaveFortitude.ModifiedValue}/{st.SaveReflex.ModifiedValue}/{st.SaveWill.ModifiedValue}, STR {st.Strength.ModifiedValue} DEX {st.Dexterity.ModifiedValue} CON {st.Constitution.ModifiedValue} INT {st.Intelligence.ModifiedValue} WIS {st.Wisdom.ModifiedValue} CHA {st.Charisma.ModifiedValue}, UniqueId {unit.UniqueId}, GameId {Game.Instance.Player.GameId}");

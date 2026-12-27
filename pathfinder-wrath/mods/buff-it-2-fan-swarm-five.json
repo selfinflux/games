@@ -1,0 +1,2437 @@
+{
+  "Buffs": [
+    {
+      "Key": {
+        "Guid": "0d531e4c-5880-2204-eb6a-ebbee6012479",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "688d4220-0cbb-2334-c8e2-7191c123d18f",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "fa45899a-ef24-44bc-8928-bf658d59c016",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "c6559839-738a-7fc4-79aa-dc263ff9ffff",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 5
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "7af42862-f58e-dcc4-cb82-5862ff2a0d10",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "da1b292d-91ba-3794-8893-cdbe9ea89e28",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "43740dab-0728-6fe4-aa00-a6ee104ce7c1",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "e15e5e70-45fd-a224-4b98-c8f010adfe31",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "1B72",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "4cf3d0fa-e323-9ec4-78f5-1e86f49161cb",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "e9cc9378-fd68-41f4-8ad5-9384e79e9953",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 1
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "ef768022-b078-5eb4-3a18-969903c537c4",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "3c89dfc8-2c2a-3f64-6808-ea250eb91b91",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 0,
+        "InGroups": [
+          "Long"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "3e4ab69a-da40-2d14-5a5e-0ad3ad4b8564",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 0,
+        "InGroups": [
+          "Long"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "486eaff5-8293-f644-1a5c-2759c4872f98",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 0,
+        "InGroups": [
+          "Long"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "903092f6-488f-9ce4-5a80-943923576ab3",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 0,
+        "InGroups": [
+          "Long"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351",
+          "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+          "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+          "273923b4-6278-4c8c-8726-03542937c383",
+          "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+          "6f7346f6-be2e-4175-8c4b-16f569f5df09"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "682545e1-1e53-06c4-5b14-ca78bcbe3e62",
+              "SourceType": 0
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "ae4d3ad6-a8fd-a154-2acf-2e9bbc13d113",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "1B72",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "f0455c92-95b5-3904-f9e0-2fc571dd2ce1",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "1B72",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    },
+    {
+      "Key": {
+        "Guid": "446f7bf2-01dc-1934-f96a-c0a26e324803",
+        "MetamagicMask": 0,
+        "Archmage": false
+      },
+      "Value": {
+        "InGroup": 2,
+        "InGroups": [
+          "Important"
+        ],
+        "Blacklisted": false,
+        "IgnoreForOverwriteCheck": null,
+        "Wanted": [
+          "5e84697f-b07e-4127-beb5-b0812ef7e351"
+        ],
+        "Casters": [
+          {
+            "Key": {
+              "Name": "5e84697f-b07e-4127-beb5-b0812ef7e351",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "96363d16-5ce7-4d85-acc3-0d22e2cac7f5",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "c4d51a95-cf8a-4d53-bedd-96ab56ae3939",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "273923b4-6278-4c8c-8726-03542937c383",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "28b37145-f37c-4eb8-b0d5-67dccb5cc047",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "6f7346f6-be2e-4175-8c4b-16f569f5df09",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          },
+          {
+            "Key": {
+              "Name": "1B72",
+              "Spellbook": "00000000-0000-0000-0000-000000000000",
+              "SourceType": 2
+            },
+            "Value": {
+              "Banned": false,
+              "Cap": -1,
+              "PriorityOverride": null,
+              "ShareTransmutation": false,
+              "PowerfulChange": false,
+              "ReservoirCLBuff": false,
+              "UseAzataZippyMagic": false
+            }
+          }
+        ],
+        "BaseSpell": "00000000-0000-0000-0000-000000000000",
+        "SourcePriorityOverride": -1,
+        "UseSpells": true,
+        "UseScrolls": true,
+        "UsePotions": true,
+        "UseEquipment": true,
+        "UseExtendRod": false,
+        "CastOnCombatStart": false,
+        "DeactivateAfterRounds": 0,
+        "DeactivateAfterCombat": false
+      }
+    }
+  ],
+  "VerboseCasting": false,
+  "SkipAnimationsOnCombatStart": false,
+  "CastAllOnCombatStart": false,
+  "AllowInCombat": false,
+  "BypassArcaneSpellFailure": false,
+  "OverwriteBuff": false,
+  "GlobalSourcePriority": 0,
+  "CasterRanks": {},
+  "MountPreference": {},
+  "FuryWeaponPreference": {},
+  "UmdRetries": 3,
+  "UmdMode": 1,
+  "ScrollsEnabled": true,
+  "PotionsEnabled": true,
+  "EquipmentEnabled": true,
+  "SongsEnabled": true,
+  "ActivatablesEnabled": true,
+  "SortByName": false,
+  "ShortcutKeys": {},
+  "OpenBuffMenuKey": {
+    "Key": "None",
+    "Ctrl": false,
+    "Shift": false,
+    "Alt": false
+  },
+  "Version": 1
+}

@@ -178,7 +178,7 @@ Initiative matters little: the Liches cannot kill her in their first round, and 
 
 ## The bow, for archers
 
-**Built on 2026-12-26 as [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md).** She won all 8 trial duels in the game, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe ([what was seen](gold-dragon-oracle-fan-bow-dragon.md#test-results)); longer series are running.
+**Built on 2026-12-26 as [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md).** She won all 8 trial duels in the game, 2 each against Fan Lich, Fan Angel, Fan Legend and Fan Axe ([what was seen](gold-dragon-oracle-fan-bow-dragon.md#test-results)), and then 20 of 20 against Fan Angel and 20 of 20 against Fan Lich. **[Fan Devil](devil-axe-thrower-fan-devil.md) won all 6 duels against Fan Dragon,** the version without the bow.
 
 The breath does nothing to an archer with a high Reflex save and Evasion: [Fan Legend](legend-archer-fan-legend.md) won 20 of 20 duels against Fan Dragon. The breath depends on no feat, weapon or class, so the feats can go into a bow. **She never does both in one round:** against undead she breathes as before, against an archer she shoots.
 

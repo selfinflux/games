@@ -48,6 +48,7 @@ One list for everything that was scored, Legends and Demons too, as the owner as
 | 33 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | calculated |
 
 - **The eight seats of the field** (the builds with their own column below) are scored against the 7 others, **everybody else against all 8.** Both scores are points ÷ duels × 10.
+- **A Swarm fights with six bodies, everybody else with one, or with one and a pet.** The clones belong to the path, like the pet of another build, and on that path the companions leave in the story. So they count in a duel of one player against one player. **But they do not replace her:** since 2026-12-27 she has lost when her main body is dead, as in the game itself on Unfair, unless a clone raises it within 12 seconds ([rule](duel-rules-and-mechanics.md#duel-rules)). Everybody aims at the main body first. **Six characters against six is another question,** neither calculated nor played: there a Swarm loses its advantage in numbers.
 - **Only a few numbers are measured.** Fan Legend and Fan Axe are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
 
 ### One build against everybody

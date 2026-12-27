@@ -1,0 +1,222 @@
+# The strongest Swarm: five classes and six quarterstaffs (Fan Swarm Five)
+
+**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready save: `Manual_185_Fan_Swarm_Five_READY_8`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
+
+**Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
+
+**He won 2 of 2 duels in the game with the final gear and rules** ([results](#tested-in-the-game)), and he is first in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds).
+
+## Why a mix, and not 20 levels of one class
+
+**The Swarm at size 15 adds 19 to Strength, Dexterity, Intelligence, Wisdom and Charisma of all six bodies.** So a class feature that turns one of these scores into a bonus is worth about 10 points more here than for anybody else, and the clones copy classes and feats. Most of these features come within the first few levels:
+
+| Levels | What every one of the six bodies gets |
+|---|---|
+| **Sohei 3** | Full base attack bonus, Flurry of Blows (1 more attack), Evasion, 2 bonus feats |
+| **Mutation Warrior 4** | Full base attack bonus (16 in all, so 4 attacks), Mutagen, Weapon Specialization, 3 bonus feats |
+| **Sword Saint 9** | Intelligence modifier (about 15) to initiative (level 7), up to 9 Intelligence to AC, Haste, Displacement, Mirror Image, Arcane Accuracy, **Ghost Blade** (full damage to incorporeal enemies) |
+| **Paladin 2** | **Divine Grace:** Charisma modifier (about 14) to all three saves |
+| **Inquisitor 2** | **Cunning Initiative:** Wisdom modifier (about 15) to initiative, on top of Dexterity |
+
+Sohei 20 alone rolls a natural 20 for initiative like Sword Saint 19, but in the calculation he is ahead of the Angel in 78% of the runs and of the Wizard Lich in 94%, the mix in 88% and 97%: Divine Grace and the mutagen are worth more than the sure roll.
+
+## Numbers seen in the game
+
+| | Main body, gear only | Main body, buffed | A clone, gear only |
+|---|---:|---:|---:|
+| HP | 427 | 467 + 26 temporary | 407 to 427 |
+| AC, before Haste | 65 | 78 | 70 to 76 |
+| Fortitude / Reflex / Will | 65 / 62 / 67 | 73 / 69 / 75 | 42 to 47 / 39 to 46 / 48 to 58 |
+| Strength / Dexterity / Constitution | 50 / 40 / 22 | 60 / 40 / 26 | 48 to 50 / 38 to 40 / 20 to 22 |
+| Initiative before the roll | 64 | 67 | 68 to 69 |
+| Attacks a round | 5 | **7** (with Haste) | the same |
+| First attack, damage of a hit | +43, 1d6 + 42 | +51, 2d6 + 53 | +41 to 43, 1d6 + 39 to 42 |
+| Critical | 18 to 20, ×4 with Perfect Critical | the same | the same |
+
+The first 20 points of the main body's saves are the **Mask of Nothing**.
+
+## Build
+
+- **Human, Lawful Good, deity Iomedae, background Pickpocket.** Paladins have to be Lawful Good and monks lawful. The Swarm-that-Walks class has no alignment condition: **a Lawful Good Swarm works** (seen on 2026-12-27).
+- **Point buy (25):** Strength 16 (18 with the racial +2), Dexterity 13, Constitution 14, Intelligence 13, Wisdom 13, Charisma 11. All five increases go to Strength (23 at level 20).
+- **All 20 class levels before Mythic Rank 8.** The clones copy classes, feats and mythic picks once.
+- **The path taken at rank 3 is lost at rank 8**, so it does not matter which one it is (Aeon was taken). The generic picks stay.
+
+| Level | Class | Pick |
+|---|---|---|
+| 1 | Sohei 1 | Power Attack, Combat Reflexes, Improved Initiative; horse |
+| 2 | Sohei 2 | Blind Fight |
+| 3 | Sohei 3 | Toughness |
+| 4 | Mutation Warrior 1 | Outflank |
+| 5 | Mutation Warrior 2 | Seize the Moment, Precise Strike |
+| 6 | Mutation Warrior 3 | Mutagen |
+| 7 | Mutation Warrior 4 | Iron Will, Dodge |
+| 8 | Sword Saint 1 | Chosen Weapon: **Quarterstaff** |
+| 9 | Sword Saint 2 | Improved Critical (Quarterstaff) |
+| 10 | Sword Saint 3 | Arcane Accuracy |
+| 11 | Sword Saint 4 | Weapon Specialization (Quarterstaff) |
+| 12 | Sword Saint 5 | Improved Blind Fight |
+| 13 | Sword Saint 6 | Critical Focus, Enduring Blade |
+| 15 | Sword Saint 8 | Greater Weapon Focus (Quarterstaff) |
+| 17 | Paladin 1 | Extra Arcana: Ghost Blade |
+| 19 | Inquisitor 1 | Greater Blind Fight; Good domain |
+
+| Mythic Rank | Pick |
+|---|---|
+| 1 | Close to the Abyss, Last Stand |
+| 2 | Improved Initiative (Mythic) |
+| 3 | Aeon; Inspirational Leader |
+| 4 | Power Attack (Mythic) |
+| 5 | Unrelenting Assault |
+| 6 | Weapon Specialization (Mythic) |
+| 7 | Ever Ready |
+| 8 | **Swarm That Walks**; Improved Critical (Mythic) |
+| 9 | Magic Nullification |
+| 10 | Toughness (Mythic) |
+
+**Magus spells known:** 1: Shield, Enlarge Person, Reduce Person, Magic Missile, Vanish, True Strike, Grease, Expeditious Retreat. 2: Mirror Image, Blur, Invisibility, Glitterdust, Web, Scorching Ray. 3: Haste, Displacement, Greater Magic Weapon, Dispel Magic, Slow, Fireball. Inquisitor 1: Shield of Faith, Divine Favor, Doom.
+
+**Memorized by each body:** Shield 3, Enlarge Person 3, Vanish 2 / Mirror Image 5, Invisibility 2 / Haste 2, Displacement 4. Memorized spells are only there after a rest.
+
+## Why quarterstaffs, also for the clones
+
+- **The clones copy the feats**, and Chosen Weapon, Improved Critical, Weapon Focus and Weapon Specialization are all for the quarterstaff. With another weapon a clone loses them.
+- A quarterstaff is a **monk weapon**, so the flurry works from Sohei 1, and it is two-handed: 1.5 times the Strength modifier (25 with all buffs) and the big Power Attack. Glaives would need Sohei 6 for the flurry.
+- There are six good ones in a normal playthrough. No two bodies carry the same one.
+
+## Gear
+
+Everything comes from [the copies one normal playthrough gives](item-availability.md); each of the 13 slots of each body is filled. Glasses are the only weak slot: nothing useful is left for it once Razmir's Mask is out ([why](#buffs-and-switches)).
+
+| Slot | Fan Swarm Five | Clone 1 | Clone 2 |
+|---|---|---|---|
+| Quarterstaff | **Fiery Spell Weaver** | **Phantasmal Guide** | **Elder Greater Shock Quarterstaff +5** |
+| Head | **Mask of Nothing** | Headband of Mental Perfection +8 | Headband of Mental Perfection +8 |
+| Glasses | Goggles of Piercing Gaze | Goggles of Pure Sight | Goggles of Pure Sight |
+| Neck | Wind Breath | Amulet of Natural Armor +6 | Amulet of Natural Armor +6 |
+| Shoulders | Cloak of Resistance +7 | Cloak of Resistance +7 | Cloak of Resistance +7 |
+| Armor slot | Robe of Transmutation | Robe of Consciousness | Robe of Consciousness |
+| Shirt | Cloth of Heavy Fortification | Calming Warden | True Serenity |
+| Belt | Belt of Physical Perfection +8 | Belt of Physical Perfection +8 | Belt of Physical Perfection +8 |
+| Wrists | Bracers of Slaughter | Bracers of Armor +8 | Bracers of Armor +8 |
+| Gloves | Embroidered Gloves | Gloves of Resourceful Magus | Hammer Fists |
+| Rings | Ring of Protection +6, Bane of Spirit | Ring of Protection +6, Ring of Evasion | Ring of Protection +6, Hasting Expanse |
+| Feet | Boots of Perfect Grounding | Boots of Freest Rein | Boots of Freest Rein |
+
+| Slot | Clone 3 | Clone 4 | Clone 5 |
+|---|---|---|---|
+| Quarterstaff | **Elder Caustic Necrotic Quarterstaff +5** | **Anarchic Construct Bane Quarterstaff +5** | **Spirit Thrasher** (lawful, against [Song of Defiance](duel-score-sheet.md#lawful-weapons)) |
+| Head | Headband of Mental Perfection +8 | Headband of Mental Perfection +6 | Headband of Mental Perfection +6 |
+| Glasses | Eyes of the Dragon | Goggles of Ferocious Pact | Goggles of Piercing Gaze |
+| Neck | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 |
+| Shoulders | Cloak of Resistance +6 | Cloak of Resistance +6 | Cloak of Resistance +5 |
+| Armor slot | Robe of Fire | Robe of Air | Robe of Water |
+| Shirt | Loremaster's Robe | Robe of Magma | Robe of the Overmind |
+| Belt | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
+| Wrists | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 |
+| Gloves | Star Embroidered Gloves | Star Embroidered Gloves | Gloves of Resourceful Magus |
+| Rings | Ring of Protection +6, Zaoris's Beauty | Ring of Protection +6, Hasting Expanse | Ring of Protection +6, Ring of Guiding Star |
+| Feet | Ronneck's Sacrifice | Boots of the Battle Herald | Boots of Free Rein |
+
+- **A robe in the armor slot is not armor.** The game asks the armor type, and the type of robes ("cloth") answers no, so the monk's flurry stays. A haramaki is armor and switches the flurry off before Sohei 6.
+- **Mask of Nothing** (head, player character only, cursed): 20 insight to all saves and a 50% miss chance that True Seeing does not remove. It lies in Areshkagal's dungeon, or the Storyteller gives it. **Mask of the Most Worthy** (Storyteller) gives the same 20 to anybody.
+- Where the staffs lie: Fiery Spell Weaver, the Assassins' Guild quest of Greybor; Phantasmal Guide, Krebus the slave trader in Act 4; Elder Greater Shock, a scroll vendor in Act 5; Elder Caustic Necrotic, a crusade project; Anarchic Construct Bane, a crusade event; Spirit Thrasher, the Storyteller in Act 4.
+
+## Buffs and switches
+
+Two buttons of [Buff It 2 The Limit](mod-setup.md): first Important Buffs, then Normal Buffs. Settings file: [`mods/buff-it-2-fan-swarm-five.json`](mods/buff-it-2-fan-swarm-five.json). All six bodies get all of them.
+
+| Button | What it does |
+|---|---|
+| **Important** | Switches on Enduring Blade, Ghost Touch, Flaming Burst and Perfect Critical. Mutagen (Strength), Shield, 6 scrolls of **Legendary Proportions**, 1 scroll of Heroic Invocation, 6 potions of Greater Heroism, 6 scrolls each of True Seeing and Death Ward; for the main body also a potion each of **Fox's Cunning, Owl's Wisdom and Eagle's Splendor** |
+| **Normal** | Arcane Weapon Enhancement, Mirror Image, Haste, Displacement |
+
+- **Press Normal just before the fight:** Haste and Displacement last 54 seconds (caster level 9).
+- **Legendary Proportions:** 6 Strength, 4 Constitution (40 HP) and 6 AC for each body. The buff mod casts the scroll only while a **Dinosaur Bone** is in the pack.
+- **On all the time, on all six bodies: Swarm Feast**, Power Attack, Outflank, Precise Strike, Seize the Moment. **Swarm Feast is the heart of the build:** about 50 feet of reach, touch attacks and the damage aura. Swarm Form switches it off, so look at it first if the bodies walk up to the enemy.
+- **Off: Perfect Strike** (1 point of the arcane pool for every hit). Perfect Critical stays on: 1 point only for a confirmed critical hit.
+- **Smite Evil is not used:** [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning), which most opponents wear, sends it back.
+- **The main body does not wear Razmir's Mask.** Spell Turning sends back **every** spell aimed at the wearer, a friend's **Scroll of Resurrection too**. Seen on 2026-12-27: the main body died after 17.7 seconds, three clones read the scroll 3 seconds later, and the spell landed on the clones. The mask is worth 8 Intelligence, Wisdom and Charisma (4 AC, 4 on saves, 4 initiative; the three potions give half of it back). In the calculation the Angel is ahead in 82% of the runs if nobody can raise him, and in 28% if a clone can.
+
+## How to play
+
+1. Important Buffs, wait until it is done, then Normal Buffs.
+2. Spread the bodies in a half circle, about 48 feet (14.5 m) from the enemy, **the main body at one end,** one clone in front at 36 feet (11 m): characters see 38 feet far, and somebody has to open the fight. Never let them stand together: Feast of Blood hits everything within 20 feet. A main body in front, 10 m away, was the first to die.
+3. Every body attacks the same enemy from where it stands. In the first second of a round use Arcane Accuracy (swift action, automatic with a right-click or by the rules).
+4. **The fight is lost when the main body dies** ([rule](duel-rules-and-mechanics.md#duel-rules)), clones or not. A clone then reads a **Scroll of Resurrection:** a standard action, at any distance; he is back with full HP but without buffs, then 6 seconds in which nobody can target him. **He stands up beside the clone who read it** (2 m away, seen 3 times), wherever he died, so the next area spell can hit both. The game waits 12 seconds in combat, and the scroll has to work no later than 3 seconds after the **last** enemy is down. Keep 20 scrolls in the pack, and no Razmir's Mask on the main body.
+5. **After a return from death switch Swarm Feast off and on again.** The switch still looks on and the damage aura works, but the 45 feet of extra reach and the touch attacks (`SwarmFeastExtraBuff`) are gone until it is switched on anew. Without that he walks up to the enemy with an ordinary staff (seen on 2026-12-27).
+6. **One clone keeps its action** while a body is nearly dead. When all clones attack in the same moment, nobody can read the scroll for the next 6 seconds; one duel against the Angel was lost that way.
+7. Automatic rules do all of this: [`mods/wrath-tactics-fan-swarm-five.json`](mods/wrath-tactics-fan-swarm-five.json), already installed for this character (the duels use the same rules, [`rules-swarm5.json`](mods/duel-test/rules-swarm5.json)). In this order: a clone reads the scroll if another body has 0% HP or less; Swarm Feast off and on if its reach is gone; Arcane Accuracy; a full attack on the nearest enemy. Clone 4 attacks only while no body is at 25% HP or less. ("Is dead" of Wrath Tactics does not work on Unfair, and the mod reads a scroll without the usual casting time.)
+
+## Tested in the game
+
+Real time, round arena, both sides with their automatic rules, everybody with a lawful weapon, one [rule](duel-rules-and-mechanics.md#duel-rules): the main body's death loses the fight unless a clone raises him in time. Only duels with the final gear and rules are counted.
+
+| Opponent | Won | Lost | Length | Main body died in | Won after a rescue |
+|---|---:|---:|---|---:|---:|
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 34 to 40 s | 2 of 2 | 2 |
+
+**Six against six,** Fan Lich with his [five companions](undead-sorcerer-fan-lich.md) (Staunton Vhane, Queen Galfrey, Delamere, Arueshalae, Kestoglyr) and the skeleton: Fan Swarm Five won 4 and lost 0, in 15 to 18 seconds. The companions die within 12 to 24 seconds: they stand in the damage aura and have a third of the main characters' HP. What they change is the first seconds, because more spells hit the main body.
+
+**What the first duels showed, and what was changed after them** (none of them is in the table):
+
+- With Razmir's Mask on the main body: Fan Lich 3 won, 1 lost; six against six 1 won, 1 lost. The mask sent the clones' scrolls back.
+- Without the mask, but without the rule for Swarm Feast: Fan Angel 1 won, 1 lost. After his return he stood without reach, and at his second death all clones had just used their action.
+- The very first series counted a Swarm as beaten only when everybody was down: Fan Lich, Fan Dragon and Fan Bow Dragon 4 of 4 each, Fan Angel 3 of 4.
+
+## What the calculation says
+
+200 runs a pair with the numbers measured in the game (7 attacks a body, 88 to 92 damage a hit, initiative 70 and 68), bodies in a half circle, by the [rule for several bodies](duel-rules-and-mechanics.md#duel-rules): the enemy aims at the main body, his death loses the fight, and a clone may raise him with a scroll. The number is how often the **Swarm** is ahead.
+
+| Enemy | Fan Swarm (Sword Saint 20) | **Fan Swarm Five** | Fan Swarm Five without a scroll |
+|---|---:|---:|---:|
+| Undead Sorcerer / Lich | 0% | **83%** | 58% |
+| Divination Wizard / Lich | 7% | **89%** | 46% |
+| Angel | 9% | **72%** | 18% |
+| Gold Dragon Oracle (breath) | 12% | **100%** | |
+| Divination Wizard Swarm (with clasps) | | **75%** | |
+| Aeon, Azata, Trickster | 100% | **100%** | |
+| Demon Oracle (caster) | | 77% with Magic Nullification, 31% without | |
+| Demon Wizard (caster) | | 84% | |
+| Legend Mutation Warrior / Oracle, archer | | 68% | |
+| Legend Ranger / Oracle, archer | | 87% | |
+| Legend Flamewarden / Mutation Warrior, archer | | 90% | |
+| Fan Bow Dragon, Fan Devil, Fan Demon, Fan Aeon, Fan Azata, other Legends | | 97 to 100% | |
+
+Against the two Liches Magic Nullification makes it worse (48% and 84%): it takes his own buffs away and Feast of Blood still gets through.
+
+Until the evening of 2026-12-27 a Swarm counted as beaten only when all six bodies were down. By that rule he would be ahead of the Liches in 96 to 97% and of the Angel in 85%.
+
+## Other mixes that were calculated
+
+How often the enemy is ahead (100 to 400 runs, plan numbers):
+
+| Mix | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Diviner Swarm |
+|---|---:|---:|---:|---:|---:|
+| **Sohei 3 / Paladin 2 / Inquisitor 2 / Sword Saint 9 / Mutation Warrior 4** | 4% | 8% | 21% | 0% | 9% |
+| Sohei 7 / Paladin 2 / Inquisitor 2 / Sword Saint 9, glaives | 3% | 6% | 15% | 0% | 3% |
+| Sohei 11 / Inquisitor 2 / Sword Saint 7, every weapon ghost touch | 0% | 6% | 16% | 1% | 5% |
+| Sohei 11 / Sword Saint 9, glaives | 1% | 14% | 21% | 3% | 3% |
+| Sohei 11 / Paladin 2 / Inquisitor 2 / Bloodrager 4 / Fighter 1 | 1% | 31% | 15% | 0% | 2% |
+| Sohei 11 / Paladin 2 / Inquisitor 2 / Mutation Warrior 5 | 2% | 12% | 28% | 0% | 4% |
+| Barbarian 1 / Inquisitor 2 / Sword Saint 9 / Fighter 8, two weapons | 10% | 13% | 26% | 46% | 11% |
+| The same with one two-handed weapon | 20% | 13% | 16% | 56% | 11% |
+
+- **The first three are equal** within what the calculation can tell apart. The first one is taken because quarterstaffs are easier to get than six good glaives or six ghost touch weapons, and because it needs the fewest levels before the flurry works. With glaives, the ones to take are Axiomatic Holy Glaive +5, Death Pact, Aizerghaul, Disfigured Angel, Mutilated Angel and Zealous Might.
+- **Divine Grace decides the Gold Dragon:** without the saves she is ahead in about half of the runs, with them never.
+
+## What the search found, and what does not work
+
+| Idea | Verdict |
+|---|---|
+| **Tears of Blood** (sai, stun on every hit) | Would bring the Angel from 21% to 8%. **Cannot be had:** the item exists, but no vendor, chest, enemy, event or quest gives it |
+| **Rebound** (gnome hooked hammer, the same stun) | Not a monk weapon, so no flurry |
+| **Facesmasher** (warhammer, staggers on every hit) | Works on the Angel, not on the Liches |
+| **The Priceless Woe** (crystal on every hit) | Does not work: it sets Paralyzed, and Freedom of Movement blocks it |
+| Fervent Reflexes (Barbarian 1, Wisdom to initiative once more) | No barbarian can be lawful, so it costs the monk and the paladin |
+| Critical hits, sneak attacks, trips | Everybody in the field is immune, fortified or flying |
+| **Disruption weapons** against a Lich | [Tested, useless](duel-rules-and-mechanics.md#disruption-weapons-and-natural-1): Iron Will (Mythic) rolls 2 dice |
+| **Leading Strike** | [Tested on Fan Swarm](duel-rules-and-mechanics.md#feats-for-several-bodies): works only if some bodies do not have it, and clones copy it |
+| Sohei 20 (always a natural 20 for initiative) | Behind the mix against the Angel and the Wizard Lich, see above |
+| Throwing axes | Swarm Feast turns only melee attacks into touch attacks |
+| Bloodseeker as an undead Swarm | The form switches the weapons off |

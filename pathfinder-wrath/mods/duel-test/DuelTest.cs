@@ -136,7 +136,7 @@ namespace DuelTest {
         }
 
         // A series can be started without touching the game, so that the computer stays free for something else: write one word into order.txt in the
-        // mod's folder (prepare, trials, series, a, b, hunts, aioff, equip, walk, enter, talk, rest, ready, stop, or reload after a new build of the mod). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
+        // mod's folder (prepare, trials, series, a, b, hunts, aioff, regear, equip, walk, enter, talk, rest, ready, stop, or reload after a new build of the mod). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
         static float nextLook;
         static void LookForOrder() {
             if (Time.realtimeSinceStartup < nextLook) return;
@@ -157,7 +157,7 @@ namespace DuelTest {
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }
             if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
-            if (order == "ready") job = Duel.Ready(); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
+            if (order == "ready") job = Duel.Ready(); else if (order == "regear") job = Duel.AiOff(ReadConfig(), true); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
         }
 
@@ -199,8 +199,27 @@ namespace DuelTest {
         public static float Now => (float)Game.Instance.Player.GameTime.TotalSeconds;
         public static Vector3? Middle; public static float RunWithin;
         public static bool IsDuelist(UnitEntityData u) => Active && u != null && (Guests.Contains(u) || u == Host || HostTeam.Contains(u));
-        static bool Down(List<UnitEntityData> team) => team.All(u => !u.Descriptor.State.IsConscious);
-
+        static bool Down(List<UnitEntityData> team) => team.All(u => !u.Descriptor.State.IsConscious || !u.IsInGame);
+        // The main character decides, as in the game itself (owner's decision of 2026-12-27): a Swarm whose main body is dead has lost, clones or not,
+        // unless somebody raises it within 2 rounds, and no later than 3 seconds after the enemy's last death, when the game would end the combat.
+        const float RaiseWithin = 12f, AfterCombat = 3f;
+        static bool Several(List<UnitEntityData> team) => team.Count(u => !Animal(u)) > 1;
+        static bool Fallen(List<UnitEntityData> team, UnitEntityData main) => Down(team) || Several(team) && (main.Descriptor.State.IsDead || !main.IsInGame);
+        // Against several bodies everybody has one target at a time: the main body, whose death decides the duel. In its Last Stand it cannot die: with 1 HP left the
+        // nearest other body is the target. A heal counts beyond the Last Stand, so with more than 1 HP it is the target again at once, and for the last 6 seconds (one full attack) in any case:
+        // the next hit after the Last Stand kills. The same while nobody can aim at it. Without this the rules, which were written for one enemy, look for any body that fits: Fan Bow Dragon walked from one far body to the next
+        // and never came to her breath or her bow (seen on 2026-12-27).
+        public static UnitEntityData Focus(UnitEntityData owner) {
+            if (!Active || owner == null || !IsDuelist(owner)) return null;
+            bool mine = Guests.Contains(owner); var foes = mine ? HostTeam : Guests; var main = mine ? Host : Guest;
+            if (main == null || !Several(foes)) return null;
+            bool Open(UnitEntityData u) => u.IsInGame && !u.Descriptor.State.IsDead && !u.Descriptor.State.Features.IsUntargetable;
+            bool Guarded(UnitEntityData u) => u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect");
+            // Last Stand of the main body with nothing to gain: 1 HP left and more than one round to go
+            bool Wait(UnitEntityData u) => u.HPLeft <= 1 && u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect" && x.TimeLeft.TotalSeconds > 6);
+            var open = foes.Where(Open).OrderBy(u => u.DistanceTo(owner)).ToList();
+            return open.Contains(main) && !(Wait(main) && open.Any(u => u != main && !Animal(u) && !Guarded(u))) ? main : open.FirstOrDefault(u => !Animal(u) && !Guarded(u)) ?? open.FirstOrDefault(u => !Animal(u)) ?? open.FirstOrDefault();
+        }
         public static void End() {
             if (recorder != null) { EventBus.Unsubscribe(recorder); recorder = null; }
             Turns.Finish(); Active = Calm = false; Guests.Clear(); HostTeam.Clear(); Ruled.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
@@ -243,7 +262,9 @@ namespace DuelTest {
         // The game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs. Perfect Strike and Perfect Critical are on
         // from the moment a Sword Saint learns them: they empty the arcane pool in the first round, and Arcane Accuracy needs it.
         static void SwitchOff(UnitEntityData me) {
-            foreach (var a in me.ActivatableAbilities.RawFacts.Where(a => a.IsOn && (a.Blueprint.name.Contains("Rod") || a.Blueprint.name.StartsWith("SwordSaintPerfectStrike")))) { a.IsOn = false; Log("switched off: " + a.Name); }
+            // The clones of a Swarm That Walks learn the same features, so every body of the party is treated alike. A settings file of the buff mod may switch Perfect Critical on again.
+            foreach (var u in Game.Instance.Player.PartyAndPets.Concat(new[] { me }).Distinct())
+                foreach (var a in u.ActivatableAbilities.RawFacts.Where(a => a.IsOn && (a.Blueprint.name.Contains("Rod") || a.Blueprint.name.StartsWith("SwordSaintPerfectStrike")))) { a.IsOn = false; Log(u.CharacterName + ", switched off: " + a.Name); }
         }
         public static IEnumerator Prepare(Config c) {
             var buffs = AccessTools.TypeByName("BuffIt2TheLimit.GlobalBubbleBuffer"); var press = AccessTools.Method(buffs, "Execute"); var group = AccessTools.TypeByName("BuffIt2TheLimit.BuffGroup");
@@ -319,11 +340,13 @@ namespace DuelTest {
 
         // The game's own AI off for side A, as with the round button beside the portraits, and a new save: with it on the game orders weapon attacks between the spells of the rules
         // and runs the character into melee.
-        public static IEnumerator AiOff(Config c) {
+        // With gear: puts on what gear.json says as well (order "regear"), so that a ready save with other gear needs neither the screen nor the mouse.
+        public static IEnumerator AiOff(Config c, bool gear = false) {
             foreach (var x in Load(FindSave(c.A.Ready), c.A.UnitId)) yield return "AI off - loading";
             var me = Game.Instance.Player.MainCharacter.Value; bool was = me.IsAIEnabled; me.IsAIEnabled = false; Game.Instance.IsPaused = true;
             Log($"{me.CharacterName}: the game's own AI was {(was ? "on" : "off")}, now {(me.IsAIEnabled ? "on" : "off")}");
-            foreach (var x in SaveAs(c.A.Name + " READY AI off")) yield return "AI off - saving";
+            if (gear) { Gear.Equip(Path.Combine(Main.Entry.Path, "gear.json")); for (int i = 0; i < 90; i++) yield return "regear - waiting"; Recorder.State("regear", me); }
+            foreach (var x in SaveAs(c.A.Name + (gear ? " READY" : " READY AI off"))) yield return "AI off - saving";
             Log("=== AI off");
         }
 
@@ -368,19 +391,19 @@ namespace DuelTest {
             Game.Instance.IsPaused = true;
             Log($"host at {Host.Position}, orientation {Host.Orientation:F0}");
             List<Vector3> stance = null; Vector3? guestPlace = null;
-            var hisPets = Game.Instance.Player.PartyAndPets.Where(u => u != Host).ToList();
+            var hisPets = Game.Instance.Player.PartyAndPets.Where(u => u != Host).OrderBy(u => Animal(u) ? 1 : 0).ToList();
             HostTeam.Add(Host); if (hostPets) HostTeam.AddRange(hisPets);
             Middle = c.Arena == null ? (Vector3?)null : new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]); RunWithin = c.RunWithin;
             if (c.Arena != null) {
                 var middle = new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]);
                 var spot = ObstacleAnalyzer.GetNearestNode(middle + Vector3.forward * (c.DistanceMeters / 2f)).position; float looks = 180f;
                 if (spread) {                                          // the single fighter stands in the middle of the arena, whoever hosts: there is room for the half circle
-                    middle = ObstacleAnalyzer.GetNearestNode(middle).position; stance = HalfCircle(middle, c.DistanceMeters);
+                    middle = ObstacleAnalyzer.GetNearestNode(middle).position; stance = HalfCircle(middle);
                     spot = host.HalfCircle ? stance[0] : middle; guestPlace = host.HalfCircle ? middle : stance[0]; looks = Towards(spot, guestPlace.Value);
                 }
                 Host.Translocate(spot, looks);
                 for (int i = 0; i < hisPets.Count; i++) {
-                    var place = host.HalfCircle ? stance[(i + 1) % stance.Count] : ObstacleAnalyzer.GetNearestNode(spot + Vector3.right * 2f).position;
+                    var place = host.HalfCircle ? stance[(i + 1) % stance.Count] : Beside(spot, i);
                     if (hostPets) hisPets[i].Translocate(place, spread ? Towards(place, guestPlace.Value) : 180f); else hisPets[i].IsInGame = false;
                 }
                 Game.Instance.UI.GetCameraRig()?.ScrollTo(spread ? middle : spot);
@@ -409,7 +432,7 @@ namespace DuelTest {
             float t0 = Now; Recorder.T0 = t0;
             Game.Instance.IsPaused = false;
             int frames = Time.frameCount, behind = 0; float longest = 0;   // a slow or hidden game could change a fight, so the log says how it ran
-            float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, nextState = t0 + 6, pausedAt = -1; float nextJoin = 0; bool looked = false;
+            float began = Time.realtimeSinceStartup, hostDead = -1, guestDead = -1, hostOut = -1, guestOut = -1, nextState = t0 + 6, pausedAt = -1; float nextJoin = 0; bool looked = false, met = false, hostLate = false, guestLate = false, hostAsked = false, guestAsked = false;
             string result = null;
             while (result == null) {
                 yield return title + $" - {Now - t0:F0} s";
@@ -427,26 +450,33 @@ namespace DuelTest {
                         + $"guest sees host={Guest.HasLOS(Host)} knows={Guest.Group.Memory.Contains(Host)} combat={Guest.IsInCombat} awake={Guest.IsAwake} fog={Guest.IsInFogOfWar} "
                         + $"stealth={Guest.Descriptor.State.IsInStealth}/{Host.Descriptor.State.IsInStealth} peaceful={(bool)Game.Instance.LoadedAreaState.Settings.Peaceful}");
                 }
+                if (!met && Host.IsInCombat != Guest.IsInCombat) Log($"UNFAIR START: in combat after {t - t0:F1} s: host {Host.IsInCombat}, guest {Guest.IsInCombat}");
+                met |= Host.IsInCombat || Guest.IsInCombat || t - t0 > 1.5f;
                 if (c.Watch) Recorder.Watch();
                 // Somebody who comes back from death more than 15 m away: the game has ended the fight by then, and both would stand still. The fight goes on.
-                if (t - t0 > 8f && t >= nextJoin && !Down(HostTeam) && !Down(Guests)) {
+                if (t - t0 > 1.5f && t >= nextJoin && !Down(HostTeam) && !Down(Guests)) {
                     nextJoin = t + 1f; Host.Group.Memory.Add(Guest); Guest.Group.Memory.Add(Host);       // the game forgets an enemy out of sight and ends the fight
-                    foreach (var u in HostTeam.Concat(Guests)) if (!u.IsInCombat && u.Descriptor.State.IsConscious) { u.JoinCombat(true); Log($"{u.CharacterName} joins the fight again"); }
+                    if (t - t0 > 8f) foreach (var u in HostTeam.Concat(Guests)) if (!u.IsInCombat && u.Descriptor.State.IsConscious) { u.JoinCombat(true); Log($"{u.CharacterName} joins the fight again"); }
                 }
-                hostDead = Down(HostTeam) ? (hostDead < 0 ? t : hostDead) : -1;
-                guestDead = Down(Guests) ? (guestDead < 0 ? t : guestDead) : -1;
+                hostDead = Fallen(HostTeam, Host) ? (hostDead < 0 ? t : hostDead) : -1;
+                guestDead = Fallen(Guests, Guest) ? (guestDead < 0 ? t : guestDead) : -1;
                 if (t >= nextState) { nextState = t + 6; foreach (var u in HostTeam.Concat(Guests)) Recorder.State("round", u); }
-                bool h = hostDead >= 0 && t - hostDead >= c.DeadSeconds, g = guestDead >= 0 && t - guestDead >= c.DeadSeconds;
-                if (h && guestDead < 0) result = guest.Name;
-                else if (g && hostDead < 0) result = host.Name;
-                else if (h && g) result = "draw";
+                // The game ends the combat 3 seconds after the last enemy is down, not after their main character is: companions of a dead Lich still give the clones time to read the scroll.
+                hostOut = Down(HostTeam) ? (hostOut < 0 ? t : hostOut) : -1; guestOut = Down(Guests) ? (guestOut < 0 ? t : guestOut) : -1;
+                if (guestOut < 0) hostAsked = hostLate = false; else if (!hostAsked && t - guestOut >= AfterCombat) { hostAsked = true; hostLate = Several(HostTeam) && hostDead >= 0 && hostDead < guestOut; }
+                if (hostOut < 0) guestAsked = guestLate = false; else if (!guestAsked && t - hostOut >= AfterCombat) { guestAsked = true; guestLate = Several(Guests) && guestDead >= 0 && guestDead < hostOut; }
+                bool h = hostDead >= 0 && t - hostDead >= (Several(HostTeam) ? RaiseWithin : c.DeadSeconds), g = guestDead >= 0 && t - guestDead >= (Several(Guests) ? RaiseWithin : c.DeadSeconds);
+                if (h && guestDead < 0) result = guestLate ? host.Name : guest.Name;
+                else if (g && hostDead < 0) result = hostLate ? guest.Name : host.Name;
+                else if (h && g) result = !Several(HostTeam) && !Several(Guests) ? "draw" : hostDead < guestDead ? guest.Name : host.Name;
                 else if (t - t0 > c.MaxGameSeconds || Turns.On && Time.realtimeSinceStartup - began > c.MaxRealMinutes * 60) result = "time limit";
             }
             foreach (var u in HostTeam.Concat(Guests)) Recorder.State("end", u);
             Recorder.WriteSwings();
             score[result] = score.TryGetValue(result, out var k) ? k + 1 : 1;
-            float len = (hostDead >= 0 ? hostDead : guestDead >= 0 ? guestDead : Now) - t0;
-            string standing(List<UnitEntityData> team) => team.Count == 1 ? "" : $", {team.Count(u => u.Descriptor.State.IsConscious)} of {team.Count} standing";
+            float len = (result == host.Name && guestDead >= 0 ? guestDead : hostDead >= 0 ? hostDead : guestDead >= 0 ? guestDead : Now) - t0;
+            if (hostLate || guestLate) Log("the main body was still dead when the fight was over");
+            string standing(List<UnitEntityData> team) => team.Count == 1 ? "" : $", {team.Count(u => u.Descriptor.State.IsConscious)} of {team.Count} standing" + (Several(team) && team[0].Descriptor.State.IsDead ? " without the main body" : "");
             Log($"--- RESULT fight {n}: winner {result} after {len:F1} s (host {host.Name}{standing(HostTeam)}, guest {guest.Name}{standing(Guests)})");
             frames = Time.frameCount - frames;
             Log($"{frames / Mathf.Max(0.1f, Time.realtimeSinceStartup - began):F0} frames a second, the longest took {longest:F2} s; {100 * behind / Mathf.Max(1, frames)}% of them behind another window");
@@ -489,17 +519,22 @@ namespace DuelTest {
             Log($"open places ({looked} looked at): " + string.Join("; ", best.Select(b => $"({b.P.x:F1}, {b.P.y:F1}, {b.P.z:F1}) least {b.Least:F0} m, mean {b.Mean:F0} m")));
         }
 
+        // A party with companions stands around its main character: six places 2 m away, the next ones 4.5 m away.
+        static Vector3 Beside(Vector3 spot, int i) => ObstacleAnalyzer.GetNearestNode(spot + Quaternion.Euler(0, 90 + 60 * i, 0) * Vector3.forward * (i < 6 ? 2f : 4.5f)).position;
         static float Towards(Vector3 from, Vector3 to) => Quaternion.LookRotation(new Vector3(to.x - from.x, 0, to.z - from.z)).eulerAngles.y;
 
-        // Where the six bodies of a Swarm stand (swarm-sword-saint.md, "Where the bodies stand"): the main body at the start distance, the clones 14.5 m from the enemy,
+        // Where the six bodies of a Swarm stand (swarm-sword-saint.md, "Where the bodies stand"): all 14.5 m from the enemy, the main body at one end of the half circle,
         // which Swarm Feast's reach of 50 feet still covers, about 9 m between neighbors, all on their own side of the enemy. The half circle is turned to where the arena has most room.
-        static readonly float[] Angles = { -18, 18, -54, 54, -90, 90 };
-        static List<Vector3> HalfCircle(Vector3 enemy, float mainDistance) {
+        // A 7th place in the middle is for an animal companion, so that no two bodies share a spot.
+        // Everybody sees 11.7 m far (VisionRangeMeters). With all bodies farther away nobody opened the fight, and one side was hurt before it could act (2026-12-27): so one clone stands at 11 m.
+        static readonly float[] Angles = { 90, 54, 18, -18, -54, -90, 0 };
+        static bool Animal(UnitEntityData u) { var pet = u.Get<UnitPartPet>(); return pet != null && !pet.Type.ToString().Contains("Clone"); }
+        static List<Vector3> HalfCircle(Vector3 enemy) {
             List<Vector3> best = null; float least = float.MaxValue; int at = 0;
             for (int turn = 0; turn < 360; turn += 5) {
                 var places = new List<Vector3>(); float missing = 0;
                 for (int i = 0; i < Angles.Length; i++) {
-                    float want = i == 0 ? mainDistance : 14.5f; var dir = Quaternion.Euler(0, turn + Angles[i], 0) * Vector3.forward;
+                    float want = i == 2 ? 11f : 14.5f; var dir = Quaternion.Euler(0, turn + Angles[i], 0) * Vector3.forward;
                     var end = ObstacleAnalyzer.TraceAlongNavmesh(enemy, enemy + dir * want); float got = new Vector2(end.x - enemy.x, end.z - enemy.z).magnitude;
                     if (LineOfSightGeometry.Instance.HasObstacle(enemy + LineOfSightGeometry.EyeShift, end, 0f)) got = 0;
                     missing += Mathf.Max(0, want - got) * (i == 0 ? 5 : 1); places.Add(ObstacleAnalyzer.GetNearestNode(end).position);
@@ -582,7 +617,7 @@ namespace DuelTest {
                 foreach (var i in u.Inventory.Items.ToList()) i.ApplyPostLoadFixes();
             }
             int k = 0;
-            foreach (var u in units) {
+            foreach (var u in units.OrderBy(u => u != main && Animal(u) ? 1 : 0).ToList()) {
                 var at = front + (u == main ? Vector3.zero : Quaternion.Euler(0, Host.Orientation, 0) * Vector3.right * 2f * ++k);
                 if (stance != null && u != main) at = stance[k % stance.Count];
                 u.Position = ObstacleAnalyzer.GetNearestNode(at).position;
@@ -601,7 +636,7 @@ namespace DuelTest {
             // The Accord of Balance (+2 on all six scores): every character has it at home, but some saves do not hold it, because the game gives it again when they are loaded.
             // Such a guest came in without it, 20 HP and 3 initiative short (Fan Aeon, Fan Devil, Fan Azata, until 2026-12-27).
             var accord = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Classes.BlueprintFeature>(BlueprintGuid.Parse("4efeaad78afd422d981db536eeaefa73"));
-            if (accord != null && Host.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff") && !main.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff")) { main.AddFact(accord); Log($"{main.CharacterName}: Accord of Balance added, HP {main.Stats.HitPoints.ModifiedValue}, initiative {main.Stats.Initiative.ModifiedValue}"); }
+            if (accord != null && Host.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff")) foreach (var u in units.Where(u => !u.Buffs.RawFacts.Any(b => b.Blueprint.name == "PF2_DLC1_NeutralBuff")).ToList()) { u.AddFact(accord); Log($"{u.CharacterName}: Accord of Balance added, HP {u.Stats.HitPoints.ModifiedValue}, initiative {u.Stats.Initiative.ModifiedValue}"); }
             Guest = main;
             Log($"guest in: {main.CharacterName}, enemy={main.IsPlayersEnemy}, view={main.View != null}, items={main.Inventory.Items.Count}, "
                 + $"buffs={main.Buffs.RawFacts.Count}, spellbooks={main.Descriptor.Spellbooks.Count()}, time shift={shift}, pets={units.Count - 1}, distance={main.DistanceTo(Host):F1} m");
@@ -728,7 +763,8 @@ namespace DuelTest {
         }
         public static bool IsFoe(UnitEntityData u) => GuestSide ? u.Group.IsPlayerParty : u.IsPlayersEnemy;
 
-        public static ItemsCollection Bag(Player p) => GuestSide ? Owner.Inventory : p.Inventory;
+        // The potions and scrolls of a guest are in the bag of the main character. In the game the whole party uses one pack, so a clone or a pet without usable items of its own reaches into it.
+        public static ItemsCollection Bag(Player p) => !GuestSide ? p.Inventory : (Owner != Duel.Guest && !Owner.Inventory.Items.Any(i => i is ItemEntityUsable) ? Duel.Guest : Owner).Inventory;
 
         // Wrath Tactics takes nobody below 1 HP for a target, and stops the rules of such a character. Monsters die at 0 HP, but a duelist lies unconscious until
         // his Constitution below 0 is reached, and with Ferocity he even fights on for a round. So in a duel: whoever is not dead is still a target, and whoever is awake still follows his rules.
@@ -760,8 +796,27 @@ namespace DuelTest {
             findSpell = AccessTools.Method(T("Engine.ActionValidator"), "FindAbility");
             h.Patch(AccessTools.Method(T("Persistence.ConfigManager"), "Save"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NoSave)));
             h.Patch(AccessTools.Method(T("Engine.ActionValidator"), "TryGetFleeDestination"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(IntoTheOpen)));
+            foreach (var m in AccessTools.GetDeclaredMethods(T("Engine.TargetResolver")).Where(m => m.Name.StartsWith("GetEnemy") && m.Name != "GetEnemyMostEnemyNeighbors"))   // that one is for areas
+                h.Patch(m, postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusNearest)));
+            h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateEnemyPick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusPicked)));
+            h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateUnitProperty"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusOnly)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
+        }
+
+        // Against several bodies the rules see one target at a time (Duel.Focus). Rules that count enemies still count them all.
+        static string SubjectOf(object condition) => Traverse.Create(condition).Property("Subject").GetValue()?.ToString();
+        static void FocusNearest(UnitEntityData __0, ref UnitEntityData __result) { if (__result != null) __result = Duel.Focus(__0) ?? __result; }
+        // the nearest, the lowest AC, the lowest HP and so on: all of them mean the one target
+        static void FocusPicked(object __0, UnitEntityData __1, ref Func<UnitEntityData, float> __2, bool __3) {
+            var focus = Duel.Focus(__1); if (focus == null) return;
+            var other = __2; float first = __3 ? float.MaxValue : float.MinValue; __2 = u => u == focus ? first : other(u);
+        }
+        static bool FocusOnly(object __0, UnitEntityData __1, ref bool __result) {
+            var focus = Owner == null || __1 == null || !Duel.IsDuelist(__1) || Duel.Guests.Contains(__1) == Duel.Guests.Contains(Owner) ? null : Duel.Focus(Owner);
+            if (focus == null || focus == __1) return true;
+            var subject = SubjectOf(__0); if (subject == null || !subject.StartsWith("Enemy") || subject == "EnemyCount") return true;
+            __result = false; return false;
         }
 
         // "Move away" of Wrath Tactics takes the farthest of 9 straight lines and so ends in a corner of the map, where she stands and is shot. A player would not do that.
@@ -855,7 +910,26 @@ namespace DuelTest {
     }
 
     [HarmonyPatch(typeof(GameOverController), nameof(GameOverController.Tick))]
-    static class NoGameOver { static bool Prefix() => !Duel.Active; }
+    static class NoGameOver {
+        static readonly System.Reflection.MethodInfo reason = AccessTools.Method(typeof(GameOverController), "TryFindReasonToFail"); static bool lost;
+        // The duel goes on, but the log says when the game itself would count the host as defeated, and why.
+        static bool Prefix() {
+            if (!Duel.Active) { lost = false; return true; }
+            try {
+                var a = new object[] { null }; var now = (bool)reason.Invoke(null, a) && Duel.Host != null && !Duel.Host.Descriptor.State.IsConscious;      // the guest, a main character too, does not count
+                if (now != lost) { lost = now; Duel.Log(now ? $"GAME RULE: the host has lost, {a[0]} (counts after 2 rounds in combat)" : "GAME RULE: the host has not lost any more"); }
+            } catch (Exception e) { if (!lost) { lost = true; Duel.Log("GAME RULE: " + e.Message); } }
+            return false;
+        }
+    }
+
+    // Raise Dead and Resurrection ask for a companion of the player. In a duel the guest's side may raise its own dead as well.
+    [HarmonyPatch(typeof(Kingmaker.UnitLogic.Abilities.Components.TargetCheckers.AbilityTargetIsDeadCompanion), "IsTargetRestrictionPassed")]
+    static class GuestsRaiseTheirDead {
+        static void Postfix(UnitEntityData __0, Kingmaker.Utility.TargetWrapper __1, ref bool __result) {
+            var u = __1?.Unit; if (!__result && Duel.Active && u != null && Duel.Guests.Contains(__0) && Duel.Guests.Contains(u)) __result = u.Descriptor.State.IsDead;
+        }
+    }
 
     // Both characters have the game's own AI switched off (the rules play them), but the game forces it on for enemies.
     [HarmonyPatch(typeof(UnitEntityData), nameof(UnitEntityData.IsAIEnabled), MethodType.Getter)]
@@ -935,6 +1009,16 @@ namespace DuelTest {
             var context = ContextData<MechanicsContext.Data>.Current?.Context; var caster = context?.MaybeCaster; var unit = ContextData<MechanicsContext.Data>.Current?.CurrentTarget?.Unit;
             if (!Duel.Active || caster == null || unit == null || !Duel.IsDuelist(caster) || !Duel.IsDuelist(unit)) return;
             __result = Duel.Guests.Contains(caster) == Duel.Guests.Contains(unit);
+        }
+    }
+
+    // A Swarm eats whom it kills: the body leaves the game and the gear falls to the ground. The game spares the player's own characters.
+    // Both duelists are players' characters, so neither is eaten, and one who returns from death returns.
+    [HarmonyPatch(typeof(ContextActionDevourBySwarm), "RunAction")]
+    static class NoDuelistIsEaten {
+        static bool Prefix() {
+            var unit = ContextData<MechanicsContext.Data>.Current?.CurrentTarget?.Unit;
+            return !Duel.Active || unit == null || !Duel.IsDuelist(unit);
         }
     }
 

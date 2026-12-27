@@ -1,5 +1,7 @@
 # Which class for the Swarm-that-Walks duel build?
 
+**Newer answer, 2026-12-27: no single class. A mix of five, [Fan Swarm Five](swarm-five-classes.md), beats every class on this page,** the Diviner too (96% by calculation), and in the game the Lich who beat the Sword Saint. This page compares 20 levels of one class each and is kept as it was.
+
 **No, the Sword Saint is not the strongest class for the Swarm path in a solo duel. A Divination Wizard 20 beats it.** Against the current Sword Saint the margin is clear (every simulated duel). Against a Sword Saint with every improvement found here it is still clear with sensible timing (94 to 100%) and shrinks with poor timing: 58 to 83% in the first calculation, and 32% in the worst case with the numbers measured later in game ([rerun](#rerun-with-the-measured-numbers)). The Sword Saint stays the easiest strong Swarm build by a wide margin.
 
 **Built and tested on 2026-12-22:** the Diviner now exists in game as [Fan Diviner](swarm-diviner.md) and won the fight against the Vavakia group without losing a body. That was a fight against monsters. The duel results on this page stay paper results: read from the game files, then calculated. No duel between two Swarms has been played. The model decides more than the dice do, so read "100%" as "the model leaves the other side no way to win", not as certainty.

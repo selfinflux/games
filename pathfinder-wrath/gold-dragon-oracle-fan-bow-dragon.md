@@ -3,8 +3,9 @@
 The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built in game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). She breathes at undead and shoots at everybody else. This page has what differs from [Fan Dragon](gold-dragon-oracle-fan-dragon.md); the path, the breath and the rest of the play are described there, the calculation in the [guide](gold-dragon-wizard.md#the-bow-for-archers).
 
 - **She won all 8 trial duels in the game,** 2 each against [Fan Lich](undead-sorcerer-fan-lich.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Axe](legend-axe-thrower-fan-axe.md) ([what was seen](#test-results)). Fan Dragon with the breath alone lost all 20 duels against Fan Legend.
-- **Longer series of 20 duels each** were running when this page was written. Until they are in, the trials do not change the [ranking](duel-score-sheet.md).
-- **She is the answer to "one build against everybody":** ahead of every seat of the field and of every other built character ([table](duel-score-sheet.md#one-build-against-everybody)).
+- **20 of 20 against Fan Angel and 20 of 20 against Fan Lich** in the longer series, and 4 of 4 more against Fan Legend ([what was seen](#test-results)). She has 7.5 in the [ranking](duel-score-sheet.md#ranking-of-all-builds), 8.6 before [Fan Swarm Five](swarm-five-classes.md) came into the field.
+- **Not everybody loses to her.** Fan Aeon won both duels against her; Fan Demon, Fan Devil and Fan Azata took one each. By calculation Fan Swarm Five beats her in every run.
+- **She is the best build with a single body against everybody:** ahead of every other seat of the field and of the older characters ([table](duel-score-sheet.md#one-build-against-everybody)).
 - **She plays by herself,** like Fan Dragon: rules cast and shoot, two buttons put the buffs on.
 - **Not tried:** fights against monsters.
 
@@ -167,6 +168,20 @@ Trial duels on 2026-12-26 in the round arena, real time, nobody at the keys, all
 | Fan Axe | Fan Bow Dragon, twice | 25.6 s, 25.8 s | 1779 / 1638, 1755 / 1526 | 17.6 s, 23.2 s | 12.8 s, 13.3 s |
 | Fan Lich | Fan Bow Dragon, twice | 14.9 s, 21.0 s | 1607 / 375, 1946 / 515 | — | 2.9 s, 9.0 s |
 | Fan Angel | Fan Bow Dragon, twice | 96.1 s, 65.3 s | 3102 / 1479, 3225 / 1093 | — | 30.3 s, 9.6 s |
+
+**The longer series,** with the same settings:
+
+| Opponent | Duels won | Length |
+|---|---:|---|
+| Fan Angel | 20 of 20 | 54 to 108 s, mostly 65 to 100 s |
+| Fan Lich | 20 of 20 | 17 of them 15 s, the other three 26 to 27 s |
+| Fan Legend | 4 of 4 | 41 to 47 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 of 2 | 35 s each |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 1 of 2 | 23 s, lost one after 55 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 1 of 2 | 38 s, lost one after 46 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 of 2, one drawn | 37 and 45 s |
+
+What the first 8 trials showed:
 
 - **She never died in them,** so her second life was not needed once.
 - **Fan Axe came closest.** Both times she stood in Last Stand with 1 to 5 HP when he fell. In the first duel his axe silenced her for 17 seconds, which stops Heal and Dragon Storm but not the bow; in the second it never did.
