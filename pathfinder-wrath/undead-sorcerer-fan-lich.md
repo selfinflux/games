@@ -1,6 +1,6 @@
 # Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
 
-The second place of the [duel score sheet](duel-score-sheet.md) (first until 2026-12-25), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
+Place 4 of the [duel score sheet](duel-score-sheet.md) (first until 2026-12-25), built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
 - **Duels against [Fan Angel](angel-oracle-fan-angel.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
@@ -244,6 +244,8 @@ AC and saves were read again on 2026-12-25 with the [haramaki](#gear) on. Before
 20 of the main character's HP are the favored class bonus, which the first version of the guide had left out.
 
 ## Buffs
+
+**Added on 2026-12-27 for the [full buff set](duel-buffs.md),** all from scrolls and potions in the pack, read by the same two buttons. Normal Buffs: Vampiric Shadow Shield. The numbers with these buffs are in [the table](duel-buffs.md#what-it-brought).
 
 Groups of Buff It 2 The Limit. The two buttons are at the lower left.
 

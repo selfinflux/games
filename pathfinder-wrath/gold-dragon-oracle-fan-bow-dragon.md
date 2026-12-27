@@ -47,6 +47,8 @@ The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built
 
 ## Buffs
 
+**Added on 2026-12-27 for the [full buff set](duel-buffs.md),** all from scrolls and potions in the pack, read by the same two buttons. Important Buffs: Legendary Proportions (with 1 Dinosaur Bone), Fiery Body, Heroic Invocation, Blessing of Luck and Resolve, a Potion of Barkskin. Normal Buffs: Vampiric Shadow Shield. The numbers with these buffs are in [the table](duel-buffs.md#what-it-brought).
+
 | Button | Buffs |
 |---|---|
 | **Important** (long, press first) | Oracle book: Death Ward, True Seeing, Effortless Armor, Shield of Faith, Winds of Vengeance. Dragon book: Foresight, Heroism, Greater, Aid. Scroll of Echolocation. Switched on: Rapid Shot, Deadly Aim, Combat Expertise, Fighting Defensively |

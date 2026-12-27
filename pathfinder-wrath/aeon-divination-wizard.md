@@ -2,7 +2,7 @@
 
 An Elf Divination Wizard with the Aeon path kept as a separate spellbook. It shares the Lich's Forewarned initiative core and adds Zero State (a 30-foot burst dispel with +10 on every check), Greater Aeon's Bane (a second standard-action spell every 6 seconds, cast as a move-type action), swift-action Edicts, free-action gazes and Perfect Form. One natural level 1-20 progression: no dips, no retraining, no mods.
 
-In the [duel score sheet](duel-score-sheet.md) it is last of nine with 1.1, level with the [Azata](azata-paladin.md), who is ahead of it one on one. Zero State is still the best dispel in the field, but targeted spells come back from Razmir's Mask, and the areas that do land deal little damage ([matchups](#matchups)).
+In the [duel score sheet](duel-score-sheet.md) it is far down with 1.1 (the Aeon that was built throws axes: [Fan Aeon](aeon-axe-thrower-fan-aeon.md), 6.6), level with the [Azata](azata-paladin.md), who is ahead of it one on one. Zero State is still the best dispel in the field, but targeted spells come back from Razmir's Mask, and the areas that do land deal little damage ([matchups](#matchups)).
 
 Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Aeon.
 

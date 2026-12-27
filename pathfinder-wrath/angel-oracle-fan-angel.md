@@ -5,7 +5,7 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
 - **Duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
-- **Her score is 6.8** (7.1 until the [Gold Dragon](gold-dragon-oracle-fan-dragon.md) was measured in the game on 2026-12-25). The return after death counts in it by the owner's decision, although the game ends a fight she fights alone before she comes back ([below](#what-did-not-work-as-calculated)).
+- **Her score is 6.4 since 2026-12-27,** when [Fan Swarm Five](swarm-five-classes.md) came into the field. Before that it was 6.8 (7.1 until the [Gold Dragon](gold-dragon-oracle-fan-dragon.md) was measured in the game on 2026-12-25). The return after death counts in it by the owner's decision, although the game ends a fight she fights alone before she comes back ([below](#what-did-not-work-as-calculated)).
 - **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
 ## Which save to load
@@ -100,6 +100,8 @@ The order of spells for each opponent is in the [combat plan](angel-oracle.md#co
 The file is [mods/wrath-tactics-fan-angel.json](mods/wrath-tactics-fan-angel.json); how to put it back is on the [mods page](mod-setup.md#fan-angel).
 
 ## Buffs
+
+**Added on 2026-12-27 for the [full buff set](duel-buffs.md),** all from scrolls and potions in the pack, read by the same two buttons. Important Buffs: Legendary Proportions (with 1 Dinosaur Bone), Fiery Body, Foresight, Heroic Invocation, Echolocation, Blessing of Luck and Resolve, a Potion of Barkskin. Normal Buffs: Vampiric Shadow Shield, a Potion of Haste. The numbers with these buffs are in [the table](duel-buffs.md#what-it-brought).
 
 | Button | Buffs |
 |---|---|
@@ -233,5 +235,5 @@ As in the guide's [level](angel-oracle.md#level-by-level) and [mythic](angel-ora
 Exactly the [equipment table](angel-oracle.md#equipment) of the guide, added with ToyBox within the [caps](item-availability.md): Razmir's Mask, Wind Master Helmet, Heartstone of the Night Hag Queen, Cape of Morta, Living Fortress, Robe of Runes, Scorching Bracers, Embroidered Gloves, Flawless Belt of Physical Perfection +8, Boots of Outbreak, Ring of Guiding Star, Ring of Evasion.
 
 - **Weapons:** set 1 Night Flash; set 2 Destroyer of Planes and Dagger of the Betrayer; set 3 Axiomatic Bleed Heavy Crossbow +5, her answer to an Azata's or a Devil's [Song of Defiance](duel-rules-and-mechanics.md): when he fights on below 0 HP, take it in hand, shoot once, and go back to set 2. Until 2026-12-27 her automatic rules never did that, and [Fan Azata](azata-estoc-fan-azata.md) won the first 2 duels against her for that reason. In duels the 3 rules for it are in [rules-angel-lawful.json](mods/duel-test/rules-angel-lawful.json). In the normal game do it by hand, because Wrath Tactics does not see an enemy below 0 HP.
-- **Quick slots:** 2 Greater Quicken rods, 2 Grandmaster's Rods with 3 charges a day each, 1 Potion of Heal.
+- **Quick slots:** 2 Greater Quicken rods, 2 Grandmaster's Rods, since 2026-12-27 one with 3 charges a day and one with 6, 1 Potion of Heal.
 - **Pack:** 5 Potions of Heal, 10 Potions of Heroism, Greater.

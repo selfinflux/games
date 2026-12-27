@@ -9,6 +9,7 @@
 //        In Carrion Form it does nothing: the game switches the armor slot off.
 //        swarm=half is the default: how the six bodies of a Swarm stand. They reach 50 feet, so they fight from a half circle about 48 feet away
 //        from the target, some 30 feet apart. swarm=full is a whole circle (48 feet apart), swarm=together all bodies next to each other.
+//        five puts Fan Swarm Five (swarm-five-classes.md) into the seat of the Swarm instead of the Sword Saint; design=... gives other numbers for it.
 //        guests prints the guests against the whole field instead of the table: three Demons (DemonOracle, DemonWizard, DemonArcher), the same Oracle on two more paths (AeonOracle, AzataOracle), a Gold Dragon with an axe (DragonSaint), a Demon and an Aeon with two axes (DemonAxe, AeonAxe), eighteen Legends (LegendOracleSharpshooter, LegendOraclePaladin, LegendOracleRanger, LegendOracleFighter, LegendFlamewardenFighter, LegendHuntsmasterFighter, LegendHuntsmasterSaint, LegendAxeSaint, LegendAxeSohei, LegendAxeFive, LegendRangerFighter, LegendOracleSaint, 
 //        Weapon users on other paths, built and measured in the game: DemonAxe, AeonAxe, DevilAxe (two throwing axes), AzataSongHand (one estoc in both hands with the Song of Defiance). Not built: AzataAxe,
 //        AzataSongAxe, AzataSongVorpal, DevilAeonAxe, TrickAxeInt, TrickAxeDex. Example: only=DevilAxe, or only=DevilAxe vs=LegendAxeSaint against another guest.
@@ -30,7 +31,9 @@
 //                             nullification     Magic Nullification against every caster, not only against the Angel
 //                             no-nullification  never used
 //                             rods-blocked      Magic Nullification also stops spells under the Grandmaster's Rod
-//                             main-only         the duel ends when the main character is down, clones or not
+//                             clones-count      a side has lost only when everybody is down, as this clock counted until 2026-12-27. Now the main character decides, as in the game itself
+//                             no-raise          no clone reads a Scroll of Resurrection when the main body is dead
+//                             late-raise        the scroll works 4 seconds later
 //                             one-spell         the Diviner Swarm casts 1 plain spell a body a round: no rods, no free spell
 //                             sunburst          every body of the Diviner Swarm has 5 Sunbursts prepared, for the undead
 //         about the Liches    no-restore        Restore Undead does not work
@@ -90,9 +93,13 @@
 const args = process.argv.slice(2);
 const RUNS = +(args.find(a => /^\d+$/.test(a)) || 1000);
 const ONLY = (args.find(a => a.startsWith('only=')) || '').slice(5);
-const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor|swarm|dragon)=/.test(a)));
+const CHECK = new Set(args.filter(a => !/^\d+$/.test(a) && !/^(only|armor|swarm|dragon|design)=/.test(a)));
 const option = (name, otherwise) => +((args.find(a => a.startsWith(name + '=')) || '=' + otherwise).split('=')[1]);
+const WALK = option('walk', 1.2); // seconds an Oracle or a Demon needs to bring the next body of a Swarm into her bursts
 const ARMOR = new Set((args.find(a => a.startsWith('armor=')) || 'armor=Angel,Dragon,Carrion').slice(6).split(','));
+const DISRUPT = Object.fromEntries((process.argv.find(a => a.startsWith('disrupt=')) || 'disrupt=').slice(8).split(',').filter(Boolean).map(x => x.split(':')).map(([k, v]) => [k, +v]));
+const FIVE = '7,7,92,88,70,68,1,455,0,18,1,1'; // Fan Swarm Five as measured: attacks (main body, clone), damage a hit (the same), initiative (main, clone), share of ghost touch, HP, stun chance, points on all saves, evasion, Lawful Good
+const DESIGN = (args.includes('five') ? FIVE : (args.find(a => a.startsWith('design=')) || '').slice(7)).split(',').map(Number);const NEW = DESIGN.length > 3;
 const STANCE = (args.find(a => a.startsWith('swarm=')) || 'swarm=half').slice(6);
 const [HEAVY, TIMES] = (args.find(a => a.startsWith('weapon=')) || 'weapon=:1').slice(7).split(':');
 const SPREAD = 0.3; // HP and damage of each side vary by 30% up and down
@@ -111,7 +118,7 @@ const spread = () => between(1 - SPREAD, 1 + SPREAD);
 // sv: Fortitude, Reflex, Will. drW and drO: damage reduction against the +5 weapons of a player and against summons and auras.
 // gm: spells a day through Grandmaster's Rods (maximized, empowered, ignore immunity to spells). rods: quickened spells.
 // concentration: bonus and spell level of the standard cast; damage during its 2 seconds can stop it.
-const GM = CHECK.has('one-rod') ? 3 : 6, QUICK = CHECK.has('one-rod') ? 3 : 6, SUMMON = CHECK.has('half-summons') ? 0.5 : 1;
+const GM = CHECK.has('one-rod') ? 3 : 9 /* the rod of Finnean's lab has 3 charges, the one of Threshold 6 */, QUICK = CHECK.has('one-rod') ? 3 : 6, SUMMON = CHECK.has('half-summons') ? 0.5 : 1;
 const RUNES = CHECK.has('runes-hit') ? 1 : CHECK.has('runes-miss') ? 0 : 0.5;
 const HEIGHTEN = !CHECK.has('no-heighten');
 const ONE = CHECK.has('one-spell'), PLAIN = CHECK.has('plain-feasts'), LAWFUL = !CHECK.has('no-lawful-weapons');
@@ -355,6 +362,18 @@ function save(u, kind, dc, t) {
 
 // Death. The Enlightened Philosopher comes back once with all HP and without her spell effects: 1 round dead, 1 more round untargetable and unable to act
 function die(u, t) {
+  // A clone raises the dead main body: its standard action, at once with the rules of Wrath Tactics (0 to 0.5 seconds in the game), as soon as somebody has it. It has to be over 3 seconds after the enemy's end, or the game ends the combat first.
+  if (u.main && SWARMS.includes(u.build) && !u.rebirth && !CHECK.has('no-raise') && !CHECK.has('clones-count') && (u.scrolls ??= 20) > 0) {
+    const reader = u.side.bodies.filter(b => b !== u && !b.dead && !b.pet && !(b.inPit > t)).sort((p, q) => (p.standard || 0) - (q.standard || 0))[0];
+    if (reader) {
+      const at = Math.max(t + 0.3, reader.standard || 0) + 0.5 + (CHECK.has('late-raise') ? 4 : 0);
+      if (at - t <= 12) {
+        reader.standard = at + 4; if (reader.queue) reader.queue.length = 0; u.scrolls--; u.raise = { at, reader, from: t };
+        Object.assign(u, { away: true, guardEnds: at + 6, hp: 1, temp: 0, cast: 0, noNegative: false, displaced: false, images: 0 }); if (u.queue) u.queue.length = 0;
+        return;
+      }
+    }
+  }
   if (!u.rebirth) { u.dead = true; return; }
   // Oracle or Flamewarden: every buff is gone, so is the cooldown of Dragon Pride, because no buff can be put on a dead character
   if (u.build === 'Dragon') { Object.assign(u, { rebirth: false, away: true, guardEnds: t + 12, hp: 1, temp: 0, cast: 0, pride: 0, prideAt: 0, stormBlessing: 0, might: 0, images: 0, burning: 0, ac: u.ac - (u.bow ? 13 : 9), echo: false, second: true }); for (const k in u.sv) u.sv[k] -= u.buffSaves || 0; return; }
@@ -416,7 +435,7 @@ function hurt(u, amount, how, t) {
   if (u.dead || u.away || amount <= 0 || u.inPit > t) return 0;
   if (how.living && u.undead) return 0;
   if (how.type === 'physical') {
-    if (u.edict > t || (how.weapon && u.swarm)) return 0;
+    if (u.edict > t || (how.weapon && u.swarm && !how.clasp)) return 0;
     if (u.incorporeal) { if (!how.weapon || how.summon) return 0; amount /= 2; }
     if (how.weapon && u.halfWeapon) amount /= 2;
     amount -= how.ignoresDR ? 0 : how.weapon ? u.drW || 0 : u.drO || 0;
@@ -452,7 +471,8 @@ function side(build) {
     for (const s in main.sv) main.sv[s] += saves;
   }
   const bodies = [main];
-  if (build === 'Swarm') {
+  if (build === 'Swarm' && NEW) { Object.assign(main, { init: DESIGN[4] + d20(), attacks: DESIGN[0], damage: DESIGN[2], ghost: DESIGN[6], hp: DESIGN[7] + 15 }); if (DESIGN[11]) main.evil = false; if (DESIGN[9]) for (const k of 'FRW') main.sv[k] += DESIGN[9]; if (DESIGN[10]) { main.evasion = true; main.improved = DESIGN[10] > 1; } for (let i = 0; i < 5; i++) bodies.push({ build, init: DESIGN[5] + d20(), hp: DESIGN[7], heal: 20, swarm: true, evil: !DESIGN[11], areaTaken: 1.5, noNegative: main.noNegative, sv: { F: 38 + (DESIGN[9] || 0), R: 36 + (DESIGN[9] || 0), W: 30 + (DESIGN[9] || 0) }, evasion: DESIGN[10] ? true : i === 0, improved: DESIGN[10] > 1, attacks: DESIGN[1], damage: DESIGN[3], ghost: DESIGN[6], stuns: i < (DESIGN[12] || 2) ? DESIGN[8] : 0, ac: 52, trueSeeing: true }); }
+  else if (build === 'Swarm') {
     for (const [init, attacks, damage, F, R, W, evasion, ac, noFire] of CLONES) bodies.push({ build, init, hp: CHECK.has('small-kit') ? 368 : 415, heal: 20, swarm: true, evil: true, areaTaken: 1.5, noNegative: main.noNegative, sv: { F, R, W }, evasion, attacks, damage, ac, noFire, trueSeeing: true });
   }
   if (build === 'Diviner') for (const row of DIVINERS.slice(1)) bodies.push({ build, ...diviner(row) });
@@ -465,7 +485,12 @@ function side(build) {
   return { build, main, bodies, power: spread() * (GUESTS[build] ? MORE : 1), kiting: rnd() * (main.fortress ? 2 / 3 : 1) }; // heavy armor: speed 20 instead of 30
 }
 
-const down = s => (CHECK.has('main-only') ? s.main.dead : s.bodies.every(b => b.dead));
+const down = s => {
+  if (CHECK.has('clones-count')) return s.bodies.every(b => b.dead);
+  const m = s.main;
+  if (m.raise) { if (NOW >= m.raise.at) m.raise = null; else if (m.raise.reader.dead) { m.raise = null; m.away = false; m.dead = true; } } // whoever read the scroll has died; no second attempt is counted
+  return m.dead;
+};
 
 function duel(first, second) {
   const X = side(first), Y = side(second), order = [];
@@ -541,7 +566,7 @@ function duel(first, second) {
       if (deadly && !b.away) b.silenced = CHECK.has('silent-forever') && b.build === 'Dragon' ? 9999 : t + 6 * d3();
       if (b.nullified && !breath && !(gm && !CHECK.has('rods-blocked')) && !deadly) continue;
       const saved = kind && save(b, kind, dc, t) && (!me.main.cursed || save(b, kind, dc, t));
-      let damage = saved ? (b.evasion && kind === 'R' ? 0 : half) : full;
+      let damage = saved ? (b.evasion && kind === 'R' ? 0 : half) : b.improved && kind === 'R' ? half : full;
       if (wave) knockDown(b, 6);
       if (breath && !saved) b.burning = t + 6; // Scorching Breath. Holy like everything else under Perfect Mind, so an immunity to fire does not stop it
       if (breath && b.undead && damage > 0) damage *= save(b, 'F', dc, t) ? 1.5 : 2; // Disrupting Breath
@@ -601,17 +626,18 @@ function duel(first, second) {
       if (target.incorporeal) type = 'holy'; // ghost touch: full damage
     } else {
       hit = rnd() < 0.95;
-      damage = b.damage + ramp; force = 7; critChance = 0.13; critTimes = 7; lawful = LAWFUL && b === me.bodies[1];
+      damage = b.damage + ramp; force = NEW ? (b.main ? 0 : 0) : 7; critChance = NEW ? 0.3 : 0.13; critTimes = NEW ? 3 : 7; if (b.ghost && target.incorporeal && rnd() < b.ghost) type = 'holy'; if (b.stuns && ANGELS.includes(foe.build) && rnd() < b.stuns) { target.stunned = t + 6; } lawful = LAWFUL && b === me.bodies[1];
     }
     if (b.baneOfSpirit > t) type = 'force';
     if (!hit) return;
+    if (target.undead && DISRUPT[me.build] > me.bodies.indexOf(b) && rnd() < 0.05 * (target.rollTwice ? 0.06 : 1)) { target.disrupted = t; die(target, t); return; }
     if (silences) { const x = target.side.main || target; x.silenced = Math.max(x.silenced || 0, t + 6 * (1 + Math.floor(rnd() * 4))); } // a natural 1 against Fortitude DC 14: no casting for 1d4 rounds
     damage *= me.power * between(0.9, 1.1);
     const noCritical = target.noCritical || (target.incorporeal && type === 'physical');
     if (!noCritical && rnd() < critChance * (1 - (target.fortification || 0))) damage *= critTimes;
     if (bracers) force += between(10, 23);
     if (me.build === HEAVY) { damage *= +TIMES; force *= +TIMES; }
-    hurt(target, damage, { type, weapon: true, lawful, ignoresDR: bracers }, t);
+    hurt(target, damage, { type, weapon: true, lawful, ignoresDR: bracers, clasp: CHECK.has('clasp') && me.build === 'Swarm' }, t);
     if (force) hurt(target, force, { type: 'force', weapon: true }, t);
   }
   const fullAttack = (b, attacks) => { b.standard = t + 6; for (let i = 1; i <= attacks; i++) b.queue.push([t + i * 6 / attacks, i]); b.round++; };
@@ -916,6 +942,8 @@ function duel(first, second) {
     DemonOracle(b) {
       const me = b.side, foe = me.foe, x = focus(foe);
       decree(b);
+      // Stormbolts and Abyssal Storm are bursts of 30 and 40 feet around her, and the bodies of the Swarm stand 48 feet away: she has to walk to each new target first
+      if (WALK && SWARMS.includes(foe.build)) { if (b.lastX !== x) { b.lastX = x; b.walkEnds = t + WALK; b.cast = 0; } if (t < b.walkEnds) return; }
       if (b.silenced > t) { b.cast = 0; drink(b); return; }
       const strongest = rod => {
         const gm = rod && b.gm > 0;
@@ -1146,11 +1174,12 @@ function duel(first, second) {
       if (b.burning && t >= b.burning && !b.dead) { hurt(b, 268 * b.side.foe.power, { type: 'holy' }, t); b.burning = save(b, 'R', b.side.foe.main.breathDC || 58, t) ? 0 : t + 6; }
       if (t < b.start || b.inPit > t || b.away || b.prone > t) { b.queue.length = 0; continue; }
       if (b.queue.length && b.queue[0][0] <= t) strike(b, b.queue.shift()[1]);
-      (b.pet ? petAct : act[b.build])(b);
+      if (!(b.stunned > t)) (b.pet ? petAct : act[b.build])(b);
     }
     for (const n of supernovas) if (t >= n.next) { n.next += 6; for (const x of n.me.foe.bodies) if (!x.dead && n.stays(x)) hurt(x, n.damage * n.me.power, { type: 'divine', area: true }, t); }
     for (const d of domains) if (t >= d.next) { d.next += 6; for (const x of d.me.foe.bodies) if (!x.dead && (d.first || x.build === 'Trickster' || rnd() < 0.4)) { if (rnd() < (TRIPPED[x.build] || 0.9)) knockDown(x, 4); hurt(x, 27 * d.me.power, { type: 'physical', area: true }, t); } d.first = false; }
     for (const s of [X, Y]) if (!downAt.has(s) && down(s)) downAt.set(s, t);
+    for (const [s, foe] of [[X, Y], [Y, X]]) if (!downAt.has(s) && downAt.has(foe) && s.main.raise && s.main.raise.from < downAt.get(foe) && s.main.raise.at > downAt.get(foe) + 3) downAt.set(s, downAt.get(foe) - 0.1); // too late
   }
   return [downAt.get(X) || 999, downAt.get(Y) || 999];
 }

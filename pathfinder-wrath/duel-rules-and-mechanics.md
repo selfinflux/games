@@ -2,10 +2,11 @@
 
 The rules every solo duel build in this folder follows, and the game mechanics the builds share. The build pages link here instead of repeating them:
 
-- [Oracle / Gold Dragon](gold-dragon-wizard.md), first place, and [the character](gold-dragon-oracle-fan-dragon.md)
-- [Undead Sorcerer / Lich](undead-sorcerer-lich.md), second place with the same score, and [the character](undead-sorcerer-fan-lich.md)
-- [Oracle / Angel](angel-oracle.md), third place, and [her character in the test game](angel-oracle-fan-angel.md)
-- [Divination Wizard / Lich](lich-divination-wizard.md), fourth place
+- [Five classes / Swarm](swarm-five-classes.md), first place: the character Fan Swarm Five
+- [Oracle / Gold Dragon](gold-dragon-wizard.md), and the characters [with the breath](gold-dragon-oracle-fan-dragon.md) and [with a bow](gold-dragon-oracle-fan-bow-dragon.md)
+- [Undead Sorcerer / Lich](undead-sorcerer-lich.md) and [the character](undead-sorcerer-fan-lich.md)
+- [Oracle / Angel](angel-oracle.md) and [her character in the test game](angel-oracle-fan-angel.md)
+- [Divination Wizard / Lich](lich-divination-wizard.md)
 - [INT Sword Saint / Swarm](swarm-sword-saint.md) and [Divination Wizard / Swarm](swarm-diviner.md), scored for comparison
 - [Paladin / Azata](azata-paladin.md)
 - [Divination Wizard / Aeon](aeon-divination-wizard.md)
@@ -363,7 +364,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
-6. Magic Nullification: by the code it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)).
+6. Magic Nullification (tested on 2026-12-27 against Feast of Blood and Storm of Justice, the rest by the code): it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)).
 7. ~~Regeneration together with Ferocity below 0 HP.~~ **Seen in the game on 2026-12-26:** [Fan Devil](devil-axe-thrower-fan-devil.md#the-song-of-defiance) fought on at −340, −994 and −2117 HP ([when a unit dies](#when-a-unit-dies)).
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.

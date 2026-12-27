@@ -271,6 +271,8 @@ In fights 4 and 5 he cast four Feasts within 4 seconds of game time: 456 + 456 +
 
 ## Buff It 2 The Limit
 
+What the buttons cast for a duel is listed in [the full buff set](duel-buffs.md).
+
 It casts a whole list of buffs with one click. The three buttons are at the lower left: Normal, Important (star) and Quick (clock); the fourth opens the menu. In the settings files Normal is called `Long`.
 
 | Setting | Value | Why |

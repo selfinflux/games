@@ -10,52 +10,60 @@ A score answers one question: of the 7 duels against the other builds, how many 
 
 ### Ranking of all builds
 
-One list for everything that was scored, Legends and Demons too, as the owner asked on 2026-12-26. Equal scores share a place, except the first two: the Gold Dragon beats the Lich one on one.
+One list for everything that was scored, Legends and Demons too, as the owner asked on 2026-12-26. Equal scores share a place. **Since 2026-12-27 [Fan Swarm Five](swarm-five-classes.md) holds the Swarm's seat in the field,** because he is far stronger than the Sword Saint who had it. Everybody else now has one harder opponent, so many scores fell; the next column has the old value.
 
-| Place | Build | **Score** | Seen in the game, wins first |
-|---:|---|---:|---|
-| 1 | [Gold Dragon Oracle](gold-dragon-wizard.md) | **8.2** | 20:0 against the Sorcerer Lich, 19:1 against the Trickster, 0:20 against Legend Paladin / Oracle |
-| 2 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | **8.2** | 19:1 against the Angel, 0:20 against the Gold Dragon. Trials: 6:0 against the Swarm, 6:0 against Legend Paladin / Oracle, 8:12 against Fan Axe |
-| 3 | [Gold Dragon: Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2](gold-dragon-axe-thrower.md), Throwing Axe of Silence | **7.8** | calculated, not built |
-| 4 | Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer | **7.5** | calculated, not built |
-| 5 | Legend: Ranger 20 / Oracle 20, archer | **7.2** | calculated, not built |
-| 5 | [Legend: Sword Saint 19 / Mutation Warrior 15 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2](legend-axe-thrower-five-classes.md), Throwing Axe of Silence | **7.2** | calculated, not built |
-| 7 | [Angel Oracle](angel-oracle.md) | **6.8** | 1:19 against the Sorcerer Lich |
-| 8 | [Divination Wizard / Lich](lich-divination-wizard.md) | **6.4** | calculated |
-| 9 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence | **6.3** | calculated, not built |
-| 9 | [Legend: Paladin 20 / Oracle 20, archer](legend-archer-fan-legend.md) (Fan Legend) | **6.3** | 20:0 against the Gold Dragon. Trial: 0:6 against the Sorcerer Lich |
-| 9 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | **6.3** | calculated, not built |
-| 12 | [Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence](legend-axe-thrower-fan-axe.md) (Fan Axe) | **5.9** | Trials: 12:8 against the Sorcerer Lich |
-| 13 | [Swarm Sword Saint](swarm-sword-saint.md) | **5.7** | Trial: 0:6 against the Sorcerer Lich |
-| 14 | Legend: Sword Saint 20 / Oracle 20 | **5.3** | calculated, not built |
-| 14 | Demon: Oracle 20 | **5.3** | calculated, not built |
-| 16 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | calculated, not built |
-| 16 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer | **4.7** | calculated, not built |
-| 18 | [Swarm Diviner](swarm-diviner.md) | **4.6** | calculated |
-| 19 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | **4.4** | calculated, not built |
-| 19 | Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer | **4.4** | calculated, not built |
-| 21 | Legend: Ranger 20 / Fighter 20, archer | **4.1** | calculated, not built |
-| 22 | Legend: Sword Saint 20 / Paladin 20 | **3.8** | calculated, not built |
-| 22 | Legend: Bloodseeker / Cleric 20 | **3.8** | calculated, not built |
-| 22 | Demon: Divination Wizard 20 | **3.8** | calculated, not built |
-| 22 | Demon: Paladin 20, archer | **3.8** | calculated, not built |
-| 26 | Legend: Ranger 20 / Paladin 20, archer | **3.4** | calculated, not built |
-| 27 | [Trickster Sword Saint](trickster-sword-saint.md) | **2.5** | 1:19 against the Gold Dragon. Trials: 0:14 against the Angel, 0:8 against the Sorcerer Lich |
-| 27 | Azata: Oracle 20 | **2.5** | calculated, not built |
-| 27 | Aeon: Oracle 20 | **2.5** | calculated, not built |
-| 30 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker | **2.2** | calculated, not built |
-| 30 | Aeon: Kinetic Sharpshooter 20 | **2.2** | calculated, not built |
-| 32 | Legend: Cleric 20 and 20 levels that raise the same book | **1.6** | calculated, not built |
-| 33 | [Undying Azata](azata-paladin.md) (Paladin) | **1.1** | calculated |
-| 33 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | calculated |
+| Place | Build | **Score** | With the Sword Saint Swarm in the field | Seen in the game, wins first |
+|---:|---|---:|---:|---|
+| 1 | [Swarm of five classes](swarm-five-classes.md): Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs (Fan Swarm Five) | **8.6** | — | Lich 1:0, Angel 2:0, Dragon 2:0, Bow Dragon 2:0, Legend 2:0, Axe 2:0, Devil 2:0, Swarm 2:0 |
+| 2 | [Gold Dragon: Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2](gold-dragon-axe-thrower.md), Throwing Axe of Silence | **7.8** | 7.8 | calculated, not built |
+| 2 | Legend: Fighter (Mutation Warrior) 20 / Oracle 20, archer | **7.8** | 7.5 | calculated, not built |
+| 4 | [Gold Dragon Oracle with a bow](gold-dragon-oracle-fan-bow-dragon.md) (Fan Bow Dragon) | **7.5** | 8.6 | Swarm Five 0:2, Lich 22:0, Angel 22:0, Aeon 0:2, Devil 1:1, Demon 1:1, Azata 0:1 (1 drawn), Legend 6:0, Axe 2:0 |
+| 4 | [Undead Sorcerer / Lich](undead-sorcerer-lich.md) | **7.5** | 8.2 | 19:1 against the Angel, 0:20 against the Gold Dragon. Trials: 6:0 against the Swarm, 6:0 against Legend Paladin / Oracle, 8:12 against Fan Axe |
+| 4 | Legend: Ranger 20 / Oracle 20, archer | **7.5** | 7.2 | calculated, not built |
+| 7 | [Legend: Sword Saint 19 / Mutation Warrior 15 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2](legend-axe-thrower-five-classes.md), Throwing Axe of Silence | **7.2** | 7.2 | calculated, not built |
+| 8 | [Gold Dragon Oracle](gold-dragon-wizard.md) | **7.1** | 8.2 | 20:0 against the Sorcerer Lich, 19:1 against the Trickster, 0:20 against Legend Paladin / Oracle |
+| 9 | [Aeon: Fighter (Mutation Warrior) 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2](aeon-axe-thrower-fan-aeon.md), Throwing Axe of Silence (Fan Aeon) | **6.6** | 6.6 | Lich 3:3, Angel 2:0, Bow Dragon 2:0, Devil 2:0 |
+| 10 | [Angel Oracle](angel-oracle.md) | **6.4** | 6.8 | 1:19 against the Sorcerer Lich |
+| 11 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Monk (Sohei) 20, Throwing Axe of Silence | **6.3** | 6.3 | calculated, not built |
+| 11 | [Legend: Paladin 20 / Oracle 20, archer](legend-archer-fan-legend.md) (Fan Legend) | **6.3** | 6.3 | 20:0 against the Gold Dragon. Trial: 0:6 against the Sorcerer Lich |
+| 11 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | **6.3** | 6.3 | calculated, not built |
+| 14 | [Legend: Sword Saint 20 / Inquisitor (Sacred Huntsmaster) 20, Throwing Axe of Silence](legend-axe-thrower-fan-axe.md) (Fan Axe) | **5.9** | 5.9 | Trials: 12:8 against the Sorcerer Lich |
+| 15 | [Divination Wizard / Lich](lich-divination-wizard.md) | **5.7** | 6.4 | calculated |
+| 16 | [Demon: Fighter (Mutation Warrior) 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2](demon-axe-thrower-fan-demon.md), Throwing Axe of Silence (Fan Demon) | **5.6** | 5.6 | Lich 1:7, Angel 1:1, Bow Dragon 1:1, Devil 0:1 (1 drawn), Azata 0:2 |
+| 17 | [Swarm Sword Saint](swarm-sword-saint.md) | **5.4** | 5.7 | Trial: 0:6 against the Sorcerer Lich |
+| 18 | [Azata, then Devil: Fighter (Mutation Warrior) 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2](devil-axe-thrower-fan-devil.md), Throwing Axe of Silence (Fan Devil) | **5.3** | 5.3 | Swarm Five 0:2, Lich 10:0, Angel 10:5 (1 drawn), Dragon 6:0, Bow Dragon 1:1, Aeon 0:2, Demon 1:0 (1 drawn), Azata 2:0, Legend 0:2, Axe 1:1, Swarm 0:9 (1 drawn) |
+| 19 | Legend: Sword Saint 20 / Oracle 20 | **5.0** | 5.3 | calculated, not built |
+| 19 | Demon: Oracle 20 | **5.0** | 5.3 | calculated, not built |
+| 19 | [Swarm Diviner](swarm-diviner.md) | **5.0** | 4.6 | calculated |
+| 22 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | 4.7 | calculated, not built |
+| 22 | Legend: Inquisitor (Sacred Huntsmaster) 20 / Sword Saint 20, archer | **4.7** | 4.7 | calculated, not built |
+| 22 | Legend: Ranger (Flamewarden) 20 / Fighter (Mutation Warrior) 20, archer | **4.7** | 4.4 | calculated, not built |
+| 25 | Legend: Kinetic Sharpshooter 20 / Paladin 20 | **4.4** | 4.4 | calculated, not built |
+| 26 | Legend: Ranger 20 / Fighter 20, archer | **4.1** | 4.1 | calculated, not built |
+| 27 | Legend: Sword Saint 20 / Paladin 20 | **3.8** | 3.8 | calculated, not built |
+| 27 | Legend: Bloodseeker / Cleric 20 | **3.8** | 3.8 | calculated, not built |
+| 27 | Demon: Paladin 20, archer | **3.8** | 3.8 | calculated, not built |
+| 27 | [Azata: Fighter (Mutation Warrior) 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2](azata-estoc-fan-azata.md), estoc (Fan Azata) | **3.8** | 3.8 | Lich 0:16, Angel 3:1, Bow Dragon 1:0 (1 drawn), Devil 0:2, Demon 2:0 |
+| 31 | Demon: Divination Wizard 20 | **3.4** | 3.8 | calculated, not built |
+| 31 | Legend: Ranger 20 / Paladin 20, archer | **3.4** | 3.4 | calculated, not built |
+| 33 | [Trickster Sword Saint](trickster-sword-saint.md) | **2.5** | 2.5 | 1:19 against the Gold Dragon. Trials: 0:14 against the Angel, 0:8 against the Sorcerer Lich |
+| 34 | Legend: Undead-bloodline Sorcerer 20 / Bloodseeker | **2.2** | 2.2 | calculated, not built |
+| 34 | Aeon: Kinetic Sharpshooter 20 | **2.2** | 2.2 | calculated, not built |
+| 36 | Azata: Oracle 20 | **1.9** | 2.5 | calculated, not built |
+| 36 | Aeon: Oracle 20 | **1.9** | 2.5 | calculated, not built |
+| 38 | Legend: Cleric 20 and 20 levels that raise the same book | **1.6** | 1.6 | calculated, not built |
+| 39 | [Undying Azata](azata-paladin.md) (Paladin) | **1.1** | 1.1 | calculated |
+| 39 | [Aeon Wizard](aeon-divination-wizard.md) | **1.1** | 1.1 | calculated |
 
 - **The eight seats of the field** (the builds with their own column below) are scored against the 7 others, **everybody else against all 8.** Both scores are points ÷ duels × 10.
-- **A Swarm fights with six bodies, everybody else with one, or with one and a pet.** The clones belong to the path, like the pet of another build, and on that path the companions leave in the story. So they count in a duel of one player against one player. **But they do not replace her:** since 2026-12-27 she has lost when her main body is dead, as in the game itself on Unfair, unless a clone raises it within 12 seconds ([rule](duel-rules-and-mechanics.md#duel-rules)). Everybody aims at the main body first. **Six characters against six is another question,** neither calculated nor played: there a Swarm loses its advantage in numbers.
-- **Only a few numbers are measured.** Fan Legend and Fan Axe are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
+- **A Swarm fights with six bodies, everybody else with one, or with one and a pet.** The clones belong to the path, like the pet of another build, and on that path the companions leave in the story. So they count in a duel of one player against one player. **But they do not replace the main body:** since 2026-12-27 a Swarm has lost when the main body is dead, as in the game itself on Unfair, unless a clone raises it within 12 seconds ([rule](duel-rules-and-mechanics.md#duel-rules)). Everybody aims at the main body first. **Six characters against six** is not calculated, but was played on 2026-12-27: Fan Swarm Five won 4 of 4 fights against Fan Lich with five companions, in 15 to 18 seconds ([results](swarm-five-classes.md#tested-in-the-game)). The companions are dead within 12 to 24 seconds and do not make up for the numbers.
+- **Only a few numbers are measured.** All characters with a name (Fan …) are read in the game; the inputs of the other Legends and Demons are estimates at the upper end, so a finished character would rather score less.
 
 ### One build against everybody
 
-Asked by the owner on 2026-12-26: one build that can fight every other. **It is [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md),** the Gold Dragon Oracle with a bow, and she is already built. She is ahead of every seat of the field and of every other character that exists in the game. How often each candidate is ahead:
+Asked by the owner on 2026-12-26: one build that can fight every other. **Since 2026-12-27 it is [Fan Swarm Five](swarm-five-classes.md):** ahead of every seat of the field and of every other character in the game ([numbers](#fan-swarm-five-against-the-field)), Fan Bow Dragon included (100%).
+
+**Among the builds with a single body it is [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md),** the Gold Dragon Oracle with a bow. She is ahead of every other seat of the field; in the game Fan Aeon, Fan Azata, Fan Demon and Fan Devil took duels from her. How often each candidate is ahead:
 
 | Against | **Fan Bow Dragon** | The same, weaker numbers | [Gold Dragon with axes](gold-dragon-axe-thrower.md) | Legend: Oracle 20 / Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2, axes |
 |---|---:|---:|---:|---:|
@@ -71,13 +79,36 @@ Asked by the owner on 2026-12-26: one build that can fight every other. **It is 
 
 150 to 400 runs a pair, `node kill-clock.js 200 only=Dragon dragon=oracle-bow`, the Diviner against the axes 60 runs. Weaker: 50 HP, 5 on saves, AC and initiative, 3 to hit, 10 damage and 2 on the DCs less.
 
-- **In the game she has won 20 of 20 against Fan Angel;** the series against Fan Lich, Fan Legend and Fan Axe are running.
+- **In the game** Fan Bow Dragon has won 22 of 22 duels against Fan Angel and 22 of 22 against Fan Lich; the other results are in the ranking.
 - **What beats her was made to beat her, and none of it is built:** the Gold Dragon with axes (100%), the Legend with Oracle 20 / Sword Saint 9 in the table (99%), the [five-class Legend](legend-axe-thrower-five-classes.md) (95%), the Legend archer Mutation Warrior 20 / Oracle 20 (90%). The Legend Sohei is even (57%).
-- **No build calculated so far beats all others.** The weapon builds that beat her fail against a Swarm, which is immune to weapon damage. The Gold Dragon with axes can breathe or turn the axes into holy damage, but without a second life he dies in 19 seconds: 0% to 3% either way. A higher AC does not repair that, because the Swarm makes touch attacks: 12 points more on touch AC and 10 potions bring the Gold Dragon with axes to 48% against the Sword Saint and 0% against the Diviner.
+- **No build with a single body beats all others.** The weapon builds that beat her fail against a Swarm, which is immune to weapon damage. The Gold Dragon with axes can breathe or turn the axes into holy damage, but without a second life he dies in 19 seconds: 0% to 3% either way. A higher AC does not repair that, because the Swarm makes touch attacks: 12 points more on touch AC and 10 potions bring the Gold Dragon with axes to 48% against the Sword Saint and 0% against the Diviner.
 - **Two classes give a second life in the fight:** Oracle (Enlightened Philosopher) 20 and Ranger (Flamewarden) 20. The Flamewarden as a Gold Dragon with weapons has 6% against the Swarm and 10% against her.
 - **Stormbolts would help her a little.** Fortitude for half, so neither AC nor Evasion stops it. With 10 casts a Demon with axes falls from 98% to 18%, an Aeon from 68% to 8%, a Trickster from 100% to 83%; the Gold Dragon with axes stays at 100%, because Dragon Pride eats the casts. She does not know the spell, and it is not worth a new character.
 
+### Fan Swarm Five against the field
+
+Calculated on 2026-12-27 with the numbers measured in the game, 300 runs a pair, `node kill-clock.js 300 only=Lich-Swarm five`. The bodies stand in a half circle.
+
+| Opponent | He needs | The opponent needs | He is ahead | Check run | In the game | Points |
+|---|---:|---:|---:|---|---|---:|
+| Undead Sorcerer / Lich | 16/17/22 s | 19/30/never | **82%** | 69% (scroll 4 s later) | 1:0 (1 duels) | 0.75 |
+| Divination Wizard / Lich | 16/18/21 s | 18/36/never | **89%** | 49% (scroll 4 s later) | — | 0.75 |
+| Angel | 31/34/40 s | 31/57/never | **75%** | 30% (scroll 4 s later) | 2:0 (2 duels) | 0.5 |
+| Gold Dragon | 31/32/34 s | 293/521/never | **100%** | 95% (no scroll) | 2:0 (2 duels) | 1 |
+| Azata | 15/16/16 s | 52/87/158 s | **100%** | 100% (no scroll) | — | 1 |
+| Aeon | 15/16/17 s | 40/65/119 s | **100%** | 100% (no scroll) | — | 1 |
+| Trickster | 15/15/16 s | 24/30/35 s | **100%** | 100% (no scroll) | — | 1 |
+
+- **Sum 6 of 7 points, a score of 8.6.**
+- **How it is counted.** He has lost as soon as the main body is dead and nobody has read a Scroll of Resurrection in time ([rule](duel-rules-and-mechanics.md#duel-rules)); the enemy aims at the main body first. A rescue counts, like Last Stand and the Angel's return from death.
+- **What the others keep.** The two Liches 0.25 points each, the Angel 0.5, everybody else 0. Among the guests the Demon Oracle (caster) comes closest: ahead in 40% of the runs, 37% if the Swarm uses Magic Nullification. The Legend Mutation Warrior / Oracle has 32%.
+- **The two older Swarms** are counted by the same rule since 2026-12-27: the Sword Saint falls from 5.7 to 5.4, the Diviner rises from 4.6 to 5.0, because a clone can raise his main body.
+- **His weak spot is the ground.** Side by side the bodies lose to the Angel. In a half circle one spell reaches one or two of them.
+- **A dead opponent is not eaten here,** so an Angel or a Dragon returns from death ([why](duel-rules-and-mechanics.md#when-a-unit-dies)).
+
 ### The eight seats
+
+**This table still has the Sword Saint in the Swarm's seat,** as do the points below it and the sections after it. The ranking above has the new values.
 
 | Place | Build | Points in 7 duels | **Score** | If nobody brings a lawful weapon | With the Diviner Swarm in the field | With the undead Gold Dragon in the field |
 |---:|---|---:|---:|---:|---:|---:|
@@ -217,7 +248,7 @@ The shares are estimates from the distances, not measured in game. Share of the 
 
 - **It matters most against the Gold Dragon.** Her storms hit all six bodies if they stand side by side, and two or three in a half circle. The 28 swings a round use Dragon Pride up in about 5 seconds, but she comes back from death with a new one. Only the whole circle makes the duel close.
 - **It does not beat the Sorcerer.** One Feast with the rod deals 684 to a body with about 415 HP, so he needs no groups: 25 seconds instead of 19, while the Swarm needs 91. [In the game](#the-lich-against-the-two-swarms) each Feast hit a single body of the half circle, and he still won all 6 duels.
-- **Against the Angel it does not help.** Magic Nullification stops her Storms of Justice except the six under the Grandmaster's Rod, but not her Word spells, which are bursts around her. If it stopped the rods too, the Sword Saint would be ahead in 23% of the runs in a half circle and in 44% in a whole one.
+- **Against the Angel it does not help.** Magic Nullification stops her Storms of Justice except those under the Grandmaster's Rod (nine charges with [both rods](item-availability.md#metamagic-rods)), but not her Word spells, which are bursts around her. If it stopped the rods too, the Sword Saint would be ahead in 23% of the runs in a half circle and in 44% in a whole one.
 - **The bodies must be in place before contact.** If the clones attack 3 seconds late (`late-clones`), the Sword Saint is ahead of the Gold Dragon in 10% of the runs instead of 15%. Only one verdict changes with it: the win over the Trickster would be likely, not clear.
 - **One simplification favors the dragon:** Dragon Storm covers 40 feet around her, and the bodies stand about 48 feet away. The clock does not count the steps she has to take first.
 
@@ -539,10 +570,21 @@ Calculated on 2026-12-25, because the owner asked where the Demon and the Devil 
 | The same Oracle / Azata | 2% | 0% | 0% | 0% | 42% | 32% | 100% | 0% | 2.0 | **2.5** |
 | The same Oracle / Aeon | 1% | 0% | 0% | 0% | 71% | 14% | 100% | 20% | 2.0 | **2.5** |
 
-- **The Demon Oracle is the only one with a real chance against the Sorcerer Lich:** 30 against 35 seconds, and 58% in the check run. She lives on her second life; without it she has 0%. The Wizard Lich, the Angel and the Gold Dragon beat her in every run.
+**Built and measured in the game on 2026-12-26,** one set of classes on 4 paths, 200 runs a pair, `node kill-clock.js 200 only=AeonAxe` and so on. The Swarm in this table is the Sword Saint; against Fan Swarm Five all four have 0% to 1%:
+
+| Character | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster | Points | **Score** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md), two axes | 83% | 85% | 65% | 65% | 3% | 100% | 91% | 100% | 5.25 | **6.6** |
+| [Fan Demon](demon-axe-thrower-fan-demon.md), two axes | 73% | 61% | 54% | 84% | 0% | 100% | 77% | 72% | 4.5 | **5.6** |
+| [Fan Devil](devil-axe-thrower-fan-devil.md), two axes | 83% | 72% | 23% | 16% | 0% | 100% | 88% | 91% | 4.25 | **5.3** |
+| [Fan Azata](azata-estoc-fan-azata.md), one estoc | 0% | 6% | 16% | 1% | 0% | 100% | 63% | 99% | 3.0 | **3.8** |
+
+- **With the right weapon the path matters less than with spells.** All three axe throwers silence and hit, so all three can beat a Lich; none of the calculated Oracles on these paths beats both.
+- **The weak spot of all four is the Swarm:** weapon damage does nothing to it.
+- **The Demon Oracle is the only one of the first table with a real chance against the Sorcerer Lich:** 30 against 35 seconds, and 58% in the check run. She lives on her second life; without it she has 0%. The Wizard Lich, the Angel and the Gold Dragon beat her in every run.
 - **What a Demon brings:** Demonic Rage costs nothing and lasts the whole fight (+4 on attack, damage, caster level and DCs at MR10). Of the aspects, Coloxus gives one spell a round as a move action, Areshkagal a miss chance of 50% that True Seeing does not remove, Socothbenoth makes enemies roll every save twice and take the worse one, Incubus adds 3 to DCs and Nabasu 4 to saves.
 - **What holds a Demon back:** Abyssal Storm, the best area, stops at 20 dice, a Reflex save halves it, and the Brimorak's bonus does not apply, because the spell has no energy descriptor. The Angel's storms and the dragon's breath deal more.
-- **The Devil** is 3 levels at MR8 on top of an Azata or an Aeon. His best power is **Decree of Hell's Fires:** a swift action, supernatural, so no silence stops it, an area of 50 feet that is aimed at nobody, 20d10 without a save, half fire and half unholy, 10 times a day. Below 100 HP a target has to pass a Fortitude save or dies. The check `devil` counts it and lets the character keep everything else, which is more than the game gives:
+- **The Devil** (as a caster; the one that was built throws axes) is 3 levels at MR8 on top of an Azata or an Aeon. His best power is **Decree of Hell's Fires:** a swift action, supernatural, so no silence stops it, an area of 50 feet that is aimed at nobody, 20d10 without a save, half fire and half unholy, 10 times a day. Below 100 HP a target has to pass a Fortitude save or dies. The check `devil` counts it and lets the character keep everything else, which is more than the game gives:
 
 | With Decree of Hell's Fires | Sorcerer Lich | Wizard Lich | Angel | Gold Dragon | Swarm | Azata | Aeon | Trickster |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -551,9 +593,11 @@ Calculated on 2026-12-25, because the owner asked where the Demon and the Devil 
 | [Undying Azata](azata-paladin.md) / Devil | 0% | 1% | 0% | 0% | 0% | — | 70% | 0% |
 | [Aeon Wizard](aeon-divination-wizard.md) / Devil | 0% | 0% | 0% | 0% | 0% | 30% | — | 32% |
 
-- **So no Devil gets near the first four.** 110 damage a round, half of it fire, is a quarter of one Feast of Blood.
+- **So no Devil who lives on that decree gets near the first four.** 110 damage a round, half of it fire, is a quarter of one Feast of Blood. [Fan Devil](devil-axe-thrower-fan-devil.md) throws axes instead and won all 10 duels against Fan Lich.
 
 ### Can a weapon build reach the top?
+
+**Yes, since 2026-12-27: [Fan Swarm Five](swarm-five-classes.md) is one,** six bodies with 40 attacks a round and touch attacks from 50 feet. The rest of this section is older and explains what stopped the others.
 
 Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 5.7, and the best Legend has 6.9. Three things hold them back:
 

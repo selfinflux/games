@@ -4,7 +4,7 @@
 
 **Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
 
-**He won 2 of 2 duels in the game with the final gear and rules** ([results](#tested-in-the-game)), and he is first in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds).
+**He won 15 of 15 duels in the game with the final gear and rules** ([results](#tested-in-the-game)), and he is first in the [duel score sheet](duel-score-sheet.md#ranking-of-all-builds).
 
 ## Why a mix, and not 20 levels of one class
 
@@ -148,6 +148,8 @@ Everything comes from [the copies one normal playthrough gives](item-availabilit
 
 ## Buffs and switches
 
+**Added on 2026-12-27 for the [full buff set](duel-buffs.md),** all from scrolls and potions in the pack, read by the same two buttons. Important Buffs: Fiery Body, Foresight, Freedom of Movement, Echolocation, Blessing of Luck and Resolve, a Potion of Barkskin. Normal Buffs: Prayer. The numbers with these buffs are in [the table](duel-buffs.md#what-it-brought).
+
 Two buttons of [Buff It 2 The Limit](mod-setup.md): first Important Buffs, then Normal Buffs. Settings file: [`mods/buff-it-2-fan-swarm-five.json`](mods/buff-it-2-fan-swarm-five.json). All six bodies get all of them.
 
 | Button | What it does |
@@ -178,7 +180,14 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 
 | Opponent | Won | Lost | Length | Main body died in | Won after a rescue |
 |---|---:|---:|---|---:|---:|
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 1 | 0 | 17 s | 0 of 1 | 0 |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 34 to 40 s | 2 of 2 | 2 |
+| [Fan Dragon](gold-dragon-oracle-fan-dragon.md) | 2 | 0 | 31 to 33 s | 0 of 2 | 0 |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 31 s | 0 of 2 | 0 |
+| [Fan Legend](legend-archer-fan-legend.md) | 2 | 0 | 31 to 32 s | 0 of 2 | 0 |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 16 to 17 s | 0 of 2 | 0 |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 15 to 16 s | 0 of 2 | 0 |
+| [Fan Swarm](swarm-sword-saint.md) | 2 | 0 | 24 s | 2 of 2 | 2 |
 
 **Six against six,** Fan Lich with his [five companions](undead-sorcerer-fan-lich.md) (Staunton Vhane, Queen Galfrey, Delamere, Arueshalae, Kestoglyr) and the skeleton: Fan Swarm Five won 4 and lost 0, in 15 to 18 seconds. The companions die within 12 to 24 seconds: they stand in the damage aura and have a third of the main characters' HP. What they change is the first seconds, because more spells hit the main body.
 

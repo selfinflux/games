@@ -120,7 +120,7 @@ The weapon protection is narrower than "immune to physical damage": in the code 
 
 Off by default. Turning it on is a free action for that body: it removes the body's spell effects, keeps removing them every round, and gives immunity to **all** spells and spell-like abilities. You also lose Haste, Mirror Image, Greater Invisibility, Walk through Space and the rest of your own spell buffs, **Greater Heroism's fear immunity included**, so never use it next to a fear aura. Each body can choose for itself; it does not interrupt an enemy cast.
 
-What it stops, by the code (read again on 2026-12-22, not seen in game):
+What it stops, by the code; the rows on Feast of Blood, Storm of Justice, the Grandmaster's Rod and Deadly Magic were [tested in the game](#magic-nullification-tested-in-the-game) on 2026-12-27:
 
 | Stopped | Not stopped |
 |---|---|
@@ -129,6 +129,18 @@ What it stops, by the code (read again on 2026-12-22, not seen in game):
 | | Other lingering areas, breath weapons, supernatural abilities, weapons, Swarm Feast |
 
 An earlier version of this page said that "SR: no" abilities get through. That rule (`UnitPartSpellResistance`, type `Simple`) belongs to other immunities; the buff uses the type `AllSpells`, which asks only whether the ability is a spell. In a duel it pays off against the Angel only, and there it buys time, not the duel: against the other casters the lost buffs cost more than the immunity brings ([check](duel-score-sheet.md#other-checks)).
+
+#### Magic Nullification tested in the game
+
+Tested on 2026-12-27 with Fan Trickster (353 HP), who switched the ability on at the first moment and then stood still. One fight for each line, with a second fight without the ability as the check.
+
+| Spell of the enemy | Magic Nullification on | Off |
+|---|---|---|
+| Fan Lich, Feast of Blood **without** rod and Deadly Magic | 8 casts in 25 s, **0 damage**, alive at the time limit of 60 s | 118, 133, 119 and 138 damage; dead after 23.5 s |
+| Fan Lich, Feast of Blood with the Grandmaster's Rod and Deadly Magic | 456 and 456 damage; dead after 18.0 s | 456 and 333 damage; dead after 17.9 s |
+| Fan Angel, Storm of Justice with the Grandmaster's Rod | 414 and 414 damage; dead after 17.9 s | 414 and 414 damage; dead after 18.1 s |
+
+So the ability works, areas included, and a spell under the Grandmaster's Rod goes straight through it (the Angel has no Deadly Magic). Both Fan Lich and Fan Angel keep that rod on for their main spells, so against them it saves nothing. **Do not take this pick in a new build**; Always a Chance is worth more ([numbers](swarm-five-classes.md#mythic-rank-9-no-magic-nullification)). Not tested: Storm of Justice without the rod (she would not switch it off by rule), breath weapons and bursts around the caster.
 
 ## Clones and equipment
 
@@ -311,7 +323,7 @@ Seconds from the [kill clock](duel-score-sheet.md#kill-clock): a calculation. On
 | [Trickster Sword Saint](trickster-sword-saint.md) | 17 s | 26 s | Clear win |
 
 - **Lich.** Feast of Blood hits every body in a 20-foot radius for about 684 with a Grandmaster's Rod, without a save. In a half circle it catches one or two bodies, but one Feast empties a body and the next one after its Last Stand ends it, and he casts three in the first seconds. Spreading out gains 6 seconds, not the duel. Do not dispel: your Greater Dispel Magic checks d20 + 26 against caster levels of 33 and more, and his mask turns it back. Bone Shield and Fiery Body block critical hits, not ordinary damage.
-- **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except the six under the Grandmaster's Rod. Her Word spells are bursts around her, so they pass it: they kill any body within 40 feet of her that fails a Will save. Attack from the full 50 feet.
+- **Angel.** Storm of Justice covers 30 feet and rolls d8 per caster level against an evil Swarm. Magic Nullification stops her Storms except those under the Grandmaster's Rod (nine charges with [both rods](item-availability.md#metamagic-rods)). Her Word spells are bursts around her, so they pass it: they kill any body within 40 feet of her that fails a Will save. Attack from the full 50 feet.
 - **Gold Dragon.** Dragon Pride takes 10 hits, and 28 swings a round use it up in about 5 seconds. But she is an Enlightened Philosopher: she comes back 1 round after her death with full HP and a new Pride. Side by side her storms empty the bodies within 25 seconds and the duel is lost; in a half circle she needs 38. Place the clones before contact, as wide apart as the ground allows, and keep all bodies on her when she comes back. Without the return the Swarm would win 90%.
 - **Leading Strike does not save him** (tried on 2026-12-27, the feat given to copies of the save for the test only). On the main body only, on all six bodies and on none: 0:2 against Fan Lich and 0:2 against Fan Angel each time ([why](duel-rules-and-mechanics.md#feats-for-several-bodies)).
 - **Aeon.** Do not cluster inside one Zero State burst: it strips spell buffs, not class features, Swarm size or items. While Edict of Invulnerability is up, only force and energy damage counts.

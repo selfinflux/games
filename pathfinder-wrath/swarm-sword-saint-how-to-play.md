@@ -107,7 +107,7 @@ Leave it off by default; the won fight never needed it.
 
 - **Never** while an enemy with a fear aura is alive: it dispels the Greater Heroism.
 - **Worth it** when only casters are left and a spell is killing you (Chain Lightning, Insanity).
-- By the code it stops **every** spell and spell-like ability, Tsunami included. It does not stop breath weapons, supernatural abilities, bursts around their caster and most lingering clouds ([list](swarm-sword-saint.md#magic-nullification)). Not seen in game yet.
+- By the code it stops **every** spell and spell-like ability, Tsunami included. It does not stop breath weapons, supernatural abilities, bursts around their caster and most lingering clouds ([list](swarm-sword-saint.md#magic-nullification)). Tested on 2026-12-27: it stopped every plain Feast of Blood, and no spell under the Grandmaster's Rod ([numbers](swarm-sword-saint.md#magic-nullification-tested-in-the-game)).
 - Turn it off again afterwards, then renew the buffs it removed.
 
 ## After the fight

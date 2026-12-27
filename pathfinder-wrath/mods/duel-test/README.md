@@ -192,6 +192,25 @@ These fights of the same trial do not count:
 
 Not tested: the rules that Fan Lich has in the game, a duel without Incorporeal Form, and a Swarm that moves.
 
+### Fan Swarm Five
+
+Real time, 2026-12-27 from 05:01, version 0.11.15 and later, Ivory Blood Arena. His rules are [rules-swarm5.json](rules-swarm5.json), the plan is [duel-swarm5.json](duel-swarm5.json). Against him the Lich uses [rules-lich-group.json](rules-lich-group.json). The main body's death loses the fight unless a clone raises him in time.
+
+| Opponent | Won | Lost | Length | Main body died in | Won after a rescue |
+|---|---:|---:|---|---:|---:|
+| [Fan Lich](../../undead-sorcerer-fan-lich.md) | 1 | 0 | 17 s | 0 of 1 | 0 |
+| [Fan Angel](../../angel-oracle-fan-angel.md) | 2 | 0 | 34 to 40 s | 2 of 2 | 2 |
+| [Fan Dragon](../../gold-dragon-oracle-fan-dragon.md) | 2 | 0 | 31 to 33 s | 0 of 2 | 0 |
+| [Fan Bow Dragon](../../gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 31 s | 0 of 2 | 0 |
+| [Fan Legend](../../legend-archer-fan-legend.md) | 2 | 0 | 31 to 32 s | 0 of 2 | 0 |
+| [Fan Axe](../../legend-axe-thrower-fan-axe.md) | 2 | 0 | 16 to 17 s | 0 of 2 | 0 |
+| [Fan Devil](../../devil-axe-thrower-fan-devil.md) | 2 | 0 | 15 to 16 s | 0 of 2 | 0 |
+| [Fan Swarm](../../swarm-sword-saint.md) | 2 | 0 | 24 s | 2 of 2 | 2 |
+
+**Six against six:** Fan Swarm Five won 4 of 4 fights against Fan Lich with five companions, in 15 to 18 seconds. The Lich's side uses [rules-lich-party.json](rules-lich-party.json) (his rules, and one rule for each companion that attacks the main body first) and the plan [duel-swarm5-party.json](duel-swarm5-party.json). The save must have the five companions in the party.
+
+What the duels before 05:01 showed is on the [page of the build](../../swarm-five-classes.md#tested-in-the-game).
+
 ### Fan Legend against Fan Dragon
 
 20 duels in real time on 2026-12-25 between 22:02 and 22:37, with version 0.6.0. His rules were [rules-legend.json](rules-legend.json), hers [rules-dragon-archer.json](rules-dragon-archer.json). The game ran in the background at about 60 frames a second.
@@ -572,6 +591,8 @@ Measured with `look` on 2026-12-26. The mean is the distance to the walls over a
 A fight takes about a minute and a half with loading, in turns about 2 minutes at speed 3. `duels.log` in the mod's folder has every spell, hit, save and buff, and once a round where both stand; `results.csv` has one line per fight. `node summarize-log.js duels.log` prints one line per fight, `node summarize-turns.js duels.log` does it for duels in turns, and `node summarize-swarm.js duels.log` for the Swarm.
 
 **For Fan Swarm against Fan Lich** copy [duel-swarm.json](duel-swarm.json) over `duel.json`, and [rules-swarm.json](rules-swarm.json) and [rules-lich-group.json](rules-lich-group.json) into the same folder. Make the two saves as in step 3 and use the button Trials. A Swarm cannot fight in turns: the plans are written for two fighters.
+
+**For Fan Swarm Five** copy [duel-swarm5.json](duel-swarm5.json) (or for six against six [duel-swarm5-party.json](duel-swarm5-party.json)) over `duel.json`, and [rules-swarm5.json](rules-swarm5.json) and the rules of the opponent into the same folder. The rules name his six bodies by their ids, so they fit this character only. A clone without scrolls of its own uses the pack of the main body.
 
 The two files with the [better rules](#the-better-rules) are in this folder: [Fan Angel](rules-angel-better.json), [Fan Lich](rules-lich-better.json). Two scripts made them; they only read the rules in the game:
 
