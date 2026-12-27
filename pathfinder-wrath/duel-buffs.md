@@ -65,12 +65,26 @@ The differences are within the scatter of the calculation. So the duels keep the
 | Character | Pets |
 |---|---|
 | Fan Swarm Five | Horse, and the 5 clones |
-| Fan Lich | Skeletal Marksman, Horse |
+| Fan Lich | Skeletal Marksman |
 | Fan Azata | Aivu the dragon, Smilodon |
 | Fan Devil, Fan Aeon, Fan Axe | Smilodon |
 | Fan Angel, Fan Demon, Fan Bow Dragon | None |
 
-The horse of the Swarm and the Smilodons have not been levelled up yet, so they count for little. The pets are played by the game's own AI.
+**A pet does not level up by itself.** Until 2026-12-27 the Smilodons and horses of all these characters stood at level 0 without gear, because nobody had opened their level-up window. The duel mod now does it without the screen ([`LevelPets`](mods/duel-test/README.md)), with the game's own automatic level-up. Toughness and Light Barding Proficiency come first.
+
+| Pet | Level | HP | AC | Saves F/R/W | STR/DEX/CON |
+|---|---|---|---|---|---|
+| Smilodon of Fan Axe | 20 | 270 | 43 | 29/30/22 | 43/32/27 |
+| Aivu (Fan Azata) | 35 | 508 | 34 | 35/37/34 | 29/24/25 |
+| Skeletal Marksman (Fan Lich) | 22 | 341 | 46 | 29/35/28 | 26/41/10 |
+| Smilodon of Fan Devil, Fan Aeon and Fan Azata | 2 | 22 | 24 | 15/18/13 | 22/26/21 |
+| Horse (Fan Swarm Five) | 3 | 32 | 30 | 14/14/11 | 24/21/21 |
+
+These are the numbers with gear and before the scrolls. **The level comes from the class that gives the pet.** Fan Devil, Fan Aeon and Fan Azata have only 2 levels of it and the Swarm 3, so their animals can never be more than a nuisance.
+
+Gear: Barding of Life (+5 chainshirt barding, fast healing 20), Belt of Physical Perfection +8, Cloak of Resistance +7, Headband of Mental Perfection +8 and an Amulet of Mighty Fists +5. The three Smilodons of level 2 wear no barding: they have 1 feat, Toughness, and the proficiency is a second one. The Skeletal Marksman has his own gear ([list](undead-sorcerer-fan-lich.md)). The Swarm's horse gets what the clones leave over: belt and cloak +6, Headband of Inspired Wisdom +6. A pet has no slots for rings, boots, glasses, shirt or weapons.
+
+The pets are played by the game's own AI.
 
 ## Order: Reduce Person last
 

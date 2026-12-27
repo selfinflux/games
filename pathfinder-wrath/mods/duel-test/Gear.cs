@@ -7,11 +7,13 @@ using System.IO;
 using System.Linq;
 using Kingmaker;
 using Kingmaker.Blueprints;
+using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Items;
 using Kingmaker.Blueprints.Root;
 using Kingmaker.Items;
 using Kingmaker.Items.Slots;
 using Kingmaker.UnitLogic.Commands;
+using Kingmaker.UnitLogic.Parts;
 using Kingmaker.View.MapObjects;
 using Newtonsoft.Json;
 using UnityEngine;
@@ -27,6 +29,9 @@ namespace DuelTest {
         public Dictionary<string, string> Swap = new Dictionary<string, string>(); // id of a worn item -> id of the one from the pack that takes its place, for the last slot that holds the first
         public List<string> SwitchOn = new List<string>();  // ids of switches (activatable abilities) to turn on, as with a click in the action bar, on every body of the party that has them
         public List<string> SwitchOff = new List<string>(); // the same, to turn off
+        public bool LevelPets;              // pets with experience for more levels get them, by the game's own automatic level-up for pets
+        public List<string> PetFeats = new List<string>();  // ids of feats the pets take before those of the game's own list, where they may
+        public Dictionary<string, List<string>> PetWear = new Dictionary<string, List<string>>(); // start of a pet's unit id -> ids of the items from the pack it puts on
     }
 
     public static class Gear {
@@ -47,6 +52,11 @@ namespace DuelTest {
                 if (thing == null) { Duel.Log($"equip: no item {want.Key}"); continue; }
                 if (has < want.Value) { pack.Add(thing, want.Value - has); Duel.Log($"equip: {thing.Name} {has} -> {want.Value}"); }
                 foreach (var i in pack.Where(i => i.Blueprint == thing && !i.IsIdentified)) i.Identify();
+            }
+            foreach (var pet in Game.Instance.Player.PartyAndPets.Where(u => { var p = u.Get<UnitPartPet>(); return p != null && !p.Type.ToString().Contains("Clone"); }).ToList()) {
+                if (list.LevelPets) Pets.LevelUp(pet, list.PetFeats);
+                foreach (var ids in list.PetWear.Where(p => pet.UniqueId.StartsWith(p.Key)).Select(p => p.Value)) foreach (var id in ids) Pets.Wear(pet, id, pack);
+                Pets.Tell(pet);
             }
             if (list.EmptyHands)
                 foreach (var s in body.HandsEquipmentSets.SelectMany(h => new ItemSlot[] { h.PrimaryHand, h.SecondaryHand }).Concat(body.QuickSlots).Where(s => s.HasItem && s.CanRemoveItem()).ToList()) s.RemoveItem();
@@ -81,6 +91,34 @@ namespace DuelTest {
             Duel.Log("equip: pack " + string.Join(", ", pack.Where(i => i.HoldingSlot == null).Select(i => $"{i.Name} x{i.Count} [{i.Blueprint.AssetGuid}]")));
             var st = unit.Descriptor.Stats;
             Duel.Log($"equip: {unit.CharacterName} HP {st.HitPoints.ModifiedValue}, AC {st.AC.ModifiedValue}, saves {st.SaveFortitude.ModifiedValue}/{st.SaveReflex.ModifiedValue}/{st.SaveWill.ModifiedValue}, STR {st.Strength.ModifiedValue} DEX {st.Dexterity.ModifiedValue} CON {st.Constitution.ModifiedValue} INT {st.Intelligence.ModifiedValue} WIS {st.Wisdom.ModifiedValue} CHA {st.Charisma.ModifiedValue}, UniqueId {unit.UniqueId}, GameId {Game.Instance.Player.GameId}");
+        }
+    }
+
+    // A pet levels up with its master, but only when somebody opens its level-up window. These are the levels it has the experience for, taken with the game's own code and lists.
+    public static class Pets {
+        public static void LevelUp(Kingmaker.EntitySystem.Entities.UnitEntityData pet, List<string> first) {
+            var plan = pet.OriginalBlueprint.GetComponent<AddClassLevels>(); var p = pet.Descriptor.Progression;
+            if (plan == null) { Duel.Log($"pets: {pet.CharacterName}: no automatic level-up in the game"); return; }
+            var table = p.ExperienceTable ?? BlueprintRoot.Instance.Progression.XPTable; int may = p.CharacterLevel;
+            while (may < 20 && table.GetBonus(may + 1) <= p.Experience) may++;
+            if (may <= p.CharacterLevel) { Duel.Log($"pets: {pet.CharacterName} [{pet.UniqueId}] stays at level {p.CharacterLevel}, experience {p.Experience}"); return; }
+            var before = p.CharacterLevel; var feats = first.Select(id => ResourcesLibrary.TryGetBlueprint<BlueprintFeature>(BlueprintGuid.Parse(id))).Where(x => x != null).Select(x => x.ToReference<BlueprintFeatureReference>()).ToArray();
+            var lists = plan.Selections.Where(x => !x.IsParametrizedFeature).ToList(); var field = typeof(SelectionEntry).GetField("m_Features", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic); var old = lists.Select(x => (BlueprintFeatureReference[])field.GetValue(x)).ToList();
+            for (int i = 0; i < lists.Count; i++) field.SetValue(lists[i], feats.Concat(old[i]).ToArray());
+            try { AddClassLevels.LevelUp(plan, pet.Descriptor, may - before, null); } finally { for (int i = 0; i < lists.Count; i++) field.SetValue(lists[i], old[i]); }
+            Duel.Log($"pets: {pet.CharacterName} [{pet.UniqueId}] level {before} -> {p.CharacterLevel}, experience {p.Experience}");
+        }
+        public static void Wear(Kingmaker.EntitySystem.Entities.UnitEntityData pet, string id, ItemsCollection pack) {
+            var item = pack.FirstOrDefault(i => i.HoldingSlot == null && i.Blueprint.AssetGuid.ToString() == id);
+            if (item == null) { Duel.Log($"pets: {id} is not in the pack"); return; }
+            var fits = pet.Body.EquipmentSlots.Where(s => !(s is HandSlot) && s.CanInsertItem(item)).ToList(); var slot = fits.FirstOrDefault(s => !s.HasItem) ?? fits.FirstOrDefault();
+            if (slot == null) { Duel.Log($"pets: {pet.CharacterName} has no slot for {item.Name}"); return; }
+            var before = slot.MaybeItem?.Name; Duel.Log($"pets: {pet.CharacterName}, {item.Name} -> {slot.GetType().Name}{(before == null ? "" : " instead of " + before)}: {(slot.InsertItem(item) ? "worn" : "REFUSED")}");
+        }
+        public static void Tell(Kingmaker.EntitySystem.Entities.UnitEntityData pet) {
+            var st = pet.Descriptor.Stats;
+            Duel.Log($"pets: {pet.CharacterName} [{pet.UniqueId}] {pet.OriginalBlueprint.name}, level {pet.Descriptor.Progression.CharacterLevel}, HP {st.HitPoints.ModifiedValue}, AC {st.AC.ModifiedValue}, saves {st.SaveFortitude.ModifiedValue}/{st.SaveReflex.ModifiedValue}/{st.SaveWill.ModifiedValue}, base attack {st.BaseAttackBonus.ModifiedValue}, STR {st.Strength.ModifiedValue} DEX {st.Dexterity.ModifiedValue} CON {st.Constitution.ModifiedValue}, wears "
+                + string.Join(", ", pet.Body.EquipmentSlots.Where(s => s.HasItem && !(s is HandSlot)).Select(s => s.Item.Name)) + "; feats " + string.Join(", ", pet.Descriptor.Progression.Features.RawFacts.Where(x => x.Blueprint.Groups.Contains(FeatureGroup.Feat)).Select(x => x.Name)));
         }
     }
 
