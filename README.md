@@ -22,7 +22,7 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 | 12 | [Fan Devil](pathfinder-wrath/devil-axe-thrower-fan-devil.md): Azata, then Devil: the classes of Fan Aeon, Throwing Axe of Silence | **1.5** |
 | 12 | [Fan Demon](pathfinder-wrath/demon-axe-thrower-fan-demon.md): Demon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **1.5** |
 
-**Retired on 2026-12-27,** saves removed, pages kept: Fan Swarm, Fan Dragon, Fan Legend and Fan Trickster. A newer character does the same job better ([list](pathfinder-wrath/requirements-and-settings.md)). What this page says below about these four is history. Fan Diviner came back with better gear, and was replaced on 2026-12-28 by [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md).
+**Retired on 2026-12-27,** saves removed, pages kept: Fan Swarm, Fan Dragon, Fan Legend and Fan Trickster. A newer character does the same job better ([list](pathfinder-wrath/requirements-and-settings.md)). What this page says below about these four is history. Fan Diviner came back with better gear, and was replaced on 2026-12-28 by [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md); his save is removed too.
 
 **The strongest duel build is [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md),** six Wizard bodies on the Swarm path, built on 2026-12-28 around two spells: Horrid Wilting, which only a Fortitude save halves, and Explosive Runes, against which there is no save and no spell resistance. He won 39 of 40 duels; he lost 1 against Fan Angel.
 
@@ -48,7 +48,7 @@ For the campaign, [the party of the Lich](pathfinder-wrath/lich-party.md) lists 
 
 **The Swarm characters in the test game:** [Swarm Sword Saint — how to play it](pathfinder-wrath/swarm-sword-saint-how-to-play.md) has the checklists for after a rest, before a fight and in a fight; [current setup](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) lists the gear, numbers and prepared spells of all six bodies, and [buff groups](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) what each buff button casts.
 
-The other one, [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination Wizard 20 on the same Swarm path, was replaced on 2026-12-28 by [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md), six Wizard bodies built around Horrid Wilting and Explosive Runes. The page of Fan Diviner stays as a record: the save, how to play him, and all gear, spells and buffs.
+The other one, [Fan Diviner](pathfinder-wrath/swarm-diviner.md), a Divination Wizard 20 on the same Swarm path, was replaced on 2026-12-28 by [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md), six Wizard bodies built around Horrid Wilting and Explosive Runes. The page of Fan Diviner stays as a record: how to play him, and all gear, spells and buffs.
 
 ## Solo duel builds
 

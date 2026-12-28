@@ -2,14 +2,14 @@
 
 **Replaced on 2026-12-28 by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md),** a new character on the same idea: six Wizard bodies, but built around Horrid Wilting and Explosive Runes instead of Tsunami, True Neutral, with the mythic picks in the right order. This page stays as a record. The character is no longer in the [ranking](duel-score-sheet.md#ranking-of-all-builds): with his last gear and spells he beat 6 of the other 12 characters (Fan Aeon, Fan Legend Five, Fan Azata, Fan Lich, Fan Axe, Fan Devil) and lost to Fan Swarm Five, Fan Dragon Saint, Fan Ghost, Fan Bow Dragon, Fan Angel, Fan Demon.
 
-It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
+It has been created and tested in game. This page holds everything about the character: how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.
 - **Played since 2026-12-27:** duels against twelve other characters of this repo ([results](#duels-played)).
 
 ## Which save to load
 
-**"Fan Diviner READY 8"** (`Manual_282`): level 20, MR10, rested, new gear on, level-8 spells changed, metamagic rods off. He was retired on 2026-12-27 in the morning, came back the same day with better gear and two new spells, and was replaced for good on 2026-12-28 ([gear](#gear), [duels](#duels-played)).
+**Replaced on 2026-12-28, the save is in the Recycle Bin:** [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) has the same class and path and wins far more. For play load his "Fan Swarm Caster READY 5" (`Manual_335`). This page stays as a record. It was "Fan Diviner READY 8" (`Manual_282`): level 20, MR10, rested, new gear on, level-8 spells changed, metamagic rods off. He was retired on 2026-12-27 in the morning, came back the same day with better gear and two new spells, and was replaced for good on 2026-12-28 ([gear](#gear), [duels](#duels-played)).
 
 ## How to play it
 
