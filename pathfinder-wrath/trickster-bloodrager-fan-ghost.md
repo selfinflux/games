@@ -43,7 +43,7 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
 3. **Take the gear for the opponent** from the pack ([gear](#gear)):
    - **A Swarm with weapons:** Swarmbane Clasp and Gloves of the Ambassador. Without the clasp weapons do nothing to the body of a Swarm.
-   - **A Swarm of casters:** also Living Fortress, Mask of Nothing and Boots of Outbreak.
+   - **A Swarm of casters:** also Living Fortress, Mask of Nothing and Boots of Outbreak. **The mask is cursed:** it locks the head slot until a Remove Curse beats DC 21. So save before you put it on, and load that save after the fight.
    - **Undead:** weapon set 2, Night Flash. Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs.
    - **Somebody of level 40:** Amulet of Imposing Physique and Gloves of the Ambassador.
 4. **Use the Signet of House Vespertilio** right before a hard fight: +5 on Mobility for 1 hour, against somebody of level 40 on Persuasion instead. Once a day.
@@ -183,7 +183,7 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 | Opponent | Changes |
 |---|---|
 | A Swarm with weapons | Swarmbane Clasp, Gloves of the Ambassador (+5 on Persuasion) |
-| A Swarm of casters | The same, and Living Fortress (a quarter less damage of every kind), Mask of Nothing (+20 on all saves), Boots of Outbreak (+20 feet, which stay under Magic Nullification) |
+| A Swarm of casters | The same, and Living Fortress (a quarter less damage of every kind), Mask of Nothing (+20 on all saves; cursed, it cannot be taken off without Remove Curse), Boots of Outbreak (+20 feet, which stay under Magic Nullification) |
 | Level 40 | Amulet of Imposing Physique, Gloves of the Ambassador |
 | Undead | Night Flash |
 
