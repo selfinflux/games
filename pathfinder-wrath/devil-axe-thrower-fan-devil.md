@@ -6,7 +6,7 @@ A Devil who throws two axes, one of them the Throwing Axe of Silence, and who fi
 
 ## Which save to load
 
-**"Fan Devil READY"** (`Manual_352`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Devil READY 1"** (`Manual_361`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -140,7 +140,7 @@ The mythic spells of the Azata, **Second Breath** among them, come by themselves
 | Rings | Ring of Guiding Star, Hasting Expanse |
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification for the buffs, then Indomitable Life or Living Fortress + Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
-| Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms), 6 scrolls each of Death Ward and True Seeing |
+| Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms), a Ring of Evasion (against dragon breath), 6 scrolls each of Death Ward and True Seeing |
 | Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; it lies in the pack of the save: **put it on before a fight against a Swarm** |
 
 All counts are within [one normal playthrough](item-availability.md); [gear-devil.json](mods/duel-test/gear-devil.json) lists them for the order `equip`.

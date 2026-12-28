@@ -1,6 +1,6 @@
 # The strongest weapon Swarm: five classes and six quarterstaffs (Fan Swarm Five)
 
-**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready saves: `Manual_244_Fan_Swarm_Five_READY_11` and, with the [plate suit](#the-plate-suit-against-casters), `Manual_281_Fan_Swarm_Five_READY_1`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
+**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready save: `Manual_366_Fan_Swarm_Five_READY`. The save with the [plate suit](#the-plate-suit-against-casters) was removed on 2026-12-28; the suit can be put on again from the table there. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
 
 **Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
 

@@ -6,7 +6,7 @@ An Azata with one estoc in both hands, who fights on far below 0 HP as long as h
 
 ## Which save to load
 
-**"Fan Azata READY"** (`Manual_357`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Azata READY 1"** (`Manual_363`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 

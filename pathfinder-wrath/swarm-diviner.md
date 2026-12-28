@@ -9,7 +9,7 @@ It has been created and tested in game. This page holds everything about the cha
 
 ## Which save to load
 
-**Replaced on 2026-12-28, the save is in the Recycle Bin:** [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) has the same class and path and wins far more. For play load his "Fan Swarm Caster READY 5" (`Manual_335`). This page stays as a record. It was "Fan Diviner READY 8" (`Manual_282`): level 20, MR10, rested, new gear on, level-8 spells changed, metamagic rods off. He was retired on 2026-12-27 in the morning, came back the same day with better gear and two new spells, and was replaced for good on 2026-12-28 ([gear](#gear), [duels](#duels-played)).
+**Replaced on 2026-12-28, the save is in the Recycle Bin:** [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) has the same class and path and wins far more. For play load his "Fan Swarm Caster READY" (`Manual_367`). This page stays as a record. It was "Fan Diviner READY 8" (`Manual_282`): level 20, MR10, rested, new gear on, level-8 spells changed, metamagic rods off. He was retired on 2026-12-27 in the morning, came back the same day with better gear and two new spells, and was replaced for good on 2026-12-28 ([gear](#gear), [duels](#duels-played)).
 
 ## How to play it
 

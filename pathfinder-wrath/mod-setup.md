@@ -19,7 +19,7 @@ It gives a character a list of rules: if this is true, cast that. Fan Lich then 
 
 ### Playing with it
 
-1. Load **"Fan Lich READY 6"** (`Manual_242`) for normal play with the companions, or **"Fan Lich READY 5"** (`Manual_240`) to play alone.
+1. Load **"Fan Lich READY 1"** (`Manual_365`) for normal play with the companions, or **"Fan Lich READY"** (`Manual_364`) to play alone.
 2. Out of combat click **Important Buffs**, and right before contact **Normal Buffs**, as before.
 3. Walk up to the enemy. The rules start with the fight; nothing has to be pressed.
 4. **To take over**, give any order by hand. The rules wait until it is finished.

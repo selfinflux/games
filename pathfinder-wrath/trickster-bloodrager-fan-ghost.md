@@ -27,7 +27,7 @@ He has two defenses besides:
 
 ## Which save to load
 
-**"Fan Ghost READY 5"** (`Manual_351`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
+**"Fan Ghost READY"** (`Manual_360`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 

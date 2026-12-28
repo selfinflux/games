@@ -6,7 +6,7 @@ An Aeon who throws two axes, one of them the Throwing Axe of Silence. Built in t
 
 ## Which save to load
 
-**"Fan Aeon READY 1"** (`Manual_355`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Aeon READY"** (`Manual_362`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 

@@ -14,8 +14,8 @@ Two saves of the same character, with the same picks, rules and buff buttons:
 
 | Save | Use it for | Who is there |
 |---|---|---|
-| **"Fan Lich READY 6"** (`Manual_242`) | **Normal play** of Inevitable Excess | He, his skeleton and the [five companions](lich-party.md#which-save-to-load) |
-| **"Fan Lich READY 5"** (`Manual_240`) | Solo duels and tests | He and his skeleton. Only alone do his rules cast Tsunami, which would hit companions |
+| **"Fan Lich READY 1"** (`Manual_365`) | **Normal play** of Inevitable Excess | He, his skeleton and the [five companions](lich-party.md#which-save-to-load) |
+| **"Fan Lich READY"** (`Manual_364`) | Solo duels and tests | He and his skeleton. Only alone do his rules cast Tsunami, which would hit companions |
 
 Both: rested, every gear slot filled, action bar and buff buttons set, every rod, Draven's Hat and Deadly Magic switched off, no buffs running, and the game's own Artificial Intelligence off for him, as the [automatic play](#automatic-play) needs it. On 2026-12-25 everything useless was taken out of the pack, and the last empty slots were filled: his armor and ten slots of the skeleton ([gear](#gear)).
 
@@ -25,7 +25,7 @@ Both: rested, every gear slot filled, action bar and buff buttons set, every rod
 
 **The easy way, and the usual one since 2026-12-24.** The mod Wrath Tactics casts everything below by itself: the free, the swift and the standard Feast of Blood every round, the rods, Deadly Magic, and Restore Undead below 50% HP. Against undead and constructs, which are immune to Feast of Blood, it casts Tsunami, and Stormbolts when the slots of level 9 are gone. Another Lich is silenced first.
 
-1. Load `Manual_242` with the party or `Manual_240` alone, and save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
+1. Load `Manual_365` with the party or `Manual_364` alone, and save to a new slot. **Load first, then buff:** do not save with the buffs up and load that save before a hard fight. Loading sorts his effects anew, and with 14 to 34 more of them Your Phylactery would go off during Last Stand and be wasted (calculated from the save, not seen). Without buffs, or after a rest, it comes first. For the [Angel](angel-oracle-fan-angel.md#phoenix-gift-before-last-stand) it is the other way round.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. The fight then runs alone. An order by hand always comes first, and the rules go on after it.
 4. Incorporeal Form and the choice of the enemy stay with you: he aims at the ground under the nearest living one.
@@ -426,4 +426,4 @@ If the character is built again, these picks are better:
 
 ## Sources
 
-Combat log and character sheets of 2026-12-22, the save file of 2026-12-24, which `Manual_240_Fan_Lich_SOLO_READY.zks` has replaced, and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).
+Combat log and character sheets of 2026-12-22, the save file of 2026-12-24 (replaced since), and the game files of Steam build 20212986: `FeastOfBloodBuff` (stacking: replace), `DeadlyMagic`, `BuffDescriptorImmunity` with `MythicReduceResistances`, `BloodlineUndeadArcana`, `SpellTurning`, `RuleCollectMetamagic.AddMetamagic` (level limit of metamagic), `Spellbook.SpendInternal` (slots of exactly the spell's level), `MetamagicBuilder.SetHeightenLevel` (up to level 10).

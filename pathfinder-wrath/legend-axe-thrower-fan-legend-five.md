@@ -6,7 +6,7 @@ A Legend of level 40 who throws two axes, one of them the Throwing Axe of Silenc
 
 ## Which save to load
 
-**"Fan Legend Five READY 6"** (`Manual_359`): level 40, Legend MR3, rested, light suit and all gear on, spells memorized, the game's own AI off, Perfect Strike off, no buffs running. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). His wolf is levelled as far as 2 levels of Inquisitor allow (level 2) and wears spare gear.
+**"Fan Legend Five READY"** (`Manual_368`): level 40, Legend MR3, rested, light suit and all gear on, spells memorized, the game's own AI off, Perfect Strike off, no buffs running. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). His wolf is levelled as far as 2 levels of Inquisitor allow (level 2) and wears spare gear.
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -129,7 +129,7 @@ Aasimar (Musetouched), male, Pickpocket, Iomedae, Lawful Good, the portrait of S
 
 ## Gear
 
-As [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md#gear), with 3 scrolls each of Foresight and Prayer, 6 of Blessing of Luck and Resolve, 3 Potions of Haste and 3 of Align Weapon (Lawful) more in the pack. The list is [gear-legend-five.json](mods/duel-test/gear-legend-five.json), within [one normal playthrough](item-availability.md). The wolf wears the second Belt of Physical Perfection +8, the second Cloak of Resistance +7, a Headband of Mental Perfection +8 and an Amulet of Mighty Fists +5.
+As [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md#gear), with 3 scrolls each of Foresight and Prayer, 6 of Blessing of Luck and Resolve and 3 Potions of Align Weapon (Lawful) more in the pack. The list is [gear-legend-five.json](mods/duel-test/gear-legend-five.json), within [one normal playthrough](item-availability.md). The wolf wears the second Belt of Physical Perfection +8, the second Cloak of Resistance +7, a Headband of Mental Perfection +8 and an Amulet of Mighty Fists +5.
 
 **Against a Swarm** put on the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) before the fight, instead of the usual amulet; it lies in the pack of the save. Without it no weapon hurts the body of a Swarm.
 

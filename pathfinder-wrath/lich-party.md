@@ -11,9 +11,9 @@ Five companions for [Fan Lich](undead-sorcerer-fan-lich.md) in the campaign and 
 
 ## Which save to load
 
-**"Fan Lich READY 6"** (`Manual_242`), **the save for normal play**: Inevitable Excess, Unfair, Threshold camp. Rested, every gear slot of all six and of the skeleton filled, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. The pack holds only what is used: 6 Scrolls of Freedom of Movement, 90 Diamond Dust and one spare Greater Quicken rod. Press **Important Buffs** first.
+**"Fan Lich READY 1"** (`Manual_365`), **the save for normal play**: Inevitable Excess, Unfair, Threshold camp. Rested, every gear slot of all six and of the skeleton filled, spells prepared, action bars set, rods, Draven's Hat and Deadly Magic off, no buffs running, the main character's Artificial Intelligence off and the rules on for all six. The pack holds only what is used: 6 Scrolls of Freedom of Movement, 90 Diamond Dust and one spare Greater Quicken rod. Press **Important Buffs** first.
 
-For a solo duel load "Fan Lich READY 5" (`Manual_240`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
+For a solo duel load "Fan Lich READY" (`Manual_364`) instead ([the character](undead-sorcerer-fan-lich.md#which-save-to-load)).
 
 ## The answer: four undead and one living archer
 
@@ -254,7 +254,7 @@ The ready save stands at about 80. **The next rest in the Threshold camp reaches
 
 **The party fights by itself.** The [rules of Wrath Tactics](mod-setup.md#wrath-tactics) play all six characters:
 
-1. Load `Manual_242` and save to a new slot.
+1. Load `Manual_365` and save to a new slot.
 2. **Important Buffs**, walk up, **Normal Buffs** right before contact.
 3. Nothing has to be pressed in the fight. An order by hand always comes first, and the rules go on after it.
 4. To play one character by hand, click the `T` on that portrait.
@@ -393,4 +393,4 @@ No rule makes Ember, Lann, Wenduag, Daeran, Regill, Nenio, Woljif, Greybor, Came
 
 ## Sources
 
-Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the first party save was made after it; `Manual_242` has replaced it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).
+Game files of Steam build 20212986: `Threshold_IndoorStart_Recruit`, `Goddesses_Summit/Cue_0412`, `Coronation/Answer_0045` and `Answer_0204`, `TheDarkestRitual_RomanceDeath`, `ZigguratNoMoreLich`, `StauntonZombie`, `DelamereInTomb`, `Galfrey_Zombie`, `Cessily/Cue_0050` and `Cue_0051`, `Kestoglyr/Answer_0066`, `BuffDescriptorImmunity`, `EnduringSpells`, the DLC companion units, `CorruptionRoot`, the save `Manual_40_Fan_Lich_READY_Final.zks` for picks, skills and gear, and the combat log and character sheets of the test on 2026-12-22 (the first party save was made after it; `Manual_365` has replaced it). A web guide agrees on the undead companions and on Seelah: [Prima Games](https://primagames.com/gaming/pathfinder-wrath-of-the-righteous-lich-undead-companions-guide) (read only as a search summary).

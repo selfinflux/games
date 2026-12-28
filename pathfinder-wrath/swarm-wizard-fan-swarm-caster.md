@@ -24,7 +24,7 @@ A Swarm of six Wizards. All six cast the same two spells: **Horrid Wilting** at 
 
 ## Which save to load
 
-**"Fan Swarm Caster READY 5"** (`Manual_335`): level 20, MR10, Swarm Size 15, five clones, rested, all spells memorized, all gear on, the game's own AI off, no buffs running. The camp of Threshold has given the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Swarm Caster READY"** (`Manual_367`): level 20, MR10, Swarm Size 15, five clones, rested, all spells memorized, all gear on, the game's own AI off, no buffs running. The camp of Threshold has given the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there.** The character stands at 60 Abyssal Corruption. A rest outdoors at Threshold adds up to 30 more, and from 90 on every spell fails in 15% of the casts ([why](duel-rules-and-mechanics.md)).
 
@@ -170,7 +170,7 @@ All within [the counts of one playthrough](item-availability.md). The list is [g
 | Belt | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
 | Boots | Boots of Perfect Grounding | Boots of Freest Rein | Boots of Freest Rein | Ronneck's Sacrifice | Boots of the Battle Herald | Boots of Free Rein |
 | Rings | Ring of Evasion, Ring of Revered Champion | Ring of Guiding Star, Caster's Dream | Ring of Guiding Star, Caster's Dream | Ring of Pyromania, Ring of Evasion | Ring of Pyromania, Ring of Protection +6 | Ring of Protection +6 |
-| Quick slots | Potion of Align Weapon (Lawful) | Grandmaster's Rod (3 charges), Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Grandmaster's Rod (6 charges), Potion of Align Weapon (Lawful) |
+| Quick slots | Potion of Heal, Potion of Align Weapon (Lawful) | Grandmaster's Rod (3 charges), Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Greater Quicken Metamagic Rod, Potion of Align Weapon (Lawful) | Grandmaster's Rod (6 charges), Potion of Align Weapon (Lawful) |
 
 - **Main: survival first.** Mask of Nothing (+20 on all saves, half of all attacks miss) works on the player's own character only; Broken Trickster and the Ring of Revered Champion reduce damage. He casts little: the clones have the rods and the high DC.
 - **Clone 1 wears Razmir's Mask:** one free spell every 6 seconds. That makes him the best caster and the only one who cannot be raised.

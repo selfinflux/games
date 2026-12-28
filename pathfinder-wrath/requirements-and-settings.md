@@ -31,21 +31,20 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 | Save | File | Character |
 |---|---|---|
-| **"Fan Swarm Five READY 11"** | `Manual_244` | The Swarm of five classes, first place of the duels until 2026-12-28 ([page](swarm-five-classes.md)) |
-| **"Fan Swarm Five READY 1"** | `Manual_281` | The same character, main body in the [plate suit against casters](swarm-five-classes.md#the-plate-suit-against-casters) |
-| **"Fan Azata READY"** | `Manual_357` | The Azata with one estoc ([page](azata-estoc-fan-azata.md)) |
-| **"Fan Aeon READY 1"** | `Manual_355` | The Aeon axe thrower ([page](aeon-axe-thrower-fan-aeon.md)) |
+| **"Fan Swarm Five READY"** | `Manual_366` | The Swarm of five classes, first place of the duels until 2026-12-28 ([page](swarm-five-classes.md)) |
+| **"Fan Azata READY 1"** | `Manual_363` | The Azata with one estoc ([page](azata-estoc-fan-azata.md)) |
+| **"Fan Aeon READY"** | `Manual_362` | The Aeon axe thrower ([page](aeon-axe-thrower-fan-aeon.md)) |
 | **"Fan Bow Dragon READY 1"** | `Manual_353` | The Gold Dragon Oracle with a bow ([page](gold-dragon-oracle-fan-bow-dragon.md)) |
 | **"Fan Angel READY 2"** | `Manual_218` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
-| **"Fan Lich READY 6"** | `Manual_242` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
-| **"Fan Lich READY 5"** | `Manual_240` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
+| **"Fan Lich READY 1"** | `Manual_365` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
+| **"Fan Lich READY"** | `Manual_364` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
 | **"Fan Axe READY"** | `Manual_354` | The Legend axe thrower, Sword Saint 20 / Sacred Huntsmaster 20 ([page](legend-axe-thrower-fan-axe.md#which-save-to-load)) |
-| **"Fan Devil READY"** | `Manual_352` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
+| **"Fan Devil READY 1"** | `Manual_361` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
 | **"Fan Demon READY 3"** | `Manual_356` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
 | **"Fan Dragon Saint READY 3"** | `Manual_358` | The Gold Dragon axe thrower ([page](gold-dragon-axe-thrower-fan-dragon-saint.md)) |
-| **"Fan Legend Five READY 6"** | `Manual_359` | The Legend of five classes, axe thrower ([page](legend-axe-thrower-fan-legend-five.md)) |
-| **"Fan Ghost READY 5"** | `Manual_351` | The Trickster with one estoc, who locks the enemy with every hit ([page](trickster-bloodrager-fan-ghost.md)) |
-| **"Fan Swarm Caster READY 5"** | `Manual_335` | The Swarm of six casters ([page](swarm-wizard-fan-swarm-caster.md)) |
+| **"Fan Legend Five READY"** | `Manual_368` | The Legend of five classes, axe thrower ([page](legend-axe-thrower-fan-legend-five.md)) |
+| **"Fan Ghost READY"** | `Manual_360` | The Trickster with one estoc, who locks the enemy with every hit ([page](trickster-bloodrager-fan-ghost.md)) |
+| **"Fan Swarm Caster READY"** | `Manual_367` | The Swarm of six casters ([page](swarm-wizard-fan-swarm-caster.md)) |
 
 **Fan Devil stays,** although he is last in the ranking: the owner keeps the save to look things up.
 
