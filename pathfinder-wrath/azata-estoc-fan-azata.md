@@ -221,7 +221,7 @@ These come by themselves with the path: Field of Flowers, Ode to Miraculous Magi
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification; in the pack Indomitable Life, Living Fortress and Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms), 6 scrolls each of Death Ward and True Seeing |
-| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; it lies in the pack of the save: **put it on before a fight against a Swarm** |
 
 Destroyer of Planes is sold once by the exotic vendor of Act 5, Night Flash once by the Virlong vendor of Act 4. All counts are within [one normal playthrough](item-availability.md); [gear-azata.json](mods/duel-test/gear-azata.json) lists them for the order `equip`, and [gear-azata-night-flash.json](mods/duel-test/gear-azata-night-flash.json) puts Night Flash into set 2.
 

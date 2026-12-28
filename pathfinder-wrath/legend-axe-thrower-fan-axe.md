@@ -155,7 +155,7 @@ Added with ToyBox within the [caps](item-availability.md). The list as a file fo
 | Rings | Hasting Expanse, Ring of Guiding Star | One more throw a round; +4 initiative |
 | Quick slots | 3 Greater Quicken Rods, Potion of Heal | |
 | Pack | 5 Potions of Heal, 6 Scrolls of Echolocation, 6 Potions of Greater Heroism, second Ring of Guiding Star (72 instead of 68 on initiative, one throw less), Ring of Evasion | |
-| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) | Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) | Without it no weapon hurts the body of a Swarm; it lies in the pack of the save: **put it on before a fight against a Swarm** |
 
 - **Belt of the Last of the First Humans** instead of the Flawless Belt would bring about 3 to hit and 8 damage, about 7% more damage, and cost 80 HP and 2 initiative. Left out.
 - **Transformation is of no use to him:** it sets the base attack bonus to 20, and he could neither cast nor use items.

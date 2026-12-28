@@ -135,7 +135,7 @@ Aasimar (Musetouched), Pickpocket, Iomedae, Lawful Good. STR 7, DEX 17 + 2, CON 
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification, or Living Fortress + Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, 6 scrolls each of Echolocation, True Seeing, Death Ward and Freedom of Movement |
-| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; it lies in the pack of the save: **put it on before a fight against a Swarm** |
 
 All counts are within [one normal playthrough](item-availability.md).
 

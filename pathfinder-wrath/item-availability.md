@@ -387,7 +387,7 @@ Counted for the [full buff set](duel-buffs.md). Gesmerha is the scroll vendor of
 
 ## Weapons tried against the Swarm (2026-12-28)
 
-**The most important piece is no weapon: the Swarmbane Clasp** (neck, at least 7 copies). Without it a weapon does nothing to the body of a Swarm. Since 2026-12-28 every weapon user wears it in the duels against a Swarm.
+**The most important piece is no weapon: the Swarmbane Clasp** (neck, at least 7 copies). Without it a weapon does nothing to the body of a Swarm. Since 2026-12-28 every weapon user wears it in the duels against a Swarm and has it in the pack of the ready save.
 
 | Item | Copies | What it does |
 |---|---:|---|

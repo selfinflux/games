@@ -156,7 +156,7 @@ As [Fan Dragon](gold-dragon-oracle-fan-dragon.md#gear): Razmir's Mask, Wind Mast
 
 - **Weapon:** **Killing Pace**, a +5 speed composite longbow, in set 1. Since 2026-12-27 the **Axiomatic Bleed Heavy Crossbow +5** in set 4: one shot kills an [Azata who sings below 0 HP](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon), and her arrows cannot.
 - **Ring:** **Hasting Expanse** instead of the Ring of Guiding Star: one more arrow for 4 initiative.
-- **Against a Swarm:** [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28.
+- **Against a Swarm:** [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; it lies in the pack of the save: **put it on before a fight against a Swarm**.
 - **Quick slots:** 2 Greater Quicken Rods, 2 Grandmaster's Rods, 1 Potion of Heal.
 
 All within the [caps](item-availability.md). The list for the mod Duel Test is [gear-dragon-bow.json](mods/duel-test/gear-dragon-bow.json).

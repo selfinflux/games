@@ -19,7 +19,7 @@ It gives a character a list of rules: if this is true, cast that. Fan Lich then 
 
 ### Playing with it
 
-1. Load **"Fan Lich PARTY READY"** (`Manual_59`) for normal play with the companions, or **"Fan Lich SOLO READY"** (`Manual_58`) to play alone.
+1. Load **"Fan Lich READY 6"** (`Manual_242`) for normal play with the companions, or **"Fan Lich READY 5"** (`Manual_240`) to play alone.
 2. Out of combat click **Important Buffs**, and right before contact **Normal Buffs**, as before.
 3. Walk up to the enemy. The rules start with the fight; nothing has to be pressed.
 4. **To take over**, give any order by hand. The rules wait until it is finished.
@@ -30,7 +30,7 @@ Pausing with Space works as always.
 
 ### Two settings that matter
 
-- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in `Manual_58` and `Manual_59`. For the companions it stays on.
+- **The game's own Artificial Intelligence is off for Fan Lich.** It is the lower of the two round buttons to the right of the portraits; select only him, then click it. With it on, the game orders staff attacks between his spells. In the first tests they cost him a standard cast, held a heal back for 2 seconds and walked him into melee. The switch is stored in the save: off for him in both of these saves. For the companions it stays on.
 - **The rules belong to the playthrough, not to the save.** Every save of Fan Lich uses the same rules, alone and with the party.
 
 ### The rules of Fan Lich

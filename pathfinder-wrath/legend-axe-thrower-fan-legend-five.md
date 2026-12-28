@@ -131,6 +131,8 @@ Aasimar (Musetouched), male, Pickpocket, Iomedae, Lawful Good, the portrait of S
 
 As [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md#gear), with 3 scrolls each of Foresight and Prayer, 6 of Blessing of Luck and Resolve, 3 Potions of Haste and 3 of Align Weapon (Lawful) more in the pack. The list is [gear-legend-five.json](mods/duel-test/gear-legend-five.json), within [one normal playthrough](item-availability.md). The wolf wears the second Belt of Physical Perfection +8, the second Cloak of Resistance +7, a Headband of Mental Perfection +8 and an Amulet of Mighty Fists +5.
 
+**Against a Swarm** put on the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) before the fight, instead of the usual amulet; it lies in the pack of the save. Without it no weapon hurts the body of a Swarm.
+
 ## Duels with the full buffs
 
 Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 6 of 13 with 5.4 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
