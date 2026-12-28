@@ -66,7 +66,8 @@ namespace DuelTest {
         public int Hand = -1;              // for the order "prepare": the weapon set (0 to 3) to take in hand before the buffs; -1 leaves the one of the save
         public bool HalfCircle;             // a Swarm: the bodies stand in a half circle around the enemy, out of each other's way
         public float Step = 36;             // degrees between two neighbors of a Swarm: 36 is the half circle, 60 the whole circle around the enemy (then no area of 30 feet that is aimed at a body reaches the next one)
-        public bool Gather;                 // his strongest weapon is a burst of 30 feet around himself (the Dazzling Display of a Trickster): at the start the duel steps him to where it reaches their main body and as many others as possible
+        public bool Gather;                 // his strongest weapon is a burst of 30 feet around himself (the Dazzling Display of a Trickster): the duel counts how many bodies it reaches from every place and walks him to the best one (0.15.0)
+        public float GatherFrom;            // from this second of the fight on; until then his own rules walk him
         public List<string> Put = new List<string>();       // "slot:item id", worn in these fights only and never saved, such as an amulet or a weapon for one opponent: neck, head, eyes, armor, shirt, cloak, wrists, gloves, belt, feet, ring1, ring2, main, off. Without an id the slot is emptied. Keep to what one playthrough gives
         public List<string> TestFacts = new List<string>(); // only to see how a rule of the game works: features (their ids) the main character has in these fights and nowhere else. Such a fight never counts for a ranking
         public List<string> TestOff = new List<string>();   // switches (their ids) that are off in such a test fight
@@ -166,6 +167,7 @@ namespace DuelTest {
                 Application.runInBackground = true; job = order == "create" ? Build.Create() : Build.Pictures(); return;
             }
             if (order.StartsWith("open ")) { OpenFromMenu(order.Substring(5).Trim()); return; }
+            if (order == "fx") { Effects(); return; }
             if (job != null || Game.Instance?.CurrentlyLoadedArea == null) { Duel.Log("not started: " + (job != null ? "a series is running" : "no save is loaded")); return; }
             Application.runInBackground = true;
             if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
@@ -181,6 +183,17 @@ namespace DuelTest {
             if (order.StartsWith("build")) { job = Build.Levels(int.TryParse(order.Substring(5), out var to) ? to : 99); return; }
             if (order == "ready") job = Duel.Ready(); else if (order == "regear") job = Duel.AiOff(ReadConfig(), true); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
+        }
+
+        // "fx": the visual effects that are playing at this moment and where they are, also during a duel, to say which ability a circle on the ground belongs to
+        static void Effects() {
+            if (Game.Instance?.CurrentlyLoadedArea == null) return;
+            string At(Vector3 p) { var u = Game.Instance.State.Units.Where(x => x.IsInGame).OrderBy(x => (x.Position - p).sqrMagnitude).FirstOrDefault(); return $"({p.x:F1}, {p.z:F1})" + (u == null ? "" : $", {(u.Position - p).magnitude:F1} m from {u.CharacterName}"); }
+            foreach (var a in Game.Instance.State.AreaEffects) Duel.Log($"fx: area {a.Blueprint.name} of {a.Context?.MaybeCaster?.CharacterName} at {At(a.Position)}");
+            var root = Kingmaker.Visual.Particles.FxHelper.FxRoot; int n = 0;
+            if (root != null) foreach (Transform c in root) if (c.gameObject.activeInHierarchy && n++ < 120) Duel.Log($"fx: {c.name} at {At(c.position)}");
+            foreach (var g in UnityEngine.Object.FindObjectsOfType<ParticleSystem>().Where(p => p.isPlaying && (root == null || !p.transform.IsChildOf(root))).GroupBy(p => { var t = p.transform; while (t.parent != null && t.parent.parent != null) t = t.parent; return t.name; }).Take(40))
+                Duel.Log($"fx: part of the place: {g.Key}, " + string.Join("; ", g.Take(4).Select(p => p.name + " " + At(p.transform.position))));
         }
 
         // "open <file name of a save>": loads a save from the main menu, so that a series can go on after a crash without the screen and the mouse
@@ -240,7 +253,13 @@ namespace DuelTest {
         // nearest other body is the target. A bigger heal counts beyond the Last Stand, so then it is the target again at once, and for the last 2 seconds in any case:
         // the next hit after the Last Stand kills. The same while nobody can aim at it. Without this the rules, which were written for one enemy, look for any body that fits: Fan Bow Dragon walked from one far body to the next
         // and never came to her breath or her bow (seen on 2026-12-27).
+        // Worked out once a frame: the rules ask for it thousands of times at every look, and with long lists of rules the game ran at half its speed (2026-12-29).
+        static int focusFrame = -1; static UnitEntityData focusOwner, focus;
         public static UnitEntityData Focus(UnitEntityData owner) {
+            if (focusFrame == Time.frameCount && focusOwner == owner) return focus;
+            focus = FindFocus(owner); focusOwner = owner; focusFrame = Time.frameCount; return focus;
+        }
+        static UnitEntityData FindFocus(UnitEntityData owner) {
             if (!Active || owner == null || !IsDuelist(owner)) return null;
             bool mine = Guests.Contains(owner); var foes = mine ? HostTeam : Guests; var main = mine ? Host : Guest;
             if (main == null || foes.Count < 2) return null;
@@ -252,6 +271,8 @@ namespace DuelTest {
             // and with 21 HP the main body was the target again although it could not die (seen on 2026-12-28)
             bool Wait(UnitEntityData u) => u.HPLeft <= 100 && u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect" && x.TimeLeft.TotalSeconds > 2);
             var open = foes.Where(Open).OrderBy(u => u.DistanceTo(owner)).ToList();
+            // Whoever counts before he walks (Gather) fights the bodies he reaches from there: running after a main body far away has cost Fan Ghost a fight (2026-12-29)
+            var reached = open.Where(u => Gather.Reaches(owner, u)).ToList(); if (reached.Count > 0 && !reached.Contains(main)) open = reached.OrderBy(u => Gather.Final(u) ? 0 : 1).ToList();
             return open.Contains(main) && !(Wait(main) && open.Any(u => u != main && !Animal(u) && !Guarded(u))) ? main : open.FirstOrDefault(u => !Animal(u) && !Guarded(u)) ?? open.FirstOrDefault(u => !Animal(u)) ?? open.FirstOrDefault();
         }
         public static void End() {
@@ -527,7 +548,7 @@ namespace DuelTest {
                 if (!met && Host.IsInCombat != Guest.IsInCombat) Log($"UNFAIR START: in combat after {t - t0:F1} s: host {Host.IsInCombat}, guest {Guest.IsInCombat}");
                 met |= Host.IsInCombat || Guest.IsInCombat || t - t0 > 1.5f;
                 if (c.Watch) Recorder.Watch();
-                if (host.Gather) Gather.Tick(Host, Guests.Where(u => !Animal(u)), Guest, t - t0); if (guest.Gather) Gather.Tick(Guest, HostTeam.Where(u => !Animal(u)), Host, t - t0);
+                if (host.Gather) Gather.Tick(Host, Guests.Where(u => !Animal(u)), Guest, t - t0, host.GatherFrom); if (guest.Gather) Gather.Tick(Guest, HostTeam.Where(u => !Animal(u)), Host, t - t0, guest.GatherFrom);
                 // Somebody who comes back from death more than 15 m away: the game has ended the fight by then, and both would stand still. The fight goes on.
                 if (t - t0 > 1.5f && t >= nextJoin && !Down(HostTeam) && !Down(Guests)) {
                     nextJoin = t + 1f; Host.Group.Memory.Add(Guest); Guest.Group.Memory.Add(Host);       // the game forgets an enemy out of sight and ends the fight
@@ -623,7 +644,7 @@ namespace DuelTest {
 
         // Without the mask there is nothing to wait for.
         static bool MaskReady(UnitEntityData u) => !Has(u, "RazmirMaskFeature") || Has(u, "RazmirMaskBuff");
-        static bool Has(UnitEntityData u, string name) => u.Facts.List.Any(f => f.Blueprint.name == name);
+        public static bool Has(UnitEntityData u, string name) => u.Facts.List.Any(f => f.Blueprint.name == name);
 
         // Last Stand and a "return at 0 HP" effect (Phoenix Gift, Your Phylactery) answer to the same hit in the order in which they were
         // switched on, and loading a save shuffles that order. Both guides put the buffs up so that Last Stand comes second: same here.
@@ -836,44 +857,95 @@ namespace DuelTest {
 
     // ---- Wrath Tactics for both sides ----
 
-    // A Trickster with Persuasion 3 stops everybody whom he demoralizes for a round, and the swift Dazzling Display demoralizes everybody within 30 feet, once a round. So at the start he makes one short
-    // walk, to where the display reaches their main body and as many others as possible. There he stands and fights the main body. He walks again only if the main body is out of reach, or dead: then
-    // everybody who could raise it counts.
+    // A Trickster with Persuasion 3 stops everybody whom he demoralizes for a round, and Dazzling Display demoralizes everybody within 30 feet. So he counts before he walks in: he goes to the place where the display
+    // reaches the most bodies and leaves the fewest of them free within the 13 m of a Horrid Wilting that a caster places on himself, and only when his swift action and his free cast are ready on arrival.
+    // He does not leave a clone that no scroll can raise (Razmir's Mask turns the spell back), nor a main body that the next Rain of Halberds kills. Whoever else he kills is raised beside one of the others,
+    // so a Swarm gathers by itself until one display holds all of it. His Rain falls where it hits most, as a player would place the circle; Wrath Tactics knows only points beside a body.
     public static class Gather {
-        const float Radius = 9.144f, Spare = 0.2f;
-        class Walk { public Vector3 To; public float Until, Next; public bool Started, Stands, Hold; }
+        const float Radius = 9.144f, Spare = 0.15f, Harm = 13f, Round = 6f, Far = 21f, RainRadius = 6.096f, Throw = 11.9f, Enough = 1.7f;
+        const string RainOfHalberds = "a759d339d98572a42a0c6e1dcc33453d", SwiftDisplay = "3de922e9946e9804a95500ad97ba2cb2", MoveDisplay = "08c10a3914fa5bf459054a34a7541704";
+        class Walk { public Vector3 To, Point; public float Begun, Until, Next, Kept = -1f, Leaving = -1f, Aimed = -1f, Worth; public bool Started; public UnitEntityData Main; public List<UnitEntityData> Foes; }
         static readonly Dictionary<UnitEntityData, Walk> walks = new Dictionary<UnitEntityData, Walk>();
         static float Flat(Vector3 a, Vector3 b) => new Vector2(a.x - b.x, a.z - b.z).magnitude;
         static float Room(UnitEntityData body, Vector3 at) => Radius + body.Corpulence - Spare - Flat(body.Position, at);
+        static bool Stands(UnitEntityData u) => u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect" && x.TimeLeft.TotalSeconds > 1.2);      // a Rain lands one second after the cast
+        static bool Shielded(UnitEntityData u) => u.Descriptor.State.Features.IsUntargetable;
+        static List<UnitEntityData> Living(IEnumerable<UnitEntityData> foes) => foes.Where(u => u.IsInGame && !u.Descriptor.State.IsDead).ToList();
         public static void Clear() => walks.Clear();
         public static bool OnTheWay(UnitEntityData u) => u != null && walks.TryGetValue(u, out var w) && w.Started;
+        public static bool Reaches(UnitEntityData me, UnitEntityData body) => walks.ContainsKey(me) && Room(body, me.Position) >= 0;
+        public static bool Final(UnitEntityData u) => Duel.Has(u, "RazmirMaskFeature");
 
-        // the place to stand: the most bodies, but always the one that has to be reached; some room to spare; not far
-        static (Vector3 P, int N, float Spare) Best(UnitEntityData me, List<UnitEntityData> bodies, UnitEntityData must, float walk) {
-            var from = me.Position; (Vector3 P, int N, float Spare) best = (from, 0, 0); float top = float.MinValue;
-            void Look(Vector3 p) {
-                if (must != null && Room(must, p) < 0) return;
-                var rooms = bodies.Select(b => Room(b, p)).Where(r => r >= 0).ToList(); if (rooms.Count == 0) return;
-                float spare = rooms.Min(), score = 100f * rooms.Count + 10f * Mathf.Min(spare, 1f) - 1f * Flat(p, from); if (score > top) { top = score; best = (p, rooms.Count, spare); }
+        // 100 for every body the display reaches, 60 for the main body, which cannot raise itself and dies of a Rain from farther away too; 60 less for everybody who could hurt him there and is not reached.
+        // With the weapon only: within a step of the one he aims at
+        static float Score(Vector3 p, Vector3 from, List<UnitEntityData> bodies, UnitEntityData main, UnitEntityData aim, out int n) {
+            n = 0; float score = -Flat(p, from), spare = 1f;
+            foreach (var b in bodies) {
+                float room = Room(b, p);
+                if (room >= 0) { n++; score += b == main ? 60f : 100f; spare = Mathf.Min(spare, room); } else if (Flat(b.Position, p) < Harm) score -= 60f;
             }
-            Look(from); for (int a = 0; a < 360; a += 15) for (float far = 1.5f; far <= walk; far += 1.5f) Look(ObstacleAnalyzer.TraceAlongNavmesh(from, from + Quaternion.Euler(0, a, 0) * Vector3.forward * far));
-            return best;
+            return score + (n > 0 ? 10f * spare : 0) + (aim != null && Flat(aim.Position, p) < 1.8f ? 60f : 0);
         }
 
-        public static void Tick(UnitEntityData me, IEnumerable<UnitEntityData> foes, UnitEntityData main, float t) {
-            if (!walks.TryGetValue(me, out var w)) walks[me] = w = new Walk();
-            var state = me.Descriptor.State; float now = Duel.Now;
-            if (!state.IsConscious || !state.CanAct || !state.CanMove || me.CombatState.IsWaitingInitiative) { w.Started = false; return; }
-            if (w.Started) { if (Flat(me.Position, w.To) < 0.7f || now > w.Until) { w.Started = false; w.Next = now + 0.1f; } return; }
-            if (now < w.Next) return; w.Next = now + 0.1f;
-            var living = foes.Where(u => u.IsInGame && !u.Descriptor.State.IsDead).ToList(); if (living.Count == 0) return;
-            bool dead = !living.Contains(main), lost = !dead && Room(main, me.Position) < 0; int here = living.Count(b => Room(b, me.Position) >= 0);
-            if (w.Stands && !lost && dead == w.Hold) return;
-            w.Stands = true; w.Hold = dead; if (here == living.Count) return;
-            var best = Best(me, living, dead ? null : main, dead ? 21f : 10.5f); if (best.N == 0 || best.N <= here && !lost) return;
-            float far = Flat(best.P, me.Position); w.To = best.P; w.Started = true; w.Until = now + far / Mathf.Max(4f, me.CombatSpeedMps) * 1.4f + 0.6f;
-            me.Commands.Run(new UnitMoveTo(best.P, 0.3f));
-            Duel.Log($"t={t:F1} {me.CharacterName} walks {far:F1} m to ({best.P.x:F1}, {best.P.z:F1}): there the display reaches {best.N} of {living.Count}, {best.Spare:F1} m to spare" + (dead ? "; their main body is dead, nobody may raise it" : ""));
+        // What a Rain of Halberds is worth at a point: 1 for every body in its circle, more for the main body, for one that cannot be raised and for one that it kills
+        static float Worth(Vector3 p, List<UnitEntityData> bodies, UnitEntityData main) {
+            float sum = 0;
+            foreach (var b in bodies) {
+                if (Shielded(b) || Flat(b.Position, p) > RainRadius + b.Corpulence - 0.15f) continue;
+                sum += Stands(b) ? 0.1f : 1f + (b == main ? 1f : 0) + (Final(b) ? 0.7f : 0) + (b.HPLeft + b.Stats.TemporaryHitPoints.ModifiedValue <= 520 ? 0.7f : 0);
+            }
+            return sum;
+        }
+        static void Aim(UnitEntityData me, Walk w) {
+            if (w.Aimed == Duel.Now) return; w.Aimed = Duel.Now; w.Worth = 0; w.Point = me.Position;
+            var bodies = Living(w.Foes); float best = float.MinValue;
+            for (float x = -Throw; x <= Throw; x += 0.5f) for (float z = -Throw; z <= Throw; z += 0.5f) {
+                float far = Mathf.Sqrt(x * x + z * z); if (far > Throw) continue; var p = me.Position + new Vector3(x, 0, z);
+                float worth = Worth(p, bodies, w.Main); if (worth - 0.01f * far > best) { best = worth - 0.01f * far; w.Worth = worth; w.Point = p; }
+            }
+            if (bodies.Count > 0) w.Point.y = bodies.OrderBy(b => Flat(b.Position, w.Point)).First().Position.y;
+        }
+        // Harmony postfixes on Wrath Tactics: the point of his Rain; no Rain at a single healthy clone, no display that reaches nobody, and no new one while he waits for his swift action to leave
+        public static void Place(UnitEntityData __1, ref Kingmaker.Utility.TargetWrapper __result) {
+            if (!Duel.Active || __1 == null || __result == null || __result.Unit != null || !walks.TryGetValue(__1, out var w)) return;
+            Aim(__1, w); __result = new Kingmaker.Utility.TargetWrapper(w.Point);
+            Duel.Log($"{__1.CharacterName} aims at ({w.Point.x:F1}, {w.Point.z:F1}), {Flat(w.Point, __1.Position):F1} m away, worth {w.Worth:F1}");
+        }
+        public static bool Refuses(UnitEntityData me, string ability) {
+            if (!walks.TryGetValue(me, out var w)) return false;
+            if (ability == RainOfHalberds) { Aim(me, w); return w.Worth < Enough; }
+            return (ability == SwiftDisplay || ability == MoveDisplay) && (Duel.Now - w.Leaving < 0.5f || !Living(w.Foes).Any(b => Room(b, me.Position) >= 0));
+        }
+
+        public static void Tick(UnitEntityData me, IEnumerable<UnitEntityData> foes, UnitEntityData main, float t, float begins) {
+            if (t < begins) return;
+            if (!walks.TryGetValue(me, out var w)) walks[me] = w = new Walk { Foes = foes.ToList(), Main = main };
+            var state = me.Descriptor.State; float now = Duel.Now; bool moving = me.Commands.Raw.Any(c => c is UnitMoveTo && !c.IsFinished);
+            if (!state.IsConscious || !state.CanAct || !state.CanMove) { w.Started = false; return; }
+            if (w.Started) { if (Flat(me.Position, w.To) < 0.1f || now > w.Until || !moving && now > w.Begun + 0.4f) { w.Started = false; w.Next = now + 0.5f; } return; }
+            if (now < w.Next) return; w.Next = now + 0.2f;
+            if (me.Commands.Raw.Any(c => c != null && !c.IsFinished && !(c is UnitMoveTo))) return;                        // a display, a spell or a blow is on its way
+            var living = Living(w.Foes); if (living.Count == 0) return;
+            bool dry = me.Descriptor.Spellbooks.All(b => !b.Blueprint.Spontaneous || Enumerable.Range(5, 3).All(l => b.GetSpontaneousSlots(l) <= 0));   // no strong spell left: the weapon
+            var aim = dry ? Duel.Focus(me) : null; var at = me.Position;
+            float mine = Score(at, at, living, main, aim, out int here); if (here == living.Count && aim == null) return;
+            bool safe = living.All(b => Flat(b.Position, at) >= Harm), quiet = living.All(b => Room(b, at) >= 0 || Flat(b.Position, at) >= Harm);
+            if (me.HPLeft < (safe ? 0.7f : 0.3f) * me.MaxHP && t < begins + 60f) return;                                     // he heals first
+            bool finish = !dry && living.Any(b => Room(b, at) >= 0 && (Final(b) && quiet || b == main && !Shielded(b) && b.HPLeft <= 500));
+            if (finish) { if (w.Kept < 0) w.Kept = now; if (now - w.Kept < 36f) return; } else w.Kept = -1f;
+            var places = new List<(float Score, Vector3 P, int N)>();
+            for (float x = -Far; x <= Far; x += 0.5f) for (float z = -Far; z <= Far; z += 0.5f) {
+                if (x * x + z * z > Far * Far) continue; var p = at + new Vector3(x, 0, z);
+                float score = Score(p, at, living, main, aim, out int n); if (score >= mine + (dry ? 25f : 50f)) places.Add((score, p, n));
+            }
+            foreach (var c in places.OrderByDescending(c => c.Score).Take(40)) {
+                if (Flat(ObstacleAnalyzer.TraceAlongNavmesh(at, c.P), c.P) > 0.3f) continue;
+                float far = Flat(c.P, at), takes = far / Mathf.Max(3.5f, me.CombatSpeedMps), beat = (t + takes) % Round;
+                if (c.N > here && (me.CombatState.Cooldown.SwiftAction > takes + 0.2f || !dry && far > 3f && (beat < 0.1f || beat > 1.8f))) { w.Leaving = now; return; }   // Razmir's Mask gives the free cast back on every sixth second
+                w.To = c.P; w.Started = true; w.Begun = now; w.Until = now + takes * 1.4f + 0.6f; me.Commands.Run(new UnitMoveTo(c.P, 0.05f));
+                Duel.Log($"t={t:F1} {me.CharacterName} counts and walks {far:F1} m to ({c.P.x:F1}, {c.P.z:F1}): there the display reaches {c.N} of {living.Count}, here {here}" + (living.Contains(main) ? "" : "; their main body is dead"));
+                return;
+            }
         }
     }
 
@@ -934,6 +1006,7 @@ namespace DuelTest {
             h.Patch(AccessTools.Method(T("Engine.MetamagicRodResolver"), "TryResolve"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(SixChargesToo)));
             h.Patch(AccessTools.Method(T("Engine.CommandExecutor"), "ConsumeInventoryItem"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(ScrollCosts)));
             h.Patch(AccessTools.Method(T("Engine.ActionValidator"), "CanExecute"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(OneReader)));
+            h.Patch(AccessTools.Method(T("Engine.CommandExecutor"), "BuildTargetWrapper"), postfix: new HarmonyMethod(typeof(Gather), nameof(Gather.Place)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
         }
@@ -1020,7 +1093,7 @@ namespace DuelTest {
         static void OneReader(object __0, UnitEntityData __1, ref bool __result) {
             if (!__result || !Duel.Active || __1 == null || !Duel.IsDuelist(__1)) return;
             var id = Traverse.Create(__0).Property("AbilityId").GetValue()?.ToString(); if (id == null || id.Length < 32) return;
-            if (read.TryGetValue(ReadBy(__1, id.Substring(0, 32)), out var at) && Duel.Now >= at && Duel.Now - at < 1f) __result = false;
+            if (read.TryGetValue(ReadBy(__1, id.Substring(0, 32)), out var at) && Duel.Now >= at && Duel.Now - at < 1f || Gather.Refuses(__1, id.Substring(0, 32))) __result = false;
         }
         static bool NoSave() => !Duel.Active && !Hunts.On;
         static bool RealTimeOnly() => !Turns.On;

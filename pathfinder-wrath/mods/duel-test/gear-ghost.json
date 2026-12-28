@@ -1,141 +1,151 @@
 {
-  "Name": "Fan Ghost",
-  "Give": {
-    "34a0526e03454f218afae7e2e0878a44": 1,
-    "a9e5104d5b9444a0a3198e1ed6118ba2": 1,
-    "9338510a8d5c4b43b1284470b706128d": 1,
-    "3c3a3a043b99422480b04940bc1edc73": 2,
-    "92d29a84dbd54072b74ddc52c034b436": 1,
-    "1c28fa1d710041289dd83e18dfc8316d": 1,
-    "1e9e2d9589ee4e96ba5208aeb1615334": 1,
-    "6c29087271234af1819123d31bf9f3c8": 1,
-    "5122fe7ea5af45aba48e8f7438f3e05d": 1,
-    "cb9ba081b011453597a4f4dd25bad2e6": 1,
-    "ad08a9676a9be2c46ac512aae0151c35": 1,
-    "ae3638b2f8016f84d87122ae60d26937": 1,
-    "1b0f96cbe0ed45a291af406b3478e5e2": 1,
-    "43c8a781c0bbdce4781f221b9261dd5e": 1,
-    "843ae85d505be8441b9fbb47b04e19e0": 3,
-    "f3132b08c5942ba4db998b8dcc794409": 6,
-    "88d4c6e793148454d95d6f2bd83ab006": 1,
-    "8101478b643d49fc87f73513b7225747": 1,
-    "a4dda39fab2d4e99884a71ecdc8f77ad": 1,
-    "eff1646c54b34dc498c536f7daa38c5a": 6,
-    "99ba9a93eb1c3cf42bfa641a59580f5b": 6,
-    "b7d8852d055ada9419f43e66c40f7e23": 3,
-    "33770ff24b320e343bb767815f800fc4": 6,
-    "7a05e6eea60a1864d935abd6c281a531": 6,
-    "89e10c3f21fa50c4b8719e004c7628d3": 6,
-    "f49fc4e47cef56e42a49d561289dd500": 6,
-    "2778cd9dc966c3641afa1e455969a022": 3,
-    "66e2ab66e3e0c514f977cd22b3d7a0cd": 3,
-    "b68b1f51550d34a49b37b5fe4f4cfc0f": 3,
-    "5954d6c5bc2640d458423ff2ef8612f4": 3,
-    "28968352ed826da4e9c2af856aad7096": 3,
-    "5c562d067aa09af44950a7c1a895b291": 6,
-    "2f60300bc43b8df4ea136d0ed0ad5c98": 3,
-    "1bcc05d40824dfa46b7f6cb6318b4926": 2,
-    "0b7a066e7a8f40aa9f58f0da1c65547e": 1,
-    "1c851e5a5b25428fa4eed948f982a44a": 1,
-    "ff74157b090c1744598408c8f221b9fc": 1,
-    "01b673bada824ec2aa33768778063274": 1,
-    "6f7c7875303bc0d4686da084726416e8": 1,
-    "beb4001a6c9da474da29a8c5ece30572": 1
+ "Name": "Fan Ghost",
+ "Give": {
+  "34a0526e03454f218afae7e2e0878a44": 1,
+  "a9e5104d5b9444a0a3198e1ed6118ba2": 1,
+  "9338510a8d5c4b43b1284470b706128d": 1,
+  "3c3a3a043b99422480b04940bc1edc73": 2,
+  "92d29a84dbd54072b74ddc52c034b436": 1,
+  "1c28fa1d710041289dd83e18dfc8316d": 1,
+  "1e9e2d9589ee4e96ba5208aeb1615334": 1,
+  "6c29087271234af1819123d31bf9f3c8": 1,
+  "5122fe7ea5af45aba48e8f7438f3e05d": 1,
+  "cb9ba081b011453597a4f4dd25bad2e6": 1,
+  "ad08a9676a9be2c46ac512aae0151c35": 1,
+  "ae3638b2f8016f84d87122ae60d26937": 1,
+  "1b0f96cbe0ed45a291af406b3478e5e2": 1,
+  "43c8a781c0bbdce4781f221b9261dd5e": 1,
+  "f3132b08c5942ba4db998b8dcc794409": 6,
+  "88d4c6e793148454d95d6f2bd83ab006": 1,
+  "8101478b643d49fc87f73513b7225747": 1,
+  "a4dda39fab2d4e99884a71ecdc8f77ad": 1,
+  "eff1646c54b34dc498c536f7daa38c5a": 6,
+  "99ba9a93eb1c3cf42bfa641a59580f5b": 6,
+  "b7d8852d055ada9419f43e66c40f7e23": 3,
+  "33770ff24b320e343bb767815f800fc4": 6,
+  "7a05e6eea60a1864d935abd6c281a531": 6,
+  "89e10c3f21fa50c4b8719e004c7628d3": 6,
+  "f49fc4e47cef56e42a49d561289dd500": 6,
+  "2778cd9dc966c3641afa1e455969a022": 3,
+  "66e2ab66e3e0c514f977cd22b3d7a0cd": 3,
+  "b68b1f51550d34a49b37b5fe4f4cfc0f": 3,
+  "5954d6c5bc2640d458423ff2ef8612f4": 3,
+  "28968352ed826da4e9c2af856aad7096": 3,
+  "5c562d067aa09af44950a7c1a895b291": 6,
+  "2f60300bc43b8df4ea136d0ed0ad5c98": 3,
+  "1bcc05d40824dfa46b7f6cb6318b4926": 2,
+  "0b7a066e7a8f40aa9f58f0da1c65547e": 1,
+  "1c851e5a5b25428fa4eed948f982a44a": 1,
+  "ff74157b090c1744598408c8f221b9fc": 1,
+  "01b673bada824ec2aa33768778063274": 1,
+  "6f7c7875303bc0d4686da084726416e8": 1,
+  "beb4001a6c9da474da29a8c5ece30572": 1,
+  "3b22e3b884e8470db3b031d71efa6d24": 1,
+  "f7887d35eab0a8144b7e6c29794b0865": 1,
+  "d0b7d29c9bea99d4bb25f8f6a29261c5": 1,
+  "fb822a8d451d91b438514541a9a986de": 20,
+  "6c8fd3c960ce4197a3aa0e86dc3a565b": 1,
+  "8344b46a6e404227b72d129073383a6c": 1,
+  "e55f0210859bb3b4883958e41c155490": 1
+ },
+ "EmptyHands": true,
+ "WeaponSet": 0,
+ "Wear": [
+  "34a0526e03454f218afae7e2e0878a44",
+  "a9e5104d5b9444a0a3198e1ed6118ba2",
+  "9338510a8d5c4b43b1284470b706128d",
+  "3c3a3a043b99422480b04940bc1edc73",
+  "92d29a84dbd54072b74ddc52c034b436",
+  "1c28fa1d710041289dd83e18dfc8316d",
+  "1e9e2d9589ee4e96ba5208aeb1615334",
+  "6c29087271234af1819123d31bf9f3c8",
+  "5122fe7ea5af45aba48e8f7438f3e05d",
+  "cb9ba081b011453597a4f4dd25bad2e6",
+  "ad08a9676a9be2c46ac512aae0151c35",
+  "ae3638b2f8016f84d87122ae60d26937",
+  "1b0f96cbe0ed45a291af406b3478e5e2",
+  "43c8a781c0bbdce4781f221b9261dd5e",
+  "3b22e3b884e8470db3b031d71efa6d24",
+  "f7887d35eab0a8144b7e6c29794b0865",
+  "d0b7d29c9bea99d4bb25f8f6a29261c5",
+  "f3132b08c5942ba4db998b8dcc794409"
+ ],
+ "Drop": [
+  "afbe88d27a0eb544583e00fa78ffb2c7",
+  "ec731c55e657cf0408fd89c648ccc536",
+  "63caf94a780472b448f50d0bc183c38f",
+  "fbf7f9d21c12146479a5c261743afbde",
+  "d19662d357d752447a801951b7bec798",
+  "f01006f4204dc7a429997714196defe7",
+  "850c86ad8b953c74bb85f9bb1d1148bc",
+  "fb02b80542194b0d863269f56ce9617d",
+  "aa514dbf4c3d61f4e9c0738bd4d373cb",
+  "d7963e1fcf260c148877afd3252dbc91",
+  "533e10c8b4c6a4940a3767d096f4f05d",
+  "f4cef3ba1a15b0f4fa7fd66b602ff32b",
+  "201f6150321e09048bd59e9b7f558cb0",
+  "d52566ae8cbe8dc4dae977ef51c27d91"
+ ],
+ "SwitchOn": [
+  "60618a55300b11d4284f32f12336ab04",
+  "a7b339e4f6ff93a4697df5d7a87ff619",
+  "0b57876f5dbbc784186b8b1f7d678602",
+  "073cb12cc07871a47860b3c75e536382",
+  "915ec70c04d0f4944b4d783a6644dbd3"
+ ],
+ "SwitchOff": [
+  "7517c892b30fdf643b33807a2f5abd31",
+  "43696e91d2a67e34981925f0c62bff40",
+  "4ee08802b8a2b9b448d21f61e208a306"
+ ],
+ "Study": [
+  {
+   "Name": "Fan Ghost",
+   "Mythic": true,
+   "Level": 7,
+   "Fill": [
+    "a759d339d98572a42a0c6e1dcc33453d#768 x1",
+    "6e109d21da9e1c44fb772a9eca2cafdd#72 x1"
+   ]
   },
-  "EmptyHands": true,
-  "WeaponSet": 0,
-  "Wear": [
-    "34a0526e03454f218afae7e2e0878a44",
-    "a9e5104d5b9444a0a3198e1ed6118ba2",
-    "9338510a8d5c4b43b1284470b706128d",
-    "3c3a3a043b99422480b04940bc1edc73",
-    "92d29a84dbd54072b74ddc52c034b436",
-    "1c28fa1d710041289dd83e18dfc8316d",
-    "1e9e2d9589ee4e96ba5208aeb1615334",
-    "6c29087271234af1819123d31bf9f3c8",
-    "5122fe7ea5af45aba48e8f7438f3e05d",
-    "cb9ba081b011453597a4f4dd25bad2e6",
-    "ad08a9676a9be2c46ac512aae0151c35",
-    "ae3638b2f8016f84d87122ae60d26937",
-    "1b0f96cbe0ed45a291af406b3478e5e2",
-    "43c8a781c0bbdce4781f221b9261dd5e",
-    "843ae85d505be8441b9fbb47b04e19e0",
-    "843ae85d505be8441b9fbb47b04e19e0",
-    "843ae85d505be8441b9fbb47b04e19e0",
-    "f3132b08c5942ba4db998b8dcc794409"
-  ],
-  "Drop": [
-    "afbe88d27a0eb544583e00fa78ffb2c7",
-    "ec731c55e657cf0408fd89c648ccc536",
-    "63caf94a780472b448f50d0bc183c38f",
-    "fbf7f9d21c12146479a5c261743afbde",
-    "d19662d357d752447a801951b7bec798",
-    "f01006f4204dc7a429997714196defe7",
-    "850c86ad8b953c74bb85f9bb1d1148bc",
-    "fb02b80542194b0d863269f56ce9617d",
-    "aa514dbf4c3d61f4e9c0738bd4d373cb",
-    "d7963e1fcf260c148877afd3252dbc91",
-    "533e10c8b4c6a4940a3767d096f4f05d",
-    "f4cef3ba1a15b0f4fa7fd66b602ff32b",
-    "201f6150321e09048bd59e9b7f558cb0",
-    "d52566ae8cbe8dc4dae977ef51c27d91"
-  ],
-  "SwitchOn": [
-    "60618a55300b11d4284f32f12336ab04",
-    "a7b339e4f6ff93a4697df5d7a87ff619",
-    "0b57876f5dbbc784186b8b1f7d678602"
-  ],
-  "SwitchOff": [
-    "7517c892b30fdf643b33807a2f5abd31",
-    "43696e91d2a67e34981925f0c62bff40",
-    "4ee08802b8a2b9b448d21f61e208a306"
-  ],
-  "Study": [
-    {
-      "Name": "Fan Ghost",
-      "Mythic": true,
-      "Level": 7,
-      "Fill": [
-        "6e109d21da9e1c44fb772a9eca2cafdd#72 x1"
-      ]
-    },
-    {
-      "Name": "Fan Ghost",
-      "Mythic": true,
-      "Level": 6,
-      "Fill": [
-        "a759d339d98572a42a0c6e1dcc33453d#832 x1","6e109d21da9e1c44fb772a9eca2cafdd#64 x1"
-      ]
-    },
-    {
-      "Name": "Fan Ghost",
-      "Mythic": true,
-      "Level": 5,
-      "Fill": [
-        "a759d339d98572a42a0c6e1dcc33453d#320 x1"
-      ]
-    },
-    {
-      "Name": "Fan Ghost",
-      "Level": 4,
-      "Fill": [
-        "486eaff58293f6441a5c2759c4872f98#8 x1"
-      ]
-    }
-  ],
-  "RestAfter": false,
-  "LevelPets": true,
-  "PetFeats": [
-    "d09b20029e9abfe4480b356c92095623",
-    "c62ba548b1a34b94b9802925b35737c2"
-  ],
-  "PetWear": {
-    "": [
-      "3c3a3a043b99422480b04940bc1edc73",
-      "0b7a066e7a8f40aa9f58f0da1c65547e",
-      "1c851e5a5b25428fa4eed948f982a44a",
-      "ff74157b090c1744598408c8f221b9fc",
-      "01b673bada824ec2aa33768778063274"
-    ]
+  {
+   "Name": "Fan Ghost",
+   "Mythic": true,
+   "Level": 6,
+   "Fill": [
+    "a759d339d98572a42a0c6e1dcc33453d#832 x1",
+    "6e109d21da9e1c44fb772a9eca2cafdd#64 x1"
+   ]
+  },
+  {
+   "Name": "Fan Ghost",
+   "Mythic": true,
+   "Level": 5,
+   "Fill": [
+    "a759d339d98572a42a0c6e1dcc33453d#320 x1"
+   ]
+  },
+  {
+   "Name": "Fan Ghost",
+   "Level": 4,
+   "Fill": [
+    "486eaff58293f6441a5c2759c4872f98#8 x1"
+   ]
   }
+ ],
+ "RestAfter": false,
+ "LevelPets": true,
+ "PetFeats": [
+  "d09b20029e9abfe4480b356c92095623",
+  "c62ba548b1a34b94b9802925b35737c2"
+ ],
+ "PetWear": {
+  "": [
+   "3c3a3a043b99422480b04940bc1edc73",
+   "0b7a066e7a8f40aa9f58f0da1c65547e",
+   "1c851e5a5b25428fa4eed948f982a44a",
+   "ff74157b090c1744598408c8f221b9fc",
+   "01b673bada824ec2aa33768778063274"
+  ]
+ }
 }

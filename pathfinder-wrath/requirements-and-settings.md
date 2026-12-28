@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) with 9.9 of 10, ahead of [Fan Ghost](trickster-bloodrager-fan-ghost.md) with 9.2 and [Fan Swarm Five](swarm-five-classes.md) with 8.3. The scores are not calculated: 13 characters fought each other in the game ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is [Fan Ghost](trickster-bloodrager-fan-ghost.md) with 10.0 of 10, ahead of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) with 9.1 and [Fan Swarm Five](swarm-five-classes.md) with 8.3. The scores are not calculated: 13 characters fought each other in the game ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 - **Companions come after the build.** A solo duel counts no companions, so they never change the ranking. For the campaign the five for Fan Lich are on the [party page](lich-party.md).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
@@ -43,7 +43,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | **"Fan Demon READY 3"** | `Manual_356` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
 | **"Fan Dragon Saint READY 3"** | `Manual_358` | The Gold Dragon axe thrower ([page](gold-dragon-axe-thrower-fan-dragon-saint.md)) |
 | **"Fan Legend Five READY"** | `Manual_368` | The Legend of five classes, axe thrower ([page](legend-axe-thrower-fan-legend-five.md)) |
-| **"Fan Ghost READY"** | `Manual_360` | The Trickster with one estoc, who locks the enemy with every hit ([page](trickster-bloodrager-fan-ghost.md)) |
+| **"Fan Ghost READY 3"** | `Manual_391` | The Trickster with one estoc, first place: whoever he demoralizes cannot act for 6 seconds ([page](trickster-bloodrager-fan-ghost.md)) |
 | **"Fan Swarm Caster READY"** | `Manual_367` | The Swarm of six casters ([page](swarm-wizard-fan-swarm-caster.md)) |
 
 **Fan Devil stays,** although he is last in the ranking: the owner keeps the save to look things up.

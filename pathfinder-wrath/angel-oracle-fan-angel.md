@@ -5,7 +5,7 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
 - **With the full buffs and both rods she won both duels against [Fan Lich](undead-sorcerer-fan-lich.md).** Before that, both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
-- **Place 7 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. She wins most duels against Fan Lich, Fan Demon, Fan Axe and Fan Legend Five. Even with Fan Bow Dragon. She loses most against Fan Swarm Five, Fan Devil, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Ghost.
+- **Place 7 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. She wins most duels against Fan Lich, Fan Demon, Fan Axe and Fan Legend Five. Even with Fan Bow Dragon. She loses most against Fan Swarm Five, Fan Devil, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Ghost.
 - **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
 ## Which save to load
@@ -137,12 +137,12 @@ The guide's calculated numbers were right: HP 343 without the favored class, ini
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 7 of 13 with 4.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 7 of 13 with 4.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 39 to 43 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 1 | 9 | 0 | 42 to 93 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 38 to 43 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 35 to 36 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 4 | 6 | 0 | 18 to 51 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 40 to 41 s |

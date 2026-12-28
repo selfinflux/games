@@ -1,33 +1,39 @@
 # Mutation Warrior 4 / Bloodrider 16, Trickster — the character "Fan Ghost"
 
-A Trickster with one estoc in both hands. **Every melee hit takes the enemy's actions away for 6 seconds, and there is no save against it.** Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause), and built again the same day after some 40 duels had shown what he lacked: Shatter Defenses and a stronger voice. No Oracle, no throwing axe.
+A Trickster with one estoc in both hands, and **the strongest duel build here: he won all 34 of his duels, against every other character of the ranking.** Whoever he demoralizes cannot act for 6 seconds, and there is no save against it. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page describes his second version. The first one lost 4 of 4 duels against [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md); [three picks and five items](#what-changed-in-the-second-version) turned that around.
 
-**Place 2 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 9.2 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Caster.
+**One thing his rules do not win alone: casters who never come nearer than 15 m.** Then somebody has to put him in the right place; in tests he won that way 2 : 0, and without it there was no winner or he lost ([tests](#if-the-casters-keep-their-distance)).
+
+**Place 1 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 10.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Legend Five.
 
 ## The lock
 
-With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6 seconds. It is no spell and has no descriptor, so saves, spell resistance, Freedom of Movement and even the long list of immunities of a Swarm do nothing. A new demoralize starts the 6 seconds again.
+With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6 seconds. It is no spell and has no descriptor, so saves, spell resistance, Freedom of Movement and even the long list of immunities of a Swarm do nothing. A new demoralize starts the 6 seconds again. **The game shows no icon for it:** a locked character stands still, and that is all one sees. The rules behind it are [in the mechanics page](duel-rules-and-mechanics.md#the-tricksters-lock).
 
 | What demoralizes | Whom | When |
 |---|---|---|
 | **Persuasion 1** | Every enemy, at any distance | The moment the fight starts, before anybody acts. Somebody who comes back from death or is raised joins the fight anew and is locked again |
+| **Dazzling Display (Mythic), Swift** | Everybody within 30 feet (9 m and the size of the target: about 10 m) | At once, every 6 seconds. −20 on the check |
+| **Dazzling Display (Mythic), Move** | The same | 3 to 4 seconds after the order, and it holds him for 4.5 seconds. −10 on the check. Only against a Swarm of casters, to close the gap between two swift ones |
 | **Cornugon Smash** | The one he hits | Every melee hit with Power Attack on, about once a second. Thrown weapons do not count |
-| **Dazzling Display (Mythic)** | Everybody within 30 feet | As a swift action, every 6 seconds. The same feat has a version for a move action, with a penalty of 10 instead of 20, but it takes 3 seconds and leaves only one blow for the next attack, so the rules do not use it |
 
-- **The check:** d20 + his bonus to intimidate against 10 + the target's level + its WIS bonus + 4 on Unfair. That is 37 to 50 for the characters here, and 61 and 63 for the two Legends of level 40. His bonus is 56 at the start and by a hit and 36 with the swift display (−20). The Gloves of the Ambassador add 5: he wears them against a Swarm and against the two Legends. Under Trick Fate his die is always a 20.
-- **Measured in his 20 duels against the ten single opponents:** 567 of 567 checks worked, he won all of them in 21 to 47 seconds, not one weapon attack hit him, and at the marks every 6 seconds he was never below full HP.
+- **No check has to fail.** Skill Focus (Mythic) for Persuasion is a switch: while it is on, a die below 10 counts as 10. The smallest result of the swift display is 49 against Fan Swarm Caster (needed 44 to 48), 55 against Fan Swarm Five (46 to 50) and 60 against a Legend of level 40, 70 under Trick Fate (61 and 63).
+- **Counted in his 34 duels: 1,375 of 1,375 checks until the result, not one failed.**
 - **Who is immune:** 64 creatures of the game, all story bosses among them. Against them he is an ordinary fighter with good defenses.
-- **A lock that runs its full 6 seconds can kill:** the target then strikes a coup de grace at itself and needs a Fortitude save (DC 25 to 37 seen). In a long duel against [Fan Swarm Five](swarm-five-classes.md) that happens 17 to 44 times. Undead and whoever is immune to critical hits are safe.
-- **Shatter Defenses:** whoever is Shaken has no Dexterity in his armor class against him, 24 to 26 points for a body of Fan Swarm Five ([table](duel-rules-and-mechanics.md#flat-footed-targets-shatter-defenses-and-the-feint-feats)). The lock makes Shaken too. Greater Heroism and Heroic Invocation protect from it, so it does not work on a buffed opponent, but a body that was raised with a scroll comes back without buffs. When Trick Fate is used up he goes for those first.
+- **A lock that runs its full 6 seconds can kill:** the target then strikes a coup de grace at itself and needs a Fortitude save (DC 25 to 49 seen). The bodies of Fan Swarm Caster failed 46 of 150 such saves, those of Fan Swarm Five 8 of 72. Undead and whoever is immune to critical hits are safe.
+- **It works against the text of the game.** The description of Persuasion 3 speaks of enemies "that fail their saving throw", but the lock comes before that save and without it. A patch could change that.
 
-He has two defenses besides:
+## Three defenses
 
-- **Mobility 3** parries every weapon attack whose total is lower than his Mobility check with a penalty of 10. Mythic Skill Focus takes 10 on every die, Trick Fate 20, and his Knowledge (World) 1 adds 5, so the check is 87 to 97 with the Signet. An attack hits only if its total is higher. The six bodies of [Fan Swarm Five](swarm-five-classes.md) seldom have more than +67: in 7 fights **1 of 2,791 attacks** came through.
-- **Incorporeal Bloodrager:** half damage from weapons without Ghost Touch, no critical hits, and the Feast of a Swarm does nothing to him. It can be taken once a day, only while he rages, and lasts as long as the rage. The rage starts in a fight only, and Limitless Rage has no end there. **After the fight step away from a dead Swarm at once:** rage and ghost form end about 3 seconds after the combat, and the Feast of the bodies on the ground goes on (305 damage in 3 seconds seen).
+- **Mobility 3** parries every weapon attack whose total is not higher than his Mobility check with a penalty of 10. Skill Focus (Mythic) takes 10 on every die, Trick Fate 20, and Knowledge (World) 1 adds 5, so the check is 83 to 93 with the Signet. The six bodies of [Fan Swarm Five](swarm-five-classes.md) seldom have more than +67. In his 34 duels no weapon attack has hit him.
+- **Incorporeal Bloodrager,** the ghost form: half damage from weapons without Ghost Touch, no critical hits, and the Feast of a Swarm does nothing to him. It can be taken once a day, only while he rages, and lasts as long as the rage. The rage starts in a fight only, and Limitless Rage has no end there. **After the fight step away from a dead Swarm at once:** rage and ghost form end about 3 seconds after the combat, and the Feast of the bodies on the ground goes on (305 damage in 3 seconds seen).
+- **Magic Nullification,** a switch, only against a Swarm of casters. Spells of others do not reach him. Two kinds get through: those under a Grandmaster's Rod (9 charges in the whole game) and those that a caster places on himself. It takes his own spell buffs away while it is on.
+
+**Against everybody but the casters he was never below full HP at any mark of 6 seconds.** The lock, the parry and the ghost form are no spells, so Magic Nullification leaves all three alone.
 
 ## Which save to load
 
-**"Fan Ghost READY"** (`Manual_360`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
+**"Fan Ghost READY 3"** (`Manual_391`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running, tidy pack. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -35,59 +41,77 @@ He has two defenses besides:
 
 1. Load the save and save to a new slot.
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
-3. **Against a Swarm** change the amulet and the gloves: Swarmbane Clasp and Gloves of the Ambassador are in the pack. Without the clasp weapons do nothing to the body of a Swarm. **Against undead** take weapon set 2, Night Flash: Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs.
+3. **Take the gear for the opponent** from the pack ([gear](#gear)):
+   - **A Swarm with weapons:** Swarmbane Clasp and Gloves of the Ambassador. Without the clasp weapons do nothing to the body of a Swarm.
+   - **A Swarm of casters:** also Living Fortress, Mask of Nothing and Boots of Outbreak.
+   - **Undead:** weapon set 2, Night Flash. Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs.
+   - **Somebody of level 40:** Amulet of Imposing Physique and Gloves of the Ambassador.
 4. **Use the Signet of House Vespertilio** right before a hard fight: +5 on Mobility for 1 hour, against somebody of level 40 on Persuasion instead. Once a day.
 5. **Against somebody of level 40 cast Trick Fate just before contact,** the version of level 7 in the bar of the mythic spellbook. The shout of the first moment is then a 20 as well.
 6. Start within 9 m (30 feet) of the enemy. The rules do the rest.
 7. **If a character of the player's kind lies on the ground and is not dead, order the attack again** ([why](duel-rules-and-mechanics.md#when-a-unit-dies)). Monsters die at 0 HP.
 
+### Against casters who keep their distance
+
+The rules know when to cast, but they cannot count and walk. A person can, and that decides this fight. **When main body and clone 1 are dead, pause, click the place in the middle of the other four, and throw the next Rain yourself where most of them stand; the rules do the rest.** In detail:
+
+1. **Finish what is nearly dead before you leave.** First the clone with Razmir's Mask: no scroll can raise him, for the mask turns the spell back. Everybody else gets up again.
+2. **Count before you walk in.** Go to the place where the circle of 10 m around him holds the most bodies, and leave nobody free within 13 m. Wait until the swift action is ready, and arrive right after the free cast has come back.
+3. **The display and the Rain are aimed apart.** The display is a circle of 10 m around him. Rain of Halberds is a circle of 6 m that he can throw 12 m far: put it where most of them stand.
+4. **Whoever is raised stands up beside the reader,** locked for 6 seconds. So the Swarm gathers by itself, and in the end one display holds all of it.
+5. **When all others are locked, kill the main body.** After 12 seconds without a scroll the duel is won.
+
 ## Automatic rules
+
+One file for every opponent, 58 rules. In short, from the top:
 
 | # | Rule | Only if | Does |
 |---:|---|---|---|
-| 1 | Free cast: Potion of Align Weapon (Lawful) | The enemy sings the [Song of Defiance](azata-estoc-fan-azata.md) | Every weapon is lawful for 3 minutes |
-| 2 | Lawful crossbow, one shot, back to the estoc | The singer lies below 0 HP and the potion does not run | Kills the singer |
-| 3 | **Free cast: Trick Fate,** extended and completely normal | Again after 5 rounds, or at once if it was taken away | Every d20 of his is a 20 for 36 seconds, 3 times a day. Against a Swarm the four slots of level 6 follow with the short version (completely normal, 18 seconds each), together 3 minutes |
-| 4 | Bloodrage, then Incorporeal Bloodrager | They are off | The ghost form, once a day |
-| 5 | Power Attack, Powerful Stance, Close to the Abyss on | One of them is off | Without Power Attack a hit does not lock |
-| 6 | **Swift: Dazzling Display** | The nearest enemy can act and stands within 10 m | Locks everybody around him |
-| 7 | Free cast: Potion of Heal | HP below 70% | 110 HP |
-| 8 | Free cast: Rain of Halberds | An enemy within 20 m | 20d10 to everybody within 6 m of the point, no attack roll, no spell resistance. Selective spares him and his horse. Against a Swarm only with the slots of level 5 |
-| 9 | Swift: Dazzling Display | After the free cast; against a Swarm always | |
-| 10 | Potion of Heal instead of an attack | HP below 25%, the enemy is locked, Last Stand is not running | |
-| 11 | Full attack: a body that was raised a moment ago | Against a Swarm, when Trick Fate has run out | Shatter Defenses lets him hit it |
-| 12 | Full attack: the nearest character who is not in his Last Stand | Animals come last | |
+| 1 | Free cast: Potion of Align Weapon (Lawful); then the lawful crossbow, one shot, back to the estoc | The enemy sings the [Song of Defiance](azata-estoc-fan-azata.md) | Kills the singer below 0 HP |
+| 2 | Take 10 on Persuasion, Take 10 on Mobility on | One of them is off | No check below 10 on the die |
+| 3 | **Magic Nullification on** | A Swarm of casters, 6 to 8 seconds after the start, or below 85% HP | Before the first Horrid Wilting lands |
+| 4 | Walk up to the main body | The first 5 seconds against a Swarm, while nobody can act | Against casters to a place between main body and clone 1, so that one Rain hits both |
+| 5 | **Free cast: Rain of Halberds** with a Grandmaster's Rod, or level 7 with the Greater Maximize Rod. Below a third of his HP a Scroll of Heal instead | A Swarm of casters | 540, 450 or 360 to every body within 6 m, no attack roll, no spell resistance. The main body first |
+| 6 | **Free cast: Trick Fate,** extended and completely normal | Everybody else. Again after 5 rounds, or at once if it was taken away | Every d20 of his is a 20 for 36 seconds, up to 3 times a day |
+| 7 | Bloodrage, then Incorporeal Bloodrager | They are off | The ghost form, once a day. It is a swift action |
+| 8 | Power Attack, Powerful Stance, Close to the Abyss on | One of them is off | Without Power Attack a hit does not lock |
+| 9 | **Swift: Dazzling Display** | An enemy within 10 m can act; against casters by the clock | Locks everybody around him |
+| 10 | Potion of Heal, then Scroll of Heal | A Swarm of casters, below 75% to 50%, once a round while the others are locked | About 110 HP |
+| 11 | **Move: Dazzling Display** | A Swarm of casters, by the clock | Closes the gap between two swift ones |
+| 12 | Free cast: Scroll or Potion of Heal below 70%, else Rain of Halberds with the slots of level 5 and 6 | Everybody else, while Trick Fate runs | |
+| 13 | Full attack: the main body, then another body, then the nearest character | Not on a target in its Last Stand; animals come last | Against casters only when all Rains are used; then he also walks up to the main body |
 
-- **Trick Fate stands before every ability that is not a spell.** The free cast of [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) is lost for up to 6 seconds as soon as he uses such an ability. With the ghost form first he lost a duel: Trick Fate came 15 seconds late.
-- **Rules 4, 5, 6 and 12 wait until Trick Fate runs,** as long as it can be cast at once. A switch or an attack in the same moment interrupts the spell, and a running full attack holds every free cast back for 6 seconds. Before that change he lost a duel to [Fan Lich](undead-sorcerer-fan-lich.md) in 19 seconds: without Trick Fate he missed AC 70, the lock of the first moment ran out, and three Feasts of Blood followed.
-- **The word "Cone" of Wrath Tactics means 5 m,** not 30 feet. The display reaches 9 m and the size of the target, so its rules say "Short" (10 m).
-- There are two files, [mods/wrath-tactics-fan-ghost.json](mods/wrath-tactics-fan-ghost.json) for the game and [rules-ghost-swarm.json](mods/duel-test/rules-ghost-swarm.json) for the duels against a Swarm. They differ in rules 3, 6, 8, 9 and 11: a clone of a Swarm counts as a pet for the plugin, so there he asks for the class Swarm That Walks. Both are written by [make-ghost-rules.js](mods/duel-test/make-ghost-rules.js).
+- **The free cast of [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) sets the pace.** It comes back on every sixth second of the fight, and any ability that is not a spell takes it away until then. So against casters the Rain comes first, right after the tick, then the swift display, then the one as a move action. A display ordered 0.1 seconds before the tick takes the free cast of the whole next round: he then locks for minutes and does no damage at all (seen in two trials).
+- **Trick Fate stands before every ability that is not a spell,** and rules 7, 8, 9 and 13 wait until it runs, for the same reason.
+- **He has 12 Rains a day against casters:** five slots of level 5, four of level 6, three of level 7. Nine of them go with the 9 charges of the two Grandmaster's Rods. Against everybody else level 7 is for Trick Fate.
+- **The word "Cone" of Wrath Tactics means 5 m,** not 30 feet. The display reaches about 10 m, so its rules say "Short".
+- The rules are [mods/wrath-tactics-fan-ghost.json](mods/wrath-tactics-fan-ghost.json), written by [make-ghost-rules.js](mods/duel-test/make-ghost-rules.js). How Wrath Tactics counts bodies, and why some rules ask for no condition on "the enemy", is in [the page of the duel mod](mods/duel-test/README.md).
 
 ## Buffs
 
 | Button | Buffs |
 |---|---|
 | **Important** | Own spells: Shield, Eagle's Splendor, Reduce Person. Scrolls: True Seeing, Death Ward, Freedom of Movement, Echolocation, Fiery Body, Foresight, Heroic Invocation, Blessing of Luck and Resolve. Potions of Greater Heroism and Barkskin. Power Attack on |
-| **Normal** | Mutagen (DEX), Greater False Life, Haste (extended). Scrolls of Legendary Proportions (with 1 Dinosaur Bone), Vampiric Shadow Shield, Prayer. Potion of Align Weapon (Lawful). Switches on Close to the Abyss and Powerful Stance |
+| **Normal** | Mutagen (DEX), Greater False Life, Haste (extended). Scrolls of Legendary Proportions (with 1 Dinosaur Bone), Vampiric Shadow Shield, Prayer. Potion of Align Weapon (Lawful). Switches on Close to the Abyss and Powerful Stance. The save has both Take 10 switches on already |
 
-Press Important first. **Here Legendary Proportions comes last,** the other way round than for the throwers: the last size counts, so he keeps the DEX of Reduce Person and strikes with 3d6 instead of 1d6. Under Trick Fate he hits anyway. The settings file is [mods/buff-it-2-fan-ghost.json](mods/buff-it-2-fan-ghost.json).
+Press Important first. **Here Legendary Proportions comes last,** the other way round than for the throwers: the last size counts, so he keeps the DEX of Reduce Person and strikes with 3d6 instead of 1d6. The settings file is [mods/buff-it-2-fan-ghost.json](mods/buff-it-2-fan-ghost.json).
 
 ## Numbers
 
-| | Without gear | With gear | All buffs |
+| | With gear | All buffs | Under Magic Nullification |
 |---|---:|---:|---:|
-| HP | 270 | 350 | 390 + 60 to 68 temporary |
-| AC | 21 | 40 | 62, about 5 more in the rage |
-| Fortitude, Reflex, Will | 17, 14, 8 | 35, 32, 26 | 41, 43, 29 |
-| Initiative | +30 | +34 | +37, with Night Flash +42 |
-| STR, DEX, CON, INT, WIS, CHA | DEX 26, CHA 17 | 23, 34, 24, 22, 19, 25 | 27, 40, 28, 22, 17, 25 |
-| Mobility, Athletics, Persuasion | – | 69, 51, 38 | **77** (82 with the Signet), 58, 43 |
-| First attack, Power Attack on | – | +38 | +46 |
-| Speed | 30 feet | 30 feet | 60 feet |
+| HP | 350 | 390 + 60 to 120 temporary | 350 |
+| AC | 40 | 62 | 34 |
+| Fortitude, Reflex, Will | 35, 32, 26 | 41, 43, 29 | |
+| Initiative | +34 | +37 | +36 |
+| STR, DEX, CON, INT, WIS, CHA | 23, 34, 24, 22, 19, 25 | 27, 40, 28, 22, 17, 25 | |
+| Mobility, Persuasion | 65, 42 | 78 with the Signet, 47 | |
+| First attack, Power Attack on | +38, 2d4 + 17 | +46, 3d6 + 25 | |
+| Speed | 30 feet | 60 feet | 20 feet in Living Fortress, 40 with Boots of Outbreak |
 
-- **A full attack is 6 blows** at +46, +46, +46, +41, +36 and +31 or so, critical on 17 to 20. With the Bracers of Slaughter a hit is 3d6 + 25 and 3d10 force.
-- **Caster level 16 for the Bloodrager spells, 20 for those of the Trickster.** Trickster slots: 5 / 5 / 5 / 5 / 5 / 4 / 3 for levels 1 to 7.
-- Persuasion 43 becomes about 51 on a check to intimidate (Intimidating Prowess).
+- **A full attack is 6 blows,** critical on 17 to 20. With the Bracers of Slaughter every hit adds 3d10 force.
+- **Caster level 16 for the Bloodrager spells, 20 for those of the Trickster.** Trickster slots of levels 5, 6 and 7: 5, 4 and 3.
+- Persuasion 47 becomes 55 on a check to intimidate (Intimidating Prowess), 60 with the Gloves of the Ambassador, and Persuasion 1 as well as hits have no penalty.
 
 ## Picks
 
@@ -107,7 +131,7 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 | 11 | Bloodrager 7 | **Cornugon Smash** |
 | 12 | Bloodrager 8 | Lesser Fiend Totem, Lethal Stance |
 | 13 | Bloodrager 9 | **Shatter Defenses**; Toughness, Improved Initiative |
-| 15 | Bloodrager 11 | Stealthy |
+| 15 | Bloodrager 11 | **Persuasive** |
 | 16 | Bloodrager 12 | Dodge, Iron Will, Swift Foot ×2 |
 | 17 | Bloodrager 13 | Bolstered Spell |
 | 19 | Bloodrager 15 | Completely Normal Spell, Mobility, Combat Reflexes |
@@ -116,19 +140,32 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 | MR | Picks |
 |---:|---|
 | 1 | The first step of the Demon (Close to the Abyss), Second Bloodline (Arcane) |
-| 2 | Weapon Finesse (Mythic) |
+| 2 | **Skill Focus (Mythic): Persuasion** |
 | 3 | **Trickster**; Limitless Rage; Persuasion 1 |
 | 4 | Power Attack (Mythic); Mobility 1, Persuasion 2 |
 | 5 | Inspirational Leader; Athletics 1 |
 | 6 | Skill Focus (Mythic): Mobility; Knowledge (World) 1, Mobility 2 |
-| 7 | Unrelenting Assault; Perception 1, **Persuasion 3** |
+| 7 | **Magic Nullification**; Perception 1, **Persuasion 3** |
 | 8 | Dazzling Display (Mythic); Use Magic Device 1, Athletics 2 |
 | 9 | Last Stand; Knowledge (Arcana) 1, Perception 2 |
 | 10 | Improved Initiative (Mythic); Lore (Religion) 1, **Mobility 3** |
 
 - **Bloodrider 16 / Mutation Warrior 4 has a full base attack bonus** and still casts Haste and Greater False Life himself.
 - **The second bloodline takes rage powers instead of bloodline powers,** and a stance is on together with the rage.
-- **Athletics 2:** after a failed save he rolls Athletics against the DC + 20. With 58, and a 20 from Trick Fate, that passes everything here.
+- **Athletics 2:** after a failed save he rolls Athletics against the DC + 20.
+- **Shatter Defenses:** whoever is Shaken has no Dexterity in his armor class against him, 24 to 26 points for a body of Fan Swarm Five ([table](duel-rules-and-mechanics.md#flat-footed-targets-shatter-defenses-and-the-feint-feats)). Greater Heroism and Heroic Invocation protect from it, but a body that was raised with a scroll comes back without buffs.
+
+### What changed in the second version
+
+| | First version | Second version | Why |
+|---|---|---|---|
+| Level 15 | Stealthy | Persuasive | +4 on Persuasion |
+| MR2 | Weapon Finesse (Mythic) | Skill Focus (Mythic): Persuasion | No lock can fail. Destroyer of Planes is agile and adds DEX to damage without the feat |
+| MR7 | Unrelenting Assault | Magic Nullification | Stops the spells of a Swarm of casters |
+| Quick slots | Three Greater Quicken Metamagic Rods | Both Grandmaster's Rods, Greater Maximize Metamagic Rod | The Rain does 450 to 540 to every body of a Swarm |
+| Pack | | Living Fortress, Mask of Nothing, Boots of Outbreak, 20 Scrolls of Heal | Against a Swarm of casters |
+
+**What it costs:** 4 points of Mobility, so the parry is 83 to 93 instead of 87 to 97, and Night Flash no longer adds DEX to damage. No duel was lost by it.
 
 ## Gear
 
@@ -136,45 +173,79 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 |---|---|
 | Hands | Set 1: Destroyer of Planes (+5 agile brilliant energy estoc). Set 2: Night Flash (+5 speed shock estoc). Set 4: Axiomatic Bleed Heavy Crossbow +5 |
 | Head, glasses | Sturdy Snoot, Razmir's Mask |
-| Belt, neck, cloak | Flawless Belt of Physical Perfection +8, Legacy of the Last Azlanti (against a Swarm Swarmbane Clasp, against somebody of level 40 Amulet of Imposing Physique), Cape of Morta |
-| Wrists, gloves, boots | Bracers of Slaughter, Embroidered Gloves (against a Swarm or somebody of level 40 Gloves of the Ambassador), Ronneck's Sacrifice |
+| Belt, neck, cloak | Flawless Belt of Physical Perfection +8, Legacy of the Last Azlanti, Cape of Morta |
+| Wrists, gloves, boots | Bracers of Slaughter, Embroidered Gloves, Ronneck's Sacrifice |
 | Rings | Ring of Evasion, Hasting Expanse |
 | Armor and shirt | Haramaki of Divine Guidance, Cloth of Heavy Fortification |
-| Quick slots | Signet of House Vespertilio, 3 Greater Quicken Metamagic Rods, Potion of Heal |
-| Pack | Swarmbane Clasp, Amulet of Imposing Physique, Gloves of the Ambassador, 5 Potions of Heal, the scrolls and potions of the buffs, 3 Potions of Align Weapon (Lawful) |
+| Quick slots | Two Grandmaster's Rods (6 and 3 charges), Greater Maximize Metamagic Rod, Potion of Heal, Signet of House Vespertilio |
+| Pack | Swarmbane Clasp, Amulet of Imposing Physique, Gloves of the Ambassador, Living Fortress, Mask of Nothing, Boots of Outbreak, 5 Potions of Heal, 20 Scrolls of Heal, the scrolls and potions of the buffs, 3 Potions of Align Weapon (Lawful) |
+
+| Opponent | Changes |
+|---|---|
+| A Swarm with weapons | Swarmbane Clasp, Gloves of the Ambassador (+5 on Persuasion) |
+| A Swarm of casters | The same, and Living Fortress (a quarter less damage of every kind), Mask of Nothing (+20 on all saves), Boots of Outbreak (+20 feet, which stay under Magic Nullification) |
+| Level 40 | Amulet of Imposing Physique, Gloves of the Ambassador |
+| Undead | Night Flash |
 
 All counts are within [one normal playthrough](item-availability.md). The list is [gear-ghost.json](mods/duel-test/gear-ghost.json). The horse wears a spare belt, cloak and headband, an Amulet of Mighty Fists +5 and the Barding of Life.
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 2 of 13 with 9.2 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 1 of 13 with 10.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 4 | 0 | 21 to 22 s |
-| [Fan Swarm Five](swarm-five-classes.md) | 4 | 0 | 0 | 138 to 164 s |
-| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 21 to 23 s |
-| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 29 to 30 s |
-| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 27 to 28 s |
-| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 38 to 43 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 46 to 47 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 25 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 24 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 25 to 27 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 25 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 25 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 12 | 0 | 0 | 21 to 247 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 2 | 0 | 0 | 74 to 110 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 24 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 27 to 29 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 26 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 39 to 43 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 46 to 51 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 23 to 27 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 to 23 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 24 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 23 to 25 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 24 to 25 s |
 
-**Against Fan Swarm Five** the length depends on the 20 Scrolls of Resurrection of the Swarm: he has to kill until they are read. In the 4 duels with the final rules (4 won) 770 of 770 checks of the lock worked, no weapon attack hit him, and he lost no HP before the last body had fallen. The first 4 duels of this version are not in the table: 3 won and 1 lost, with former rules that had no Trick Fate left after 108 seconds, and with 5 less on his checks as the guest, a fault of the duel mod.
+**Against Fan Swarm Five** the length depends on the 20 Scrolls of Resurrection of the Swarm: he has to kill until they are read, or until nobody is left who could read one.
 
-## What was tried against Fan Swarm Caster
+## How he beats Fan Swarm Caster
 
-[Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) is the one opponent he cannot beat. The lock of the first moment ends at 6 seconds, the display reaches 9 m and the six casters stand 11 to 12 m apart in a wide arc, so at least 3 of them are always free. Together they take 970 HP in 6 seconds.
+[Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) had won 39 of his 40 duels, 4 of them against the first version of Fan Ghost. The course of a duel now, in seconds:
 
-| Tried (only the feats of the first row are in the build) | Result |
-|---|---|
-| The normal set | Lost after 22.2 and 22.2 seconds |
-| Magic Nullification from the start, against the casters of a test version | Lost after 20.5 and 29.0 seconds |
-| Living Fortress (a quarter less damage of every kind), 20 Scrolls of Heal as free casts, the main body first | Lost after 22.3 and 22.8 seconds |
-| Living Fortress, Magic Nullification and the Feint feats together | Lost after 20.9 and 23.5 seconds |
+| Second | What happens |
+|---:|---|
+| 0 | Persuasion 1 locks all six for 6 seconds. He rages and walks 13 m, to a place 4.6 m from the main body and 7.2 m from clone 1 |
+| 5.3 | First Rain of Halberds, 540 on both, and the swift display |
+| 6.4 | Second Rain, 450 on both: main body and clone 1 are in their Last Stand. Magic Nullification goes on, his own buffs go |
+| 10 to 15 | The display as a move action, twice, keeps the two locked. The other four walk up, and their Horrid Wiltings cost him about 280 HP together. At 11.3 the ghost form, before the first bite of Swarm Feast |
+| 15.9 | A potion, 110 HP |
+| 19.5 | Both Last Stands are over. The third Rain falls, and the swift display locks the other four, who now stand within 10 m |
+| 20.5 | Main body and clone 1 die together, and nobody can read a scroll for 12 seconds: won |
 
-**The feats of Feint were tried against Fan Swarm Five** (Two-Weapon Feint and Final Feint with two estocs): about 73 damage a second without Trick Fate, more than the 47 to 52 of Shatter Defenses. But they need six feats and Intelligence 13, and there is no room for them beside the feats of the lock.
+The last 4 duels went exactly like this. (Two rules for the time after the last Rain were changed afterwards; none of these four came to that point.) His lowest HP were 129 to 162. With the former rules 2 of 8 duels took 114 and 247 seconds: he stood beside the main body, the third Rain did not reach clone 1, and the main body was raised 11 and 20 times.
+
+### If the casters keep their distance
+
+Against Magic Nullification the rules of the casters make everybody walk up to 10 m from him, because apart from the 9 charges of the Grandmaster's Rods only a Horrid Wilting that a caster places on himself still arrives. That brings them into the reach of the display. So they also got rules without that walk and stayed 14 to 18 m away from him. These trials do not count for the ranking:
+
+| Rules of Fan Ghost | Won : lost | Length |
+|---|---:|---|
+| The first ones of this version | 0 : 2 | 82 to 91 s |
+| Those of 4 earlier duels that count | 2 : 0 | 199 to 276 s |
+| Go to the next body, without counting how many are in reach | 1 : 1 | 216 to 368 s |
+| Displays before the free cast | no winner | stopped after 245 s |
+| The final ones, first try, and somebody who counts and walks | 1 : 0 | 43 s; a second one was stopped after 121 s, because every display took the free cast away |
+| **The final ones, and somebody who counts and walks** | 2 : 0 | 27 and 38 s |
+| The final ones, nobody walks | no winner | stopped after 146 and 318 s |
+| A walk of his own in the rules, five versions | 0 : 2 | lost after 38 and 155 s; three more were stopped without a winner after 158 to 212 s |
+
+- **The walk makes the difference, and it takes a person.** Four casters stand on a half circle of 10 m, so the place from which one display reaches all of them is about half a metre wide. In the trials that he won the duel mod did what a person would do: [finish, count, walk](#against-casters-who-keep-their-distance), and throw the Rain where it hits most. The counted duels were fought without that help.
+- **Five versions of a walk in the rules of Wrath Tactics did not help.** The plugin walks towards an enemy and stopped 1.5 to 2 m beside that place, so one caster stayed free and raised the others, 11 times in one of these duels. The way in cost him up to 560 HP and his Last Stand. These rules are not in the file.
+- **Without a walk he is safe, but he does not win either.** At 15 to 18 m only clone 5 shot at him, 10 times in the first minute, and after that nobody attacked him any more. So there is time to pause and to look for the place.
+- **A Scroll of Heal keeps the move action back for 3 seconds,** even as a free cast. The display as a move action then comes too late to close the gap between two swift ones, and all casters act in that moment (240 HP at once, the end of one of these trials).
+- **He is hit while he walks:** the last 2 to 3 m lie within their reach and outside of his. Even with the best place he loses 150 to 370 HP there, once all of it: then his Last Stand carried him. Go in with full HP.
+- **Not tried: casters who walk apart again.** Whoever is raised beside a reader is locked for 6 seconds, and after that he could go away. A person who plays the casters would do it, and then Fan Ghost has to follow them.
+
+What was tried with the first version is in [the score sheet](duel-score-sheet.md#what-could-still-beat-the-first-places).

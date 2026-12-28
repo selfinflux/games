@@ -2,7 +2,7 @@
 
 An Aeon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for the strongest Aeon, one that beats everybody.
 
-**Place 4 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 7.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Five, Fan Swarm Caster and Fan Ghost.
+**Place 4 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 7.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Five, Fan Swarm Caster and Fan Ghost.
 
 ## Which save to load
 
@@ -165,12 +165,12 @@ All counts are within [one normal playthrough](item-availability.md). The same p
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 4 of 13 with 7.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 4 of 13 with 7.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 24 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 17 to 18 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 21 to 23 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 34 to 35 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 4 | 0 | 0 | 16 to 19 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 4 | 0 | 0 | 19 to 22 s |

@@ -124,7 +124,7 @@ Read in the game with all buffs up, before and after. One number means that noth
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 452 | 78 → **97** | 63 → **70** | 38/38/38 | — | — |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md), light suit | 817 | 23 | 74 | 71/71/58 | +72 | 1d4+30 |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md), light suit | 460 | 81 | 71 | 53/64/48 | +66 | 1d4+36 |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 390 | 54 | 62 | 41/43/29 | +46 | 3d6+27 |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 390 | 60 | 62 | 41/43/29 | +46 | 3d6+25 |
 
 ## Looked at and left out
 

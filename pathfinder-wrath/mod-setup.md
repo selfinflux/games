@@ -186,7 +186,7 @@ He has 10 rules; the table is on [his page](legend-axe-thrower-fan-axe.md#how-to
 - **`ABMinusAC`** compares the attack bonus with the armor class of the nearest enemy. His rules for Deadly Aim and Greater Bane depend on it.
 - **The game's own AI is off for him too.**
 
-### Fan Demon, Fan Aeon, Fan Devil, Fan Azata
+### The characters built since 2026-12-26
 
 | Character | Rules | Copy to `Mods\\WrathTactics\\UserSettings\\` as |
 |---|---|---|
@@ -194,6 +194,11 @@ He has 10 rules; the table is on [his page](legend-axe-thrower-fan-axe.md#how-to
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | [wrath-tactics-fan-aeon.json](mods/wrath-tactics-fan-aeon.json) | `tactics-f4dbef8ebb9e48adaa1594b4ceed31ce.json` |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | [wrath-tactics-fan-devil.json](mods/wrath-tactics-fan-devil.json) | `tactics-46b5dc43a77d470cbeb01a08a05853eb.json` |
 | [Fan Azata](azata-estoc-fan-azata.md) | [wrath-tactics-fan-azata.json](mods/wrath-tactics-fan-azata.json) | `tactics-eea6e3a4b9774d3293abbf55f3ecf789.json` |
+| [Fan Swarm Five](swarm-five-classes.md) | [wrath-tactics-fan-swarm-five.json](mods/wrath-tactics-fan-swarm-five.json) | `tactics-96499f1c42ee4720ab250f480daf3f94.json` |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | [wrath-tactics-fan-dragon-saint.json](mods/wrath-tactics-fan-dragon-saint.json) | `tactics-8346b2628082431ba6343cb6ab429567.json` |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | [wrath-tactics-fan-legend-five.json](mods/wrath-tactics-fan-legend-five.json) | `tactics-33f7e364e3a847f89fb57f84659318b7.json` |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | [wrath-tactics-fan-swarm-caster.json](mods/wrath-tactics-fan-swarm-caster.json) | `tactics-80aff0294ad448309161d4cafc30ccaf.json` |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | [wrath-tactics-fan-ghost.json](mods/wrath-tactics-fan-ghost.json) | `tactics-4c5eec0959e14f70948b22897c2ced30.json` |
 
 ### Rules for somebody who fights with a weapon
 
@@ -208,7 +213,7 @@ Read in the debug log of the plugin on 2026-12-27, after Fan Azata had not cast 
 
 Read in its code or seen in its log, up to 2026-12-28. Most of it was found because somebody stood idle or cast the wrong thing in a duel.
 
-- **The range words are short:** Melee 2 m, Cone 5 m, Short 10 m, Medium 20 m, from center to center. "Cone" is not the 50 feet of a breath weapon.
+- **The range words are short:** Melee 2 m, Cone 5 m, Short 10 m, Medium 20 m, Far 30 m, Long 40 m, from center to center. "Cone" is not the 50 feet of a breath weapon.
 - **A clone of a Swarm counts as a pet,** like a wolf. "Not a pet" leaves all five out, for friends and for enemies. Ask for the class Swarm That Walks instead.
 - **An empty rod does not stop a rule.** The spell is then cast without the rod, as a standard action. So a rule with the Grandmaster's Rod has to stand before the rules that need the standard action for something else.
 - **A swift or free action waits while the character's own attack runs.** [Fan Ghost](trickster-bloodrager-fan-ghost.md) shouts about every 10 seconds instead of every 6.
@@ -216,6 +221,9 @@ Read in its code or seen in its log, up to 2026-12-28. Most of it was found beca
 - **Metamagic versions must exist in the spellbook,** also for somebody who does not prepare spells. A version that is missing there is silently not cast.
 - **"Slots at this level"** counts every memorized spell of the level for somebody who prepares spells, not the one the rule wants to cast.
 - **All conditions about "the enemy" are asked of the same enemy,** nearest first, and the first who meets all of them becomes the target.
+- **"Number of enemies" is one statement for a whole group of conditions:** all counts in the group are read together, with the operator of the first and the largest number, and an enemy is counted only if he also meets every condition on "the enemy" that stands beside them. So a count belongs into a group of its own ([Fan Ghost](trickster-bloodrager-fan-ghost.md) displayed all the time, because "fewer than 2" was always true).
+- **There is no condition for the time a buff still runs.** A rule that has to act before something ends needs the clock, "rounds of the fight", and that clock runs about 0.3 seconds ahead of the rounds in which cooldowns and [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) come back.
+- **"Aim at the point of the target"** means 1.5 m in front of it, on the side of the caster. An area with a small radius misses whoever stands behind.
 - **A condition can ask for a class, not for its level.** Stalwart comes at Inquisitor 11, so the rules of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) ask for "Inquisitor and not Fighter".
 - **Scrolls that are only in the pack cost no action** when the plugin reads them. [The duel mod](mods/duel-test/README.md) charges the action, for both sides.
 
@@ -317,6 +325,10 @@ The lists belong to the playthrough and are on the pages of the characters:
 | Fan Devil | Important, Normal | [Groups](devil-axe-thrower-fan-devil.md#buffs) | [buff-it-2-fan-devil.json](mods/buff-it-2-fan-devil.json) | `bi2tl-46b5dc43a77d470cbeb01a08a05853eb.json` |
 | Fan Azata | Important, Normal | [Groups](azata-estoc-fan-azata.md#buffs) | [buff-it-2-fan-azata.json](mods/buff-it-2-fan-azata.json) | `bi2tl-eea6e3a4b9774d3293abbf55f3ecf789.json` |
 | Fan Swarm Five | Important, Normal | [Groups](swarm-five-classes.md#buffs-and-switches) | [buff-it-2-fan-swarm-five.json](mods/buff-it-2-fan-swarm-five.json) | `bi2tl-96499f1c42ee4720ab250f480daf3f94.json` |
+| Fan Dragon Saint | Important, Normal | [Groups](gold-dragon-axe-thrower-fan-dragon-saint.md#buffs) | [buff-it-2-fan-dragon-saint.json](mods/buff-it-2-fan-dragon-saint.json) | `bi2tl-8346b2628082431ba6343cb6ab429567.json` |
+| Fan Legend Five | Important, Normal | [Groups](legend-axe-thrower-fan-legend-five.md#buffs) | [buff-it-2-fan-legend-five.json](mods/buff-it-2-fan-legend-five.json) | `bi2tl-33f7e364e3a847f89fb57f84659318b7.json` |
+| Fan Swarm Caster | Important, Normal | [Groups](swarm-wizard-fan-swarm-caster.md#buffs) | [buff-it-2-fan-swarm-caster.json](mods/buff-it-2-fan-swarm-caster.json) | `bi2tl-80aff0294ad448309161d4cafc30ccaf.json` |
+| Fan Ghost | Important, Normal | [Groups](trickster-bloodrager-fan-ghost.md#buffs) | [buff-it-2-fan-ghost.json](mods/buff-it-2-fan-ghost.json) | `bi2tl-4c5eec0959e14f70948b22897c2ced30.json` |
 | Fan, Swarm Sword Saint | Normal, Important | [Groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-sword-saint.json](mods/buff-it-2-swarm-sword-saint.json) | `bi2tl-79780339970444538bda1f8381a34737.json` |
 | Fan Diviner | Normal, Quick | [Groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit) | [buff-it-2-swarm-diviner.json](mods/buff-it-2-swarm-diviner.json) | `bi2tl-f80c6ef369c14edf95b9d1d5ac2eea01.json` |
 

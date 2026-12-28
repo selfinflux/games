@@ -2,7 +2,7 @@
 
 An Azata with one estoc in both hands, who fights on far below 0 HP as long as he sings. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for an Azata who can cope with all the others, and not for one more axe thrower without looking at melee weapons and spells first.
 
-**Place 9 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Demon and Fan Axe. Even with Fan Bow Dragon. He loses most against Fan Swarm Five, Fan Lich, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
+**Place 9 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Angel, Fan Devil, Fan Demon and Fan Axe. Even with Fan Bow Dragon. He loses most against Fan Swarm Five, Fan Lich, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 
 ## Which save to load
 
@@ -227,12 +227,12 @@ Destroyer of Planes is sold once by the exotic vendor of Act 5, Night Flash once
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 9 of 13 with 3.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 9 of 13 with 3.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 23 to 27 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 21 to 22 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 17 to 18 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 1 | 7 | 0 | 23 to 37 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 4 | 0 | 18 to 24 s |

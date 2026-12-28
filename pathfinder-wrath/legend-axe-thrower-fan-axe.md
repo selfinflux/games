@@ -4,7 +4,7 @@ A Legend who throws two axes, one of them the Throwing Axe of Silence. Built in 
 
 - **Fan Lich beats him since both have the full buffs.** Before that they were about level: 12 of 20 trial duels in the round arena on 2026-12-26, and 10 of 16 with his final rules ([what was seen](#what-was-seen-in-the-duels)). No other weapon build has won a duel against Fan Lich in the game.
 - **It depends on the rules of the Lich.** Against the ones with nothing but Feasts of Blood at the start he won 8 of 10, against the better ones only 4 of 10.
-- **Place 11 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.2 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Devil and Fan Demon. He loses most against Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
+- **Place 11 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.2 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Devil and Fan Demon. He loses most against Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **How:** he always acts first, usually 8 to 10 of his throws hit in the first 7 seconds, and every hit of the silence axe has a 5% chance to stop all casting for 1d4 rounds.
 - **The next step, not built:** the same thrower with [five classes](legend-axe-thrower-five-classes.md) scores 7.2 by calculation and beats the Gold Dragon with the bow.
 - **Not fought yet:** Fan Angel (68% by calculation), Fan Dragon (64%), the Swarm (0%).
@@ -162,12 +162,12 @@ Added with ToyBox within the [caps](item-availability.md). The list as a file fo
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 11 of 13 with 2.2 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 11 of 13 with 2.2 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 24 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 23 to 24 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 to 27 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 to 17 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 19 to 20 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 to 24 s |

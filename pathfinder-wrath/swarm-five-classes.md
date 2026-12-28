@@ -4,7 +4,7 @@
 
 **Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
 
-**Place 3 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 8.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Caster and Fan Ghost.
+**Place 3 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 8.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Caster and Fan Ghost.
 
 ## Why a mix, and not 20 levels of one class
 
@@ -195,12 +195,12 @@ Two buttons of [Buff It 2 The Limit](mod-setup.md): first Important Buffs, then 
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 3 of 13 with 8.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 3 of 13 with 8.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 74 to 110 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 6 | 0 | 72 to 151 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 4 | 0 | 138 to 164 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 34 to 35 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 17 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 16 s |

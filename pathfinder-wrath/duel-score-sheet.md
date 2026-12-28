@@ -8,14 +8,14 @@ Scores for a **duel of one player against one player, in real time with pause**,
 
 ### Ranking of all builds
 
-**One score, from fights in the game and not from a calculation.** On 2026-12-27 and 2026-12-28 the thirteen characters of the test game fought each other: round arena, real time, the [full buff set](duel-buffs.md) and pets on both sides, the best automatic rules known, each side host in half of the duels. 270 duels in 78 pairs.
+**One score, from fights in the game and not from a calculation.** From 2026-12-27 to 2026-12-29 the thirteen characters of the test game fought each other: round arena, real time, the [full buff set](duel-buffs.md) and pets on both sides, the best automatic rules known, each side host in half of the duels. 276 duels in 78 pairs.
 
 **Score = the average share of duels won against each of the other twelve, times 10.** A draw is half a win. Length does not count, it stands in the next table.
 
 | Place | Character | **Score** | Wins most duels against | Even | Loses most duels against |
 |---:|---|---:|---|---|---|
-| 1 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md): Swarm: Divination Wizard 20, six casters around Horrid Wilting and Explosive Runes | **9.9** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five, Fan Ghost | – | – |
-| 2 | [Fan Ghost](trickster-bloodrager-fan-ghost.md): Trickster: Mutation Warrior 4 / Bloodrider 16, one estoc in both hands | **9.2** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Caster |
+| 1 | [Fan Ghost](trickster-bloodrager-fan-ghost.md): Trickster: Mutation Warrior 4 / Bloodrider 16, one estoc in both hands | **10.0** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five | – | – |
+| 2 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md): Swarm: Divination Wizard 20, six casters around Horrid Wilting and Explosive Runes | **9.1** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Ghost |
 | 3 | [Fan Swarm Five](swarm-five-classes.md): Swarm: Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs | **8.3** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Caster, Fan Ghost |
 | 4 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md): Aeon: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, Throwing Axe of Silence | **7.0** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Five, Fan Swarm Caster, Fan Ghost |
 | 5 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md): Gold Dragon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **6.3** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata | Fan Legend Five | Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Ghost |
@@ -30,21 +30,21 @@ Scores for a **duel of one player against one player, in real time with pause**,
 
 Won : lost for the character on the left, and the median length of these duels:
 
-| | Swarm Caster | Ghost | Swarm Five | Aeon | Dragon Saint | Legend Five | Angel | Bow Dragon | Azata | Lich | Axe | Devil | Demon |
+| | Ghost | Swarm Caster | Swarm Five | Aeon | Dragon Saint | Legend Five | Angel | Bow Dragon | Azata | Lich | Axe | Devil | Demon |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fan Swarm Caster | — | 4:0, 21 s | 6:0, 84 s | 2:0, 18 s | 2:0, 22 s | 2:0, 19 s | 9:1, 75 s | 2:0, 56 s | 2:0, 22 s | 4:0, 57 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s |
-| Fan Ghost | 0:4, 21 s | — | 4:0, 141 s | 2:0, 22 s | 2:0, 29 s | 2:0, 28 s | 2:0, 41 s | 2:0, 46 s | 2:0, 25 s | 2:0, 24 s | 2:0, 26 s | 2:0, 25 s | 2:0, 25 s |
-| Fan Swarm Five | 0:6, 84 s | 0:4, 141 s | — | 2:0, 34 s | 2:0, 17 s | 2:0, 16 s | 2:0, 35 s | 2:0, 32 s | 2:0, 18 s | 2:0, 21 s | 2:0, 16 s | 2:0, 16 s | 2:0, 16 s |
-| Fan Aeon | 0:2, 18 s | 0:2, 22 s | 0:2, 34 s | — | 4:0, 17 s | 4:0, 21 s | 6:4, 41 s | 2:0, 38 s | 7:1, 34 s | 9:1, 23 s | 2:0, 20 s | 2:0, 17 s | 2:0, 17 s |
-| Fan Dragon Saint | 0:2, 22 s | 0:2, 29 s | 0:2, 17 s | 0:4, 17 s | — | 3:3, 23 s | 2:0, 41 s | 2:0, 39 s | 4:0, 20 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s | 2:0, 17 s |
-| Fan Legend Five | 0:2, 19 s | 0:2, 28 s | 0:2, 16 s | 0:4, 21 s | 3:3, 23 s | — | 2:8, 30 s | 2:0, 45 s | 2:0, 33 s | 3:1, 35 s | 2:0, 22 s | 2:0, 18 s | 2:0, 17 s |
-| Fan Angel | 1:9, 75 s | 0:2, 41 s | 0:2, 35 s | 4:6, 41 s | 0:2, 41 s | 8:2, 30 s | — | 2:2, 327 s | 0:2, 51 s | 2:0, 29 s | 2:0, 52 s | 4:6, 47 s | 6:4, 39 s |
-| Fan Bow Dragon | 0:2, 56 s | 0:2, 46 s | 0:2, 32 s | 0:2, 38 s | 0:2, 39 s | 0:2, 45 s | 2:2, 327 s | — | 2:2, 33 s | 2:0, 15 s | 2:0, 27 s | 8:2, 24 s | 6:4, 42 s |
-| Fan Azata | 0:2, 22 s | 0:2, 25 s | 0:2, 18 s | 1:7, 34 s | 0:4, 20 s | 0:2, 33 s | 2:0, 51 s | 2:2, 33 s | — | 0:2, 30 s | 6:4, 25 s | 2:0, 17 s | 2:0, 17 s |
-| Fan Lich | 0:4, 57 s | 0:2, 24 s | 0:2, 21 s | 1:9, 23 s | 0:2, 23 s | 1:3, 35 s | 0:2, 29 s | 0:2, 15 s | 2:0, 30 s | — | 7:1 (2 drawn), 27 s | 0:2, 22 s | 4:0, 19 s |
-| Fan Axe | 0:2, 23 s | 0:2, 26 s | 0:2, 16 s | 0:2, 20 s | 0:2, 21 s | 0:2, 22 s | 0:2, 52 s | 0:2, 27 s | 4:6, 25 s | 1:7 (2 drawn), 27 s | — | 2:0, 20 s | 2:0, 21 s |
-| Fan Devil | 0:2, 21 s | 0:2, 25 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 18 s | 6:4, 47 s | 2:8, 24 s | 0:2, 17 s | 2:0, 22 s | 0:2, 20 s | — | 0:2, 21 s |
-| Fan Demon | 0:2, 17 s | 0:2, 25 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 17 s | 4:6, 39 s | 4:6, 42 s | 0:2, 17 s | 0:4, 19 s | 0:2, 21 s | 2:0, 21 s | — |
+| Fan Ghost | — | 12:0, 21 s | 2:0, 92 s | 2:0, 24 s | 2:0, 28 s | 2:0, 26 s | 2:0, 41 s | 2:0, 49 s | 2:0, 25 s | 2:0, 23 s | 2:0, 24 s | 2:0, 24 s | 2:0, 25 s |
+| Fan Swarm Caster | 0:12, 21 s | — | 6:0, 84 s | 2:0, 18 s | 2:0, 22 s | 2:0, 19 s | 9:1, 75 s | 2:0, 56 s | 2:0, 22 s | 4:0, 57 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s |
+| Fan Swarm Five | 0:2, 92 s | 0:6, 84 s | — | 2:0, 34 s | 2:0, 17 s | 2:0, 16 s | 2:0, 35 s | 2:0, 32 s | 2:0, 18 s | 2:0, 21 s | 2:0, 16 s | 2:0, 16 s | 2:0, 16 s |
+| Fan Aeon | 0:2, 24 s | 0:2, 18 s | 0:2, 34 s | — | 4:0, 17 s | 4:0, 21 s | 6:4, 41 s | 2:0, 38 s | 7:1, 34 s | 9:1, 23 s | 2:0, 20 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Dragon Saint | 0:2, 28 s | 0:2, 22 s | 0:2, 17 s | 0:4, 17 s | — | 3:3, 23 s | 2:0, 41 s | 2:0, 39 s | 4:0, 20 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Legend Five | 0:2, 26 s | 0:2, 19 s | 0:2, 16 s | 0:4, 21 s | 3:3, 23 s | — | 2:8, 30 s | 2:0, 45 s | 2:0, 33 s | 3:1, 35 s | 2:0, 22 s | 2:0, 18 s | 2:0, 17 s |
+| Fan Angel | 0:2, 41 s | 1:9, 75 s | 0:2, 35 s | 4:6, 41 s | 0:2, 41 s | 8:2, 30 s | — | 2:2, 327 s | 0:2, 51 s | 2:0, 29 s | 2:0, 52 s | 4:6, 47 s | 6:4, 39 s |
+| Fan Bow Dragon | 0:2, 49 s | 0:2, 56 s | 0:2, 32 s | 0:2, 38 s | 0:2, 39 s | 0:2, 45 s | 2:2, 327 s | — | 2:2, 33 s | 2:0, 15 s | 2:0, 27 s | 8:2, 24 s | 6:4, 42 s |
+| Fan Azata | 0:2, 25 s | 0:2, 22 s | 0:2, 18 s | 1:7, 34 s | 0:4, 20 s | 0:2, 33 s | 2:0, 51 s | 2:2, 33 s | — | 0:2, 30 s | 6:4, 25 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Lich | 0:2, 23 s | 0:4, 57 s | 0:2, 21 s | 1:9, 23 s | 0:2, 23 s | 1:3, 35 s | 0:2, 29 s | 0:2, 15 s | 2:0, 30 s | — | 7:1 (2 drawn), 27 s | 0:2, 22 s | 4:0, 19 s |
+| Fan Axe | 0:2, 24 s | 0:2, 23 s | 0:2, 16 s | 0:2, 20 s | 0:2, 21 s | 0:2, 22 s | 0:2, 52 s | 0:2, 27 s | 4:6, 25 s | 1:7 (2 drawn), 27 s | — | 2:0, 20 s | 2:0, 21 s |
+| Fan Devil | 0:2, 24 s | 0:2, 21 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 18 s | 6:4, 47 s | 2:8, 24 s | 0:2, 17 s | 2:0, 22 s | 0:2, 20 s | — | 0:2, 21 s |
+| Fan Demon | 0:2, 25 s | 0:2, 17 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 17 s | 4:6, 39 s | 4:6, 42 s | 0:2, 17 s | 0:4, 19 s | 0:2, 21 s | 2:0, 21 s | — |
 
 - **Every pair had at least 2 duels, pairs that were level or close after them up to 8 more.** A 2:0 is a clear hint and no proof.
 - **Places 7 to 9 are close:** Fan Angel 4.0, Fan Bow Dragon 3.7, Fan Azata 3.5. One pair more or less is worth 0.8, so they could swap.
@@ -54,6 +54,7 @@ Won : lost for the character on the left, and the median length of these duels:
 - **Records from before 2026-12-27 do not count any more:** the characters had between a few and all of the buffs, and no pets. They stay on the pages as history.
 - **Duels with a fault in the rules or with older gear do not count either,** and were fought again: the first 4 of Fan Legend Five against Fan Lich (0:4, his first swift action went into a [smite that came back](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and all duels of [Fan Diviner](swarm-diviner.md#duels-played), whose place [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) took on 2026-12-28.
 - **44 more duels were set aside and fought again on 2026-12-28:** 18 of the first Fan Ghost, who was built again, and 4 of the new one with former rules; 16 of weapon users against Fan Swarm Five without the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28); 4 of Fan Angel with rules that left her idle after her Storms of Justice, and 2 more of hers that were stopped too early. The repeats have the same winner in 15 of 16 pairs; the other is Fan Angel against Fan Bow Dragon.
+- **28 duels of Fan Ghost were set aside when he was built again on the evening of 2026-12-28** ([what changed](trickster-bloodrager-fan-ghost.md#what-changed-in-the-second-version)): 24 won, and 4 lost against Fan Swarm Caster. The new one has fought everybody again.
 - **A duel without a winner is a draw after 300 seconds,** after 600 seconds in the pairs that take long: Fan Ghost against a Swarm, and Fan Angel against Fan Bow Dragon.
 
 **How good was the calculation?** The [kill clock](#kill-clock), with the full buffs in it, named the side that won more duels in 23 of the 35 pairs of the first nine characters. Wrong: Fan Bow Dragon over Fan Demon (calculated 12%); Fan Azata over Fan Devil (calculated 1%); Fan Azata over Fan Bow Dragon (calculated 0%); Fan Azata over Fan Demon (calculated 20%); Fan Devil over Fan Angel (calculated 21%); Fan Angel over Fan Demon (calculated 48%); Fan Angel over Fan Axe (calculated 43%); Fan Azata over Fan Angel (calculated 0%); Fan Lich over Fan Axe (calculated 25%); Fan Azata over Fan Axe (calculated 0%); Fan Demon over Fan Devil (calculated 11%); Fan Lich over Fan Demon (calculated 34%). It has Fan Azata wrong most of all. So a calculated score is only a hint, and builds that nobody has built get no place in the ranking.
@@ -64,26 +65,30 @@ Asked by the owner on 2026-12-28 and looked through before anything was built: 2
 
 **Until that day two things had been overlooked:** the control of a [melee Trickster](duel-rules-and-mechanics.md#the-tricksters-lock), and Horrid Wilting together with Explosive Runes on [six bodies](swarm-wizard-fan-swarm-caster.md). Both were built. Smaller finds: the Swarmbane Clasp for everybody who fights a Swarm with a weapon, scrolls of Resurrection for dead clones, and [Shatter Defenses](duel-rules-and-mechanics.md#flat-footed-targets-shatter-defenses-and-the-feint-feats) against raised bodies.
 
-**Nobody beats Fan Swarm Caster most of the time.** He won 39 of 40 duels and most duels against every one of the other 12. Only Fan Angel (1 of 10 duels) has beaten him. What was tried against him in the game:
+**Fan Swarm Caster was that opponent for one day.** He had won 39 of 40 duels, and only Fan Angel had beaten him, once in 10 duels. Then [Fan Ghost](trickster-bloodrager-fan-ghost.md) was built again against him and won 12 of 12. Everything that was tried in the game:
 
 | Tried | He won : lost | Length |
 |---|---:|---|
 | Fan Swarm Five without Magic Nullification | 6:0 | 72 to 151 seconds |
 | Fan Swarm Five with [Magic Nullification](swarm-sword-saint.md#magic-nullification) on all six bodies | 6:0 | 80 to 134 seconds |
 | Fan Swarm Five with Magic Nullification and Stalwart on all six bodies (Inquisitor 11; lent to him for this test, his build has Inquisitor 2) | 2:0 | 150 to 159 seconds |
-| Fan Ghost with his usual rules | 4:0 | 21 to 22 seconds |
-| Fan Ghost with Magic Nullification, against test versions of this Swarm | 4:0 | 21 to 29 seconds |
-| Fan Ghost in the armor Living Fortress, 20 Scrolls of Heal as free casts | 2:0 | 22 to 23 seconds |
-| Fan Ghost in Living Fortress with Magic Nullification and Two-Weapon Feint | 2:0 | 21 to 24 seconds |
+| Fan Ghost, first version, with his usual rules | 4:0 | 21 to 22 seconds |
+| Fan Ghost, first version, with Magic Nullification, against test versions of this Swarm | 4:0 | 21 to 29 seconds |
+| Fan Ghost, first version, in the armor Living Fortress, 20 Scrolls of Heal as free casts | 2:0 | 22 to 23 seconds |
+| Fan Ghost, first version, in Living Fortress with Magic Nullification and Two-Weapon Feint | 2:0 | 21 to 24 seconds |
 | Fan Lich with Magic Nullification, lent to him for this test | 4:0 | 72 to 120 seconds |
 | Fan Angel with Magic Nullification, lent to her for this test | 2:0 | 54 to 73 seconds |
+| Another Trickster with the classes of Fan Ghost and other picks, built for this test and given up | 2:0 | 26 to 31 seconds |
+| **[Fan Ghost](trickster-bloodrager-fan-ghost.md#how-he-beats-fan-swarm-caster), second version: Rain of Halberds, Magic Nullification, a lock that cannot fail** | **0:12** | 20 to 247 seconds |
+| The same, against casters who keep their distance (tests, do not count) | 0:2 if somebody puts him in the right place; by his rules alone no winner or 2:0 | [the page](trickster-bloodrager-fan-ghost.md#if-the-casters-keep-their-distance) |
 
 - **Only a Lich with Magic Nullification stops both main spells, and it costs him more than it saves.** Undead are immune to Horrid Wilting, and of the runes only those under the Grandmaster's Rod pass (8 hits of 72). But the ability dispels its wearer's own buffs every round, his Incorporeal Form included, and he loses 29 AC. Swarm Feast, which does nothing to him otherwise, then does about 330 damage every 6 seconds and made four fifths of all the damage he took.
 - **Everybody else can stop one of the two at most.** Only the Lich path makes a player undead. (The Dead Man's Hat would do it too; it lies only in the campaign of the fifth DLC.) An Inquisitor of level 11 takes nothing from Horrid Wilting after a passed save (Stalwart), but the runes ask for no save. Magic Nullification stops the runes, but not a Horrid Wilting that a caster places on himself.
 - **Stalwart and Magic Nullification together come closest, and only a Swarm could bring both on six bodies.** What still gets through is little: the 9 charges of the Grandmaster's Rod, the holy rays and Swarm Feast. Lent to Fan Swarm Five on top of his whole build it lost both duels, the first one very narrowly: only the main body of the casters was still standing. A real character would have to give up nine levels of his weapon classes for it, so nobody was built.
-- **Of the characters built, [Fan Angel](angel-oracle-fan-angel.md) is the most dangerous for him.** Nobody can resist her Storm of Justice or save against it. Since the casters stand 11 to 12 m apart one Storm hits 1.6 of them instead of 2.4 ([the wide arc](swarm-wizard-fan-swarm-caster.md#why-the-wide-arc)): 6:0 in that stance, 3:1 before.
-- **The lock cannot be had by a Swarm, a Gold Dragon or a Legend** ([why](duel-rules-and-mechanics.md#mythic-paths-taken-at-mr8)). So Fan Ghost, with one body and 30 feet of reach, locks at most three of six casters.
+- **After Fan Ghost, [Fan Angel](angel-oracle-fan-angel.md) is the most dangerous for him.** Nobody can resist her Storm of Justice or save against it. Since the casters stand 11 to 12 m apart one Storm hits 1.6 of them instead of 2.4 ([the wide arc](swarm-wizard-fan-swarm-caster.md#why-the-wide-arc)): 6:0 in that stance, 3:1 before.
+- **The lock cannot be had by a Swarm, a Gold Dragon or a Legend** ([why](duel-rules-and-mechanics.md#mythic-paths-taken-at-mr8)). Fan Ghost has one body and about 10 m of reach, so in the wide arc he locks at most three of six casters. He wins all the same: one Rain of Halberds kills main body and clone 1 together, and by then the others have come near enough to be locked.
 - **More hits do not help the axe throwers against Fan Swarm Five.** Fan Aeon is below 0 HP after 4.4 seconds, before his first throw. So a Ranged Feint, which would make every throw hit, was read and not tried.
+- **Who could beat Fan Ghost?** Nobody here has: 34 duels, 34 won. But casters who never come nearer than 15 m are not beaten by his rules alone: in tests there was no winner, or he lost when a rule made him walk in ([tests](trickster-bloodrager-fan-ghost.md#if-the-casters-keep-their-distance)). Not tried: casters who walk apart again as soon as the lock after a raise is over, and a player who pauses and chooses. No player item gives immunity to the lock; 64 creatures have it, all story bosses among them.
 - **Read and of no use:** pits (Reflex saves of 38 and more), protection from force (none for players), immunity to a school of magic (none; Sarzaksys Payza gives an empty buff), spell resistance (his bonus is +14), Time Stop and Mage's Disjunction (in the files, in no spell list).
 
 **Still open:** the four Legends of the table below exist only in the calculation. All of them lose to Fan Swarm Five there, so they are no candidates for the first place.
@@ -722,7 +727,7 @@ Calculated on 2026-12-25, because the owner asked where the Demon and the Devil 
 
 ### Can a weapon build reach the top?
 
-**Nearly. On 2026-12-28 a Swarm of six casters, [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) (9.9), is first, but five of the first six places belong to weapon builds:** [Fan Ghost](trickster-bloodrager-fan-ghost.md) (9.2), [Fan Swarm Five](swarm-five-classes.md) (8.3), [Fan Aeon](aeon-axe-thrower-fan-aeon.md) (7.0), [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3), [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) (5.4). What the older ones lacked is control and enough hits: the throwers silence a caster with one hit in twenty, Fan Ghost [locks without a save](duel-rules-and-mechanics.md#the-tricksters-lock), and Fan Swarm Five has six bodies. The rest of this section is older and explains what stopped the others.
+**Yes. Since the evening of 2026-12-28 [Fan Ghost](trickster-bloodrager-fan-ghost.md) is first with 10.0, ahead of the Swarm of six casters, [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) (9.1).** Against the casters his weapon hardly counts, the Rain of Halberds does the damage. Five of the first six places belong to weapon builds: Fan Ghost, [Fan Swarm Five](swarm-five-classes.md) (8.3), [Fan Aeon](aeon-axe-thrower-fan-aeon.md) (7.0), [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3), [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) (5.4). What the older ones lacked is control and enough hits: the throwers silence a caster with one hit in twenty, Fan Ghost [locks without a save](duel-rules-and-mechanics.md#the-tricksters-lock), and Fan Swarm Five has six bodies. The rest of this section is older and explains what stopped the others.
 
 Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 5.7, and the best Legend has 6.9. Three things hold them back:
 

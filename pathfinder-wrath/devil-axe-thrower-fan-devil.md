@@ -2,7 +2,7 @@
 
 A Devil who throws two axes, one of them the Throwing Axe of Silence, and who fights on far below 0 HP. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for a Devil who stands up to all kinds of builds.
 
-**Place 12 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 1.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel and Fan Lich. He loses most against Fan Swarm Five, Fan Bow Dragon, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
+**Place 12 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 1.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Angel and Fan Lich. He loses most against Fan Swarm Five, Fan Bow Dragon, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 
 ## Which save to load
 
@@ -147,12 +147,12 @@ All counts are within [one normal playthrough](item-availability.md); [gear-devi
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 12 of 13 with 1.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 12 of 13 with 1.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 23 to 25 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 21 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 s |

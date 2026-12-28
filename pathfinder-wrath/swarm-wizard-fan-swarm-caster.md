@@ -2,7 +2,7 @@
 
 A Swarm of six Wizards. All six cast the same two spells: **Horrid Wilting** at everything that lives, **Explosive Runes** at everything else. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). He takes the place of the older Swarm of casters, [Fan Diviner](swarm-diviner.md).
 
-**Place 1 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 9.9 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
+**Place 2 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 9.1 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Ghost.
 
 ## Why he wins
 
@@ -15,7 +15,8 @@ A Swarm of six Wizards. All six cast the same two spells: **Horrid Wilting** at 
 | Area | 40 feet around the point | 10 feet around the point, 2 seconds after the cast |
 | Does nothing to | Undead and constructs; an Inquisitor of level 11 who passes the save (Stalwart) | A wearer of Magic Nullification |
 
-- **Only a Lich with Magic Nullification stops both,** and that takes his own buffs away, Incorporeal Form included, so Swarm Feast kills him ([tested](duel-score-sheet.md#what-could-still-beat-the-first-places)). Nobody else has an answer to both: no player item resists unholy or force damage, and Incorporeal helps against neither.
+- **Only a Lich with Magic Nullification stops both,** and that takes his own buffs away, Incorporeal Form included, so Swarm Feast kills him ([tested](duel-score-sheet.md#what-could-still-beat-the-first-places)). Nobody else is safe from both: no player item resists unholy or force damage, and Incorporeal helps against neither.
+- **One opponent beats him: [Fan Ghost](trickster-bloodrager-fan-ghost.md#how-he-beats-fan-swarm-caster).** He takes the actions away before the spells come, stops most of the rest with Magic Nullification, and kills main body and clone 1 with one Rain of Halberds.
 - **Six casters** make about 970 damage in the first 6 seconds on one enemy who passes every save (measured on [Fan Ghost](trickster-bloodrager-fan-ghost.md)).
 - **Reach Spell on the runes** (40 instead of 30 feet): everybody casts from where he stands. Without it they had to walk closer to the enemy, and so to each other, and one Storm of Justice hit three of them.
 - **True Neutral:** the Storm of [Fan Angel](angel-oracle.md) rolls d6 for him instead of d8.
@@ -34,12 +35,12 @@ The portraits (the first one and the one of the Swarm) can be changed at the cha
 
 1. Load the save and save to a new slot.
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
-3. **Send every body to its own place: 11 to 15 m from the enemy and at least 11 m from each other,** a wide arc, two thirds of a circle around him, the main body at one end. An area of 30 feet that is aimed at one body then misses the next one ([what that is worth](#why-the-wide-arc)). Horrid Wilting reaches 50 feet, the runes 40.
+3. **Send every body to its own place: 11 to 15 m from the enemy and at least 11 m from each other,** a wide arc, two thirds of a circle around him, the main body at one end. An area of 30 feet that is aimed at one body then misses the next one ([what that is worth](#why-the-wide-arc)). Horrid Wilting reaches 50 feet, the runes 40. **Against a Trickster with the [lock](duel-rules-and-mechanics.md#the-tricksters-lock) nobody comes nearer than 11 m to him.**
 4. Start the fight. The automatic rules cast everything.
 5. **The main body must not die.** If he falls, the others raise him within 12 seconds. The rules do it; do not send the clones far away.
 6. The fight is over in 15 to 160 seconds. After it all bodies step away from a dead Swarm: its Feast goes on.
 
-**Against somebody with Magic Nullification** ([what gets through](duel-rules-and-mechanics.md)) everybody walks up to 10 m and casts Horrid Wilting around himself. A spell whose main target is its own caster is not stopped, and Selective spares the own bodies. The rules know that too.
+**Against somebody with Magic Nullification** ([what gets through](duel-rules-and-mechanics.md)) everybody walks up to 10 m and casts Horrid Wilting around himself. A spell whose main target is its own caster is not stopped, and Selective spares the own bodies. The rules know that too. Against [Fan Ghost](trickster-bloodrager-fan-ghost.md) this walk is a mistake, for his Dazzling Display reaches 10 m: casters who stayed 15 m away lost only when somebody put him in the exact middle of them. His rules alone did not beat them ([tests](trickster-bloodrager-fan-ghost.md#if-the-casters-keep-their-distance)).
 
 ## Automatic rules
 
@@ -204,11 +205,11 @@ The settings file is [mods/buff-it-2-fan-swarm-caster.json](mods/buff-it-2-fan-s
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 1 of 13 with 9.9 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 2 of 13 with 9.1 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 4 | 0 | 0 | 21 to 22 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 12 | 0 | 21 to 247 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 6 | 0 | 0 | 72 to 151 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 17 to 18 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 22 to 23 s |
@@ -242,6 +243,7 @@ Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pet
 
 ## What can go wrong
 
+- **Fan Ghost has beaten him in 12 of 12 duels,** most of them after 21 to 25 seconds ([how](trickster-bloodrager-fan-ghost.md#how-he-beats-fan-swarm-caster)). His first Rains put main body and clone 1 into their Last Stand after 7 seconds, and when it ends the third one kills both, while nobody who could read a scroll can act. By hand: keep 11 m and more from him and from each other, never stand together, and walk apart again after every raise.
 - **Fan Angel has beaten him in 1 of 10 duels.** See [the wide arc](#why-the-wide-arc).
 - **Fan Swarm Five makes the longest fights:** 72 to 151 seconds (6 of 6 won), and with Magic Nullification 80 to 134 seconds (6 of 6 won in tests that do not count). With it only Horrid Wilting around the caster himself, the rod, the rays and Swarm Feast do damage. Both sides use up their scrolls.
 - **He has no control.** Everything he does is damage, so an enemy who survives the first volleys acts.

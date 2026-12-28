@@ -4,12 +4,12 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **Start here:** [Project requirements and game settings](pathfinder-wrath/requirements-and-settings.md) lists what this repo is for, the item, save and repo rules, and the settings of the test game. [Mods and their settings](pathfinder-wrath/mod-setup.md) says how each mod is set up, with copies of the settings files.
 
-**Ranking of the characters in the test game,** from 270 duels on 2026-12-27 and 2026-12-28 with the [full buff set](pathfinder-wrath/duel-buffs.md) and pets on both sides. Score = average share of duels won against the other twelve, times 10 ([all results](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds)):
+**Ranking of the characters in the test game,** from 276 duels from 2026-12-27 to 2026-12-29 with the [full buff set](pathfinder-wrath/duel-buffs.md) and pets on both sides. Score = average share of duels won against the other twelve, times 10 ([all results](pathfinder-wrath/duel-score-sheet.md#ranking-of-all-builds)):
 
 | Place | Character | Score |
 |---:|---|---:|
-| 1 | [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md): Swarm: Divination Wizard 20, six casters around Horrid Wilting and Explosive Runes | **9.9** |
-| 2 | [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md): Trickster: Mutation Warrior 4 / Bloodrider 16, one estoc in both hands | **9.2** |
+| 1 | [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md): Trickster: Mutation Warrior 4 / Bloodrider 16, one estoc in both hands | **10.0** |
+| 2 | [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md): Swarm: Divination Wizard 20, six casters around Horrid Wilting and Explosive Runes | **9.1** |
 | 3 | [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md): Swarm: Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs | **8.3** |
 | 4 | [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md): Aeon: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, Throwing Axe of Silence | **7.0** |
 | 5 | [Fan Dragon Saint](pathfinder-wrath/gold-dragon-axe-thrower-fan-dragon-saint.md): Gold Dragon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **6.3** |
@@ -24,15 +24,15 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **Retired on 2026-12-27,** saves removed, pages kept: Fan Swarm, Fan Dragon, Fan Legend and Fan Trickster. A newer character does the same job better ([list](pathfinder-wrath/requirements-and-settings.md)). What this page says below about these four is history. Fan Diviner came back with better gear, and was replaced on 2026-12-28 by [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md); his save is removed too.
 
-**The strongest duel build is [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md),** six Wizard bodies on the Swarm path, built on 2026-12-28 around two spells: Horrid Wilting, which only a Fortitude save halves, and Explosive Runes, against which there is no save and no spell resistance. He won 39 of 40 duels; he lost 1 against Fan Angel.
+**The strongest duel build is [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md),** a Trickster with one estoc in both hands (Mutation Warrior 4 / Bloodrider 16). Whoever he demoralizes cannot act for 6 seconds, [without a saving throw](pathfinder-wrath/duel-rules-and-mechanics.md#the-tricksters-lock). He was built again on the evening of 2026-12-28, with Magic Nullification against a Swarm of casters, and won all 34 of his duels, 12 of them against Fan Swarm Caster. His rules alone do not beat casters who never come nearer than 15 m; for them a person has to [put him in the right place](pathfinder-wrath/trickster-bloodrager-fan-ghost.md#against-casters-who-keep-their-distance).
 
-**The other new one is [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md),** a Trickster with one estoc in both hands (Mutation Warrior 4 / Bloodrider 16), built on 2026-12-28. Every hit of his takes the enemy's next 6 seconds away, [without a saving throw](pathfinder-wrath/duel-rules-and-mechanics.md#the-tricksters-lock). He won 24 of 28 duels; he lost 4 against Fan Swarm Caster.
+**The other new one is [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md),** six Wizard bodies on the Swarm path, built on 2026-12-28 around two spells: Horrid Wilting, which only a Fortitude save halves, and Explosive Runes, against which there is no save and no spell resistance. He won 35 of 48 duels; he lost 1 against Fan Angel and 12 against Fan Ghost.
 
-**The strongest one before these two is [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md),** a Swarm-that-Walks of five classes with six quarterstaffs, built on 2026-12-27. With the full buffs he won 20 of 30 duels; he lost 6 against [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md) and 4 against [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md).
+**The strongest one before these two is [Fan Swarm Five](pathfinder-wrath/swarm-five-classes.md),** a Swarm-that-Walks of five classes with six quarterstaffs, built on 2026-12-27. With the full buffs he won 20 of 28 duels; he lost 6 against [Fan Swarm Caster](pathfinder-wrath/swarm-wizard-fan-swarm-caster.md) and 2 against [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md).
 
 **The buffs of a duel:** [the full set](pathfinder-wrath/duel-buffs.md) of scrolls and potions that every character puts on, what it brings, and what was looked at and left out.
 
-**The strongest character with a single body:** [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md) (9.2). [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (7.0) and [Fan Dragon Saint](pathfinder-wrath/gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3) follow.
+**The strongest character with a single body:** [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md) (10.0), first of all. [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (7.0) and [Fan Dragon Saint](pathfinder-wrath/gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3) follow.
 
 **Nearly the same classes on six paths,** Mutation Warrior, Sword Saint 9, Paladin 2 and Scaled Fist 2, all built from 2026-12-26 to 2026-12-28: [Fan Aeon](pathfinder-wrath/aeon-axe-thrower-fan-aeon.md) (7.0), [Fan Dragon Saint](pathfinder-wrath/gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3), [Fan Legend Five](pathfinder-wrath/legend-axe-thrower-fan-legend-five.md) (5.4), [Fan Azata](pathfinder-wrath/azata-estoc-fan-azata.md) (3.5), [Fan Demon](pathfinder-wrath/demon-axe-thrower-fan-demon.md) (1.5), [Fan Devil](pathfinder-wrath/devil-axe-thrower-fan-devil.md) (1.5). Fan Azata holds one estoc, Fan Legend Five has Sword Saint 19 with his 40 levels, and all but Fan Azata throw two axes.
 

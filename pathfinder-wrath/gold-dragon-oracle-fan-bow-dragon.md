@@ -3,7 +3,7 @@
 The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built in game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). She breathes at undead and shoots at everybody else. This page has what differs from [Fan Dragon](gold-dragon-oracle-fan-dragon.md); the path, the breath and the rest of the play are described there, the calculation in the [guide](gold-dragon-wizard.md#the-bow-for-archers).
 
 - **She won all 8 trial duels in the game,** 2 each against [Fan Lich](undead-sorcerer-fan-lich.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Axe](legend-axe-thrower-fan-axe.md) ([what was seen](#test-results)). Fan Dragon with the breath alone lost all 20 duels against Fan Legend.
-- **Place 8 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.7 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. She wins most duels against Fan Devil, Fan Lich, Fan Demon and Fan Axe. Even with Fan Angel and Fan Azata. She loses most against Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
+- **Place 8 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.7 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. She wins most duels against Fan Devil, Fan Lich, Fan Demon and Fan Axe. Even with Fan Angel and Fan Azata. She loses most against Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **Fan Swarm Five, Fan Aeon and Fan Azata beat her.** Against Fan Demon and Fan Devil she wins most duels.
 - **By the old calculation she was the best build with a single body against everybody** ([table](duel-score-sheet.md#one-build-against-everybody)). The duels did not confirm it.
 - **She plays by herself,** like Fan Dragon: rules cast and shoot, two buttons put the buffs on.
@@ -163,12 +163,12 @@ All within the [caps](item-availability.md). The list for the mod Duel Test is [
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 13 with 3.7 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 13 with 3.7 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 46 to 51 s |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 56 to 57 s |
-| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 46 to 47 s |
 | [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 31 to 32 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 37 to 38 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 38 to 40 s |
