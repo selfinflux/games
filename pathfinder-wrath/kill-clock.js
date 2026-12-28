@@ -517,7 +517,7 @@ function duel(first, second) {
     // Magic Nullification: immune to spells, but its own spell buffs (True Seeing, Death Ward) are gone
     if (me.build === 'Swarm' && !CHECK.has('no-nullification') && (ANGELS.includes(foe.build) || (CHECK.has('nullification') && CASTERS.includes(foe.build)))) for (const b of me.bodies) Object.assign(b, { nullified: true, trueSeeing: false, images: 0, noNegative: false });
   }
-  for (const me of [X, Y]) if (me.main.robe && !CHECK.has('no-robe-suit') && (me.foe.main.bow || ['Swarm', 'Azata', 'Trickster'].includes(me.foe.build))) { me.main.ac += me.main.robe - (me.main.plate || 52); me.main.fortress = false; } // he changes his clothes before the fight
+  for (const me of [X, Y]) if (GUESTS[me.build] && me.main.robe && !CHECK.has('no-robe-suit') && (me.foe.main.bow || ['Swarm', 'Azata', 'Trickster'].includes(me.foe.build))) { me.main.ac += me.main.robe - (me.main.plate || 52); me.main.fortress = false; } // he changes his clothes before the fight
   for (const me of [X, Y]) if (me.main.shadow && !ANGELS.includes(me.foe.build) && !CHECK.has('no-form')) { const m = me.main, more = 535 / m.hp0; m.hp *= more; m.max = m.hp; Object.assign(m, { noCritical: true, incorporeal: true, formEnds: 9999, fortress: false, fails: false, ac: m.ac + 7, potions: 0 }); }
   for (const me of [X, Y]) if (['Carrion', 'LegendPriest', 'LegendSorcerer'].includes(me.build) && LICHES.includes(me.foe.build) && !CHECK.has('no-form')) Object.assign(me.main, { undead: true, noCritical: true, areaTaken: 1.5, halfWeapon: true, fortress: false, potions: 0 });
   for (const me of [X, Y]) {

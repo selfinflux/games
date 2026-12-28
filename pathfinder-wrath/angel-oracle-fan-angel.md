@@ -5,7 +5,7 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
 - **With the full buffs and both rods she won both duels against [Fan Lich](undead-sorcerer-fan-lich.md).** Before that, both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
-- **Place 5 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The return after death counts in it by the owner's decision, although the game ends a fight she plays alone before she comes back.
+- **Place 7 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. She wins most duels against Fan Lich, Fan Demon, Fan Axe and Fan Legend Five. Even with Fan Bow Dragon. She loses most against Fan Swarm Five, Fan Devil, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Ghost.
 - **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
 ## Which save to load
@@ -137,18 +137,24 @@ The guide's calculated numbers were right: HP 343 without the favored class, ini
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 5 of 9 with 4.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 7 of 13 with 4.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 35 to 35 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 1 | 9 | 0 | 42 to 93 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 38 to 43 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 35 to 36 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 4 | 6 | 0 | 18 to 51 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 84 to 129 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 52 to 57 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 40 to 41 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 8 | 2 | 0 | 18 to 52 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 2 | 0 | 218 to 412 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 50 to 51 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 20 to 38 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 41 to 63 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 4 | 6 | 0 | 21 to 57 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 6 | 4 | 0 | 13 to 64 s |
+
+**Against Fan Bow Dragon it is a war of nerves:** 218 to 412 seconds, 2 won and 2 lost. The last Storm of Justice falls after 34 to 42 seconds, the last breath of the dragon after 95 to 129. Then both have only weapons and healing, and as long as Dragon Pride is up Fan Angel's weapon does nothing. In the 2 duels she won it ended while she was still alive, and the dragon was dead 46 to 55 seconds later. In the 2 she lost, she fell first.
 
 ## Test results
 

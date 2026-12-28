@@ -2,9 +2,9 @@
 
 A fresh Inevitable Excess character: Human Sword Saint 20 with INT raised, finishing on the Swarm-that-Walks path at Swarm Size 15 with up to five clones. At Size 15 the Swarm adds +19 to STR, DEX, INT, WIS and CHA, and Swarm Feast gives every body about 50 feet of melee reach with touch attacks, so six independently equipped bodies can full attack from their starting positions. One prerequisite-valid progression with no retraining, relying on no Trickster features.
 
-**There is a much stronger Swarm since 2026-12-27:** [Fan Swarm Five](swarm-five-classes.md), five classes and six quarterstaffs. He beats the Lich who won all duels against this one. This page stays for the character that exists and for what every Swarm shares: size, clones, stances, Magic Nullification.
+**There are much stronger Swarms since 2026-12-28:** [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md), six Wizards, first place, and [Fan Swarm Five](swarm-five-classes.md), five classes and six quarterstaffs, third place. Both beat the Lich who won all duels against this one. This page stays for the character that exists and for what every Swarm shares: size, clones, stances, Magic Nullification.
 
-Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the [duel score sheet](duel-score-sheet.md) it is fifth with 5.7: it beats the Azata, the Aeon and the Trickster, and loses to the Gold Dragon, the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it would have 4.6.
+Duel rules, action economy and the interactions shared by every build are in [Duel rules and shared mechanics](duel-rules-and-mechanics.md). This page covers only what is specific to the Swarm. In the older [calculated ranking](duel-score-sheet.md#calculated-ranking-until-2026-12-27) it was fifth with 5.7: it beats the Azata, the Aeon and the Trickster, and loses to the Gold Dragon, the two Lich builds and the Angel ([matchups](#matchups)). That counts on the bodies [standing apart](#where-the-bodies-stand); side by side it would have 4.6.
 
 **To play it, read [how to play](swarm-sword-saint-how-to-play.md)**: checklists for after a rest, before a fight and in a fight. The gear, numbers and prepared spells of the character in the test game are under [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22).
 
@@ -126,6 +126,8 @@ What it stops, by the code; the rows on Feast of Blood, Storm of Justice, the Gr
 |---|---|
 | Spells and spell-like abilities aimed at the body or covering it with an area placed on a point, also those marked "SR: no": Chain Lightning, Tsunami, Meteor Swarm, Storm of Justice, Feast of Blood, Corrupt Magic | Spells cast with the **Grandmaster's Rod** and spells under the Lich's **Deadly Magic**: both ignore spell immunity |
 | The areas of Stinking Cloud and Acid Fog, which the buff names | Bursts around their caster (Zero State, Holy Word and its relatives), because the caster counts as their target |
+| Explosive Runes without the rod (9 of 9 on 2026-12-28) | An area spell that may be placed on its own caster, for example Horrid Wilting with Selective Spell (seen on 2026-12-28) |
+| The last charge of the rod with 6 charges: its buff ends before the spell lands | |
 | | Other lingering areas, breath weapons, supernatural abilities, weapons, Swarm Feast |
 
 An earlier version of this page said that "SR: no" abilities get through. That rule (`UnitPartSpellResistance`, type `Simple`) belongs to other immunities; the buff uses the type `AllSpells`, which asks only whether the ability is a spell. In a duel it pays off against the Angel only, and there it buys time, not the duel: against the other casters the lost buffs cost more than the immunity brings ([check](duel-score-sheet.md#other-checks)).
@@ -139,6 +141,8 @@ Tested on 2026-12-27 with Fan Trickster (353 HP), who switched the ability on at
 | Fan Lich, Feast of Blood **without** rod and Deadly Magic | 8 casts in 25 s, **0 damage**, alive at the time limit of 60 s | 118, 133, 119 and 138 damage; dead after 23.5 s |
 | Fan Lich, Feast of Blood with the Grandmaster's Rod and Deadly Magic | 456 and 456 damage; dead after 18.0 s | 456 and 333 damage; dead after 17.9 s |
 | Fan Angel, Storm of Justice with the Grandmaster's Rod | 414 and 414 damage; dead after 17.9 s | 414 and 414 damage; dead after 18.1 s |
+
+**What it costs its wearer (seen on 2026-12-28):** the ability dispels again every round, also what its wearer casts on himself. Fan Lich switched it on first and then cast his whole set, 54 spell slots with all repeats. His sheet showed Dark Rites, Magic Nullification and the Incorporeal Form that he had cast last, and that was gone a round later too, because it counts as a spell. So his AC falls from 70 to 41 and his saves from 38 to 34, 31 and 34.
 
 So the ability works, areas included, and a spell under the Grandmaster's Rod goes straight through it (the Angel has no Deadly Magic). Both Fan Lich and Fan Angel keep that rod on for their main spells, so against them it saves nothing. **Do not take this pick in a new build**; Always a Chance is worth more ([numbers](swarm-five-classes.md#mythic-rank-9-no-magic-nullification)). Not tested: Storm of Justice without the rod (she would not switch it off by rule), breath weapons and bursts around the caster.
 

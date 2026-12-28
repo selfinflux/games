@@ -1,6 +1,8 @@
 # Five classes, Legend — the axe thrower against the Gold Dragon's bow
 
-Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md), with a high AC, a high Reflex save, Evasion and strong damage, from any number of classes. **Everything here is calculated from the measured numbers of [Fan Axe](legend-axe-thrower-fan-axe.md); nothing is built or seen in a duel yet.** The [route](#route-level-by-level) is ready.
+**Built in the game on 2026-12-27: [Fan Legend Five](legend-axe-thrower-fan-legend-five.md).** That page has the save, the rules, the measured numbers and the duels. This one is the calculation he was planned with. Four picks changed while he was built: Trained Initiative (level 9), Fighter's Reflexes (13), Arcane Strike instead of Endurance (39), the last ability point in CON (40); and MR1 gave two picks, so he has Close to the Abyss as well.
+
+Asked by the owner on 2026-12-26: the build that counters [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md), with a high AC, a high Reflex save, Evasion and strong damage, from any number of classes. Everything here is calculated from the measured numbers of [Fan Axe](legend-axe-thrower-fan-axe.md). The [route](#route-level-by-level) is ready.
 
 **The answer: Magus (Sword Saint) 19 / Fighter (Mutation Warrior) 15 / Inquisitor (Sacred Huntsmaster) 2 / Paladin 2 / Monk (Scaled Fist) 2,** a Legend with the Throwing Axe of Silence. No Oracle.
 
@@ -110,7 +112,7 @@ He changes before the fight; armor cannot be changed in combat.
 - **Skills:** Use Magic Device and Perception every level, the rest in Mobility. Use Magic Device carries the scrolls.
 - **Legend is his mythic path.** It raises the level cap from 20 to 40, so it has to be taken before level 21: MR1 **Last Stand**, MR2 **Two-Weapon Fighting (Mythic)**, MR3 **Legend**.
 
-**Check first in the game, before the duels:** the AC without armor (does INT and CHA count together, and Combat Expertise while throwing), the initiative (68), and Arcane Accuracy on the throws. Smite Evil from the Paladin is not in the numbers above; against Fan Lich it would add CHA to hit.
+**Checked in the game:** INT and CHA count together for the AC without armor, and Combat Expertise costs a thrower nothing (AC 74 at the start of a fight, 83 while he throws); the initiative is 75 (55 and always 20) instead of 68; Arcane Accuracy works on the throws. Smite Evil from the Paladin is not in the numbers above; against Fan Lich it would add CHA to hit.
 
 ## The mixes that were compared
 

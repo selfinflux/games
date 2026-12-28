@@ -1233,6 +1233,488 @@
         "Uninterruptible": false
       },
       {
+        "Id": "546c6131-f65e-c704-6133-7d99a3ef2ef2",
+        "Name": "Storms used up, free: Blade of the Sun 5",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L5#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "cec0513c-2569-7960-884b-a3812f452c67",
+        "Name": "Storms used up, free: Blade of the Sun 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L4#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "22eca279-86a3-e07d-ed80-8c57b232e136",
+        "Name": "Storms used up, swift: Blade of the Sun 5",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L5#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "b5a7f04f-56f5-def9-9eeb-9af087aca980",
+        "Name": "Storms used up, swift: Blade of the Sun 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L4#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a341afb0-7d8a-3064-3d93-dda2d2846c7a",
+        "Name": "Storms used up, standard: Blade of the Sun 5",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L5#513",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a9a0eb6f-0413-d5d5-265a-c1ef99692dbb",
+        "Name": "Storms used up, standard: Blade of the Sun 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f5f500d6a2a39fc4181af32ad79af488",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "cc8be337fff61284caabe3340fc48294@L4#512",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "b17ff3a6-f484-97f6-34e4-c3cdf1db70a7",
         "Name": "Swift cast: Bolt of Justice, quickened by Speed of Light",
         "Enabled": true,
@@ -2417,6 +2899,73 @@
         },
         "Target": {
           "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c104c66d-962b-2c69-e91e-4ea45ff04fba",
+        "Name": "No spells left: attack with the weapon",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5",
+                "Value2": "1"
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "AttackTarget",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "EnemyNearest",
           "Filter": ""
         },
         "PresetId": null,

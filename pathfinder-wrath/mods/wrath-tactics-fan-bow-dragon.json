@@ -3,6 +3,65 @@
   "CharacterRules": {
     "35e4766a-8f3b-48d4-a345-bf9b79ab5db1": [
       {
+        "Id": "462375d6-d1d2-6a7a-a388-654ab7cef85f",
+        "Name": "Free cast: Potion of Align Weapon (Lawful) against a singer",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "57e74017b222b274790c5fa162855035",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12cd0990f0895a946916a2ea5067e92e",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "859b9e68620893545a235eceb439b7be",
+          "FallbackAbilityIds": [],
+          "Sources": "Potion",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "7c4a5230-30cd-d903-47fc-475ffb51496b",
         "Name": "Perfect Mind on: all damage is holy",
         "Enabled": true,

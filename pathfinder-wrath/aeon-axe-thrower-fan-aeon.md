@@ -2,11 +2,11 @@
 
 An Aeon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for the strongest Aeon, one that beats everybody.
 
-**Place 2 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 8.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The strongest character with a single body: he beats all the other axe throwers, the Gold Dragon, Fan Lich (9 of 10), Fan Azata (7 of 8) and, less clearly, Fan Angel (6 of 10). Only Fan Swarm Five beats him.
+**Place 4 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 7.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Five, Fan Swarm Caster and Fan Ghost.
 
 ## Which save to load
 
-**"Fan Aeon READY 4"** (`Manual_246`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Aeon READY 1"** (`Manual_355`): level 20, MR10, rested, light suit and all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Aeon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -35,11 +35,13 @@ An Aeon who throws two axes, one of them the Throwing Axe of Silence. Built in t
 | 10 | Arcane Accuracy every round | His attack bonus is less than 18 above the AC | INT modifier, +10, to hit |
 | 11–12 | Deadly Aim off or on | By attack bonus minus AC | 5 to hit for 10 damage |
 | 13–14 | Walk closer, full attack with both axes | | |
+| 15 | Free cast: Potion of Align Weapon (Lawful) | The enemy sings the [Song of Defiance](azata-estoc-fan-azata.md) and the free spell of Razmir's Mask is ready | Every weapon is lawful for 3 minutes, the throws go on, and a hit kills a singer below 0 HP. This rule stands at the top of the file |
 
 The file is [mods/wrath-tactics-fan-aeon.json](mods/wrath-tactics-fan-aeon.json), written by [make-aeon-rules.js](mods/duel-test/make-aeon-rules.js).
 
 - **The three gazes need three steps.** Ordered at the same moment, only the last one started, and the others followed 12 and 18 seconds later. Each rule now waits for the one before.
 - **The edict comes before the bane,** because the bane [uses up the free spell of the mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) when it starts.
+- **The edict does not save him from [Fan Swarm Five](swarm-five-classes.md).** Tried on 2026-12-28 with the edict up from the first second: lost after 18 and 25 seconds. The damage aura of a Swarm is not physical, and the ring Bane of Spirit turns the blows of its main body into force damage.
 
 ## Why the Aeon
 
@@ -157,23 +159,30 @@ The edicts, Relativity, Starlight, Zero State, Supernova, Black Hole and **Perfe
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification, or Living Fortress + Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms) |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
 
 All counts are within [one normal playthrough](item-availability.md). The same pieces as Fan Demon and Fan Axe; [gear-aeon.json](mods/duel-test/gear-aeon.json) lists them for the order `equip`.
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 2 of 9 with 8.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 4 of 13 with 7.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 32 to 34 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 17 to 18 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 21 to 23 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 34 to 35 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 4 | 0 | 0 | 16 to 19 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 4 | 0 | 0 | 19 to 22 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 18 to 51 s |
 | [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 37 to 38 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 7 | 1 | 0 | 23 to 37 s |
-| [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 18 to 51 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 9 | 1 | 0 | 19 to 26 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 19 to 20 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 to 17 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 to 17 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
+
+**No weapon helps him against Fan Swarm Five.** Better axes, a longbow, one estoc in both hands and two estocs were tried on 2026-12-28 and lost like the Throwing Axe of Silence ([every weapon tried](duel-score-sheet.md#other-weapons-against-fan-swarm-five)).
 
 ## Duels in the round arena
 

@@ -1,0 +1,708 @@
+[
+ {
+  "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+  "Give": {
+   "66e2ab66e3e0c514f977cd22b3d7a0cd": 12,
+   "2778cd9dc966c3641afa1e455969a022": 12,
+   "5954d6c5bc2640d458423ff2ef8612f4": 4,
+   "89e10c3f21fa50c4b8719e004c7628d3": 12,
+   "b68b1f51550d34a49b37b5fe4f4cfc0f": 12,
+   "f49fc4e47cef56e42a49d561289dd500": 12,
+   "33770ff24b320e343bb767815f800fc4": 12,
+   "5c562d067aa09af44950a7c1a895b291": 12,
+   "2f267b7524bdea440800b4400ce0ad96": 2,
+   "eff1646c54b34dc498c536f7daa38c5a": 12,
+   "99ba9a93eb1c3cf42bfa641a59580f5b": 12,
+   "3578bfc28b4a9a44da660f6cda747f08": 2,
+   "2f60300bc43b8df4ea136d0ed0ad5c98": 12,
+   "6169a9e10d32c524ea44edb47ebd93cf": 20,
+   "e19e85bfe282a1145a6075567a71970f": 20,
+   "f3132b08c5942ba4db998b8dcc794409": 6,
+   "b7d8852d055ada9419f43e66c40f7e23": 12
+  },
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "a9808273-f29c-41ad-97a8-43e99c40346b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ],
+  "Drop": [
+   "511c97c1ea111444aa186b1a58496664",
+   "850c86ad8b953c74bb85f9bb1d1148bc"
+  ]
+ },
+ {
+  "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+  "Give": {},
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "322565fe-8571-42b7-bc6d-803bbf8b8a83",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ]
+ },
+ {
+  "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+  "Give": {},
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "922ab13a-479a-4d17-b3c1-5d64e0bbf379",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ]
+ },
+ {
+  "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+  "Give": {},
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "db2d1492-5bdd-4cee-bb89-f5b12423b32b",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ]
+ },
+ {
+  "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+  "Give": {},
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "ce283c3c-e830-4323-9857-60418cad23b1",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ]
+ },
+ {
+  "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+  "Give": {},
+  "Wear": [],
+  "Study": [
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 9,
+    "Fill": [
+     "1f01a098d737ec6419aedc4e7ad61fdd#0 x1",
+     "08323922485f7e246acb3d2276515526#2881 x3",
+     "ff652882623d43f184eb6abef741e20e#871 x9"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 8,
+    "Fill": [
+     "08323922485f7e246acb3d2276515526#833 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 7,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#869 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 6,
+    "Fill": [
+     "4cf3d0fae3239ec478f51e86f49161cb#0 x1",
+     "ff652882623d43f184eb6abef741e20e#867 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 5,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#866 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 4,
+    "Fill": [
+     "dc6af3b4fd149f841912d8a3ce0983de#0 x1",
+     "ff652882623d43f184eb6abef741e20e#865 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 3,
+    "Fill": [
+     "ff652882623d43f184eb6abef741e20e#864 x12"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 2,
+    "Fill": [
+     "7a5b5bf845779a941a67251539545762#0 x1",
+     "30e5dc243f937fc4b95d2f8f4e1b7ff3#0 x1",
+     "ce7dad2b25acf85429b6c9550787b2d9#0 x9"
+    ]
+   },
+   {
+    "Name": "33e31c11-5021-42c1-900e-b737211acaf6",
+    "Learn": [],
+    "Forget": [
+     ""
+    ],
+    "Level": 1,
+    "Fill": [
+     "ef768022b0785eb43a18969903c537c4#0 x1",
+     "2c38da66e5a599347ac95b3294acbe00#0 x1",
+     "4f8181e7a7f1d904fbaea64220e83379#0 x9"
+    ]
+   }
+  ]
+ }
+]

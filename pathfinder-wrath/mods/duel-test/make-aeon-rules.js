@@ -29,7 +29,7 @@ const aeon=[
  ...(!flag.includes("zero")?[]:[R("Free cast: Zero State",[inC,free,voice,slots(5,1),near("Short"),hp(101)],spell(ZERO+"@L5",null,"Self"),{OncePerCombat:true})]),
  R("Low HP: Heal + Greater Quicken Rod",[inC,voice,slots(6,1),hp(38)],spell(G.HEAL+"@L6",QUICKEN,"Self"),{CooldownRounds:1}),
  // Razmir's Mask sends a smite back, and everybody he duels wears one: so only against enemies without Last Stand, which is every monster.
- R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",300)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
+ R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",460)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
  R("Arcane Accuracy every round",[inC,near("Medium"),buff(ACCB,false),buff(BANEB,true),margin("LessThan",18)],abil(ACC,"Self"),{CooldownRounds:1}),
  // Deadly Aim costs 5 to hit for 10 damage. The margin is his attack bonus minus the armor class of the target; every attack is rolled twice.
  R("Deadly Aim off: too many throws would miss",[[buff(AIMB,true),buff(ACCB,false),margin("LessThan",-2)],[buff(AIMB,true),buff(ACCB,true),margin("LessThan",7)]],toggle(AIM,"Off")),

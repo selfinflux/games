@@ -2,19 +2,19 @@
 
 A Demon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for the strongest Demon, one that can fight everybody if possible.
 
-**Place 8 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Devil; everybody else wins more duels than he does.
+**Place 12 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 1.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Devil. He loses most against Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **A Demon is mainly physical.** Demonic Rage is a free action that lasts the whole fight and adds 4 to hit and damage, the aspects add damage, saves and scores. His spell book is separate, on Charisma, and reaches level 5 only ([who can merge](duel-rules-and-mechanics.md#mythic-spellbooks-who-can-merge)).
 - **An axe thrower again, because no melee weapon does it** ([794 checked](#no-melee-weapon-instead)).
 
 ## Which save to load
 
-**"Fan Demon READY 4"** (`Manual_253`): level 20, MR10, rested, light suit and all gear on, spells memorized, aspects set, the game's own AI off, Perfect Strike off, no buffs running, a demon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Demon READY 3"** (`Manual_356`): level 20, MR10, rested, light suit and all gear on, spells memorized, aspects set, the game's own AI off, Perfect Strike off, no buffs running, a demon portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
 ## How to play him
 
-1. Load `Manual_253` and save to a new slot.
+1. Load `Manual_356` and save to a new slot.
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
 3. **Against a caster change into the plate now,** after the buffs: Living Fortress and Calming Warden are in the pack. In plate 35% of his own spells would fail, so the buffs come first.
 4. Start within 9 m (30 feet) of the enemy. The rules do the rest.
@@ -36,6 +36,7 @@ A Demon who throws two axes, one of them the Throwing Axe of Silence. Built in t
 | 7 | Deadly Aim on or off | By attack bonus minus AC | 5 to hit for 10 damage |
 | 8 | Far away: Demonic Charge | Enemy farther than medium range | Lands next to the enemy, 20d6 unholy |
 | 9 | Walk closer, full attack with both axes | | |
+| 10 | Free cast: Potion of Align Weapon (Lawful) | The enemy sings the [Song of Defiance](azata-estoc-fan-azata.md) and the free spell of Razmir's Mask is ready | Every weapon is lawful for 3 minutes, the throws go on, and a hit kills a singer below 0 HP. This rule stands at the top of the file |
 
 The file is [mods/wrath-tactics-fan-demon.json](mods/wrath-tactics-fan-demon.json), written by [make-demon-rules.js](mods/duel-test/make-demon-rules.js).
 
@@ -134,23 +135,28 @@ Aasimar (Musetouched), Pickpocket, Iomedae, Lawful Good. STR 7, DEX 17 + 2, CON 
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification, or Living Fortress + Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, 6 scrolls each of Echolocation, True Seeing, Death Ward and Freedom of Movement |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
 
 All counts are within [one normal playthrough](item-availability.md).
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 9 with 2.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 12 of 13 with 1.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 to 17 s |
-| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 to 17 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 4 | 6 | 0 | 19 to 70 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 16 to 18 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 17 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 4 | 6 | 0 | 13 to 64 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 19 to 21 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 4 | 6 | 0 | 19 to 70 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 4 | 0 | 18 to 21 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 19 to 23 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 21 to 21 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 21 s |
 
 ## Duels in the round arena
 

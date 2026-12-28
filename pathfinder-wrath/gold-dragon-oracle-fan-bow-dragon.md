@@ -3,7 +3,7 @@
 The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built in game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). She breathes at undead and shoots at everybody else. This page has what differs from [Fan Dragon](gold-dragon-oracle-fan-dragon.md); the path, the breath and the rest of the play are described there, the calculation in the [guide](gold-dragon-wizard.md#the-bow-for-archers).
 
 - **She won all 8 trial duels in the game,** 2 each against [Fan Lich](undead-sorcerer-fan-lich.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Legend](legend-archer-fan-legend.md) and [Fan Axe](legend-axe-thrower-fan-axe.md) ([what was seen](#test-results)). Fan Dragon with the breath alone lost all 20 duels against Fan Legend.
-- **Place 3 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 5.8 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. She still wins every duel against Fan Lich, Fan Angel and Fan Axe.
+- **Place 8 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.7 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. She wins most duels against Fan Devil, Fan Lich, Fan Demon and Fan Axe. Even with Fan Angel and Fan Azata. She loses most against Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **Fan Swarm Five, Fan Aeon and Fan Azata beat her.** Against Fan Demon and Fan Devil she wins most duels.
 - **By the old calculation she was the best build with a single body against everybody** ([table](duel-score-sheet.md#one-build-against-everybody)). The duels did not confirm it.
 - **She plays by herself,** like Fan Dragon: rules cast and shoot, two buttons put the buffs on.
@@ -11,7 +11,7 @@ The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built
 
 ## Which save to load
 
-**"Fan Bow Dragon READY 3"** (`Manual_250`): rested, all gear on, the bow in hand, rods off, the game's own AI off, rules and buff buttons set, no buffs running. She stands alone in the camp of Threshold.
+**"Fan Bow Dragon READY 1"** (`Manual_353`): rested, all gear on, the bow in hand, rods off, the game's own AI off, rules and buff buttons set, no buffs running. She stands alone in the camp of Threshold.
 
 **In the pack:** 5 Potions of Heal, 6 Potions of Heroism, Greater, 6 Scrolls of Echolocation, 6 Scrolls of Shield. The starting gear was dropped.
 
@@ -41,7 +41,7 @@ The [Gold Dragon Oracle](gold-dragon-oracle-fan-dragon.md) with a longbow, built
 
 | File | Use |
 |---|---|
-| [wrath-tactics-fan-bow-dragon.json](mods/wrath-tactics-fan-bow-dragon.json) | Everyday rules, in the save's own Wrath Tactics file: the breath for 2 or more enemies in reach, the bow for one. Not tried against monsters yet |
+| [wrath-tactics-fan-bow-dragon.json](mods/wrath-tactics-fan-bow-dragon.json) | Everyday rules, in the save's own Wrath Tactics file: the breath for 2 or more enemies in reach, the bow for one. The first rule is a Potion of Align Weapon (Lawful) with the free spell of Razmir's Mask against an [Azata who sings](azata-estoc-fan-azata.md). Not tried against monsters yet |
 | [rules-dragon-bow.json](mods/duel-test/rules-dragon-bow.json) | Duels, 20 rules: the breath against undead and against more than 60 AC, the bow against everybody else ([source](mods/duel-test/make-dragon-bow-rules.js)) |
 | [rules-dragon-bow-only.json](mods/duel-test/rules-dragon-bow-only.json) | Duels, 17 rules: the bow against everybody, for a comparison |
 
@@ -156,24 +156,31 @@ As [Fan Dragon](gold-dragon-oracle-fan-dragon.md#gear): Razmir's Mask, Wind Mast
 
 - **Weapon:** **Killing Pace**, a +5 speed composite longbow, in set 1. Since 2026-12-27 the **Axiomatic Bleed Heavy Crossbow +5** in set 4: one shot kills an [Azata who sings below 0 HP](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon), and her arrows cannot.
 - **Ring:** **Hasting Expanse** instead of the Ring of Guiding Star: one more arrow for 4 initiative.
+- **Against a Swarm:** [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28.
 - **Quick slots:** 2 Greater Quicken Rods, 2 Grandmaster's Rods, 1 Potion of Heal.
 
 All within the [caps](item-availability.md). The list for the mod Duel Test is [gear-dragon-bow.json](mods/duel-test/gear-dragon-bow.json).
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 3 of 9 with 5.8 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 13 with 3.7 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 32 to 32 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 56 to 57 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 46 to 47 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 31 to 32 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 37 to 38 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 8 | 0 | 34 to 47 s |
-| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 84 to 129 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 15 to 15 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 38 to 40 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 45 to 46 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 2 | 0 | 218 to 412 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 2 | 0 | 23 to 39 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 15 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 25 to 30 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 8 | 2 | 0 | 19 to 56 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 6 | 4 | 0 | 19 to 70 s |
+
+**Against Fan Angel** Dragon Pride decides: she has to win before it ends ([how these duels went](angel-oracle-fan-angel.md#duels-with-the-full-buffs)).
 
 ## Test results
 

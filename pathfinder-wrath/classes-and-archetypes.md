@@ -9,13 +9,15 @@ All 26 base classes with their **197 archetypes**, and the 13 prestige classes, 
 | **Enlightened Philosopher** (Oracle) | The only one who returns from death with full HP. Best class for the [Angel](angel-oracle.md) and for the [Gold Dragon](#the-best-class-for-a-gold-dragon) |
 | No archetype, Undead bloodline (Sorcerer) | The [best Lich](undead-sorcerer-lich.md): Incorporeal Form and the Lich's merged spellbook. **Geomancer** (DLC) is about level with him |
 | No archetype, Divination (Wizard) | Acts early in every fight: [Wizard Lich](lich-divination-wizard.md), [Aeon](aeon-divination-wizard.md), [Swarm Diviner](swarm-diviner.md) |
-| **Sword Saint** (Magus) | The best weapon class: [Swarm](swarm-sword-saint.md), [Trickster](trickster-sword-saint.md) |
+| **Sword Saint** (Magus) | The best weapon class: [Swarm of five classes](swarm-five-classes.md), and 9 levels of him in nearly every axe thrower since 2026-12-26 |
+| **Mutation Warrior** (Fighter) | Mutagen, feats and a full base attack for few levels: in every axe thrower beside the Sword Saint, and 4 levels in [Fan Ghost](trickster-bloodrager-fan-ghost.md) |
+| **Bloodrider** (Bloodrager) with the Undead bloodline | 16 levels make the melee Trickster [Fan Ghost](trickster-bloodrager-fan-ghost.md): the ghost form, a second bloodline with rage powers, and a horse |
 | **Bloodseeker** (Slayer, DLC) | Truly undead in Carrion Form, so Feast of Blood does nothing |
 | **Magic Deceiver** (Arcanist, DLC) | Counters one spell a round, or rewinds the fight once. Strong against casters, but [not enough](#magic-deceiver) |
 
 ## The DLC classes
 
-The DLCs add 1 class and 28 archetypes: the Shifter (The Last Sarkorians), 15 archetypes in The Lord of Nothing, 2 free ones that came with it, and 11 in A Dance of Masks. **None of them beats the best base-game classes in a solo duel.** Three are worth a look: Magic Deceiver, Bloodseeker and Geomancer. Most of the others make a better weapon fighter or help a party, and [weapon builds do not reach the top](duel-score-sheet.md#can-a-weapon-build-reach-the-top).
+The DLCs add 1 class and 28 archetypes: the Shifter (The Last Sarkorians), 15 archetypes in The Lord of Nothing, 2 free ones that came with it, and 11 in A Dance of Masks. **None of them beats the best base-game classes in a solo duel.** Three are worth a look: Magic Deceiver, Bloodseeker and Geomancer. Most of the others make a better weapon fighter or help a party, and the [weapon builds at the top](duel-score-sheet.md#can-a-weapon-build-reach-the-top) use classes of the base game only.
 
 ### Magic Deceiver
 

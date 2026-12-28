@@ -38,7 +38,7 @@ const devil=[
  R("Free cast: Potion of Heal",[[inC,free,hp(60)],[inC,free,mute,hp(75)],[inC,free,undead,hp(75)]],potion),
  R("Free cast: Second Breath when the decrees are spent",[inC,free,voice,slots(5,song?2:1),above(75),has(DECREES,"LessThan",1)],spell(BREATH+"@L5",null,"Self"),{CooldownRounds:2}),
  // Razmir's Mask sends a smite back, and everybody he duels wears one: so only against enemies without Last Stand, which is every monster.
- R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",300)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
+ R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",460)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
  // One swift action a round. Arcane Accuracy (+10 to hit) while the throws miss, else 20d10 around him without a save.
  R("Arcane Accuracy: the throws would miss",[inC,near("Medium"),buff(ACCB,false),margin("LessThan",3)],abil(ACC,"Self"),{CooldownRounds:1}),
  R("Decree of Hell's Fires",[[inC,near("Medium"),has(DECREES,"GreaterOrEqual",1),free,above(75)],[inC,near("Medium"),has(DECREES,"GreaterOrEqual",1),buff(G.MASK,false)]],abil(DECREE,"Self"),{CooldownRounds:1}),

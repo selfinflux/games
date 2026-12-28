@@ -428,7 +428,7 @@
                 "Property": "HpFlat",
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
-                "Value": "300",
+                "Value": "460",
                 "Value2": ""
               }
             ]

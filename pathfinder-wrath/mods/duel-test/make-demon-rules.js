@@ -25,7 +25,7 @@ const demon=[
  R("Free cast: Potion of Heal",[[inC,free,hp(60)],[inC,free,mute,hp(75)],[inC,free,undead,hp(75)],[inC,free,c("Self","SpellSlotsAtLevel","LessThan",5,1),hp(75)]],potion),
  R("Free cast: Abyssal Storm",[inC,free,voice,slots(5,1),near("Short"),alive],spell(STORM+"@L5",null,"Self")),
  // Razmir's Mask sends a smite back, and everybody he duels wears one: so only against enemies without Last Stand, which is every monster.
- R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",300)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
+ R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",460)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
  R("Arcane Accuracy every round",[inC,near("Medium"),buff(ACCB,false)],abil(ACC,"Self"),{CooldownRounds:1}),
  // Deadly Aim costs 5 to hit for 10 damage. The margin is his attack bonus minus the armor class of the target; Arcane Accuracy adds 9 while it lasts.
  R("Deadly Aim off: too many throws would miss",[[buff(AIMB,true),buff(ACCB,false),margin("LessThan",-2)],[buff(AIMB,true),buff(ACCB,true),margin("LessThan",7)]],toggle(AIM,"Off")),

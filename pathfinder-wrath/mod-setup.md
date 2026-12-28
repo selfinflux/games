@@ -9,7 +9,7 @@ Every mod of the test game, how it is set up, and how to put the setup back. Las
 | Buff It 2 The Limit | 1.22.3 | The buff buttons before a fight | [Below](#buff-it-2-the-limit) |
 | Wrath Tactics | 1.43.1, since 2026-12-24 | Plays [Fan Lich](undead-sorcerer-fan-lich.md) and his [five companions](lich-party.md), [Fan Angel](angel-oracle-fan-angel.md), [Fan Dragon](gold-dragon-oracle-fan-dragon.md), [Fan Legend](legend-archer-fan-legend.md), [Fan Trickster](trickster-sword-saint-fan-trickster.md) [Fan Axe](legend-axe-thrower-fan-axe.md) and [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md), in a fight by rules | [Below](#wrath-tactics) |
 | Puzzle Skip | 1.2.1 | Skipping puzzles in the story | None |
-| [Duel Test](mods/duel-test/README.md) | 0.9.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0), let one character fight groups of monsters (0.5.0), and dress a new character, walk and rest without the screen (0.6.0); since 2026-12-26 a duelist who is only unconscious is attacked until he is dead (0.7.0), a look at other areas for a duel place (0.8.0) and the character sheet in the log (0.9.0) | Lets the characters of two saves fight each other by their rules, and tests the rules against monsters | [Its page](mods/duel-test/README.md) |
+| [Duel Test](mods/duel-test/README.md) | 0.14.0, written here on 2026-12-24. Since 2026-12-25 it can fight in turns (0.2.0), bring the six bodies of a Swarm (0.3.0), make the buffed saves by itself and take orders from a file (0.4.0), let one character fight groups of monsters (0.5.0), and dress a new character, walk and rest without the screen (0.6.0); since 2026-12-26 a duelist who is only unconscious is attacked until he is dead (0.7.0), a look at other areas for a duel place (0.8.0) and the character sheet in the log (0.9.0); since 2026-12-27 a new character can be created and leveled by orders alone (0.12.0), and gear can be changed for one duel only (0.13.0); since 2026-12-28 the bodies of a Swarm of casters fight with their own prepared spells, on both sides (0.13.3 to 0.14.0) | Lets the characters of two saves fight each other by their rules, and tests the rules against monsters | [Its page](mods/duel-test/README.md) |
 
 All folders are in `Pathfinder Second Adventure\Mods` in the Steam library. **None of the mods changes a rule, a score or the damage of a spell,** except Duel Test while a duel runs: it takes away what an enemy gets from the difficulty. A new or updated mod takes effect after a restart of the game.
 
@@ -40,6 +40,9 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 - **Living enemy:** the nearest enemy within Medium range (20 m) that is neither undead nor a construct; a nearer skeleton or golem is passed over.
 - **Undead caster:** an undead enemy with a spellbook within 20 m, such as another Lich.
 - **Close:** within Short range (10 m).
+- **The range words of Wrath Tactics,** measured from center to center: Melee 2 m, Cone 5 m (not the 30 feet of a cone in the game), Short 10 m, Medium 20 m, Far 30 m, Long 40 m.
+- **A condition that counts enemies leaves out whoever lies below 0 HP,** also the main body of a Swarm in its Last Stand. The condition for the nearest enemy still finds him in the duels (since version 0.7.0 of the duel mod).
+- **The action "Do nothing" ends the list for that look:** no rule below it runs. A rule waits half a second at most for the next look.
 - **Alone / party:** without or with at least one companion. The skeleton does not count.
 - **Free / used:** the free spell of Razmir's Mask is ready, or was used less than 6 seconds ago.
 - **GM rod:** a Grandmaster's Rod. **Quicken rod:** Draven's Hat, then a Greater Quicken rod.
@@ -200,6 +203,21 @@ Read in the debug log of the plugin on 2026-12-27, after Fan Azata had not cast 
 - **Every other rule has one moment a round:** when a full attack ends, the plugin runs its list once, and what is ready then goes out. A free spell that is not ready at that moment waits 6 more seconds.
 - **So a power that fires by itself can lock the free spell out for good.** Thundering Blows takes the marker of Razmir's Mask at the first miss of every round. Against AC 70 there is a miss in every round, and her song ran out after 48.8 seconds both times. The cure is a rule without the marker as a condition: when the song is nearly over, the spell goes out in place of one full attack.
 - **Arcane Strike takes the swift action of every round** as long as it is on. Together with Arcane Accuracy the accuracy comes once, at the start, and never again. Take one of the two: Arcane Strike (+5 damage) if nearly every blow hits, Arcane Accuracy if not.
+
+### What the plugin does without saying so
+
+Read in its code or seen in its log, up to 2026-12-28. Most of it was found because somebody stood idle or cast the wrong thing in a duel.
+
+- **The range words are short:** Melee 2 m, Cone 5 m, Short 10 m, Medium 20 m, from center to center. "Cone" is not the 50 feet of a breath weapon.
+- **A clone of a Swarm counts as a pet,** like a wolf. "Not a pet" leaves all five out, for friends and for enemies. Ask for the class Swarm That Walks instead.
+- **An empty rod does not stop a rule.** The spell is then cast without the rod, as a standard action. So a rule with the Grandmaster's Rod has to stand before the rules that need the standard action for something else.
+- **A swift or free action waits while the character's own attack runs.** [Fan Ghost](trickster-bloodrager-fan-ghost.md) shouts about every 10 seconds instead of every 6.
+- **A rule whose action is on cooldown is skipped,** and the next one is tried. The order of the rules is the order of wishes, not a sequence.
+- **Metamagic versions must exist in the spellbook,** also for somebody who does not prepare spells. A version that is missing there is silently not cast.
+- **"Slots at this level"** counts every memorized spell of the level for somebody who prepares spells, not the one the rule wants to cast.
+- **All conditions about "the enemy" are asked of the same enemy,** nearest first, and the first who meets all of them becomes the target.
+- **A condition can ask for a class, not for its level.** Stalwart comes at Inquisitor 11, so the rules of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) ask for "Inquisitor and not Fighter".
+- **Scrolls that are only in the pack cost no action** when the plugin reads them. [The duel mod](mods/duel-test/README.md) charges the action, for both sides.
 
 ### Tests of the first version on 2026-12-24
 

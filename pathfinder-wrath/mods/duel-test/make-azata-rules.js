@@ -42,7 +42,7 @@ const azata=[
  R("After the fight: Heroes Never Surrender keeps the song",[notC,buff(SONGB,true),slots(7,1),has(ROUNDS,"LessThan",3),hp(10)],self(NEVER,7),{CooldownRounds:1}),
  R("After the fight: Potion of Heal",[notC,buff(SONGB,true),hp(10)],potion),
  // The mask sends a smite back, and everybody she duels wears one: so only against enemies without Last Stand, which is every monster.
- R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",300)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
+ R("Smite Evil",[inC,near("Medium"),c("EnemyNearest","Alignment","Equal","Evil"),his(G.STANDREADY,false),his(G.STAND,false),hisHp("GreaterThan",460)],abil(SMITE,"EnemyNearest"),{OncePerCombat:true}),
  // One swift action a round, and Arcane Strike takes it in every round while it is on. Undead and constructs keep their armor against Night Flash, so there the +5 to hit are worth more; Destroyer of Planes hits anyway.
  // Without a condition on the enemy: the plugin does not see one with 0 HP or less, and in Last Stand that is every enemy.
  ...(living?[R("Arcane Strike on",[inC,buff(STRIKEB,false)],toggle(STRIKE,"On"),{CooldownRounds:1})]:[R("Arcane Strike off",[buff(STRIKEB,true)],toggle(STRIKE,"Off"),{CooldownRounds:1}),R("Arcane Accuracy every round",[inC,buff(ACCB,false)],abil(ACC,"Self"),{CooldownRounds:1})]),

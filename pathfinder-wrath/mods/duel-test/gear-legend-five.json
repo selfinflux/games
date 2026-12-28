@@ -1,0 +1,147 @@
+{
+  "Name": "Fan Legend Five",
+  "Give": {
+    "e4f98e1d70d82704086ef1414aebf669": 1,
+    "95fe7e0dabe3cec43b7ce07ba873ed15": 1,
+    "07979e1b3309aa543af22e34012fe9f5": 1,
+    "9338510a8d5c4b43b1284470b706128d": 1,
+    "3c3a3a043b99422480b04940bc1edc73": 2,
+    "92d29a84dbd54072b74ddc52c034b436": 1,
+    "0b7a066e7a8f40aa9f58f0da1c65547e": 2,
+    "6c8fd3c960ce4197a3aa0e86dc3a565b": 1,
+    "ccadf79fbd028db49bc3dccf082e4297": 1,
+    "5122fe7ea5af45aba48e8f7438f3e05d": 1,
+    "c8f949c03b92f714b83edd610f3e9348": 1,
+    "e55f0210859bb3b4883958e41c155490": 1,
+    "b1d2843bfc4edd44cb26e4c45375a406": 1,
+    "1b0f96cbe0ed45a291af406b3478e5e2": 1,
+    "843ae85d505be8441b9fbb47b04e19e0": 3,
+    "f3132b08c5942ba4db998b8dcc794409": 6,
+    "eff1646c54b34dc498c536f7daa38c5a": 6,
+    "1e9e2d9589ee4e96ba5208aeb1615334": 1,
+    "6c29087271234af1819123d31bf9f3c8": 1,
+    "8101478b643d49fc87f73513b7225747": 1,
+    "33770ff24b320e343bb767815f800fc4": 6,
+    "7a05e6eea60a1864d935abd6c281a531": 6,
+    "89e10c3f21fa50c4b8719e004c7628d3": 6,
+    "f49fc4e47cef56e42a49d561289dd500": 6,
+    "2778cd9dc966c3641afa1e455969a022": 3,
+    "b68b1f51550d34a49b37b5fe4f4cfc0f": 3,
+    "5954d6c5bc2640d458423ff2ef8612f4": 3,
+    "99ba9a93eb1c3cf42bfa641a59580f5b": 6,
+    "3578bfc28b4a9a44da660f6cda747f08": 2,
+    "66e2ab66e3e0c514f977cd22b3d7a0cd": 3,
+    "28968352ed826da4e9c2af856aad7096": 3,
+    "5c562d067aa09af44950a7c1a895b291": 6,
+    "2f60300bc43b8df4ea136d0ed0ad5c98": 3,
+    "89487c2b77a9a8d419d75af899e0f1b7": 3,
+    "b7d8852d055ada9419f43e66c40f7e23": 3,
+    "1c851e5a5b25428fa4eed948f982a44a": 1,
+    "ff74157b090c1744598408c8f221b9fc": 1
+  },
+  "EmptyHands": true,
+  "WeaponSet": 0,
+  "Wear": [
+    "e4f98e1d70d82704086ef1414aebf669",
+    "95fe7e0dabe3cec43b7ce07ba873ed15",
+    "07979e1b3309aa543af22e34012fe9f5",
+    "9338510a8d5c4b43b1284470b706128d",
+    "3c3a3a043b99422480b04940bc1edc73",
+    "92d29a84dbd54072b74ddc52c034b436",
+    "0b7a066e7a8f40aa9f58f0da1c65547e",
+    "1e9e2d9589ee4e96ba5208aeb1615334",
+    "6c29087271234af1819123d31bf9f3c8",
+    "5122fe7ea5af45aba48e8f7438f3e05d",
+    "c8f949c03b92f714b83edd610f3e9348",
+    "e55f0210859bb3b4883958e41c155490",
+    "b1d2843bfc4edd44cb26e4c45375a406",
+    "1b0f96cbe0ed45a291af406b3478e5e2",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "843ae85d505be8441b9fbb47b04e19e0",
+    "f3132b08c5942ba4db998b8dcc794409"
+  ],
+  "Drop": [
+    "afbe88d27a0eb544583e00fa78ffb2c7",
+    "ec731c55e657cf0408fd89c648ccc536",
+    "63caf94a780472b448f50d0bc183c38f",
+    "fbf7f9d21c12146479a5c261743afbde",
+    "d19662d357d752447a801951b7bec798",
+    "f01006f4204dc7a429997714196defe7",
+    "850c86ad8b953c74bb85f9bb1d1148bc",
+    "fb02b80542194b0d863269f56ce9617d",
+    "aa514dbf4c3d61f4e9c0738bd4d373cb",
+    "d7963e1fcf260c148877afd3252dbc91",
+    "533e10c8b4c6a4940a3767d096f4f05d",
+    "f4cef3ba1a15b0f4fa7fd66b602ff32b",
+    "201f6150321e09048bd59e9b7f558cb0",
+    "d52566ae8cbe8dc4dae977ef51c27d91",
+    "29c12c43b02e5ad41895388d47bf4efb"
+  ],
+  "SwitchOff": [
+    "5a169c57935dc3343836c027e35d65b3",
+    "c6559839738a7fc479aadc263ff9ffff"
+  ],
+  "Study": [
+    {
+      "Name": "Fan Legend Five",
+      "Level": 1,
+      "Fill": [
+        "ef768022b0785eb43a18969903c537c4#0 x4",
+        "4e0e9aba6447d514f88eff1464cc4763#0 x3"
+      ]
+    },
+    {
+      "Name": "Fan Legend Five",
+      "Level": 2,
+      "Fill": [
+        "3e4ab69ada402d145a5e0ad3ad4b8564#0 x6"
+      ]
+    },
+    {
+      "Name": "Fan Legend Five",
+      "Level": 3,
+      "Fill": [
+        "0f92caa35619f234298d95a4b6dda90d#0 x3",
+        "486eaff58293f6441a5c2759c4872f98#0 x2",
+        "903092f6488f9ce45a80943923576ab3#0 x2"
+      ]
+    },
+    {
+      "Name": "Fan Legend Five",
+      "Level": 4,
+      "Fill": [
+        "ecaa0def35b38f949bd1976a6c9539e0#0 x3",
+        "4a648b57935a59547b7a2ee86fb4f26a#0 x2"
+      ]
+    },
+    {
+      "Name": "Fan Legend Five",
+      "Level": 5,
+      "Fill": [
+        "a34921035f2a6714e9be5ca76c5e34b5#0 x5"
+      ]
+    },
+    {
+      "Name": "Fan Legend Five",
+      "Level": 6,
+      "Fill": [
+        "4cf3d0fae3239ec478f51e86f49161cb#0 x2",
+        "f0f761b808dc4b149b08eaf44b99f633#0 x3"
+      ]
+    }
+  ],
+  "RestAfter": true,
+  "LevelPets": true,
+  "PetFeats": [
+    "d09b20029e9abfe4480b356c92095623"
+  ],
+  "PetWear": {
+    "391D": [
+      "3c3a3a043b99422480b04940bc1edc73",
+      "0b7a066e7a8f40aa9f58f0da1c65547e",
+      "1c851e5a5b25428fa4eed948f982a44a",
+      "ff74157b090c1744598408c8f221b9fc"
+    ]
+  }
+}

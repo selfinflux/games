@@ -7274,6 +7274,812 @@
         "Uninterruptible": false
       },
       {
+        "Id": "35575a87-1777-21e4-6e5c-68e6447ef84a",
+        "Name": "Levels 7 and 8 used up, free: Explosive Runes 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L4#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "852f2b14-6bec-0278-61ef-5cc59eb1dde6",
+        "Name": "Levels 7 and 8 used up, free: Explosive Runes 3",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L3#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a469f859-d50e-b09d-9632-fd4a9c7b62c8",
+        "Name": "Levels 7 and 8 used up, swift or standard: Explosive Runes 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L4#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "60ef4e37-66b2-c9d5-2e9d-118e894967d8",
+        "Name": "Levels 7 and 8 used up, swift or standard: Explosive Runes 3",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L3#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "97c6896e-aed8-9c74-f2e0-845d86345c02",
+        "Name": "Levels 7 and 8 used up: up to 20 m for the runes",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 1,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 9,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 3
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "0756d844-8412-c74a-8289-967b26d3bc66",
+        "Name": "No spells left: attack with the weapon",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "9d60db33-77af-da08-e9bf-d643389680ee",
         "Name": "After combat: Deadly Magic off",
         "Enabled": true,

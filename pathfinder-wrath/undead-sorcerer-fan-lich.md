@@ -2,7 +2,7 @@
 
 The caster of the Lich path, built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
 
-- **Place 6 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.6 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Demon, Fan Azata and Fan Axe, each in 15 to 35 seconds. The silence axe of Fan Aeon and Fan Devil, Fan Angel and Fan Bow Dragon beat him.
+- **Place 10 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.6 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Demon, Fan Axe and Fan Azata. He loses most against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
 - **Duels against [Fan Angel](angel-oracle-fan-angel.md) before the full buffs,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
 - **Duels against [Fan Dragon](gold-dragon-oracle-fan-dragon.md):** he lost 20 of 20. Her first breath, 3 seconds into the fight, takes his HP, Your Phylactery and Last Stand ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
@@ -167,18 +167,22 @@ Razmir's Mask has no daily limit: one spell every 6 seconds costs no action. It 
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 6 of 9 with 3.6 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 10 of 13 with 2.6 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 1 | 0 | 17 s, before the full buffs, not repeated |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 4 | 0 | 42 to 74 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 24 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 19 to 23 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 1 | 9 | 0 | 19 to 26 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 15 to 15 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 21 to 26 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 15 to 30 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 1 | 3 | 0 | 20 to 36 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 0 | 2 | 0 | 20 to 38 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 15 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 25 to 35 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 7 | 1 | 2 | 22 to 34 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 0 | 2 | 0 | 22 to 22 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 19 to 21 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 0 | 2 | 0 | 22 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 4 | 0 | 0 | 18 to 21 s |
 
 ## Test results
 

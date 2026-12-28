@@ -6,7 +6,7 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 
 ### Build
 
-- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is the [Gold Dragon Oracle](gold-dragon-wizard.md) with 8.6 of 10, ahead of the [Undead Sorcerer / Lich](undead-sorcerer-lich.md) with 8.2 and the [Angel](angel-oracle.md) with 6.8. The scores are calculated, except for two duels that were played in the game: [Fan Lich](undead-sorcerer-fan-lich.md) won 19 of 20 [against Fan Angel](duel-score-sheet.md#the-duel-in-the-game), and [Fan Dragon](gold-dragon-oracle-fan-dragon.md) won 20 of 20 [against Fan Lich](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game). The two Swarm characters of the test game, the [Sword Saint](swarm-sword-saint.md) and the [Diviner](swarm-diviner.md), have 5.7 and 4.3 ([scores](duel-score-sheet.md)).
+- **Solo PvP comes first.** Find and maintain the strongest build for a solo duel, one player against one player; it decides every ranking and every choice between feats, spells and items. Boss fights and party play come second and never outweigh it (confirmed by the owner on 2026-12-22). The current answer is [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) with 9.9 of 10, ahead of [Fan Ghost](trickster-bloodrager-fan-ghost.md) with 9.2 and [Fan Swarm Five](swarm-five-classes.md) with 8.3. The scores are not calculated: 13 characters fought each other in the game ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 - **Companions come after the build.** A solo duel counts no companions, so they never change the ranking. For the campaign the five for Fan Lich are on the [party page](lich-party.md).
 - Progression is natural: levels, feats, mythic picks and spells come from the game's own menus, with no retraining. Scores, feats, path features, Swarm Size and resources are not edited.
 - Record every pick, mythic ranks and every spell included ([creation log](swarm-sword-saint-ie-character-plan.md#creation-log-2026-12-21)), and everything that matters for the build: gear, prepared spells, and the main's and the clones' picks ([current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22)).
@@ -27,27 +27,32 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 - Difficulty **Unfair**; crusade mode **automatic**.
 - **Real time with pause only; no turn-based anywhere** (decided 2026-12-22). This holds for play, for the duel rules, for every score and for every guide. A build is judged by what it does in real time with pause. The rules, plans and scores of the duel pages were redone for it on 2026-12-22. Only where real time cannot say who is first, because two orders fall into the same moment, the order of turn-based mode decides, never a lot (2026-12-24). One additional test was asked for by the owner on 2026-12-25: the duel between Fan Angel and Fan Lich, fought once more in turns ([result](duel-score-sheet.md#the-same-duel-in-turns)). It decides no score.
 - **Save before a fight**, so that it can be repeated, and save when a piece of work is finished.
-- **Always keep one save with everything set up** (gear, spells, abilities, buffs). Since 2026-12-27 there are these ten; when the setup changes, make a new one and say which save is the latest:
+- **Always keep one save with everything set up** (gear, spells, abilities, buffs). These are the saves; when the setup changes, make a new one and say which save is the latest:
 
 | Save | File | Character |
 |---|---|---|
-| **"Fan Swarm Five READY 11"** | `Manual_244` | The Swarm of five classes, first place of the duels ([page](swarm-five-classes.md)) |
-| **"Fan Azata READY 4"** | `Manual_231` | The Azata with one estoc ([page](azata-estoc-fan-azata.md)) |
-| **"Fan Aeon READY 4"** | `Manual_246` | The Aeon axe thrower ([page](aeon-axe-thrower-fan-aeon.md)) |
-| **"Fan Bow Dragon READY 3"** | `Manual_250` | The Gold Dragon Oracle with a bow ([page](gold-dragon-oracle-fan-bow-dragon.md)) |
+| **"Fan Swarm Five READY 11"** | `Manual_244` | The Swarm of five classes, first place of the duels until 2026-12-28 ([page](swarm-five-classes.md)) |
+| **"Fan Swarm Five READY 1"** | `Manual_281` | The same character, main body in the [plate suit against casters](swarm-five-classes.md#the-plate-suit-against-casters) |
+| **"Fan Azata READY"** | `Manual_357` | The Azata with one estoc ([page](azata-estoc-fan-azata.md)) |
+| **"Fan Aeon READY 1"** | `Manual_355` | The Aeon axe thrower ([page](aeon-axe-thrower-fan-aeon.md)) |
+| **"Fan Bow Dragon READY 1"** | `Manual_353` | The Gold Dragon Oracle with a bow ([page](gold-dragon-oracle-fan-bow-dragon.md)) |
 | **"Fan Angel READY 2"** | `Manual_218` | The Angel ([page](angel-oracle-fan-angel.md#which-save-to-load)) |
 | **"Fan Lich READY 6"** | `Manual_242` | The Lich with five companions, **for normal play** ([page](lich-party.md#which-save-to-load)) |
 | **"Fan Lich READY 5"** | `Manual_240` | The Lich alone, for duels and tests ([page](undead-sorcerer-fan-lich.md#which-save-to-load)) |
-| **"Fan Axe READY 1"** | `Manual_224` | The Legend axe thrower, Sword Saint 20 / Sacred Huntsmaster 20 ([page](legend-axe-thrower-fan-axe.md#which-save-to-load)) |
-| **"Fan Devil READY 3"** | `Manual_226` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
-| **"Fan Demon READY 4"** | `Manual_253` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
+| **"Fan Axe READY"** | `Manual_354` | The Legend axe thrower, Sword Saint 20 / Sacred Huntsmaster 20 ([page](legend-axe-thrower-fan-axe.md#which-save-to-load)) |
+| **"Fan Devil READY"** | `Manual_352` | The Devil axe thrower ([page](devil-axe-thrower-fan-devil.md)) |
+| **"Fan Demon READY 3"** | `Manual_356` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
+| **"Fan Dragon Saint READY 3"** | `Manual_358` | The Gold Dragon axe thrower ([page](gold-dragon-axe-thrower-fan-dragon-saint.md)) |
+| **"Fan Legend Five READY 6"** | `Manual_359` | The Legend of five classes, axe thrower ([page](legend-axe-thrower-fan-legend-five.md)) |
+| **"Fan Ghost READY 5"** | `Manual_351` | The Trickster with one estoc, who locks the enemy with every hit ([page](trickster-bloodrager-fan-ghost.md)) |
+| **"Fan Swarm Caster READY 5"** | `Manual_335` | The Swarm of six casters ([page](swarm-wizard-fan-swarm-caster.md)) |
 
 **Fan Devil stays,** although he is last in the ranking: the owner keeps the save to look things up.
 
-**Retired on 2026-12-27** (asked by the owner: remove useless and duplicate builds; saves in the Recycle Bin, pages kept): Fan Swarm and Fan Diviner (Fan Swarm Five does far better against the field; by calculation he is about level with Fan Diviner one on one), Fan Dragon (the same Oracle as Fan Bow Dragon, without the bow), Fan Legend (hits too seldom), Fan Trickster (lost 16 of 16 against Fan Angel and 8 of 8 against Fan Lich).
+**Retired on 2026-12-27** (asked by the owner: remove useless and duplicate builds; saves in the Recycle Bin, pages kept): Fan Swarm (Fan Swarm Five does far better), Fan Dragon (the same Oracle as Fan Bow Dragon, without the bow), Fan Legend (hits too seldom), Fan Trickster (lost 16 of 16 against Fan Angel and 8 of 8 against Fan Lich). Fan Diviner was retired too, came back the same evening with better gear and new spells, and was replaced on 2026-12-28 by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md); his save stays.
 
 - Always use a new save slot. Never overwrite a save. Remove saves only when the owner asks, and to the Recycle Bin. That was done on 2026-12-22, on 2026-12-24 and on 2026-12-25, when the five saves of the other characters replaced all others. On the evening of 2026-12-25 the saves made on the way to Fan Dragon and the "buffed test" saves of the [Duel Test](mods/duel-test/README.md) mod followed.
-- **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Normal once after a rest, Quick right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
+- **Two buff buttons, not three:** Normal before every real fight, Important before hard ones ([groups](swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit)). The Diviner also has two: Important once after a rest, Normal right before a fight ([groups](swarm-diviner.md#buff-groups-in-buff-it-2-the-limit)).
 - **Arcane Accuracy runs on automatic:** right-click its icon once on every body ([how it works](swarm-sword-saint-how-to-play.md#arcane-accuracy-on-automatic)). It is not clicked body by body in a fight.
 - **Every tested character gets the whole setup:** gear, buff buttons, rules for automatic play, and a ready save (asked for the Angel on 2026-12-24).
 - **Mods:** keep the used ones up to date and remove those that are not needed. Their exact settings are written down in [mods and their settings](mod-setup.md), with copies of the settings files (asked on 2026-12-24).

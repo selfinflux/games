@@ -2,66 +2,126 @@
 
 Scores for a **duel of one player against one player, in real time with pause**, under the [duel rules](duel-rules-and-mechanics.md). This is the measure that decides which build is the strongest; boss fights are only a side note on the build pages. The two characters on the Swarm path are scored with the same sheet for comparison.
 
-**The score of a character is what it won in the game** ([ranking](#ranking-of-all-builds)): the average share of duels won against the other eight characters, times 10. Everything else on this page, from [the old ranking](#calculated-ranking-until-2026-12-27) on, is the calculation that was used before all characters were built. It is not a win rate, and it was wrong in 34% of the pairs.
+**The score of a character is what it won in the game** ([ranking](#ranking-of-all-builds)): the average share of duels won against the other twelve characters, times 10. Everything else on this page, from [the old ranking](#calculated-ranking-until-2026-12-27) on, is the calculation that was used before all characters were built. It is not a win rate, and it was wrong in 34% of the pairs.
 
 ## Results
 
 ### Ranking of all builds
 
-**One score, from fights in the game and not from a calculation.** On 2026-12-27 the nine characters of the test game fought each other again: round arena, real time, the [full buff set](duel-buffs.md) and pets on both sides, the best automatic rules known, each side host in half of the duels. 148 duels in 35 pairs.
+**One score, from fights in the game and not from a calculation.** On 2026-12-27 and 2026-12-28 the thirteen characters of the test game fought each other: round arena, real time, the [full buff set](duel-buffs.md) and pets on both sides, the best automatic rules known, each side host in half of the duels. 270 duels in 78 pairs.
 
-**Score = the average share of duels won against each of the other eight, times 10.** A draw is half a win. Length does not count, it stands in the next table.
+**Score = the average share of duels won against each of the other twelve, times 10.** A draw is half a win. Length does not count, it stands in the next table.
 
 | Place | Character | **Score** | Wins most duels against | Even | Loses most duels against |
 |---:|---|---:|---|---|---|
-| 1 | [Fan Swarm Five](swarm-five-classes.md): Swarm: Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs | **10.0** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata | – | – |
-| 2 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md): Aeon: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, Throwing Axe of Silence | **8.0** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata | – | Fan Swarm Five |
-| 3 | [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md): Gold Dragon: Oracle 20 with a longbow | **5.8** | Fan Angel, Fan Devil, Fan Lich, Fan Demon, Fan Axe | – | Fan Swarm Five, Fan Aeon, Fan Azata |
-| 4 | [Fan Azata](azata-estoc-fan-azata.md): Azata: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, one estoc in both hands | **5.7** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Demon, Fan Axe | – | Fan Swarm Five, Fan Lich, Fan Aeon |
-| 5 | [Fan Angel](angel-oracle-fan-angel.md): Angel: Oracle 20, caster | **4.3** | Fan Lich, Fan Demon, Fan Axe | – | Fan Swarm Five, Fan Devil, Fan Bow Dragon, Fan Aeon, Fan Azata |
-| 6 | [Fan Lich](undead-sorcerer-fan-lich.md): Lich: Undead-bloodline Sorcerer 20, caster | **3.6** | Fan Demon, Fan Axe, Fan Azata | – | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Aeon |
-| 7 | [Fan Axe](legend-axe-thrower-fan-axe.md): Legend: Sword Saint 20 / Sacred Huntsmaster 20, Throwing Axe of Silence | **3.3** | Fan Devil, Fan Demon | – | Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Azata |
-| 8 | [Fan Devil](devil-axe-thrower-fan-devil.md): Azata, then Devil: the classes of Fan Aeon, Throwing Axe of Silence | **2.3** | Fan Angel, Fan Lich | – | Fan Swarm Five, Fan Bow Dragon, Fan Aeon, Fan Demon, Fan Axe, Fan Azata |
-| 8 | [Fan Demon](demon-axe-thrower-fan-demon.md): Demon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **2.3** | Fan Devil | – | Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Axe, Fan Azata |
+| 1 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md): Swarm: Divination Wizard 20, six casters around Horrid Wilting and Explosive Runes | **9.9** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five, Fan Ghost | – | – |
+| 2 | [Fan Ghost](trickster-bloodrager-fan-ghost.md): Trickster: Mutation Warrior 4 / Bloodrider 16, one estoc in both hands | **9.2** | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Caster |
+| 3 | [Fan Swarm Five](swarm-five-classes.md): Swarm: Sohei 3 / Mutation Warrior 4 / Sword Saint 9 / Paladin 2 / Inquisitor 2, six quarterstaffs | **8.3** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Caster, Fan Ghost |
+| 4 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md): Aeon: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, Throwing Axe of Silence | **7.0** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint, Fan Legend Five | – | Fan Swarm Five, Fan Swarm Caster, Fan Ghost |
+| 5 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md): Gold Dragon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **6.3** | Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata | Fan Legend Five | Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Ghost |
+| 6 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md): Legend: Mutation Warrior 15 / Sword Saint 19 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2, Throwing Axe of Silence | **5.4** | Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe, Fan Azata | Fan Dragon Saint | Fan Swarm Five, Fan Angel, Fan Aeon, Fan Swarm Caster, Fan Ghost |
+| 7 | [Fan Angel](angel-oracle-fan-angel.md): Angel: Oracle 20, caster | **4.0** | Fan Lich, Fan Demon, Fan Axe, Fan Legend Five | Fan Bow Dragon | Fan Swarm Five, Fan Devil, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Ghost |
+| 8 | [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md): Gold Dragon: Oracle 20 with a longbow | **3.7** | Fan Devil, Fan Lich, Fan Demon, Fan Axe | Fan Angel, Fan Azata | Fan Swarm Five, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
+| 9 | [Fan Azata](azata-estoc-fan-azata.md): Azata: Mutation Warrior 5 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Sacred Huntsmaster 2, one estoc in both hands | **3.5** | Fan Angel, Fan Devil, Fan Demon, Fan Axe | Fan Bow Dragon | Fan Swarm Five, Fan Lich, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
+| 10 | [Fan Lich](undead-sorcerer-fan-lich.md): Lich: Undead-bloodline Sorcerer 20, caster | **2.6** | Fan Demon, Fan Axe, Fan Azata | – | Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
+| 11 | [Fan Axe](legend-axe-thrower-fan-axe.md): Legend: Sword Saint 20 / Sacred Huntsmaster 20, Throwing Axe of Silence | **2.2** | Fan Devil, Fan Demon | – | Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
+| 12 | [Fan Devil](devil-axe-thrower-fan-devil.md): Azata, then Devil: the classes of Fan Aeon, Throwing Axe of Silence | **1.5** | Fan Angel, Fan Lich | – | Fan Swarm Five, Fan Bow Dragon, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
+| 12 | [Fan Demon](demon-axe-thrower-fan-demon.md): Demon: Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2, Throwing Axe of Silence | **1.5** | Fan Devil | – | Fan Swarm Five, Fan Angel, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five, Fan Ghost |
 
 Won : lost for the character on the left, and the median length of these duels:
 
-| | Swarm Five | Aeon | Bow Dragon | Azata | Angel | Lich | Axe | Devil | Demon |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fan Swarm Five | — | 2:0, 33 s | 2:0, 32 s | 2:0, 20 s | 2:0, 35 s | 1:0 (old) | 2:0, 17 s | 2:0, 16 s | 2:0, 16 s |
-| Fan Aeon | 0:2, 33 s | — | 2:0, 38 s | 7:1, 34 s | 6:4, 41 s | 9:1, 23 s | 2:0, 20 s | 2:0, 17 s | 2:0, 17 s |
-| Fan Bow Dragon | 0:2, 32 s | 0:2, 38 s | — | 2:8, 39 s | 2:0, 107 s | 2:0, 15 s | 2:0, 27 s | 8:2, 24 s | 6:4, 42 s |
-| Fan Azata | 0:2, 20 s | 1:7, 34 s | 8:2, 39 s | — | 2:0, 55 s | 0:2, 24 s | 6:4, 25 s | 2:0, 17 s | 2:0, 17 s |
-| Fan Angel | 0:2, 35 s | 4:6, 41 s | 0:2, 107 s | 0:2, 55 s | — | 2:0, 29 s | 2:0, 52 s | 4:6, 47 s | 6:4, 39 s |
-| Fan Lich | 0:1 (old) | 1:9, 23 s | 0:2, 15 s | 2:0, 24 s | 0:2, 29 s | — | 7:1 (2 drawn), 27 s | 0:2, 22 s | 2:0, 20 s |
-| Fan Axe | 0:2, 17 s | 0:2, 20 s | 0:2, 27 s | 4:6, 25 s | 0:2, 52 s | 1:7 (2 drawn), 27 s | — | 2:0, 20 s | 2:0, 21 s |
-| Fan Devil | 0:2, 16 s | 0:2, 17 s | 2:8, 24 s | 0:2, 17 s | 6:4, 47 s | 2:0, 22 s | 0:2, 20 s | — | 0:2, 21 s |
-| Fan Demon | 0:2, 16 s | 0:2, 17 s | 4:6, 42 s | 0:2, 17 s | 4:6, 39 s | 0:2, 20 s | 0:2, 21 s | 2:0, 21 s | — |
+| | Swarm Caster | Ghost | Swarm Five | Aeon | Dragon Saint | Legend Five | Angel | Bow Dragon | Azata | Lich | Axe | Devil | Demon |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fan Swarm Caster | — | 4:0, 21 s | 6:0, 84 s | 2:0, 18 s | 2:0, 22 s | 2:0, 19 s | 9:1, 75 s | 2:0, 56 s | 2:0, 22 s | 4:0, 57 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s |
+| Fan Ghost | 0:4, 21 s | — | 4:0, 141 s | 2:0, 22 s | 2:0, 29 s | 2:0, 28 s | 2:0, 41 s | 2:0, 46 s | 2:0, 25 s | 2:0, 24 s | 2:0, 26 s | 2:0, 25 s | 2:0, 25 s |
+| Fan Swarm Five | 0:6, 84 s | 0:4, 141 s | — | 2:0, 34 s | 2:0, 17 s | 2:0, 16 s | 2:0, 35 s | 2:0, 32 s | 2:0, 18 s | 2:0, 21 s | 2:0, 16 s | 2:0, 16 s | 2:0, 16 s |
+| Fan Aeon | 0:2, 18 s | 0:2, 22 s | 0:2, 34 s | — | 4:0, 17 s | 4:0, 21 s | 6:4, 41 s | 2:0, 38 s | 7:1, 34 s | 9:1, 23 s | 2:0, 20 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Dragon Saint | 0:2, 22 s | 0:2, 29 s | 0:2, 17 s | 0:4, 17 s | — | 3:3, 23 s | 2:0, 41 s | 2:0, 39 s | 4:0, 20 s | 2:0, 23 s | 2:0, 21 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Legend Five | 0:2, 19 s | 0:2, 28 s | 0:2, 16 s | 0:4, 21 s | 3:3, 23 s | — | 2:8, 30 s | 2:0, 45 s | 2:0, 33 s | 3:1, 35 s | 2:0, 22 s | 2:0, 18 s | 2:0, 17 s |
+| Fan Angel | 1:9, 75 s | 0:2, 41 s | 0:2, 35 s | 4:6, 41 s | 0:2, 41 s | 8:2, 30 s | — | 2:2, 327 s | 0:2, 51 s | 2:0, 29 s | 2:0, 52 s | 4:6, 47 s | 6:4, 39 s |
+| Fan Bow Dragon | 0:2, 56 s | 0:2, 46 s | 0:2, 32 s | 0:2, 38 s | 0:2, 39 s | 0:2, 45 s | 2:2, 327 s | — | 2:2, 33 s | 2:0, 15 s | 2:0, 27 s | 8:2, 24 s | 6:4, 42 s |
+| Fan Azata | 0:2, 22 s | 0:2, 25 s | 0:2, 18 s | 1:7, 34 s | 0:4, 20 s | 0:2, 33 s | 2:0, 51 s | 2:2, 33 s | — | 0:2, 30 s | 6:4, 25 s | 2:0, 17 s | 2:0, 17 s |
+| Fan Lich | 0:4, 57 s | 0:2, 24 s | 0:2, 21 s | 1:9, 23 s | 0:2, 23 s | 1:3, 35 s | 0:2, 29 s | 0:2, 15 s | 2:0, 30 s | — | 7:1 (2 drawn), 27 s | 0:2, 22 s | 4:0, 19 s |
+| Fan Axe | 0:2, 23 s | 0:2, 26 s | 0:2, 16 s | 0:2, 20 s | 0:2, 21 s | 0:2, 22 s | 0:2, 52 s | 0:2, 27 s | 4:6, 25 s | 1:7 (2 drawn), 27 s | — | 2:0, 20 s | 2:0, 21 s |
+| Fan Devil | 0:2, 21 s | 0:2, 25 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 18 s | 6:4, 47 s | 2:8, 24 s | 0:2, 17 s | 2:0, 22 s | 0:2, 20 s | — | 0:2, 21 s |
+| Fan Demon | 0:2, 17 s | 0:2, 25 s | 0:2, 16 s | 0:2, 17 s | 0:2, 17 s | 0:2, 17 s | 4:6, 39 s | 4:6, 42 s | 0:2, 17 s | 0:4, 19 s | 0:2, 21 s | 2:0, 21 s | — |
 
-- **Every pair had 2 duels; pairs that were level or close after them got 6 or 8 more.** A 2:0 is a clear hint and no proof.
-- **Everybody can stop an Azata's song.** Fan Aeon, Fan Bow Dragon and Fan Demon had no lawful weapon at first; 6 duels in which that decided the result do not count and were fought again ([what was wrong](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon)).
+- **Every pair had at least 2 duels, pairs that were level or close after them up to 8 more.** A 2:0 is a clear hint and no proof.
+- **Places 7 to 9 are close:** Fan Angel 4.0, Fan Bow Dragon 3.7, Fan Azata 3.5. One pair more or less is worth 0.8, so they could swap.
+- **Everybody can stop an Azata's song.** Fan Aeon, Fan Bow Dragon and Fan Demon had no lawful weapon at first; 6 duels in which that decided the result do not count and were fought again ([what was wrong](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon)). Since 2026-12-28 Fan Aeon, Fan Bow Dragon, Fan Demon and Fan Dragon Saint also carry [3 Potions of Align Weapon (Lawful)](item-availability.md) and drink one only against a singer.
 - **Fan Swarm Five against Fan Lich alone was not repeated** (owner's decision): 1:0 from before the full buffs, and against the Lich with five companions 4:0 with full buffs ([six against six](swarm-five-classes.md#tested-in-the-game)). It counts as a win.
 - **All duels of Fan Lich and Fan Angel here use both Grandmaster's Rods,** 9 charges. Until 14:33 on that day the rules had found only the rod with 3 charges ([what was wrong](item-availability.md#metamagic-rods)); those duels were fought again.
 - **Records from before 2026-12-27 do not count any more:** the characters had between a few and all of the buffs, and no pets. They stay on the pages as history.
+- **Duels with a fault in the rules or with older gear do not count either,** and were fought again: the first 4 of Fan Legend Five against Fan Lich (0:4, his first swift action went into a [smite that came back](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning)), and all duels of [Fan Diviner](swarm-diviner.md#duels-played), whose place [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) took on 2026-12-28.
+- **44 more duels were set aside and fought again on 2026-12-28:** 18 of the first Fan Ghost, who was built again, and 4 of the new one with former rules; 16 of weapon users against Fan Swarm Five without the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28); 4 of Fan Angel with rules that left her idle after her Storms of Justice, and 2 more of hers that were stopped too early. The repeats have the same winner in 15 of 16 pairs; the other is Fan Angel against Fan Bow Dragon.
+- **A duel without a winner is a draw after 300 seconds,** after 600 seconds in the pairs that take long: Fan Ghost against a Swarm, and Fan Angel against Fan Bow Dragon.
 
-**How good was the calculation?** The [kill clock](#kill-clock), with the full buffs in it, named the side that won more duels in 23 of 35 pairs. Wrong: Fan Bow Dragon over Fan Demon (calculated 12%); Fan Azata over Fan Devil (calculated 1%); Fan Azata over Fan Bow Dragon (calculated 0%); Fan Azata over Fan Demon (calculated 20%); Fan Devil over Fan Angel (calculated 21%); Fan Angel over Fan Demon (calculated 48%); Fan Angel over Fan Axe (calculated 43%); Fan Azata over Fan Angel (calculated 0%); Fan Lich over Fan Axe (calculated 25%); Fan Azata over Fan Axe (calculated 0%); Fan Demon over Fan Devil (calculated 11%); Fan Lich over Fan Demon (calculated 34%). It has Fan Azata wrong most of all. So a calculated score is only a hint, and builds that nobody has built get no place in the ranking.
+**How good was the calculation?** The [kill clock](#kill-clock), with the full buffs in it, named the side that won more duels in 23 of the 35 pairs of the first nine characters. Wrong: Fan Bow Dragon over Fan Demon (calculated 12%); Fan Azata over Fan Devil (calculated 1%); Fan Azata over Fan Bow Dragon (calculated 0%); Fan Azata over Fan Demon (calculated 20%); Fan Devil over Fan Angel (calculated 21%); Fan Angel over Fan Demon (calculated 48%); Fan Angel over Fan Axe (calculated 43%); Fan Azata over Fan Angel (calculated 0%); Fan Lich over Fan Axe (calculated 25%); Fan Azata over Fan Axe (calculated 0%); Fan Demon over Fan Devil (calculated 11%); Fan Lich over Fan Demon (calculated 34%). It has Fan Azata wrong most of all. So a calculated score is only a hint, and builds that nobody has built get no place in the ranking.
+
+### What could still beat the first places?
+
+Asked by the owner on 2026-12-28 and looked through before anything was built: 26 base classes, 197 archetypes, 13 prestige classes, all mythic paths, tricks, mythic abilities and feats, and every item that one playthrough gives.
+
+**Until that day two things had been overlooked:** the control of a [melee Trickster](duel-rules-and-mechanics.md#the-tricksters-lock), and Horrid Wilting together with Explosive Runes on [six bodies](swarm-wizard-fan-swarm-caster.md). Both were built. Smaller finds: the Swarmbane Clasp for everybody who fights a Swarm with a weapon, scrolls of Resurrection for dead clones, and [Shatter Defenses](duel-rules-and-mechanics.md#flat-footed-targets-shatter-defenses-and-the-feint-feats) against raised bodies.
+
+**Nobody beats Fan Swarm Caster most of the time.** He won 39 of 40 duels and most duels against every one of the other 12. Only Fan Angel (1 of 10 duels) has beaten him. What was tried against him in the game:
+
+| Tried | He won : lost | Length |
+|---|---:|---|
+| Fan Swarm Five without Magic Nullification | 6:0 | 72 to 151 seconds |
+| Fan Swarm Five with [Magic Nullification](swarm-sword-saint.md#magic-nullification) on all six bodies | 6:0 | 80 to 134 seconds |
+| Fan Swarm Five with Magic Nullification and Stalwart on all six bodies (Inquisitor 11; lent to him for this test, his build has Inquisitor 2) | 2:0 | 150 to 159 seconds |
+| Fan Ghost with his usual rules | 4:0 | 21 to 22 seconds |
+| Fan Ghost with Magic Nullification, against test versions of this Swarm | 4:0 | 21 to 29 seconds |
+| Fan Ghost in the armor Living Fortress, 20 Scrolls of Heal as free casts | 2:0 | 22 to 23 seconds |
+| Fan Ghost in Living Fortress with Magic Nullification and Two-Weapon Feint | 2:0 | 21 to 24 seconds |
+| Fan Lich with Magic Nullification, lent to him for this test | 4:0 | 72 to 120 seconds |
+| Fan Angel with Magic Nullification, lent to her for this test | 2:0 | 54 to 73 seconds |
+
+- **Only a Lich with Magic Nullification stops both main spells, and it costs him more than it saves.** Undead are immune to Horrid Wilting, and of the runes only those under the Grandmaster's Rod pass (8 hits of 72). But the ability dispels its wearer's own buffs every round, his Incorporeal Form included, and he loses 29 AC. Swarm Feast, which does nothing to him otherwise, then does about 330 damage every 6 seconds and made four fifths of all the damage he took.
+- **Everybody else can stop one of the two at most.** Only the Lich path makes a player undead. (The Dead Man's Hat would do it too; it lies only in the campaign of the fifth DLC.) An Inquisitor of level 11 takes nothing from Horrid Wilting after a passed save (Stalwart), but the runes ask for no save. Magic Nullification stops the runes, but not a Horrid Wilting that a caster places on himself.
+- **Stalwart and Magic Nullification together come closest, and only a Swarm could bring both on six bodies.** What still gets through is little: the 9 charges of the Grandmaster's Rod, the holy rays and Swarm Feast. Lent to Fan Swarm Five on top of his whole build it lost both duels, the first one very narrowly: only the main body of the casters was still standing. A real character would have to give up nine levels of his weapon classes for it, so nobody was built.
+- **Of the characters built, [Fan Angel](angel-oracle-fan-angel.md) is the most dangerous for him.** Nobody can resist her Storm of Justice or save against it. Since the casters stand 11 to 12 m apart one Storm hits 1.6 of them instead of 2.4 ([the wide arc](swarm-wizard-fan-swarm-caster.md#why-the-wide-arc)): 6:0 in that stance, 3:1 before.
+- **The lock cannot be had by a Swarm, a Gold Dragon or a Legend** ([why](duel-rules-and-mechanics.md#mythic-paths-taken-at-mr8)). So Fan Ghost, with one body and 30 feet of reach, locks at most three of six casters.
+- **More hits do not help the axe throwers against Fan Swarm Five.** Fan Aeon is below 0 HP after 4.4 seconds, before his first throw. So a Ranged Feint, which would make every throw hit, was read and not tried.
+- **Read and of no use:** pits (Reflex saves of 38 and more), protection from force (none for players), immunity to a school of magic (none; Sarzaksys Payza gives an empty buff), spell resistance (his bonus is +14), Time Stop and Mage's Disjunction (in the files, in no spell list).
+
+**Still open:** the four Legends of the table below exist only in the calculation. All of them lose to Fan Swarm Five there, so they are no candidates for the first place.
+
+#### Other weapons against Fan Swarm Five
+
+Asked by the owner on 2026-12-28, because most weapon users here throw axes. Fan Aeon and Fan Dragon Saint fought [Fan Swarm Five](swarm-five-classes.md) with each weapon twice, once as the host and once as the guest, always with the Swarmbane Clasp. The feats that a weapon needs were lent for the test. Only the first row counts for the ranking.
+
+| Weapon | Fan Aeon lost after | Hits | Damage | Bodies below 0 HP | Fan Dragon Saint lost after | Hits | Damage | Bodies below 0 HP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Throwing axes, the normal gear | 34 to 35 s | 7 to 14 | 714 to 1,502 | 1 | 17 s | 3 to 8 | 255 to 691 | 0 to 1 |
+| Throwing axes: Finnean and Fixed Obsession | 33 to 34 s | 10 to 16 | 1,005 to 1,639 | 1 to 2 | 17 to 18 s | 5 to 8 | 397 to 675 | 0 to 1 |
+| Composite longbow (Finnean) | 36 to 60 s | 12 to 29 | 1,086 to 2,523 | 1 to 2 | 17 s | 8 to 9 | 576 to 580 | 1 |
+| One estoc in both hands (Destroyer of Planes) | 16 to 36 s | 0 to 12 | 0 to 1,203 | 0 to 1 | 18 s | 1 to 8 | 83 to 678 | 0 to 1 |
+| Two estocs (Destroyer of Planes and Night Flash) | 35 to 36 s | 0 to 12 | 0 to 1,123 | 0 to 2 | 17 s | 4 to 5 | 359 to 433 | 0 |
+
+- **All 20 duels were lost.** The six bodies have about 2,900 HP together and stand up again with scrolls.
+- **The longbow does most for Fan Aeon:** up to 2,523 damage in 60 seconds, with two of the six bodies below 0 HP. He loses all the same.
+- **Fan Dragon Saint is dead after 17 to 18 seconds with every weapon.** He falls before his weapon matters.
+- So both keep the Throwing Axe of Silence. Against [Fan Lich](undead-sorcerer-fan-lich.md) and [Fan Angel](angel-oracle-fan-angel.md) its silence wins duels, and none of the others in this table has it.
+- What does beat this Swarm with a weapon is control: [Fan Ghost](trickster-bloodrager-fan-ghost.md) with one estoc.
 
 ### Calculated only, not built
 
-The same average share against the same nine characters, but from the kill clock with full buffs, 100 to 200 runs a pair. **Not a place in the ranking:** see how often the calculation was wrong.
+The same average share against the nine characters built by the morning of 2026-12-27, but from the kill clock with full buffs, 100 to 200 runs a pair. **Not a place in the ranking:** see how often the calculation was wrong.
 
 | Build | Calculated | Weak against |
 |---|---:|---|
 | Legend: Mutation Warrior 20 / Oracle 20, archer | 7.4 | Fan Swarm Five, Fan Aeon |
-| [Gold Dragon: Sword Saint 9 / Mutation Warrior 7 / Paladin 2 / Scaled Fist 2](gold-dragon-axe-thrower.md), Throwing Axe of Silence | 7.4 | Fan Swarm Five, Fan Aeon |
-| [Legend of five classes](legend-axe-thrower-five-classes.md), Throwing Axe of Silence | 7.2 | Fan Swarm Five, Fan Aeon |
 | Legend: Sacred Huntsmaster 20 / Sohei 20, Throwing Axe of Silence | 6.6 | Fan Swarm Five, Fan Aeon |
 | Legend: Ranger 20 / Oracle 20, archer | 6.3 | Fan Swarm Five, Fan Bow Dragon, Fan Aeon |
 | Legend: Kinetic Sharpshooter 20 / Oracle 20 | 5.8 | Fan Swarm Five, Fan Angel, Fan Lich, Fan Aeon |
 
+**Two of this list were built on 2026-12-27:** the Gold Dragon axe thrower, calculated 7.4, has 6.3 as [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md); the Legend of five classes, calculated 7.2, has 5.4 as [Fan Legend Five](legend-axe-thrower-fan-legend-five.md).
+
 **Class mixes without an Oracle** (21 mixes on 9 paths, full buffs, 60 runs a pair; compares mixes inside one path only): the best one for Aeon, Azata, Demon and Devil is what is built, Sword Saint 9 / Mutation Warrior 7 to 8 / Paladin 2 / Scaled Fist 1 to 2. On the Gold Dragon path Sword Saint 20, Sword Saint 19 / Scaled Fist 1 and Sword Saint 9 / Mutation Warrior 9 / Scaled Fist 2 come out equal. An Angel or a Lich with axes is worse than the caster on the same path: 0 to 18% against the Gold Dragon.
 
-**Casters without a merged spellbook** (Oracle or Wizard on the Demon, Aeon or Azata path) stay weak with any energy: the Demon Oracle at most about 5 of 10, the others lose nearly every run against both Liches and the Angel. Only Lich and Angel merge a full caster's book.
+**Casters without a merged spellbook** (Oracle or Wizard on the Demon, Aeon or Azata path) stay weak with any energy: the Demon Oracle at most about 5 of 10, the others lose nearly every run against both Liches and the Angel. Only Lich and Angel merge a full caster's book. The one exception is a Swarm of six Wizards with the right two spells ([Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md)).
 
 ### Calculated ranking until 2026-12-27
 
@@ -128,7 +188,7 @@ Asked by the owner on 2026-12-26: one build that can fight every other. **Since 
 |---|---:|---:|---:|---:|
 | Sorcerer Lich | **99%** | 98% | 97% | 71% |
 | Wizard Lich | **99%** | 96% | 95% | 71% |
-| Angel | **92%** | 72% | 100% | 90% |
+| Angel | **80%** (92% before the correction of 2026-12-28; the numbers to the right are older) | 72% | 100% | 90% |
 | Swarm (Sword Saint) | **79%** | 74% | **0%** | **0%** |
 | Swarm (Diviner) | **100%** | 100% | **3%** | – |
 | Azata, Aeon, Trickster | **100%** | 100% | 100% | 100% |
@@ -140,7 +200,7 @@ Asked by the owner on 2026-12-26: one build that can fight every other. **Since 
 
 - **In the game** Fan Bow Dragon has won 22 of 22 duels against Fan Angel and 22 of 22 against Fan Lich; the other results are in the ranking.
 - **What beats her was made to beat her, and none of it is built:** the Gold Dragon with axes (100%), the Legend with Oracle 20 / Sword Saint 9 in the table (99%), the [five-class Legend](legend-axe-thrower-five-classes.md) (95%), the Legend archer Mutation Warrior 20 / Oracle 20 (90%). The Legend Sohei is even (57%).
-- **No build with a single body beats all others.** The weapon builds that beat her fail against a Swarm, which is immune to weapon damage. The Gold Dragon with axes can breathe or turn the axes into holy damage, but without a second life he dies in 19 seconds: 0% to 3% either way. A higher AC does not repair that, because the Swarm makes touch attacks: 12 points more on touch AC and 10 potions bring the Gold Dragon with axes to 48% against the Sword Saint and 0% against the Diviner.
+- **No build with a single body beats all others.** The weapon builds that beat her fail against a Swarm, which is immune to weapon damage unless the attacker wears the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28). The Gold Dragon with axes can breathe or turn the axes into holy damage, but without a second life he dies in 19 seconds: 0% to 3% either way. A higher AC does not repair that, because the Swarm makes touch attacks: 12 points more on touch AC and 10 potions bring the Gold Dragon with axes to 48% against the Sword Saint and 0% against the Diviner.
 - **Two classes give a second life in the fight:** Oracle (Enlightened Philosopher) 20 and Ranger (Flamewarden) 20. The Flamewarden as a Gold Dragon with weapons has 6% against the Swarm and 10% against her.
 - **Stormbolts would help her a little.** Fortitude for half, so neither AC nor Evasion stops it. With 10 casts a Demon with axes falls from 98% to 18%, an Aeon from 68% to 8%, a Trickster from 100% to 83%; the Gold Dragon with axes stays at 100%, because Dragon Pride eats the casts. She does not know the spell, and it is not worth a new character.
 
@@ -152,7 +212,7 @@ Calculated on 2026-12-27 with the numbers measured in the game, 300 runs a pair,
 |---|---:|---:|---:|---|---|---:|
 | Undead Sorcerer / Lich | 16/17/22 s | 19/30/never | **82%** | 69% (scroll 4 s later) | 1:0 (1 duels) | 0.75 |
 | Divination Wizard / Lich | 16/18/21 s | 18/36/never | **89%** | 49% (scroll 4 s later) | — | 0.75 |
-| Angel | 31/34/40 s | 31/57/never | **75%** | 30% (scroll 4 s later) | 2:0 (2 duels) | 0.5 |
+| Angel | 34/45/94 s | 18/36/67 s | **38%** | 21% (scroll 4 s later) | 2:0 (2 duels) | 0.5 |
 | Gold Dragon | 31/32/34 s | 293/521/never | **100%** | 95% (no scroll) | 2:0 (2 duels) | 1 |
 | Azata | 15/16/16 s | 52/87/158 s | **100%** | 100% (no scroll) | — | 1 |
 | Aeon | 15/16/17 s | 40/65/119 s | **100%** | 100% (no scroll) | — | 1 |
@@ -294,7 +354,13 @@ Every area counts one and a half times against the body of a Swarm. Swarm Feast 
 | **Half circle** (`swarm=half`, in the tables) | 20% | 40% | 50% | up to 25% |
 | Whole circle (`swarm=full`) | 0% | 20% | 40% | up to 35% |
 
-The shares are estimates from the distances, not measured in game. Share of the runs in which the Swarm is ahead:
+The shares are estimates from the distances, made before the first duel. **Measured in the game since then:**
+
+- In the half circle 151 Storms of Justice hit 2.3 bodies each: one in 20 casts, two in 79, three in 47, more in 5. 344 Feasts of Blood hit 1.2 each.
+- Clusters come from raised bodies: whoever is raised by a scroll stands up 2 m beside the reader.
+- **A wide arc is the better place for a Swarm of casters:** 48 instead of 36 degrees between neighbors, so 11 to 12 m instead of 9. There a Storm hit 1.6 bodies, and [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md#why-the-wide-arc) took a third less damage from [Fan Angel](angel-oracle-fan-angel.md). For weapon users it matters less, because they walk up to the enemy anyway.
+
+Share of the runs of the calculation in which the Swarm is ahead:
 
 | Opponent | Sword Saint: side by side | Half circle | Whole circle | Diviner: side by side | Half circle | Whole circle |
 |---|---:|---:|---:|---:|---:|---:|
@@ -639,7 +705,7 @@ Calculated on 2026-12-25, because the owner asked where the Demon and the Devil 
 | [Fan Azata](azata-estoc-fan-azata.md), one estoc | 0% | 6% | 16% | 1% | 0% | 100% | 63% | 99% | 3.0 | **3.8** |
 
 - **With the right weapon the path matters less than with spells.** All three axe throwers silence and hit, so all three can beat a Lich; none of the calculated Oracles on these paths beats both.
-- **The weak spot of all four is the Swarm:** weapon damage does nothing to it.
+- **The weak spot of all four is the Swarm:** without the Swarmbane Clasp weapon damage does nothing to it, and with it six bodies still strike back.
 - **The Demon Oracle is the only one of the first table with a real chance against the Sorcerer Lich:** 30 against 35 seconds, and 58% in the check run. She lives on her second life; without it she has 0%. The Wizard Lich, the Angel and the Gold Dragon beat her in every run.
 - **What a Demon brings:** Demonic Rage costs nothing and lasts the whole fight (+4 on attack, damage, caster level and DCs at MR10). Of the aspects, Coloxus gives one spell a round as a move action, Areshkagal a miss chance of 50% that True Seeing does not remove, Socothbenoth makes enemies roll every save twice and take the worse one, Incubus adds 3 to DCs and Nabasu 4 to saves.
 - **What holds a Demon back:** Abyssal Storm, the best area, stops at 20 dice, a Reflex save halves it, and the Brimorak's bonus does not apply, because the spell has no energy descriptor. The Angel's storms and the dragon's breath deal more.
@@ -656,7 +722,7 @@ Calculated on 2026-12-25, because the owner asked where the Demon and the Devil 
 
 ### Can a weapon build reach the top?
 
-**Yes, since 2026-12-27: [Fan Swarm Five](swarm-five-classes.md) is one,** six bodies with 40 attacks a round and touch attacks from 50 feet. The rest of this section is older and explains what stopped the others.
+**Nearly. On 2026-12-28 a Swarm of six casters, [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) (9.9), is first, but five of the first six places belong to weapon builds:** [Fan Ghost](trickster-bloodrager-fan-ghost.md) (9.2), [Fan Swarm Five](swarm-five-classes.md) (8.3), [Fan Aeon](aeon-axe-thrower-fan-aeon.md) (7.0), [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) (6.3), [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) (5.4). What the older ones lacked is control and enough hits: the throwers silence a caster with one hit in twenty, Fan Ghost [locks without a save](duel-rules-and-mechanics.md#the-tricksters-lock), and Fan Swarm Five has six bodies. The rest of this section is older and explains what stopped the others.
 
 Not by this calculation, made on 2026-12-25 because the owner asked why casters fill most of the first places. The best weapon build of the field is the [Swarm Sword Saint](swarm-sword-saint.md) with 5.7, and the best Legend has 6.9. Three things hold them back:
 
@@ -681,7 +747,7 @@ The rough score leaves the check runs out: ahead in at least 95% of the runs giv
 
 - **Not even the Swarm would reach the first two.** Its duels with the Sorcerer Lich (68%) and the Gold Dragon (64%) would be close. The Sorcerer Lich and she would then have 7.9 each.
 - **Two Legends with Oracle 20, the Sharpshooter and the Ranger, would beat him one on one, but never the Swarm:** half of their shots miss it. The Paladin archer would not even then, because he hits the Lich too rarely.
-- **The path decides, not the class.** The same Sword Saint has 5.7 as a Swarm and 2.5 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and ordinary weapons do nothing to it.
+- **The path decides, not the class.** The same Sword Saint has 5.7 as a Swarm and 2.5 as a Trickster. The Swarm fights with six bodies and 28 attacks a round, and weapons do nothing to it without the Swarmbane Clasp.
 
 Of these pairs three have been tried in the game, with their real damage: [the Swarm against the Sorcerer Lich](#the-lich-against-the-two-swarms), [Fan Legend against him](legend-archer-fan-legend.md#against-fan-lich-tried-and-given-up) and [Fan Trickster against him](trickster-sword-saint-fan-trickster.md#what-was-seen-in-the-duels). He won all of them, 6, 6 and 8 duels, and Incorporeal Form did halve every weapon hit. The inputs of the other Legends are estimates at the upper end. Monk, Mutation Warrior, Duelist and Assassin were not calculated, only judged by their features: stunning, paralysis, poison and death effects do nothing to an undead, and a parry does not stop a spell.
 

@@ -1,27 +1,24 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Diviner"
 
-**The strongest Swarm is now [Fan Swarm Five](swarm-five-classes.md)** (built on 2026-12-27): by calculation with the full buffs the two are about level, this one ahead in 57% of the runs, but against the other builds he does far better.
+**Replaced on 2026-12-28 by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md),** a new character on the same idea: six Wizard bodies, but built around Horrid Wilting and Explosive Runes instead of Tsunami, True Neutral, with the mythic picks in the right order. This page stays as a record. The character is no longer in the [ranking](duel-score-sheet.md#ranking-of-all-builds): with his last gear and spells he beat 6 of the other 12 characters (Fan Aeon, Fan Legend Five, Fan Azata, Fan Lich, Fan Axe, Fan Devil) and lost to Fan Swarm Five, Fan Dragon Saint, Fan Ghost, Fan Bow Dragon, Fan Angel, Fan Demon.
 
-It beats the other Swarm character, the [Sword Saint](swarm-sword-saint.md), in every run **of the calculation** ([class comparison](swarm-class-comparison.md)), but scores less over the whole field: 4.6 against 5.7, because it does worse against the Undead Sorcerer, the Angel and the Gold Dragon. It is not the strongest duel build of this repo: both Lich builds, the Gold Dragon and the Angel are ahead of it ([duels](#in-a-duel-by-calculation)). It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
+It has been created and tested in game. This page holds everything about the character: the save to load, how to play it, every pick, spell, item and buff of the main and the five clones, and the test fight. All of it was done on 2026-12-22 in Inevitable Excess on Unfair, in real time with pause.
 
 - **Checked in game:** the level-ups, Size 15, five clones with full level-9 spellbooks, 24-hour buffs, Selective sparing the own bodies, and one hard fight won without losing a body.
-- **Not checked:** a duel against another player or another Swarm. That ranking is still a calculation.
+- **Played since 2026-12-27:** duels against twelve other characters of this repo ([results](#duels-played)).
 
 ## Which save to load
 
-**Retired on 2026-12-27, the save is in the Recycle Bin:** [Fan Swarm Five](swarm-five-classes.md) is the better Swarm. The page stays as a record. It was "Fan Diviner READY Tidy Pack" (`Manual_56`): rested, all 24-hour buffs on, Swarm Feast on, all gear, hotkeys 1 to 3 on all six bodies, metamagic rods off.
-
-It was the only save of this character. On 2026-12-25 it replaced `Manual_35`: the starting weapons, four weak scrolls, a potion, a journal and the torches are gone, and everything else is the same (compared in the save files). The six earlier saves had gone to the Recycle Bin on 2026-12-22.
+**"Fan Diviner READY 8"** (`Manual_282`): level 20, MR10, rested, new gear on, level-8 spells changed, metamagic rods off. He was retired on 2026-12-27 in the morning, came back the same day with better gear and two new spells, and was replaced for good on 2026-12-28 ([gear](#gear), [duels](#duels-played)).
 
 ## How to play it
 
 ### Before a fight
 
 1. **Save** to a new slot.
-2. After a rest only: click **Normal Buffs** once. Everything in it lasts 24 hours. The ready save already has it.
-3. Right before contact: click **Quick Buffs** (the clock). It lasts about 2 minutes.
-4. **Then** switch the Greater Quicken Metamagic Rod on for clones 1 to 4 (belt group "B" on the action bar). Not earlier: the buffs would use up its 3 charges.
-5. Walk in, until **all six bodies are within 50 feet** of the enemy. Against monsters `Ctrl+A` is good enough. **Against a player** send each body to its own place, in a half circle with about 30 feet between neighbors, so that one area does not hit them all ([stances](duel-score-sheet.md#how-a-swarm-stands)).
+2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. Everything on the first button lasts 24 hours, so after a rest it is needed once a day; the second one lasts about 2 minutes.
+3. **Then** switch the Greater Quicken Metamagic Rod on for clones 1 to 4 (belt group "B" on the action bar). Not earlier: the buffs would use up its 3 charges.
+4. Walk in, until **all six bodies are within 50 feet** of the enemy. Against monsters `Ctrl+A` is good enough. **Against a player** send each body to its own place, in a half circle with about 30 feet between neighbors, so that one area does not hit them all ([stances](duel-score-sheet.md#how-a-swarm-stands)).
 
 ### In the fight
 
@@ -29,13 +26,13 @@ It was the only save of this character. On 2026-12-25 it replaced `Manual_35`: t
 |---|---|---|
 | `1` | Selective **Tsunami** | The main attack. Best on a low Fortitude. No spell resistance |
 | `2` | Selective **Meteor Swarm** | Best on a low Reflex; useless against Evasion |
-| `3` | Quickened **Dimension Door, Single** | Escape for one body in trouble |
+| `3` | – | Was Quickened Dimension Door until 2026-12-27; its slots hold the new level-8 spells now |
 
 1. **Pause** (Space). Click a portrait, press `1`, then **click the ground beside the enemy**. Clicking the enemy itself does nothing. Then the next portrait.
 2. Let 1 to 3 seconds of game time run, pause, look, repeat. With the rod on, a body can cast a second spell in the same round.
 3. Selective spares the own bodies, so aim without fear of hitting them. All hotkeys use the Selective versions.
 4. **Tsunami pushes enemies away.** Move everybody after them, or Swarm Feast stops hitting. Feast needs no order and no roll, and against high saves it does most of the work.
-5. A body under about 150 HP: key `3`. If its swift action is used up, cast the ordinary level-4 Dimension Door instead.
+5. A body under about 150 HP: cast the ordinary level-4 Dimension Door.
 6. Each body heals 20 HP a round by itself.
 7. **Against a Last Stand** (another player): stop casting damage once the enemy bodies are at 1 HP, wait out the 12 seconds, and **stagger** the second volley. Do not fire everything when the first Last Stand ends ([why](swarm-class-comparison.md#rerun-with-the-measured-numbers)).
 
@@ -169,25 +166,29 @@ All added with ToyBox, within [the counts of one playthrough](item-availability.
 | Slot | Main | Clone 1 | Clone 2 | Clone 3 | Clone 4 | Clone 5 |
 |---|---|---|---|---|---|---|
 | Weapon | Sin Mage's Staff | Quarterstaff of the War Mage | Quarterstaff of the War Mage | Dagger of the Betrayer | Firestarter | Firestarter |
-| Head | Draven's Hat | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Headband of Vast Intelligence +6 | Headband of Vast Intelligence +6 |
-| Glasses | Razmir's Mask | Goggles of Pure Sight | Goggles of Pure Sight | Eyes of the Dragon | Goggles of Ferocious Pact | Goggles of Piercing Gaze |
-| Shoulders | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Cloak of Resistance +6 | Cloak of Resistance +6 | Cloak of Resistance +5 |
-| Neck | Wind Breath | Heartstone of the Night Hag Queen | Amulet of Quick Draw | Amulet of Quick Draw | Amulet of Quick Draw | Amulet of Natural Armor +6 |
+| Head | Flawless Headband of Mental Perfection +8 | Draven's Hat | Flawless Headband of Mental Perfection +8 | Flawless Headband of Mental Perfection +8 | Headband of Vast Intelligence +6 | Headband of Vast Intelligence +6 |
+| Glasses | Goggles of Pure Sight | Razmir's Mask | Goggles of Pure Sight | Eyes of the Dragon | Goggles of Ferocious Pact | Goggles of Piercing Gaze |
+| Shoulders | Cape of Morta | Flawless Cloak of Resistance +7 | Flawless Cloak of Resistance +7 | Cloak of Resistance +6 | Cloak of Resistance +6 | Cloak of Resistance +5 |
+| Neck | Flawless Amulet of Natural Armor +7 | Heartstone of the Night Hag Queen | Amulet of Quick Draw | Amulet of Quick Draw | Amulet of Quick Draw | Amulet of Natural Armor +6 |
 | Armor | Haramaki of Divine Guidance | Haramaki of Divine Guidance | Impending Eclipse | Arrow Catcher | Arrow Catcher | Haramaki +5 |
 | Shirt | Cloth of Heavy Fortification | Robe of Determination | Robe of Determination | Robe of Determination | Robe of Magma | Robe of the Overmind |
 | Belt | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Flawless Belt of Physical Perfection +8 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 | Belt of Physical Perfection +6 |
 | Wrists | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 | Bracers of Armor +8 |
 | Gloves | Gloves of Enduring Wizard | Gloves of Enduring Wizard | Embroidered Gloves | Star Embroidered Gloves | Star Embroidered Gloves | Hammer Fists |
 | Ring 1 | Ring of Evasion | Ring of Guiding Star | Caster's Dream | Ring of Pyromania | Ring of Pyromania | Ring of Guiding Star |
-| Ring 2 | Caster's Dream | Ring of Evasion | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 |
+| Ring 2 | Ring of Revered Champion | Ring of Evasion | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 | Ring of Protection +6 |
 | Boots | Boots of Perfect Grounding | Boots of Freest Rein | Boots of Freest Rein | Ronneck's Sacrifice | Boots of the Battle Herald | Boots of Free Rein |
-| Quick slot | Grandmaster's Rod | Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | Grandmaster's Rod |
+| Quick slot | Grandmaster's Rod (6 charges) | Grandmaster's Rod (3 charges), Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | Greater Quicken Metamagic Rod | – |
+
+**Changed on 2026-12-27:** in a duel the main body decides, so he got what protects a body, and clone 1 got the mask with its free spell every round. A [Scroll of Resurrection](swarm-five-classes.md) lies in the pack: a clone reads it when the main body falls.
 
 Stash in the ready save: 221 Diamond Dust, 54 Dinosaur Bone (Legendary Proportions uses 1 per cast, so one set of buffs costs 6), 10 Potions of Heroism, Greater.
 
 What the important items do: Quarterstaff of the War Mage and Dagger of the Betrayer +2 DC; Robe of Determination +2 DC on Fortitude spells; Heartstone of the Night Hag Queen +3 DC; Caster's Dream one more level-8 and level-9 slot; Amulet of Quick Draw, Firestarter and Ring of Guiding Star +4 initiative each; Razmir's Mask one free spell a round, +8 to mental scores and Spell Turning. The Grandmaster's Rods (Empower and Maximize) were not used in the test fight.
 
 ### Prepared spells
+
+**Two new level-8 spells, copied from scrolls on 2026-12-27:** Horrid Wilting (unholy, with the Grandmaster's Rod it passes spell resistance) and Shout, Greater (sonic, no spell resistance, half on a save). They replaced Quickened Dimension Door and Rift of Ruin, because the damage reduction of Fan Angel, Fan Bow Dragon and Fan Demon eats a Tsunami they saved against (0 to 14 damage). The hotkey `3` is empty since then.
 
 "Sel." is the Selective version. Checked against the save file of 2026-12-22; the gear table too.
 
@@ -198,7 +199,7 @@ What the important items do: Quarterstaff of the War Mage and Dagger of the Betr
 | Level | Main | Clones 1 to 3 | Clones 4 and 5 |
 |---:|---|---|---|
 | 9 | Foresight, Sel. Tsunami ×6, Sel. Meteor Swarm ×2, **ordinary Meteor Swarm ×1**, Fiery Body | Foresight, Sel. Tsunami ×5 (clone 2 ×6), Sel. Meteor Swarm ×2, Fiery Body | Foresight, Sel. Tsunami ×4, Sel. Meteor Swarm ×2, Fiery Body |
-| 8 | Quickened Dimension Door ×4; Mind Blank; Angelic Aspect, Greater ×2; Protection from Spells; Rift of Ruin ×2 | Quickened Dimension Door ×3 (clone 2 ×4); Mind Blank; Angelic Aspect, Greater; Protection from Spells; Rift of Ruin ×2 | Quickened Dimension Door ×3; Mind Blank; Angelic Aspect, Greater; Protection from Spells; Rift of Ruin |
+| 8 | **Since 2026-12-27:** Sel. Horrid Wilting ×3 (Necromancy is an opposition school, each takes 2 slots); Mind Blank; Angelic Aspect, Greater ×2; Protection from Spells | **Since 2026-12-27:** clone 1 Sel. Horrid Wilting ×2, Sel. Shout, Greater ×1; clone 2 Sel. Shout, Greater ×6, clone 3 ×5; each with Mind Blank, Angelic Aspect, Greater and Protection from Spells | **Since 2026-12-27:** Sel. Shout, Greater ×5; Mind Blank; Angelic Aspect, Greater; Protection from Spells |
 | 7 | True Seeing, Communal; Legendary Proportions; Walk through Space; Caustic Eruption ×2 | Legendary Proportions; Walk through Space; Caustic Eruption ×2 (clone 3 also True Seeing, Communal) | Legendary Proportions; Walk through Space; Caustic Eruption ×2 |
 | 6 | Dispel Magic, Greater ×4 | Dispel Magic, Greater ×4 | Dispel Magic, Greater ×4 (clone 5 also Cold Ice Strike) |
 | 5 | Stoneskin, Communal; Life Bubble; Echolocation; Break Enchantment ×2 | Echolocation; Break Enchantment | Echolocation; Break Enchantment |
@@ -211,17 +212,50 @@ What the important items do: Quarterstaff of the War Mage and Dagger of the Betr
 
 | Button | When | Holds |
 |---|---|---|
-| **Normal** | Once after a rest, 24 hours | Shield; Expeditious Retreat; Mirror Image; Protection from Energy, Communal (acid, cold, electricity, sonic); Stoneskin, Communal; Life Bubble; Echolocation; Legendary Proportions; True Seeing, Communal; Angelic Aspect, Greater; Protection from Spells; Mind Blank; Fiery Body; Foresight |
-| **Quick** (clock) | Right before a fight, about 2 minutes | Haste; Displacement; Heroism, Greater (potion; clone 4 has it from its boots); Walk through Space |
-| **Important** | Not used, empty | — |
+| **Important** (star) | Once after a rest, 24 hours | Shield; Expeditious Retreat; Protection from Energy, Communal (acid, cold, electricity, sonic); Stoneskin, Communal; Life Bubble; Echolocation; Legendary Proportions; True Seeing, Communal; Angelic Aspect, Greater; Protection from Spells; Mind Blank; Fiery Body; Foresight. From scrolls and potions since 2026-12-27: Heroic Invocation, Freedom of Movement, Blessing of Luck and Resolve, Barkskin |
+| **Normal** | Right before a fight, about 2 minutes | Haste; Displacement; Heroism, Greater (potion); Walk through Space; Scroll of Prayer |
+| **Quick** (clock) | Not used, empty | — |
 
-- "Applied 73/78" is the full result: the 5 missing ones are Life Bubble, counted per person although one cast covers everybody.
+- Life Bubble is counted per person although one cast covers everybody, so 5 "missing" ones are normal.
 - Angelic Aspect, Greater already gives immunity to acid, cold and electricity, so those three Protection spells are only a reserve in case it is dispelled.
 - While the main wears Razmir's Mask the log says "Fan Diviner reflects ... back to Fan Diviner" for his own buffs. They still land.
 
+## Duels, played
+
+Real time, 2026-12-27, Ivory Blood Arena, full buffs on both sides, [duel mod](mods/duel-test/README.md). Half of the fights in the game of each side.
+
+| Opponent | Won | Lost | Length |
+|---|---:|---:|---:|
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 63 to 82 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 61 to 79 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 26 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 162 to 168 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 96 to 108 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 20 to 24 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 4 | 47 to 49 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 94 to 111 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 100 to 106 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 132 to 223 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 0 | 2 | 25 to 67 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 0 | 2 | 217 to 261 s |
+
+**Counted are the duels with the last gear and spells.** Before the two new spells he lost 2:0 to Fan Angel and 2:0 to Fan Bow Dragon, had 1 loss and 1 draw against Fan Demon, and was 3:3 with Fan Lich. The new spells changed only the last one.
+
+**Why Fan Angel always won:** one Storm of Justice hits all bodies that stand in it, about 700 damage on each, and no body has 500 HP. In the longer duel (67 s) his six casters did 235 damage to her altogether: she passes the Fortitude saves, damage reduction takes the rest of a Tsunami, and Shout, Greater did nothing to her. **Why Fan Bow Dragon won:** the same saves and damage reduction. In the longer duel (223 s) his casters did about 110 damage to her, and her bow killed the main body again after every scroll of a clone.
+
+**Two faults that these duels still have:** nobody raised a dead clone, because the rules took clones for animal companions, and he has no healing: he is a Dhampir, so a Scroll of Heal, Mass does nothing for him. The new character has neither fault.
+
+**Automatic rules:** [make-diviner-rules.js](mods/duel-test/make-diviner-rules.js) writes three versions, and [add-lawful-shot.js](mods/duel-test/add-lawful-shot.js) puts the answer to a Song of Defiance on top.
+
+| File | Against | What comes first |
+|---|---|---|
+| [rules-swarm-diviner.json](mods/duel-test/rules-swarm-diviner.json) | Everybody else | Selective Tsunami with every free, swift and standard action |
+| [rules-swarm-diviner-lich.json](mods/duel-test/rules-swarm-diviner-lich.json) | A Lich with Incorporeal Form | Meteor Swarm: Tsunami cannot hurt an incorporeal enemy |
+| [rules-swarm-diviner-sonic.json](mods/duel-test/rules-swarm-diviner-sonic.json) | Fan Angel, Fan Bow Dragon, Fan Demon | Horrid Wilting with the Grandmaster's Rod, then Shout, Greater: damage reduction eats a Tsunami they saved against |
+
 ## In a duel, by calculation
 
-Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); none of this was played.
+Older than the played duels above, and with the gear of 2026-12-22. Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm).
 
 | Opponent | It needs | The opponent needs | Verdict |
 |---|---:|---:|---|
@@ -234,7 +268,7 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | [Trickster Sword Saint](trickster-sword-saint.md) | 15 s | 64 s | Clear win |
 | [Swarm Sword Saint](swarm-sword-saint.md) | 18 s | 45 s | Clear win |
 
-- **Give the main a lawful weapon** in the second weapon set, for example the Axiomatic Bleed Heavy Crossbow +5: True Strike and 1 shot kill an Azata who is far below 0 HP. The character in the save has none, and then she is ahead in 57% of the runs ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
+- **The main has a lawful weapon** in another weapon set since 2026-12-27, the Axiomatic Bleed Heavy Crossbow +5: 1 shot kills an Azata who is far below 0 HP ([copies](item-availability.md#items-of-the-lich-angel-azata-and-gold-dragon-builds-2026-12-22)).
 - **Against a Lich,** one Feast of Blood hits every body within 20 feet for about 684, and Deadly Magic stops their spells for 1 to 3 rounds. Keep the bodies about 30 feet apart, and use every spell on him while they can still cast. Tsunami also knocks him down if he has neither Boots of Outbreak nor Freedom of Movement: then it beats the Wizard in 92% of the runs.
 - **Against the [Undead Sorcerer / Lich](undead-sorcerer-lich.md)** Tsunami does nothing at all, because he is incorporeal, and Meteor Swarm only half of its fire. **Sunburst** (level 8, not learned in the save) would do 87 divine damage to him, 225 with the Grandmaster's Rod. With 5 of them on every body, and if his silence fails too, he is still ahead in 97% of the runs.
 - **Against the Gold Dragon** the saves are the problem: 66 / 61 / 57, so Tsunami and Meteor Swarm deal half, and Dragon Pride and the [Living Fortress](duel-score-sheet.md#living-fortress) take most of the rest. When she falls, she comes back once.
@@ -244,5 +278,4 @@ Seconds from the [kill clock](duel-score-sheet.md#the-divination-wizard-swarm); 
 | Question | Why it matters |
 |---|---|
 | Does Last Stand hold for 12 seconds on these clones? | The duel plan counts on it |
-| How does it do against another Swarm or a player? | The ranking is a calculation |
 | Can the opponent's Fortitude be too high? | In the test Fortitude +44 against DC 43 to 51 made Tsunami weak. The other Swarm's bodies have +28 to +38 |

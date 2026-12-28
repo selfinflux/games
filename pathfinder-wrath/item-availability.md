@@ -136,7 +136,7 @@ Added on 2026-12-22 for the [Divination Wizard Swarm](swarm-diviner.md#gear). Th
 | Dinosaur Bone | more than 200 | Containers of fixed loot | 60 |
 | Diamond Dust | about 2,400 | As in the table above | 301 |
 
-Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spell Weaver 1 to 2, Swarmbane Clasp at least 7, Scroll of Tsunami 5 to 6 without random drops, Scroll of Clashing Rocks 8.
+Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spell Weaver 1 to 2, Scroll of Tsunami 5 to 6 without random drops, Scroll of Clashing Rocks 8.
 
 ## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
@@ -334,7 +334,32 @@ No other build used them before 2026-12-27. They cost the head slot (Wind Master
 |---|---:|---|
 | Scroll of Legendary Proportions | 5 in the main campaign (4 at a scroll vendor, 1 more on the Demon path), 99 at Gesmerha in Inevitable Excess | 6 a fight, one for each body. Use Magic Device |
 | Scroll of Heroic Invocation | 1 in Act 4, 99 at Gesmerha | 1 for all six bodies |
-| Scroll of Resurrection | 99 each at the scroll vendors of Chapter 3 and Chapter 5, more elsewhere: no practical limit | 20 in the pack. A clone reads one when the main body dies |
+| Scroll of Resurrection | 99 each at the scroll vendors of Chapter 3 and Chapter 5, more elsewhere: no practical limit | 20 in the pack. A clone reads one when the main body dies, and since 2026-12-28 for a dead clone too. It does not work on a wearer of Razmir's Mask |
+
+## The Swarm of six casters and the melee Trickster (2026-12-28)
+
+Worn by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) or by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear). Everything else they use is counted in the other tables.
+
+| Item | Copies | What it does | Where |
+|---|---:|---|---|
+| Broken Trickster (eyes) | 1 | Damage reduction 20 for 1 round after a physical hit, resistance 20 to an energy type after a hit with it; immune to poison; +6 WIS and CHA | A Midnight Isles island that the main campaign reaches |
+| Swallowtail Bracers | 1 | +2 luck on all saves and skills | Virlong, Act 4 |
+| Awakened Driftwood, quarterstaff | 1 | +1 DC and +3 against spell resistance for necromancy | Hidden loot in Act 3 |
+| Flawless Amulet of Natural Armor +7 | 1 | +7 natural armor | Secret room of Areelu's laboratory, Act 5 |
+| Ring of Revered Champion | 1 | Damage reduction 10 against everything | Inevitable Excess jeweler |
+| Sturdy Snoot | 1 | +12 Mobility | Inevitable Excess jeweler |
+| Signet of House Vespertilio | 1 | Once a day +5 on one skill for 1 hour | Act 3 |
+| Amulet of Imposing Physique | 1 | +5 Persuasion | Vendor in Act 2 |
+| Gloves of the Ambassador | 1 | +5 Persuasion, +2 CHA | Tailor, Act 3 |
+| Scroll of Heal | 99 at Gesmerha, about 115 in the main campaign | 150 HP for one character. Read in one trial of Fan Ghost only | Scroll vendors |
+
+**Looked at and of no use:**
+
+- **Living Fortress** needs the proficiency with heavy armor, so a Wizard cannot wear it.
+- **Sarzaksys Payza,** an amulet: its text promises immunity to necromancy, but the buff it gives is empty, and it lies only in random chests of the Midnight Isles.
+- **No source in a normal playthrough:** Ambrosial Attire of Arcane Annihilation, Dark Master's Robe, Envy of the Master, Prankster's Robe, Dark Acolyte's Robe, Hellfire Bracers, Great Dreamer's Smile, Mad Scientist's Gloves.
+- **Dead Man's Hat** makes its wearer undead, and Horrid Wilting does nothing to the undead. It would be the best answer to a caster Swarm, but it lies only in the fifth DLC's own campaign.
+- **Nothing gives a player resistance to unholy or force damage,** the two kinds that [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) deals, except Solar Winds against force.
 
 ## Buff scrolls and potions for every build (2026-12-27)
 
@@ -353,8 +378,34 @@ Counted for the [full buff set](duel-buffs.md). Gesmerha is the scroll vendor of
 | Scroll of Vampiric Shadow Shield (`3578bfc28b4a9a44da660f6cda747f08`) | 2 | 1 |
 | Potion of Barkskin (`99ba9a93eb1c3cf42bfa641a59580f5b`) | 99 | 1 a body |
 | Potion of Haste (`89487c2b77a9a8d419d75af899e0f1b7`) | 99 | 1, only for a character without another source of the extra attack |
+| Potion of Align Weapon (Lawful) (`b7d8852d055ada9419f43e66c40f7e23`) | 99 at Gesmerha, 3 each in the taverns of Chapters 3 and 5 | 1, against an Azata |
+| Scroll of Heal, Mass (`e19e85bfe282a1145a6075567a71970f`) | 99 at Gesmerha, 99 in Chapter 5 | 1 or 2, for a Swarm whose main body is in danger |
+| Scroll of Horrid Wilting (`b969da2f75ab8af419ed75aeb4ee1799`) | 3 in the main campaign, 99 in the Midnight Isles | Learned from it: 2 for Fan Diviner |
+| Scroll of Shout, Greater (`e02c9f7b74b05aa42ad03c4f3a62e8b9`) | 2 in the main campaign, 99 in the Midnight Isles | Learned from it: 6 for Fan Diviner |
 
 **Not counted, so not used: the monster-part potions of the Midnight Isles** (Rotting Carapace, Undying Mold, Protective Slime, Enormous Bones, Stringy Sinew, Horrifying Splendor and the others). They are random rewards of the islands. Fixed copies exist only in the lair of the Darkness in the Midnight Isles (Enormous Bones, Stinging Tentacles, Caustic Mucus, 1 each) and in a loot box of A Dance of Masks (Protective Slime, 1), and each is gone after one use.
+
+## Weapons tried against the Swarm (2026-12-28)
+
+**The most important piece is no weapon: the Swarmbane Clasp** (neck, at least 7 copies). Without it a weapon does nothing to the body of a Swarm. Since 2026-12-28 every weapon user wears it in the duels against a Swarm.
+
+| Item | Copies | What it does |
+|---|---:|---|
+| Destroyer of Planes +5, agile brilliant energy estoc | 2 | Vendor of exotic weapons in Act 5, weapon vendor of Inevitable Excess. Ignores armor, never hits undead or constructs |
+| Night Flash +5, speed shock estoc | 1 | Act 4. The weapon of Fan Ghost against undead |
+| Finnean, final form | 1 | One weapon of any kind: estoc, throwing axe, longbow. He ignores concealment, but not the 50% of Swarm Feast |
+| Fixed Obsession, throwing axe | 1 | Every hit adds 1 force damage to the later hits of the round |
+| Killing Pace +5, speed composite longbow | 2 | Half the ranks of Mobility as damage |
+| Explosive Fervor +5, light crossbow | 2 | 3d6 holy to everybody within 5 feet of the target |
+| Rolling Thunder +5, heavy crossbow | 2 | 4d6 sonic within 5 feet at every shot, a miss included |
+| Rude Stopper | 2 | Will save DC 30, or no attack and no spell for 1 round |
+| Void's Kiss +5, shortsword | 1 | The first attack at each enemy: Will save DC 31, or no spells for 2 rounds |
+| Slaughtering Silence +5, double axe | 2 | On a critical hit: Will save DC 30, or silence |
+| Impassable Guard +5, tower shield | 1 | Demoralizes the first attacker of a round |
+
+**Not obtainable in a normal playthrough,** because they lie only in random chests of the Midnight Isles: Twin Crystals and the force quarterstaffs, Steelwind, Hasty Eradicator, Corpse Piler, Martyr's Blade. Bane of the Living has no source at all.
+
+**Worn by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear):** Destroyer of Planes, Night Flash, Swarmbane Clasp, Sturdy Snoot, Cape of Morta, Bracers of Slaughter, Embroidered Gloves, Ronneck's Sacrifice, Ring of Evasion, Hasting Expanse and Signet of House Vespertilio, 1 each.
 
 ## Weapons with Disruption
 

@@ -82,6 +82,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Attacks of opportunity** come from leaving reach, standing up, shooting, and casting without a successful defensive check. A unit's own attacks of opportunity refill 5.4 seconds after the first one is used.
 - **A cast can be stopped.** Damage during its 2 (or 6) seconds forces a concentration check: d20 + caster level + casting score modifier (+ 4 with Combat Casting) against 10 + spell level + half the damage. Stun, daze, prone, paralysis or death ends the cast. Swift and free spells cannot be hit this way, and breath weapons, supernatural abilities, potions and wands need no check.
 - **Pausing** costs nothing. Orders given on pause start together when it ends, so the swift, the free and the standard order of one round are given in one pause.
+- **Ranges of spells are fixed,** whatever the caster level (`BlueprintAbility.GetRange`): Close 30 feet (9.1 m), Medium 40 feet (12.2 m), Long 50 feet (15.2 m), measured from body to body. Reach Spell goes one step up. Whoever is too far away walks closer first, and closer to his own friends too.
 - **Effects per round** tick every 6 seconds after they were gained, the first time after 6 seconds. A Swarm Feast aura therefore deals its first damage about 6 seconds after contact.
 
 ### Extra and faster spells
@@ -112,7 +113,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 - **Divination protection:** aimed at information-gathering effects such as See Invisibility, Thoughtsense and True Seeing used on the wearer. Do not assume it blocks the wearer's own Divination buffs.
 - **Spell Turning** (component `SpellTurning`; seen in game on 2026-12-22 against Enslave Soul, Devour and Studied Target, [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)): every enemy ability whose *target is the wearer* is cancelled and cast back at its caster. It does not ask for spell resistance, spell level or a check, and it covers supernatural abilities too. A turned spell is not turned a second time, so a mask does not protect the caster from his own spell.
 - **The Devil's abilities at will are turned back,** those he gets at MR9 and MR10 and aims at one enemy (seen in a duel on 2026-12-26). Decree of Hell's Fires is an area around the Devil himself and gets through. A Demon's Demonic Charge came back in the same way.
-- **Smite Evil is turned back** (seen in game on 2026-12-25): a paladin who smites a wearer puts the mark on himself. By the code Aura of Justice, Quarry and Instant Enemy are aimed at the enemy as well. A ranger's Favored Enemy is not, so it works.
+- **Smite Evil is turned back** (seen in game on 2026-12-25): a paladin who smites a wearer puts the mark on himself. By the code Aura of Justice, Quarry and Instant Enemy are aimed at the enemy as well. A ranger's Favored Enemy is not, so it works. **An automatic rule can miss this:** "nearest enemy has no Last Stand" was true for the skeleton of Fan Lich, and the smite then went to the Lich himself (seen on 2026-12-28, Fan Legend Five lost his first swift action). The rules now ask for more than 460 HP as well, which he does not have.
 - **Friendly spells are turned back too** (seen in game on 2026-12-22): Freedom of Movement and Heroism, Greater from an ally ended on the ally. The wearer has to cast his own single-target buffs or use scrolls; communal spells, and areas placed on the ground, reach him. **A dead wearer cannot be raised with a scroll:** on 2026-12-27 three clones read a Scroll of Resurrection for the dead main body of [Fan Swarm Five](swarm-five-classes.md), and the spell ended on the clones. Whoever counts on being raised must not wear the mask.
 - **An area spell is turned back too if it was clicked on the wearer** (seen in game on 2026-12-23). A Lich with Deadly Magic on cast Glitterdust at Arueshalae, who wore the mask. Clicked on her figure, the whole area went off around the Lich and his party, and nobody was silenced. Clicked on the ground beside her, it covered her: she was silenced for 3 rounds although she passed the Will save. The setting `convert-snap-logic` in `general_settings.json` decides what a click on a figure means: with `true`, as in this game, it takes the figure as the target; by the code, Ctrl then takes the ground.
 
@@ -126,6 +127,7 @@ Read from the installed game code on 2026-12-22 (`UnitCombatPrepareController`, 
 | **Demonic Charge** (seen in game on 2026-12-26: the Lich charged the Demon instead and hit him for 64 and 65) | Abyssal Storm, a burst around the Demon |
 
 - **Two powers that fire by themselves take the free spell away as well:** Wrath of Aroden from the Legacy of the Last Azlanti, on a critical hit, and Thundering Blows of an Azata (MR9), on a miss. Rules that count on the free spell have to stand above everything else and wait for the next marker.
+- **Every ability that is not a spell takes the free spell away for up to 6 seconds,** for example Dazzling Display or Incorporeal Bloodrager (seen on 2026-12-28). Rules with a free spell have to stand above such abilities.
 - **Demonic Rage and Aeon's Bane use up the free spell when they start** (seen in game on 2026-12-26 in 6 duels). Both begin with a small hidden ability that hurts the caster himself, `MythicSelfHarmAbility`, and the mask takes it for a spell. The free spell came back after about 4 seconds. The song of an Azata, the sword of an Angel and most powers of a Devil carry the same ability in the data. If you want a free spell in the first second, cast it before.
 - **Source:** a quest choice in the A Dance of Masks DLC; Razmir's Ring is the alternative reward.
 
@@ -176,6 +178,31 @@ A Trickster level-7 spell: standard action, touch, 3 rounds (18 seconds). **With
 - **A 20 on a combat maneuver always succeeds** (by the code, `RuleCombatManeuver`), whatever the defense. Not tried in game.
 - It is a spell effect, so it can be dispelled.
 
+## The Trickster's lock
+
+Found on 2026-12-28 and used by [Fan Ghost](trickster-bloodrager-fan-ghost.md). **It is the only way in the game to stop every enemy from acting without a saving throw.**
+
+- **Persuasion 3 (Trickster):** an enemy who is demoralized gets the buff `TricksterPersuasionDebuff` and cannot act for 6 seconds. No save, no dispel, no descriptor, and a new demoralize starts the time again. It works on undead and on a Swarm. **It has no icon and no name:** the buff is hidden, so a locked character only stands still. Shaken appears beside it, but not on somebody immune to fear, and the lock works on him all the same.
+- **The check:** d20 + the bonus to intimidate against 10 + the target's level + its WIS bonus. Characters of level 20 here have 37 to 50, the two Legends of level 40 have 61 and 63. The display as a swift action takes 20 off the check and works at once. As a move action it takes 10 off, but it needs about 3 seconds to work, and the next attack is a single blow. As a standard action it takes 5 off. Fan Ghost has +56 at the start of the fight and by a hit, +36 with the swift display, and 5 more with the Gloves of the Ambassador. Against the Legends he casts Trick Fate before the fight and wears the two pieces for Persuasion.
+- **Persuasion 1** demoralizes everybody who joins the fight, at any distance, before the first action. Whoever returns from death or is raised joins anew.
+- **To renew it:** Dazzling Display (30 feet around him; with the mythic version as a swift action), Cornugon Smash (every melee hit with Power Attack on, no thrown weapon), or the shield Impassable Guard (the first attacker of a round, 1 copy).
+- **Not possible:** to repeat the lock on the whole field from a distance. Every way read in the code needs 30 feet or a hit.
+- **64 creatures are immune,** all story bosses among them. No item, spell or class feature gives a player the immunity.
+- **A lock that runs out can kill.** After a full 6 seconds the target strikes a coup de grace at itself: a Fortitude save of DC 25 to 37 (seen), or it dies. Undead and creatures immune to critical hits are safe.
+- **The Swarm Feast of a locked Swarm goes on.** Its aura needs no action.
+
+**Everything else that takes actions away was looked through on 2026-12-28:** all buffs of spells, classes, mythic paths, weapons and equipment that forbid to act, attack or cast. Each needs a failed save, a critical hit, or a target without the immunities of a Swarm, whose last class feature covers stun, daze, paralysis, confusion, fear, blindness and every mind-affecting effect. Word of Chaos (level 7, caster level 25 or more) confuses for a round even after a successful save, but the confusion is mind-affecting: everybody in the ranking except Fan Demon is immune, for a headband with +8 to all mental scores is enough. The spell Time Stop lies in the game files and in no spell list.
+
+### Other tricks used by a melee Trickster
+
+- **Mobility 3** parries every weapon attack whose total is not higher than his Mobility check with a penalty of 10 (by the code, `TricksterParry`). With Skill Focus (Mythic) the die is always at least 10, under Trick Fate 20. He has 82 with the Signet of House Vespertilio (1 copy, +5 for 1 hour, one skill a day), and Knowledge (World) 1 adds half his mythic rank to every skill check, so the check is 87 to 97. In 7 duels **1 of 2,791 attacks** of the six bodies of [Fan Swarm Five](swarm-five-classes.md) came through.
+- **Athletics 2** gives a second chance after a failed save: an Athletics check against the DC + 20. **Athletics 3** asks for a full base attack bonus in all classes.
+- **Rain of Halberds** (Trickster, level 5): the text speaks of 10 feet and an attack roll. The code has a radius of 20 feet, no attack roll, a Reflex save that changes nothing, no spell resistance, and 1d10 a caster level up to 20d10. 217 to 235 damage a body seen on a Swarm.
+- **Arcane Strike spends the swift action every round,** so it does not go together with a swift Dazzling Display.
+- **A second bloodline can give rage powers** (Primalist), so a Bloodrager with 16 levels has 8 of them, stances included.
+- **Incorporeal Bloodrager** (Undead bloodline, level 20 or 16 with the archetype's count) halves weapon damage without Ghost Touch and makes the Feast of a Swarm harmless. It ends together with the rage, and the rage starts only in a fight, so the form cannot be made ready before it (tried on 2026-12-28).
+- **What passes the ghost form:** force, holy, unholy, divine, positive and negative energy and direct damage do full damage. Other energy and physical damage from an enhanced weapon do half, physical damage without an enhancement does none. That is why Tsunami and Swarm Feast do 0 to him and Horrid Wilting, which is unholy, does all of its damage.
+
 ## Critical immunity
 
 - Bone Shield (Lich spell, level 6) and Fiery Body (Wizard, level 9) each give critical immunity; Fiery Body also gives stun immunity. Both must be gone before criticals count. **Everybody here has Fiery Body from a [scroll](duel-buffs.md)**, so no build can live from critical hits.
@@ -214,6 +241,10 @@ A creature hit by a spell under the Lich's **Deadly Magic** cannot cast for 1d3 
 - **It outlasts death.** The buff has the flag `StayOnDeath`, so somebody who comes back while it runs is still silenced (by the code, 2026-12-24). Against an [Angel](angel-oracle.md) a Lich does best to renew it while 12 seconds or less are left.
 - **Only targets of the spell are silenced.** Feast of Blood leaves undead and constructs out, so it does not silence them. Slow, Tsunami and Explosive Runes do. Draven's Hat makes every Slow a swift action.
 
+### Living opponents
+
+**Horrid Wilting** (level 8, Long, necromancy) is the strongest area spell against the living: 1d6 unholy damage a caster level up to 20 dice (25 with Intensified Spell), Fortitude for half, 40 feet around a point. Evasion does not help, and no equipment gives a player resistance to unholy damage. Spell resistance counts. It does nothing to undead and constructs. **Stalwart** (Inquisitor, class level 11) takes a passed save down to 0; of the characters here only Fan Axe has it.
+
 ### Undead opponents
 
 Two kinds of player characters count as undead: a **Lich**, and a **Bloodseeker** (a Slayer archetype of the A Dance of Masks DLC, evil only) with 10 Slayer levels while his **Carrion Form** runs, 1 round per character level for 1 point of his blood pool. The spell Blessing of Unlife gives an ally the immunities of the undead, not the type. Nothing was found that makes a player character a construct.
@@ -225,7 +256,7 @@ What a caster can still do to an undead (average damage, in brackets with a Gran
 | Spell | Damage | What reduces it |
 |---|---|---|
 | **Tsunami** (level 9) | 84 (216), 132 (288) with Bolster Spell | Half after a Fortitude save; nothing to an incorporeal target |
-| **Explosive Runes** (level 3, needs A Dance of Masks) | 21 (54), 33 (72) with Bolster Spell; force damage to everybody within 10 feet of a point | No save and no spell resistance, and a mask does not turn it back. The runes go off 2 seconds after the cast, so a target that keeps walking can leave the circle |
+| **Explosive Runes** (level 3, needs A Dance of Masks) | 21 (54), 33 (72) with Bolster Spell, 50 with Empower and Bolster Spell, 72 with Maximize, Empower and Bolster Spell; force damage to everybody within 10 feet of a point | No save and no spell resistance, and a mask does not turn it back. The runes go off 2 seconds after the cast, so a target that keeps walking can leave the circle |
 | **Sunburst** (level 8) | 87 (225); divine damage, only this much to undead | Half after a Reflex save, nothing with Evasion; spell resistance |
 | **Caustic Eruption** (level 7) | 70 (180); acid | Half after a Reflex save, nothing with Evasion |
 | Storm of Justice (Angel), Gold Dragon Breath with Disrupting | Extra damage to undead ([Angel](angel-oracle.md), [Gold Dragon](gold-dragon-wizard.md)) | Resistance to holy damage |
@@ -255,6 +286,8 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 **Unconscious is not dead, and not Last Stand either** (seen on 2026-12-26). In Last Stand the character stands and goes on fighting with any HP. Below 0 HP without it the character lies there, and a return from death does not start, because nobody has died.
 
 - **Ferocity of a Half-Orc lasts 1 round:** 6 seconds more on the feet, then unconscious.
+- **A dead clone of a Swarm can be raised like a companion** with a Scroll of Resurrection, at any distance and with full HP (seen on 2026-12-28). For the game's rules a clone is a pet (`UnitPartPet`), so a rule of Wrath Tactics with "is not a pet" never raises one. Until 2026-12-28 no clone was raised in the duels of the two Swarms.
+- **The wearer of Razmir's Mask cannot be raised by others,** dead or alive: the mask turns the scroll back on its reader (seen on 2026-12-28 with a clone, on 2026-12-27 with a main body).
 - **The game ends a running attack when the target falls unconscious.** A new order works. Attack again, or the enemy lies there and can be healed.
 - **Wrath Tactics gives no such order:** it sees only enemies with more than 0 HP. In the duels here [the mod corrects that](mods/duel-test/README.md#what-is-made-equal) since version 0.7.0. Monsters die at 0 HP, so it makes no difference against them.
 
@@ -271,7 +304,7 @@ The game checks every unit in this order (`UnitLifeController`, read on 2026-12-
 - **Whoever returns from death is protected for 1 round** (`ResurrectionBuff`, read and seen on 2026-12-27): 6 seconds in which nobody can target them and they cannot act. The new fight rolls initiative at the same moment, and in real time the fighters start 1 to 6 seconds later in that order ([start of the fight](#start-of-the-fight)). So the protection uses up the whole lead of a higher initiative: Fan Swarm Five rolled 71 to 93 and Fan Angel 49, and still her quickened Storm of Justice came 0.2 seconds before the first staff. A quickened spell works at once, a weapon has to swing first. Use these seconds to heal and to stand apart.
 - **Whoever is raised with a Scroll of Resurrection stands up beside the reader,** not where the body lay (2 m away, seen in 3 of 3 cases on 2026-12-27), with full HP and without spell effects.
 - **Swarm Feast does not survive a death as a whole** (seen on 2026-12-27). The switch stays on and so does the damage aura (`SwarmFeastBuff`), but `SwarmFeastExtraBuff`, which gives 45 feet of reach and touch attacks, is gone. Switch it off and on again; the [rules of Fan Swarm Five](swarm-five-classes.md#how-to-play) do it within 1 second.
-- **Wrath Tactics reads scrolls and potions from the pack at once,** without the casting animation, but only when the reader's standard action is free. After a full attack that takes up to 4.5 seconds, and all readers who are free read in the same moment (up to 4 scrolls for one death).
+- **Wrath Tactics reads scrolls and potions from the pack at once,** without the casting animation, but only when the reader's standard action is free. After a full attack that takes up to 4.5 seconds, and all readers who are free read in the same moment (up to 4 scrolls for one death). **No action is charged for it,** so a body with nothing else to do read up to 13 scrolls in 6 seconds (found on 2026-12-28). In the duels a scroll costs the reader's standard action since version 0.13.0 of the [duel mod](mods/duel-test/README.md#what-is-made-equal), and the affected duels were fought again.
 - **A Swarm in Swarm Feast eats whom it kills** (read in `ContextActionDevourBySwarm` and seen on 2026-12-27). The body leaves the game in the same moment and the gear drops into a bag, so an enemy who would return from death does not. Fan Angel died that way 18.3 seconds into a duel. The game spares units of the player's own side and units that cannot decompose. **In the duels here nobody is eaten,** because both sides are players' characters, and the [return from death counts](angel-oracle-fan-angel.md#test-results) as the owner decided on 2026-12-24. Against monsters and bosses in the campaign the Swarm does eat.
 - **Pits.** Wings keep a unit out of every player-made pit except the Aeon's Black Hole, which opens 2 seconds after the cast ends, so a unit that is not busy can walk out of the circle.
 
@@ -326,6 +359,9 @@ For a Swarm with clones or a party.
 
 - **Edict of Invulnerability** (Aeon): allies within 30 feet are immune to bludgeoning, piercing and slashing damage for 1 round (6 seconds) per 5 caster levels. Force, energy and divine damage still hurt.
 - **Swarm weapon protection:** stops physical damage from weapons only. An attacker with the Swarmbane Clasp ignores it, and the Swarm takes 1.5× damage from area attacks (Tsunami on clones, seen in the [log](swarm-class-comparison.md#new-evidence-from-the-combat-log)). Seen in game on 2026-12-22: a monster's natural attacks, a critical hit included, dealt 0 to the main, logged as "(Immune): Eye of the Swarm" ([combat log](swarm-sword-saint-ie-character-plan.md#feast-combat-log-2026-12-22)).
+- **Whoever fights a Swarm with weapons needs the [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) around the neck.** Until 2026-12-28 no weapon user here wore it in the duels, and the duels they had lost to a Swarm were fought again with it. Fan Aeon went from 40 to 100 damage a hit.
+- **Swarm Feast makes half of all ranged attacks miss** (`SwarmFeastBuff`, 50%, thrown weapons included). By the code it is rolled apart from concealment, so neither True Seeing nor Echolocation nor a Heartseeker weapon cancels it: 16 of 33 throws were lost that way. Melee attacks are not affected.
+- **AC does little against a Swarm:** in Swarm Feast its attacks are touch attacks with 45 feet more reach.
 - **Incorporeal** (the Undead Sorcerer's Incorporeal Form, the Angel's Sun Form): physical damage without an enhancement bonus does nothing. That covers Tsunami, the rocks of Meteor Swarm, Swarm Feast auras and the natural attacks of most summons. Enchanted weapons, fire, cold, acid, electricity and sonic damage do half, without critical hits. **Holy, unholy, divine, positive, negative and force damage count in full**, and so do ghost touch weapons. The CHA bonus counts as a deflection bonus to AC, and the unit cannot be tripped. Read from the code on 2026-12-22; an earlier version of these pages gave half damage for everything.
 - **Bane of Spirit** (ring, one copy): swift action; you lose HP equal to half your level, and the target creature gets +2 attack and a force-damage weapon for 1 round. Older reports of a free action are outdated.
 - **Bane Blade** (Magus arcana) adds +2d6 force damage to every hit.
@@ -357,6 +393,56 @@ Measured in game on 2026-12-22 with the better kits and the Accord of Balance: S
 
 The Wizard's class bonus is Forewarned (half Wizard level); its fixed die comes from Forewarned at Wizard 20, the Sword Saint's from Perfect Reflexes at level 19. A Wizard adds DEX, not INT. Each Swarm unit has its own place in the order: six bodies do not all act before the opponent unless their totals say so.
 
+## Pits
+
+Read from the code on 2026-12-28 (`Rift of Ruin`, level 8; Hungry Pit 5; Acid Pit 4; Spiked Pit 3; Create Pit 2): whoever stands in the 10 feet of the area makes a Reflex save, without spell resistance. **Who fails falls in and can neither act nor be targeted** until he climbs out: each round d20 + the better of Athletics and Mobility against DC 35 (Rift of Ruin, Hungry Pit), 30 (Acid Pit) or 25. A pit is placed on a point, so a mask does not turn it back. Creatures with wings (21 effects, Fan Angel's among them) and creatures larger than Large do not fall. Only one pit at a time holds somebody. It hardly helps against the characters here: their Reflex saves are 38 and more.
+
+## Abyssal Corruption
+
+Every rest outdoors at Threshold adds 30 (once 15 was seen). Up to 80 nothing happens. **From 90 on the character has Corruption (I): 15% of all spells fail, and INT, WIS, CMB and CMD drop by 2.** Corruption (II) takes 3 from STR, DEX and CHA and forbids to charge. Corruption (III) takes 2 from STR, DEX, INT, WIS and CHA, and every spell needs a concentration check with a penalty of 6. The buff is easy to miss: look at the character sheet before a save becomes the ready save. On 2026-12-28 some trial duels were set aside because of it.
+
+**Two normal ways take it away.** The **Commander Figurine** (1 in the game, a gift of the quartermaster in Drezen; `SacredStatuetteItem` in the files) is used once from a quick slot. Its text says that it reduces the corruption slightly, but it takes three steps at once: on Fan Demon 90 became 0, and Corruption (I) was gone (2026-12-28). And there are cleansing objects at the camp of Threshold and in other areas of the DLC (read in the files, not tried).
+
+## Mythic paths taken at MR8
+
+The Swarm That Walks and the Gold Dragon are higher paths (`IsHigherMythic`). At MR8 the character loses the features, tricks and spellbook of the path of MR3 to MR7 and keeps the mythic abilities and mythic feats. **One exception: what Extra Mythic Ability gave at MR4 or MR6 is lost as well** (seen on 2026-12-28; the first version of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) was thrown away for it), so take that feat at MR8 and MR10 only. **And so the [Trickster's lock](#the-tricksters-lock) cannot be combined with six bodies or a dragon.** In Inevitable Excess Legend is only offered to somebody who has taken no other path, so not with it either.
+
+## Dismemberment
+
+A body that dies of a very hard last hit (more damage than its maximum HP, or a critical hit) is torn to pieces and **leaves the game 2.5 seconds later: nobody can raise it any more.** The player's main character, story companions and creatures of size Huge or more are safe. The clones of a Swarm are not, on either side, so a clone has to be raised at once. Read from the code and seen on 2026-12-28. In the duels the main character of the guest is protected too since version 0.14.0 of the [duel mod](mods/duel-test/README.md#what-is-made-equal).
+
+## What to know about Fan Angel and Fan Lich
+
+Seen in the fights of 2026-12-28, useful against any Angel or Lich.
+
+- **A Lich with the best gear has to be killed three times:** Your Phylactery (wrists, once a day, all HP back), Last Stand (12 seconds at 1 HP), and Restore Undead, 264 to 451 HP. The phylactery works on damage only.
+- **Feast of Blood** heals him by the damage it does, as temporary HP, so several enemies in its 20 feet feed him. Its DC is only 35 or 36, lower than that of his other spells. He has about 24 of them, for some 50 seconds.
+- **Absolute Death** (level 10) asks for a Will save, and whoever passes loses 360 HP.
+- **Sword of Heaven and Speed of Light:** while an Angel holds the sword, every spell up to level 7 is quickened. Without the sword there is nothing of it.
+- **Blade of the Sun** (level 4, a line of 60 feet, no save, no spell resistance, aimed at a point) does 160 to 280 damage to the body of a Swarm. It is what an Angel still has when her Storms of Justice are used up, after 45 to 65 seconds.
+- **Dragon Pride** (Gold Dragon) makes spells nearly useless for its first 8 seconds: Horrid Wilting did 9 to 20 instead of 45 to 57.
+- **Abundant Casting does nothing for the spellbook of a mythic path,** neither do bonus slots from a high casting score. Both count for class books and merged ones.
+
+## Flat-footed targets: Shatter Defenses and the Feint feats
+
+Looked through on 2026-12-28 for [Fan Ghost](trickster-bloodrager-fan-ghost.md). A flat-footed target loses its Dexterity and dodge bonuses to AC. What that is worth with the full buffs:
+
+| Target | AC | Flat-footed |
+|---|---:|---:|
+| Fan Swarm Five and his clones, light suit | 78 to 84 | 52 to 58 |
+| Fan Swarm Five in plate | 50 | 47 |
+| Fan Demon | 57 | 31 |
+| Fan Diviner | 58 | 39 |
+| Fan Ghost | 62 | 44 |
+| Fan Swarm Caster | 54 | 36 |
+| Fan Bow Dragon | 56 | 49 |
+| Fan Angel | 54 | 52 |
+
+- **Shatter Defenses** (BAB 6, Weapon Focus, Dazzling Display): whoever is Shaken or Frightened is flat-footed for its owner. Greater Heroism and Heroic Invocation make immune to both, so at the start of a duel it does nothing. A body that was raised with a scroll has lost its buffs, and then it works: Fan Ghost killed a raised main body with 5 hits in 3.6 s.
+- **Feint** (INT 13, Combat Expertise) is a move action, no save, no immunity. **In real time that costs the full attack:** whoever makes a move action has only a single attack for the next 3 seconds. **Two-Weapon Feint** makes it free with a weapon in each hand, in place of the first attack of a full attack. With **Final Feint** the target is flat-footed against everybody of the party for 1 round, with Feint alone only for the next attack.
+- **Ranged Feint** (BAB 2, Feint) opens Feint and Final Feint to bows and thrown weapons, as a move action. Two-Weapon Feint counts melee attacks only. It was not tried: against [Fan Swarm Five](swarm-five-classes.md) a thrower does not fail for want of hits. Fan Aeon was below 0 HP after 4.4 seconds, before his first throw.
+- The Trickster's lock and Magic Nullification do not make flat-footed.
+
 ## Untested interactions
 
 These need an in-game combat log of a fight in real time. "By the code" means the decompiled game answers the question, but nobody has seen it happen.
@@ -366,7 +452,7 @@ These need an in-game combat log of a fight in real time. "By the code" means th
 3. Razmir's Mask on full-round Summon Monster casts: by the code, free and instant.
 4. The Walk through Space teleport as the mask's free spell (a player report).
 5. Greater Aeon's Bane on full-round casts: by the code, a move-type action with a 2-second cast.
-6. Magic Nullification (tested on 2026-12-27 against Feast of Blood and Storm of Justice, the rest by the code): it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)).
+6. Magic Nullification (tested on 2026-12-27 against Feast of Blood and Storm of Justice, the rest by the code): it stops every spell and spell-like ability aimed at or covering the Swarm, also those that allow no spell resistance. It does not stop spells under Deadly Magic or the Grandmaster's Rod, bursts around their caster, lingering areas, breath weapons and supernatural abilities ([list](swarm-sword-saint.md#magic-nullification)). **Seen again on 2026-12-28:** 9 of 9 Explosive Runes without the rod did nothing to the wearer, those with the rod hit in full. **An area spell that its caster places on himself gets through** (Horrid Wilting with Selective Spell: 87 and 174 damage), because then he is its main target. The last charge of the rod with 6 charges does not get through: the rod's buff ends before the spell lands. **Close to the Heavens** (the ray of the first ascension of an Angel, supernatural) gets through: 48 to 61 damage each.
 7. ~~Regeneration together with Ferocity below 0 HP.~~ **Seen in the game on 2026-12-26:** [Fan Devil](devil-axe-thrower-fan-devil.md#the-song-of-defiance) fought on at −340, −994 and −2117 HP ([when a unit dies](#when-a-unit-dies)).
 8. Joy of Life against the Edict of Invulnerability and the Swarm's weapon protection: by the code, full damage.
 9. Selective lingering areas sparing your own summons.

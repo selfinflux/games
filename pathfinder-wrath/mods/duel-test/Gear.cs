@@ -12,6 +12,9 @@ using Kingmaker.Blueprints.Items;
 using Kingmaker.Blueprints.Root;
 using Kingmaker.Items;
 using Kingmaker.Items.Slots;
+using Kingmaker.Blueprints.Items.Components;
+using Kingmaker.UnitLogic.Abilities;
+using Kingmaker.UnitLogic.FactLogic;
 using Kingmaker.UnitLogic.Commands;
 using Kingmaker.UnitLogic.Parts;
 using Kingmaker.View.MapObjects;
@@ -20,7 +23,8 @@ using UnityEngine;
 
 namespace DuelTest {
     public class GearList {
-        public string Name;                 // the name of the main character the list is for: anyone else is left alone
+        public string Name;                 // the name (or the unit id) of the main character the list is for, or of one of his pets and clones: anyone else is left alone
+        public string Rename;               // a name for a new clone, as the level-up window of the clone asks for it
         public List<string> Wear = new List<string>();      // ids of the items' blueprints, one entry for each piece, quick slots in the wanted order
         public int WeaponSet;               // 0 to 3: the weapon set the weapons go to and that is then in hand
         public bool EmptyHands;             // first take off whatever is in the hands and the quick slots
@@ -29,26 +33,90 @@ namespace DuelTest {
         public Dictionary<string, string> Swap = new Dictionary<string, string>(); // id of a worn item -> id of the one from the pack that takes its place, for the last slot that holds the first
         public List<string> SwitchOn = new List<string>();  // ids of switches (activatable abilities) to turn on, as with a click in the action bar, on every body of the party that has them
         public List<string> SwitchOff = new List<string>(); // the same, to turn off
+        public List<StudyList> Study = new List<StudyList>(); // scrolls to copy and spells to prepare, after the gear is on
+        public bool RestAfter;              // a rest at the end, so that newly prepared spells are ready
         public bool LevelPets;              // pets with experience for more levels get them, by the game's own automatic level-up for pets
         public List<string> PetFeats = new List<string>();  // ids of feats the pets take before those of the game's own list, where they may
         public Dictionary<string, List<string>> PetWear = new Dictionary<string, List<string>>(); // start of a pet's unit id -> ids of the items from the pack it puts on
     }
 
+    // What a body with a prepared spellbook learns from scrolls and prepares, as a player does it in the spellbook window.
+    public class StudyList {
+        public string Name;                                 // the main character, or a pet or clone by name
+        public List<string> Learn = new List<string>();     // ids of scrolls from the pack: each is copied into the book and used up
+        public int Level;                                   // the spell level to prepare anew
+        public bool Mythic;                                 // the book of the mythic path instead. A spontaneous book prepares nothing: there "Fill" only makes the metamagic versions ready
+        public List<string> Forget = new List<string>();    // parts of the names of the spells whose slots of that level are emptied
+        public List<string> Fill = new List<string>();      // "<id of a known spell>#<metamagic mask> x<number>", in this order, as long as slots are free
+    }
+
+    public static class Study {
+        public static void Do(StudyList l) {
+            var unit = Gear.Named(l.Name);
+            var book = l.Mythic ? unit?.Spellbooks.FirstOrDefault(b => b.Blueprint.IsMythic) : unit?.Spellbooks.Where(b => !b.Blueprint.IsMythic).OrderBy(b => b.Blueprint.Spontaneous).ThenByDescending(b => b.CasterLevel).FirstOrDefault(); // a prepared book first; two levels of Paladin bring an empty book of their own
+            if (book == null) { Duel.Log($"study: nobody here called {l.Name} with a {(l.Mythic ? "mythic " : "")}spellbook"); return; }
+            var pack = Game.Instance.Player.Inventory;
+            foreach (var id in l.Learn) {
+                var scroll = pack.FirstOrDefault(i => i.Blueprint.AssetGuid.ToString() == id); var copy = scroll?.Blueprint.GetComponent<CopyScroll>();
+                if (copy == null) { Duel.Log($"study: {l.Name}: no scroll {id} in the pack"); continue; }
+                var name = scroll.Name; if (!copy.CanCopy(scroll, unit)) { Duel.Log($"study: {l.Name} cannot copy {name}"); continue; }
+                copy.Copy(scroll, unit); Duel.Log($"study: {l.Name} copied {name}");
+            }
+            foreach (var slot in book.GetMemorizedSpellSlots(l.Level).Where(s => s.SpellShell != null && l.Forget.Any(f => s.SpellShell.Blueprint.name.Contains(f))).ToList()) book.ForgetMemorized(slot);
+            foreach (var want in l.Fill) {
+                var p = want.Split('#', ' '); var mask = (Metamagic)int.Parse(p[1]); var known = Enumerable.Range(0, l.Level + 2).Reverse().Where(x => x <= 10).SelectMany(x => book.GetKnownSpells(x)).FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == p[0]);
+                if (known == null) { Duel.Log($"study: {l.Name} does not know {p[0]} up to level {l.Level + 1}"); continue; }
+                var spell = mask == 0 ? known : book.GetCustomSpells(l.Level).FirstOrDefault(a => a.Blueprint == known.Blueprint && a.MetamagicData != null && a.MetamagicData.MetamagicMask == mask);
+                if (spell == null) {
+                    // The game's own builder: it takes only metamagic feats the character has, and it works out the level.
+                    var made = new MetamagicBuilder(book, known);
+                    foreach (var feat in made.KnownMetamagicFeatures.Where(f => { var c = f.Blueprint.GetComponent<AddMetamagicFeat>(); return c != null && (mask & c.Metamagic) != 0; }).ToList()) made.AddMetamagic(feat);
+                    if (made.ResultSpellLevel != l.Level || made.ResultAbilityData == null) { Duel.Log($"study: {l.Name}: {known.Name} with {mask} is level {made.ResultSpellLevel}, not {l.Level}"); continue; }
+                    spell = made.ResultAbilityData; book.AddCustomSpell(spell);
+                }
+                if (book.Blueprint.Spontaneous) { Duel.Log($"study: {l.Name}: {spell.Name} [{spell.MetamagicData?.MetamagicMask}] is ready on level {l.Level}"); continue; }
+                int n = 0, max = int.Parse(p[2].TrimStart('x')); while (n < max && book.Memorize(spell, null)) n++;
+                Duel.Log($"study: {l.Name}: {spell.Name} [{spell.MetamagicData?.MetamagicMask}] prepared {n} of {max} times");
+            }
+            if (!book.Blueprint.Spontaneous) Duel.Log($"study: {l.Name} level {l.Level}: " + string.Join(", ", book.GetMemorizedSpellSlots(l.Level).Select(s => s.SpellShell == null ? "-" : (s.IsMainSlot ? "" : "+") + s.SpellShell.Blueprint.name)));
+        }
+    }
+
     public static class Gear {
+        // A body of the party by its name or its unit id: new clones all have the same name until each gets its own ("Rename").
+        public static Kingmaker.EntitySystem.Entities.UnitEntityData Named(string who) => Game.Instance.Player.PartyAndPets.FirstOrDefault(u => u.UniqueId == who) ?? Game.Instance.Player.PartyAndPets.FirstOrDefault(u => u.CharacterName == who);
+        // order "bodies": everybody of the party with name, unit id and what he is
+        public static void Bodies() {
+            foreach (var u in Game.Instance.Player.PartyAndPets) Duel.Log($"bodies: {u.UniqueId} {u.CharacterName}, {u.Get<UnitPartPet>()?.Type.ToString() ?? "main character"}, HP {u.HPLeft}/{u.MaxHP}, dead {u.Descriptor.State.IsDead}, clone buffs " + string.Join(" ", u.Buffs.Enumerable.Where(b => b.Blueprint.name.StartsWith("LocustClone0")).Select(b => b.Blueprint.name)));
+        }
         public static void Equip(string file) {
             if (!File.Exists(file)) { Duel.Log("equip: no gear.json"); return; }
-            Put(JsonConvert.DeserializeObject<GearList>(File.ReadAllText(file)));
+            // One list, or an array with one list for each body: { "Name": "Fan Diviner Two" }, { "Name": "Fan Diviner Two Clone 1" } ...
+            var text = File.ReadAllText(file);
+            foreach (var list in text.TrimStart().StartsWith("[") ? JsonConvert.DeserializeObject<List<GearList>>(text) : new List<GearList> { JsonConvert.DeserializeObject<GearList>(text) }) Put(list);
+        }
+        // order "cast <ability id>" or "cast <ability id> <name of a body>": uses an ability or a spell on himself, as a click in the action bar does. Made for Swarm Clone.
+        public static void Cast(string order) {
+            var words = order.Split(new[] { (char)32 }, 3, System.StringSplitOptions.RemoveEmptyEntries); if (words.Length < 2) { Duel.Log("cast: which ability?"); return; }
+            var unit = words.Length > 2 ? Named(words[2]) : Game.Instance.Player.MainCharacter.Value;
+            if (unit == null) { Duel.Log("cast: nobody here is called " + words[2]); return; }
+            var ability = unit.Descriptor.Abilities.RawFacts.SelectMany(a => new[] { a.Data }.Concat(a.Data.GetConversions())).Concat(unit.Spellbooks.SelectMany(b => b.GetAllKnownSpells())).FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == words[1]);
+            if (ability == null) { Duel.Log($"cast: {unit.CharacterName} has no {words[1]}; abilities: " + string.Join(", ", unit.Descriptor.Abilities.RawFacts.Select(a => a.Name + " " + a.Blueprint.AssetGuid))); return; }
+            Game.Instance.IsPaused = false; unit.Commands.Run(Kingmaker.UnitLogic.Commands.UnitUseAbility.CreateCastCommand(ability, new Kingmaker.Utility.TargetWrapper(unit)));
+            Duel.Log($"cast: {unit.CharacterName} uses {ability.Name}, available {ability.IsAvailable}");
         }
         public static void Put(GearList list) {
             // The main character, or one of its pets and clones by name ("Fan Clone 1").
-            var unit = Game.Instance.Player.PartyAndPets.FirstOrDefault(u => u.CharacterName == list.Name);
+            var unit = Named(list.Name);
+            if (unit != null && !string.IsNullOrEmpty(list.Rename)) { unit.Descriptor.CustomName = list.Rename; Duel.Log($"equip: {unit.UniqueId} is called {unit.CharacterName}"); }
             if (unit == null) { Duel.Log($"equip: nobody here is called {list.Name}; the main character is {Game.Instance.Player.MainCharacter.Value?.CharacterName}"); return; }
             if (Game.Instance.Player.IsInCombat) { Duel.Log("equip: not in combat"); return; }
             var body = unit.Body;
             var pack = Game.Instance.Player.Inventory;
             foreach (var want in list.Give) {
                 var thing = ResourcesLibrary.TryGetBlueprint<BlueprintItem>(BlueprintGuid.Parse(want.Key));
-                var has = pack.Where(i => i.Blueprint.AssetGuid.ToString() == want.Key).Sum(i => i.Count);
+                // What companions outside the party wear is in the same inventory and does not count.
+                var has = pack.Where(i => i.Blueprint.AssetGuid.ToString() == want.Key && (i.HoldingSlot == null || Game.Instance.Player.PartyAndPets.Any(u => u.Body.AllSlots.Contains(i.HoldingSlot)))).Sum(i => i.Count);
                 if (thing == null) { Duel.Log($"equip: no item {want.Key}"); continue; }
                 if (has < want.Value) { pack.Add(thing, want.Value - has); Duel.Log($"equip: {thing.Name} {has} -> {want.Value}"); }
                 foreach (var i in pack.Where(i => i.Blueprint == thing && !i.IsIdentified)) i.Identify();
@@ -88,6 +156,8 @@ namespace DuelTest {
             foreach (var u in Game.Instance.Player.PartyAndPets) {
                 foreach (var a in u.ActivatableAbilities.RawFacts.Where(a => !a.IsOn && list.SwitchOn.Contains(a.Blueprint.AssetGuid.ToString()))) { a.IsOn = true; Duel.Log($"equip: {u.CharacterName}, switched {(a.IsOn ? "on" : "NOT on")}: {a.Name}"); }
                 foreach (var a in u.ActivatableAbilities.RawFacts.Where(a => a.IsOn && list.SwitchOff.Contains(a.Blueprint.AssetGuid.ToString()))) { a.IsOn = false; Duel.Log($"equip: {u.CharacterName}, switched {(a.IsOn ? "NOT off" : "off")}: {a.Name}"); } }
+            foreach (var s in list.Study) Study.Do(s);
+            if (list.RestAfter) Main.RestNow();
             Duel.Log("equip: pack " + string.Join(", ", pack.Where(i => i.HoldingSlot == null).Select(i => $"{i.Name} x{i.Count} [{i.Blueprint.AssetGuid}]")));
             var st = unit.Descriptor.Stats;
             Duel.Log($"equip: {unit.CharacterName} HP {st.HitPoints.ModifiedValue}, AC {st.AC.ModifiedValue}, saves {st.SaveFortitude.ModifiedValue}/{st.SaveReflex.ModifiedValue}/{st.SaveWill.ModifiedValue}, STR {st.Strength.ModifiedValue} DEX {st.Dexterity.ModifiedValue} CON {st.Constitution.ModifiedValue} INT {st.Intelligence.ModifiedValue} WIS {st.Wisdom.ModifiedValue} CHA {st.Charisma.ModifiedValue}, UniqueId {unit.UniqueId}, GameId {Game.Instance.Player.GameId}");
@@ -132,6 +202,7 @@ namespace DuelTest {
             var words = order.Split(new[] { (char)32 }, System.StringSplitOptions.RemoveEmptyEntries).Skip(1).ToArray();
             if (words.Length == 0) {
                 Duel.Log($"walk: {unit.CharacterName} is at {At(unit.Position)}, area {Game.Instance.CurrentlyLoadedArea.AreaName}, game mode {Game.Instance.CurrentMode}, moving {unit.View.AgentASP.IsReallyMoving}");
+                foreach (var z in Game.Instance.State.ScriptZones.Where(z => z.IsActive && z.View != null).OrderBy(z => Vector3.Distance(z.View.transform.position, unit.Position)).Take(12)) Duel.Log($"walk: story zone {z.View.name} at {At(z.View.transform.position)}, {Vector3.Distance(z.View.transform.position, unit.Position):F0} m");
                 for (var i = 0; i < exits.Count; i++) Duel.Log($"walk: exit {i + 1} to {exits[i].Get<AreaTransitionPart>().AreaEnterPoint?.name} at {At(exits[i].View.transform.position)}, {Vector3.Distance(exits[i].View.transform.position, unit.Position):F0} m");
                 return;
             }
@@ -153,6 +224,11 @@ namespace DuelTest {
             AreaTransitionGroupCommand.ExecuteTransition(exits[n - 1].Get<AreaTransitionPart>());
         }
 
+        // A loaded save is paused, and the game refuses a rest in a pause: so the pause ends first.
+        public static System.Collections.IEnumerator RestSoon() {
+            Game.Instance.IsPaused = false; for (float t = Time.realtimeSinceStartup; Time.realtimeSinceStartup - t < 1.5f;) yield return "rest - end of the pause";
+            Rest();
+        }
         // "rest": the rest the game itself uses where a story gives one (an inn, for example): the time passes, spells and daily uses come back.
         public static void Rest() {
             var unit = Game.Instance.Player.MainCharacter.Value;

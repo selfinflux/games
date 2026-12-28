@@ -1,5 +1,7 @@
 # Sword Saint 20 / Trickster — the character "Fan Trickster"
 
+**What he lacked was control.** On 2026-12-28 a Trickster built around the [lock of Persuasion 3](duel-rules-and-mechanics.md#the-tricksters-lock) was made: [Fan Ghost](trickster-bloodrager-fan-ghost.md).
+
 The [Trickster Sword Saint](trickster-sword-saint.md) of the duel ranking, built in game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause). The owner asked for the strongest version of him as a ready save, and for real fights instead of calculations.
 
 - **He always acts first and never misses while Trick Fate runs.** Initiative 67, every d20 is a 20 for 36 seconds, three times a day.

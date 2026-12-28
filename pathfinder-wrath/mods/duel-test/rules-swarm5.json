@@ -3,6 +3,73 @@
   "CharacterRules": {
     "5e84697f-b07e-4127-beb5-b0812ef7e351": [
       {
+        "Id": "87c87092-d8c9-d364-3694-2ccaab9dd75e",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "e0f6797b-cb6c-9831-cf85-ba379451ca46",
         "Name": "Swarm Feast has lost its reach: off",
         "Enabled": true,
@@ -76,6 +143,65 @@
         "Action": {
           "Type": 3,
           "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "8ad39740-ed4f-8786-f8c0-e4464dd3519c",
+        "Name": "Bane of Spirit: the enemy takes no physical damage",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "dcd66cb6783e94e4385fc221d75e1f22",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "524132d6b29096b449c0d8bf9a1ebef8",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 1,
+          "AbilityId": "79858b03ea88801449c95ff9ed813333",
           "FallbackAbilityIds": [],
           "HealMode": 0,
           "HealSources": 7,
@@ -267,6 +393,73 @@
                 "Operator": 2,
                 "CountOperator": 4,
                 "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "db14795d-f509-c496-af76-d789b2a8d507",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
                 "Value2": ""
               }
             ]
@@ -589,6 +782,73 @@
         "Uninterruptible": false
       },
       {
+        "Id": "54fdfb36-7d82-c6d7-28a6-818c48d12a38",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "72139d37-21d3-56b6-8c78-9c972ee963ce",
         "Name": "Swarm Feast has lost its reach: off",
         "Enabled": true,
@@ -853,6 +1113,73 @@
                 "Operator": 2,
                 "CountOperator": 4,
                 "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "45fd1553-81c3-2882-625e-bad955981fd0",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
                 "Value2": ""
               }
             ]
@@ -1175,6 +1502,73 @@
         "Uninterruptible": false
       },
       {
+        "Id": "06e1e33e-ed1e-8c11-0cd6-9cbda65e268e",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "65c452dc-0dc5-7bd2-9267-fd840b919dea",
         "Name": "Swarm Feast has lost its reach: off",
         "Enabled": true,
@@ -1455,6 +1849,73 @@
                 "Operator": 2,
                 "CountOperator": 4,
                 "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c48f7c59-8a61-8664-f8b7-152395d2ce1d",
+        "Name": "A clone is dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 17,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "class:Magus",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
                 "Value2": ""
               }
             ]

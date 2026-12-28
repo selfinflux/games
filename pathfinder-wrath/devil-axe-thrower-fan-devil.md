@@ -2,11 +2,11 @@
 
 A Devil who throws two axes, one of them the Throwing Axe of Silence, and who fights on far below 0 HP. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for a Devil who stands up to all kinds of builds.
 
-**Place 8 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He beats Fan Lich and is a little ahead of Fan Angel; the other axe throwers, the Gold Dragon, the Azata and the Swarm beat him.
+**Place 12 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 1.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel and Fan Lich. He loses most against Fan Swarm Five, Fan Bow Dragon, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 
 ## Which save to load
 
-**"Fan Devil READY 3"** (`Manual_226`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Devil READY"** (`Manual_352`): level 20, MR10, rested, all gear on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Devil portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -141,23 +141,28 @@ The mythic spells of the Azata, **Second Breath** among them, come by themselves
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification for the buffs, then Indomitable Life or Living Fortress + Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms), 6 scrolls each of Death Ward and True Seeing |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
 
 All counts are within [one normal playthrough](item-availability.md); [gear-devil.json](mods/duel-test/gear-devil.json) lists them for the order `equip`.
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 8 of 9 with 2.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 12 of 13 with 1.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 to 16 s |
-| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 to 17 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 8 | 0 | 19 to 56 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 to 17 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 21 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 16 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 2 | 0 | 17 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 18 to 19 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 21 to 57 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 to 22 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 8 | 0 | 19 to 56 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 17 to 24 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 0 | 2 | 0 | 21 to 21 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 0 | 2 | 0 | 21 s |
 
 ## Duels in the round arena
 

@@ -2,7 +2,7 @@
 
 The [Gold Dragon Oracle](gold-dragon-wizard.md) of the [duel score sheet](duel-score-sheet.md), built in game on 2026-12-25 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page holds everything about the character: the save, how to play her, the automatic play, the test results, and all numbers, gear, spells and buffs. Why the build is what it is, and her match-ups, are in the [guide](gold-dragon-wizard.md).
 
-- **Place 8 of the duel ranking** with 7.1 ([ranking of all builds](duel-score-sheet.md#ranking-of-all-builds)), first with 8.2 until 2026-12-27. The version [with a bow](gold-dragon-oracle-fan-bow-dragon.md) stands higher.
+- **Retired on 2026-12-27:** in the [ranking from duels in the game](duel-score-sheet.md#ranking-of-all-builds) the version [with a bow](gold-dragon-oracle-fan-bow-dragon.md) stands for this Oracle, place 8 of 13 with 3.7. In the older [calculated ranking](duel-score-sheet.md#calculated-ranking-until-2026-12-27) this one had place 8 with 7.1, first with 8.2 until that day.
 - **[Fan Devil](devil-axe-thrower-fan-devil.md) beats her:** he won all 6 duels in the game.
 - **20 duels against [Fan Lich](undead-sorcerer-fan-lich.md) in the game,** the first place until then: she won 20, he won 0, most of them after 15 seconds ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
 - **She plays by herself.** 19 rules cast everything against monsters, 14 others in a duel, and two buttons put all buffs on.

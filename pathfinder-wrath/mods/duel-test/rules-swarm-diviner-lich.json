@@ -1,0 +1,2430 @@
+{
+  "GlobalRules": [],
+  "CharacterRules": {
+    "2a3c2767-4e18-4f96-a321-456983e13f98": [
+      {
+        "Id": "d7edf04c-8f80-c982-87b9-4ced796e00cb",
+        "Name": "The singer is below 0 HP: lawful weapon in hand",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12cd0990f0895a946916a2ea5067e92e",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "SwitchWeaponSet",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "WeaponSetIndex": 3
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "53e05bf6-b497-b8d0-2c32-f3d04fe890de",
+        "Name": "The singer is below 0 HP: shoot",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12cd0990f0895a946916a2ea5067e92e",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "AttackTarget"
+        },
+        "Target": {
+          "Type": "EnemyNearest",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "22b3dee8-f1a9-bf56-b7c5-c73df9dda8ae",
+        "Name": "Back to the first weapon",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12cd0990f0895a946916a2ea5067e92e",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HpFlat",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "20",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "12cd0990f0895a946916a2ea5067e92e",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "SwitchWeaponSet",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "WeaponSetIndex": 0
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "2ec21d9c-caf9-4477-fc53-08400023963c",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "aafefc57-2f17-2ea4-17bd-9ad0f9550138",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "4b21d103-316e-f813-8f83-b92a2948ed0c",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "5fe49832-6dfe-f60c-2385-ec84ad9190bd",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "59bc169f-e24b-4120-a07e-93a16df196e7": [
+      {
+        "Id": "9d43f98b-5059-70fc-77ba-a864c3a6f1ae",
+        "Name": "Main body dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              },
+              {
+                "Subject": 5,
+                "Property": 14,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "9b111e65-7b76-0f80-aedb-27bfdde15dc6",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "dd538776-7416-2647-aa8c-0fea976d3b63",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "8ee3d921-0c04-5fbe-778b-954de0005c3b",
+        "Name": "Swift: Meteor Swarm + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a6ca4504-37b4-c19b-e4ab-0945b77acfbb",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "056a0987-a37c-eafb-6513-d653bb4f9a25",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "7bd99e91-d353-4c9f-b741-11446528fdda": [
+      {
+        "Id": "d3bf2794-5ef5-4c98-993d-dde2b57a0b79",
+        "Name": "Main body dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              },
+              {
+                "Subject": 5,
+                "Property": 14,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "ab1388e2-1262-bc60-8833-1a4e720dd66f",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "77a42af6-4c1e-9bca-c577-fbfd1ad55719",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "5ec2ca5e-e8b0-589d-df44-bcacfce74399",
+        "Name": "Swift: Meteor Swarm + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "fc41c2b9-bd5d-623e-b614-a327e6cf90ca",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f692ad8d-0840-efa2-2f11-1bda646d2a6c",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "af699aa5-d13c-4ee0-be70-1a926a08f61e": [
+      {
+        "Id": "214c05b8-c772-f7f9-5f57-a9c3592f90f5",
+        "Name": "Main body dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              },
+              {
+                "Subject": 5,
+                "Property": 14,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a6369370-857b-4ca9-d292-b655e33bfbb8",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "dc54e318-fb90-ba59-f2b7-fd724727be3c",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "27c84703-d0d5-63c3-a45f-a09df6e7c305",
+        "Name": "Swift: Meteor Swarm + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "e01115f7-bc41-f9d2-2bd7-01dc230a2143",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "0309575d-9761-45a9-4208-624bb0c3b2cf",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "34b3d732-2bd5-44a4-93aa-cd8510e57b40": [
+      {
+        "Id": "5ca80a84-6d8e-23af-b9ed-6eb77cc83c21",
+        "Name": "Main body dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              },
+              {
+                "Subject": 5,
+                "Property": 14,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "94daa128-7773-59d8-54d1-536c963d0688",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "fbf3a5bc-b888-fe50-1139-a592c74a8c76",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f15c5842-bb62-489c-de36-55e5aef41d02",
+        "Name": "Swift: Meteor Swarm + Greater Quicken Rod",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1c2741c0-66e5-2f7c-fb54-ba35792f625e",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "d79f0400-2faa-3780-e81e-32ae45325470",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ],
+    "1fd13281-83ba-4fd3-8a3f-13a192963c76": [
+      {
+        "Id": "aa67fc07-60a4-7bf8-7617-b11ce08c74f6",
+        "Name": "Main body dead: Scroll of Resurrection",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 1,
+                "Property": 0,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "0",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 26,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": 1,
+                "Property": 37,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "80a1a388ee938aa4e90d427ce9a7a3e9",
+                "Value2": ""
+              },
+              {
+                "Subject": 5,
+                "Property": 14,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "false",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "80a1a388ee938aa4e90d427ce9a7a3e9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 2,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 25,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "2272d708-aaff-f5ec-d052-e3bae994d1e8",
+        "Name": "Swarm Feast on",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "9ceda15737ea8654e853f8d1c52f1043",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 3,
+          "AbilityId": "4cc8d4a75002f6a45992493f245444a9",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 0,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "e48e45f5-63f2-7875-fd2d-5c1423684bae",
+        "Name": "Free spell of the mask: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "a6759748-925b-5d93-7004-635098f4da97",
+        "Name": "Standard: Meteor Swarm",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "5e36df08c71748f7936bce310181fb71@L9#256",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "69e9dc87-1c72-999f-d1d2-f4f5c76d9e37",
+        "Name": "Level 9 used up: Dispel Magic, Greater",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "f0f761b808dc4b149b08eaf44b99f633@L6>V6d490c80598f1d34bb277735b52d52c1",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      }
+    ]
+  },
+  "TacticsEnabled": {
+    "2a3c2767-4e18-4f96-a321-456983e13f98": true,
+    "59bc169f-e24b-4120-a07e-93a16df196e7": true,
+    "7bd99e91-d353-4c9f-b741-11446528fdda": true,
+    "af699aa5-d13c-4ee0-be70-1a926a08f61e": true,
+    "34b3d732-2bd5-44a4-93aa-cd8510e57b40": true,
+    "1fd13281-83ba-4fd3-8a3f-13a192963c76": true
+  },
+  "ShowPortraitToggles": true,
+  "TickIntervalSeconds": 0.5,
+  "OutOfCombatTickIntervalSeconds": 2,
+  "DebugLogging": false,
+  "RecentBuffGuids": []
+}

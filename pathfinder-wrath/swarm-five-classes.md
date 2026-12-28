@@ -1,10 +1,10 @@
-# The strongest Swarm: five classes and six quarterstaffs (Fan Swarm Five)
+# The strongest weapon Swarm: five classes and six quarterstaffs (Fan Swarm Five)
 
-**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready save: `Manual_244_Fan_Swarm_Five_READY_11`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
+**Status: built in the game on 2026-12-27** (level 20, Mythic Rank 10, Swarm size 15, 5 clones, unfair). Ready saves: `Manual_244_Fan_Swarm_Five_READY_11` and, with the [plate suit](#the-plate-suit-against-casters), `Manual_281_Fan_Swarm_Five_READY_1`. Asked by the owner: work out the strongest build on the Swarm-that-Walks path again, with every mix of classes, mythic picks, items, weapons and spells, then build it.
 
 **Monk (Sohei) 3 / Fighter (Mutation Warrior) 4 / Magus (Sword Saint) 9 / Paladin 2 / Inquisitor 2.**
 
-**Place 1 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 10.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. He won every one of them, and 15 of 15 before the full buffs.
+**Place 3 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 8.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Swarm Caster and Fan Ghost.
 
 ## Why a mix, and not 20 levels of one class
 
@@ -80,7 +80,7 @@ The first 20 points of the main body's saves are the **Mask of Nothing**.
 
 ### Mythic Rank 9: no Magic Nullification
 
-Decided on 2026-12-27 after [the test in the game](swarm-sword-saint.md#magic-nullification-tested-in-the-game): spells under the Grandmaster's Rod go straight through Magic Nullification, and both the Lich and the Angel keep that rod on for their main spells. It also removes his own spell buffs. It stays off in every duel, so the pick is wasted.
+Decided on 2026-12-27 after [the test in the game](swarm-sword-saint.md#magic-nullification-tested-in-the-game): spells under the Grandmaster's Rod go straight through Magic Nullification, and both the Lich and the Angel keep that rod on for their main spells. It also removes his own spell buffs. It stays off in every duel, so the pick is wasted. Against the six casters of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) it was switched on in 6 test duels on 2026-12-28 and changed nothing: he lost 6 of 6 with it (106 seconds on average) and 6 of 6 without it (97 seconds).
 
 **Always a Chance** (a 1 on the attack roll is no automatic miss) is the best of the other mythic abilities for him: his touch attacks miss on a 1 only. Calculated, 1500 runs a pair:
 
@@ -88,9 +88,15 @@ Decided on 2026-12-27 after [the test in the game](swarm-sword-saint.md#magic-nu
 |---|---:|---:|
 | Undead Sorcerer / Lich | 84% | 88% |
 | Divination Wizard / Lich | 91% | 93% |
-| Angel | 76% | 75% (no change) |
+| Angel | 38% | no change |
+
+The Angel's number was corrected on 2026-12-28 (76% before: the calculator had dressed her in a robe she does not own). In the game he won every duel against her.
+
+**Looked at again on 2026-12-28: he is not rebuilt for it.** The pick is made at Mythic Rank 9, so it needs a new character: 20 levels, ten mythic ranks, five clones and all their gear, for at most 4 points in 100 against one opponent whom he beats anyway.
 
 Even against a caster with four spells a round, the calculated Demon Oracle, it changes nothing: she carries both Grandmaster's Rods as well, 9 charges ([one of the two has 6](item-availability.md#unique-and-rare-items)). She is ahead in 40% of the runs without Magic Nullification and in 37% with it.
+
+**The one opponent where it helps is [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) (2026-12-28).** Six casters have only 9 charges of the Grandmaster's Rod between them. With Magic Nullification on from the start the duels lasted 80 to 159 seconds instead of 72 to 151 seconds, and at the end most of the winner's bodies were dead or in their Last Stand, instead of 5 of 6 on their feet. He still lost all 8: Horrid Wilting [passes when its caster places it on himself](duel-rules-and-mechanics.md#untested-interactions). His rules for this case are [rules-swarm5-null.json](mods/duel-test/rules-swarm5-null.json).
 
 **The calculated Demon Oracle against him.** She was never built. Her Stormbolts and Abyssal Storm are bursts of 30 and 40 feet **around herself**, and his bodies stand about 48 feet away, so she has to walk to each new target (calculated with 1.2 seconds; an earlier calculation left the walk out and gave her 79%). A Stormbolts under the rod deals 360, and a Swarm takes 1.5 times the damage of an area: 540 against bodies of 455 HP.
 
@@ -146,6 +152,19 @@ Everything comes from [the copies one normal playthrough gives](item-availabilit
 - **Mask of Nothing** (head, player character only, cursed): 20 insight to all saves and a 50% miss chance that True Seeing does not remove. It lies in Areshkagal's dungeon, or the Storyteller gives it. **Mask of the Most Worthy** (Storyteller) gives the same 20 to anybody.
 - Where the staffs lie: Fiery Spell Weaver, the Assassins' Guild quest of Greybor; Phantasmal Guide, Krebus the slave trader in Act 4; Elder Greater Shock, a scroll vendor in Act 5; Elder Caustic Necrotic, a crusade project; Anarchic Construct Bane, a crusade event; Spirit Thrasher, the Storyteller in Act 4.
 
+### The plate suit against casters
+
+Made on 2026-12-27 for the duel against [Fan Diviner](swarm-diviner.md), who had won 8 of the first 10. Only the main body changes; the clones keep their gear. The rules file is [`rules-swarm5-heal.json`](mods/duel-test/rules-swarm5-heal.json).
+
+| Slot | Before | Plate suit |
+|---|---|---|
+| Armor | Robe of Transmutation | **Living Fortress** |
+| Neck | Wind Breath | Amulet of Natural Armor +7 |
+| Shoulders | Cloak of Resistance +7 | Cape of Morta |
+| Ring | Ring of Protection +6 | Ring of Revered Champion |
+
+**A new rule for the clones:** while the main body is below 75% HP, they read a Scroll of Heal, Mass. With both changes he won 4 of 4 against Fan Diviner. [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md), who took the place of Fan Diviner on 2026-12-28, beats him in it all the same (6 of 6); against weapons the robe is the tested choice.
+
 ## Buffs and switches
 
 **Added on 2026-12-27 for the [full buff set](duel-buffs.md),** all from scrolls and potions in the pack, read by the same two buttons. Important Buffs: Fiery Body, Foresight, Freedom of Movement, Echolocation, Blessing of Luck and Resolve, a Potion of Barkskin. Normal Buffs: Prayer. The numbers with these buffs are in [the table](duel-buffs.md#what-it-brought).
@@ -169,25 +188,29 @@ Two buttons of [Buff It 2 The Limit](mod-setup.md): first Important Buffs, then 
 1. Important Buffs, wait until it is done, then Normal Buffs.
 2. Spread the bodies in a half circle, about 48 feet (14.5 m) from the enemy, **the main body at one end,** one clone in front at 36 feet (11 m): characters see 38 feet far, and somebody has to open the fight. Never let them stand together: Feast of Blood hits everything within 20 feet. A main body in front, 10 m away, was the first to die.
 3. Every body attacks the same enemy from where it stands. In the first second of a round use Arcane Accuracy (swift action, automatic with a right-click or by the rules).
-4. **The fight is lost when the main body dies** ([rule](duel-rules-and-mechanics.md#duel-rules)), clones or not. A clone then reads a **Scroll of Resurrection:** a standard action, at any distance; he is back with full HP but without buffs, then 6 seconds in which nobody can target him. **He stands up beside the clone who read it** (2 m away, seen 3 times), wherever he died, so the next area spell can hit both. The game waits 12 seconds in combat, and the scroll has to work no later than 3 seconds after the **last** enemy is down. Keep 20 scrolls in the pack, and no Razmir's Mask on the main body.
+4. **The fight is lost when the main body dies** ([rule](duel-rules-and-mechanics.md#duel-rules)), clones or not. A clone then reads a **Scroll of Resurrection:** a standard action, at any distance; he is back with full HP but without buffs, then 6 seconds in which nobody can target him. **He stands up beside the clone who read it** (2 m away, seen 3 times), wherever he died, so the next area spell can hit both. The game waits 12 seconds in combat, and the scroll has to work no later than 3 seconds after the **last** enemy is down. Keep 20 scrolls in the pack, and no Razmir's Mask on the main body. **Since 2026-12-28 the clones raise each other too:** a dead clone comes back the same way, and a rule for it is in the file. Do it at once, because a clone that was killed by a very hard hit [leaves the game after 2.5 seconds](duel-rules-and-mechanics.md#dismemberment).
 5. **After a return from death switch Swarm Feast off and on again.** The switch still looks on and the damage aura works, but the 45 feet of extra reach and the touch attacks (`SwarmFeastExtraBuff`) are gone until it is switched on anew. Without that he walks up to the enemy with an ordinary staff (seen on 2026-12-27).
 6. **One clone keeps its action** while a body is nearly dead. When all clones attack in the same moment, nobody can read the scroll for the next 6 seconds; one duel against the Angel was lost that way.
-7. Automatic rules do all of this: [`mods/wrath-tactics-fan-swarm-five.json`](mods/wrath-tactics-fan-swarm-five.json), already installed for this character (the duels use the same rules, [`rules-swarm5.json`](mods/duel-test/rules-swarm5.json)). In this order: a clone reads the scroll if another body has 0% HP or less; Swarm Feast off and on if its reach is gone; Arcane Accuracy; a full attack on the nearest enemy. Clone 4 attacks only while no body is at 25% HP or less. ("Is dead" of Wrath Tactics does not work on Unfair, and the mod reads a scroll without the usual casting time.)
+7. Automatic rules do all of this: [`mods/wrath-tactics-fan-swarm-five.json`](mods/wrath-tactics-fan-swarm-five.json), already installed for this character (the duels use the same rules, [`rules-swarm5.json`](mods/duel-test/rules-swarm5.json)). In this order: a clone reads the scroll if the main body has 0% HP or less; any body reads it for a dead clone; Swarm Feast off and on if its reach is gone; the ring Bane of Spirit (force damage) for the main body while an Aeon's Edict stops physical damage; Arcane Accuracy; a full attack on the nearest enemy. Clone 4 attacks only while no body is at 25% HP or less. ("Is dead" of Wrath Tactics does not work on Unfair, and the mod reads a scroll without the usual casting time.)
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 1 of 9 with 10.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 3 of 13 with 8.3 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 32 to 34 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 32 to 32 s |
-| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 19 to 21 s |
-| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 35 to 35 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 1 | 0 | 0 | 17 s, before the full buffs, not repeated |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 17 to 17 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 16 to 16 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 16 to 17 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 6 | 0 | 72 to 151 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 4 | 0 | 138 to 164 s |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 34 to 35 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 17 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 16 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 35 to 36 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 31 to 32 s |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 17 to 18 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 19 to 23 s |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 16 to 17 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 16 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 16 s |
 
 ## Tested in the game
 
@@ -226,7 +249,7 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 |---|---:|---:|---:|
 | Undead Sorcerer / Lich | 0% | **83%** | 58% |
 | Divination Wizard / Lich | 7% | **89%** | 46% |
-| Angel | 9% | **72%** | 18% |
+| Angel | 0% | **38%** (won 2 of 2 in the game) | 10% |
 | Gold Dragon Oracle (breath) | 12% | **100%** | |
 | Divination Wizard Swarm (with clasps) | | **75%** | |
 | Aeon, Azata, Trickster | 100% | **100%** | |

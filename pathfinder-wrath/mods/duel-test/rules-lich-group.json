@@ -3,7 +3,7 @@
   "CharacterRules": {
     "2738": [
       {
-        "Id": "449117f8-43dd-95c0-7d36-2be1188a5c2d",
+        "Id": "49418dd0-a552-9ff3-45c2-af7c459cc31b",
         "Name": "Pet: attack, the main character first",
         "Enabled": true,
         "CooldownRounds": 1,
@@ -296,6 +296,50 @@
                 "CountOperator": 4,
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "3"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
               }
             ]
           }
@@ -330,6 +374,50 @@
         "CooldownRounds": 0,
         "OncePerCombat": false,
         "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
           {
             "Conditions": [
               {
@@ -430,6 +518,50 @@
                 "CountOperator": 4,
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
               }
             ]
           }
@@ -464,6 +596,50 @@
         "CooldownRounds": 0,
         "OncePerCombat": false,
         "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
           {
             "Conditions": [
               {
@@ -564,6 +740,50 @@
                 "CountOperator": 4,
                 "Value": "f419534f15255be49a4f0117bc727cad",
                 "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
               }
             ]
           }
@@ -592,8 +812,8 @@
         "Uninterruptible": false
       },
       {
-        "Id": "c738c23a-fccb-84d2-cabf-fa2c2d1a0ed2",
-        "Name": "Feast slots used up: Negative Eruption",
+        "Id": "a1ca28d6-3634-b304-36fc-d3f29d8aeb2b",
+        "Name": "Feasts used up, free: Absolute Death at the main body",
         "Enabled": true,
         "CooldownRounds": 0,
         "OncePerCombat": false,
@@ -602,11 +822,277 @@
             "Conditions": [
               {
                 "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "7d721be6d74f07f4d952ee8d6f8f44a0@L10",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "77d22b4b-d224-10cd-6767-fe8c8f44dde1",
+        "Name": "Feasts used up, standard: Absolute Death at the main body",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "10",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "7d721be6d74f07f4d952ee8d6f8f44a0@L10",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f7ed00c1-1630-d0d2-d593-47909c70cba9",
+        "Name": "Feasts used up, free: Tsunami",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
                 "Property": 4,
                 "Operator": 4,
                 "CountOperator": 4,
                 "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
                 "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
               },
               {
                 "Subject": 0,
@@ -645,7 +1131,7 @@
         ],
         "Action": {
           "Type": 0,
-          "AbilityId": "5c377ad96e3fc4f4d9b74eba9d38f4f8@L9",
+          "AbilityId": "d8144161e352ca846a73cf90e85bf9ac@L9#512",
           "FallbackAbilityIds": [],
           "HealMode": 0,
           "HealSources": 7,
@@ -659,7 +1145,1063 @@
           "MoveWithin": 0
         },
         "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "7ae3a283-a665-18fb-55ac-d2bf357352b5",
+        "Name": "Feasts used up, swift or standard: Tsunami",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
           "Type": 0,
+          "AbilityId": "d8144161e352ca846a73cf90e85bf9ac@L9#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f6f04d19-91e0-73c3-8b73-d8e41a6a422f",
+        "Name": "Feasts used up, free: Explosive Runes 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L4#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "c350f20f-5107-bbe6-5fba-915d10a42e5b",
+        "Name": "Feasts used up, free: Explosive Runes 3",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L3#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f8d63eee-0f99-3564-8f87-e1cfe131e4d7",
+        "Name": "Feasts used up, swift or standard: Explosive Runes 4",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L4#513",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "0fa3d759-15e1-1fc9-6c9d-1278f67b9ac5",
+        "Name": "Feasts used up, swift or standard: Explosive Runes 3",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "ff652882623d43f184eb6abef741e20e@L3#512",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 4,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 21,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "18754e2d-7c06-3326-0b7e-c45f1b909238",
+        "Name": "Feasts used up: up to 20 m for the runes",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 1,
+                "CountOperator": 4,
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 9,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 3
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "3128076c-d580-4dbc-7608-b154994d9fc1",
+        "Name": "Runes used up: Chain Lightning at a main body without a mask",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 4,
+                "CountOperator": 4,
+                "Value": "6",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 0,
+          "AbilityId": "645558d63604747428d55f0dd3a4cb58@L6",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 1,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": 3,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "9a56c3af-d2a5-4a57-4dda-6804f585ce26",
+        "Name": "No spells left: attack with the weapon",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 2,
+                "CountOperator": 4,
+                "Value": "ffc8281f41784aff93465d796a95a99e",
+                "Value2": ""
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "4",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "3",
+                "Value2": "1"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "9",
+                "Value2": "3"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "7",
+                "Value2": "2"
+              },
+              {
+                "Subject": 0,
+                "Property": 4,
+                "Operator": 0,
+                "CountOperator": 4,
+                "Value": "8",
+                "Value2": "1"
+              },
+              {
+                "Subject": 21,
+                "Property": 18,
+                "Operator": 5,
+                "CountOperator": 4,
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": 21,
+                "Property": 2,
+                "Operator": 3,
+                "CountOperator": 4,
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": 4,
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "HealMode": 0,
+          "HealSources": 7,
+          "HealEnergy": 0,
+          "Sources": 7,
+          "SplashMode": 0,
+          "ToggleMode": 0,
+          "MetamagicRod": null,
+          "Reservoir": 0,
+          "WeaponSetIndex": 0,
+          "MoveWithin": 0
+        },
+        "Target": {
+          "Type": 17,
           "Filter": ""
         },
         "PresetId": null,

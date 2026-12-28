@@ -19,6 +19,7 @@ using Kingmaker.Controllers;
 using Kingmaker.Controllers.Combat;
 using Kingmaker.EntitySystem;
 using Kingmaker.EntitySystem.Entities;
+using Kingmaker.EntitySystem.Stats;
 using Kingmaker.EntitySystem.Persistence;
 using Kingmaker.EntitySystem.Persistence.JsonUtility;
 using Kingmaker.Controllers.Units;
@@ -57,10 +58,21 @@ namespace DuelTest {
         public bool? Pets;                  // do the pets and clones of this side take part? Empty: as BringPets says
         public string Ready, LastCast;      // for the order "prepare": the save without buffs to start from, and an ability to cast after the two buff buttons (its id), such as Incorporeal Form
         public bool Twice;                  // for the order "prepare": press both buff buttons again at the end. Buff It 2 skips what is there and casts what failed
+        public int MoreTries;               // for the order "prepare": press Important Buffs so many more times before the second group. A scroll of level 9 fails in more than half of the tries
+        public bool NoBuffs;                // for the order "prepare": no buff button, only First, Wear, LastCast and Cast. For a caster with Magic Nullification, which dispels his own buffs again every round
+        public List<string> First = new List<string>(); // for the order "prepare": switches (their ids) that go on before the buffs, in every body that has them. Magic Nullification dispels the buffs of its wearer when it goes on and again every round, also those he casts on himself. TestFacts are lent before
         public List<string> Wear = new List<string>();      // for the order "prepare": pieces of the pack to put on after the buffs, such as a heavy armor his own spells would fail in
         public List<string> Cast = new List<string>();      // for the order "prepare": abilities, known spells and switches (their ids) to use on himself at the very end, one after the other, such as Sword of Heaven, a spell of 1 round a level and a song
         public int Hand = -1;              // for the order "prepare": the weapon set (0 to 3) to take in hand before the buffs; -1 leaves the one of the save
         public bool HalfCircle;             // a Swarm: the bodies stand in a half circle around the enemy, out of each other's way
+        public float Step = 36;             // degrees between two neighbors of a Swarm: 36 is the half circle, 60 the whole circle around the enemy (then no area of 30 feet that is aimed at a body reaches the next one)
+        public bool Gather;                 // his strongest weapon is a burst of 30 feet around himself (the Dazzling Display of a Trickster): at the start the duel steps him to where it reaches their main body and as many others as possible
+        public List<string> Put = new List<string>();       // "slot:item id", worn in these fights only and never saved, such as an amulet or a weapon for one opponent: neck, head, eyes, armor, shirt, cloak, wrists, gloves, belt, feet, ring1, ring2, main, off. Without an id the slot is emptied. Keep to what one playthrough gives
+        public List<string> TestFacts = new List<string>(); // only to see how a rule of the game works: features (their ids) the main character has in these fights and nowhere else. Such a fight never counts for a ranking
+        public List<string> TestOff = new List<string>();   // switches (their ids) that are off in such a test fight
+        public List<string> Versions = new List<string>();  // "<spell id>#<metamagic mask>@<level>": metamagic versions of known spells to make ready in the book before the fight, as a player does on the spellbook page. Only with feats the character has
+        public string TestAlignment;        // only to see how a rule of the game works: all bodies of this side have this alignment in these fights, such as TrueNeutral. In memory, never saved; such a fight never counts for a ranking
+        public List<string> TestSlots = new List<string>(); // "<spell id>#<metamagic mask>@<slot level> x<number>": what every body of a caster has prepared in such a test fight, instead of what is in the slots of that level. Then TestFacts are for every body too
     }
 
     // The same fight with other rules for A, B or both. RulesA and RulesB are rules files in this mod's folder, used in memory only. Builds and gear are never changed.
@@ -148,15 +160,25 @@ namespace DuelTest {
             Duel.Log($"order.txt: {order}, status {status}");
             if (order == "stop") { Stop("stopped by order.txt"); return; }
             if (order == "reload") { Stop("reloaded by order.txt"); AccessTools.Method(typeof(UnityModManager.ModEntry), "Reload").Invoke(Entry, null); return; }
+            if (order == "newgame") { NewGame(); return; }
+            if (order == "create" || order == "portraits") {
+                if (job != null || Game.Instance?.CurrentlyLoadedArea != null || Kingmaker.UI.MVVM.RootUIContext.Instance?.MainMenuVM == null) { Duel.Log(order + ": only from the main menu"); return; }
+                Application.runInBackground = true; job = order == "create" ? Build.Create() : Build.Pictures(); return;
+            }
             if (order.StartsWith("open ")) { OpenFromMenu(order.Substring(5).Trim()); return; }
             if (job != null || Game.Instance?.CurrentlyLoadedArea == null) { Duel.Log("not started: " + (job != null ? "a series is running" : "no save is loaded")); return; }
             Application.runInBackground = true;
             if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
-            if (order == "rest") { Walk.Rest(); return; }
+            if (order == "accept") { var group = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.GroupChangerContextVM?.GroupChangerVM?.Value; Duel.Log("accept: " + (group == null ? "no group window is open" : "group window, possible " + group.AcceptEnabled.Value)); group?.Go(); return; }
+            if (order == "menu") { Duel.Log("menu: back to the main menu, nothing is saved"); Game.Instance.ResetToMainMenu(); return; }
+            if (order == "rest") { job = Walk.RestSoon(); return; }
             if (order == "sheet") { Sheet.Write(Game.Instance.Player.MainCharacter.Value); return; }
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }
             if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
+            if (order == "bodies") { Gear.Bodies(); return; }
+            if (order.StartsWith("cast ")) { Application.runInBackground = true; Gear.Cast(order); return; }
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
+            if (order.StartsWith("build")) { job = Build.Levels(int.TryParse(order.Substring(5), out var to) ? to : 99); return; }
             if (order == "ready") job = Duel.Ready(); else if (order == "regear") job = Duel.AiOff(ReadConfig(), true); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
         }
@@ -172,6 +194,15 @@ namespace DuelTest {
                 if (string.Equals(Path.GetFileNameWithoutExtension(x.FolderName), name, StringComparison.OrdinalIgnoreCase)) { Duel.Log("open: " + x.Name); menu.EnterLoadGame(x); return; }
             Duel.Log("open: save not found: " + name);
         }
+
+        // "newgame": the button New game of the main menu, for a screen where another window lies on top of it
+        static void NewGame() {
+            var menu = Kingmaker.UI.MVVM.RootUIContext.Instance?.MainMenuVM;
+            if (job != null || Game.Instance?.CurrentlyLoadedArea != null || menu == null) { Duel.Log("newgame: only from the main menu"); return; }
+            menu.ShowNewGameSetup(); Duel.Log("newgame: page opened");
+        }
+
+        public static void RestNow() { if (job == null) job = Walk.RestSoon(); else Walk.Rest(); }
 
         static void OnUpdate(UnityModManager.ModEntry e, float dt) {
             LookForOrder();
@@ -205,24 +236,27 @@ namespace DuelTest {
         const float RaiseWithin = 12f, AfterCombat = 3f;
         static bool Several(List<UnitEntityData> team) => team.Count(u => !Animal(u)) > 1;
         static bool Fallen(List<UnitEntityData> team, UnitEntityData main) => Down(team) || Several(team) && (main.Descriptor.State.IsDead || !main.IsInGame);
-        // Against several bodies everybody has one target at a time: the main body, whose death decides the duel. In its Last Stand it cannot die: with 1 HP left the
-        // nearest other body is the target. A heal counts beyond the Last Stand, so with more than 1 HP it is the target again at once, and for the last 6 seconds (one full attack) in any case:
+        // Against several bodies everybody has one target at a time: the main body, whose death decides the duel. In its Last Stand it cannot die: with 100 HP or less left the
+        // nearest other body is the target. A bigger heal counts beyond the Last Stand, so then it is the target again at once, and for the last 2 seconds in any case:
         // the next hit after the Last Stand kills. The same while nobody can aim at it. Without this the rules, which were written for one enemy, look for any body that fits: Fan Bow Dragon walked from one far body to the next
         // and never came to her breath or her bow (seen on 2026-12-27).
         public static UnitEntityData Focus(UnitEntityData owner) {
             if (!Active || owner == null || !IsDuelist(owner)) return null;
             bool mine = Guests.Contains(owner); var foes = mine ? HostTeam : Guests; var main = mine ? Host : Guest;
-            if (main == null || !Several(foes)) return null;
+            if (main == null || foes.Count < 2) return null;
             bool Open(UnitEntityData u) => u.IsInGame && !u.Descriptor.State.IsDead && !u.Descriptor.State.Features.IsUntargetable;
             bool Guarded(UnitEntityData u) => u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect");
-            // Last Stand of the main body with nothing to gain: 1 HP left and more than one round to go
-            bool Wait(UnitEntityData u) => u.HPLeft <= 1 && u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect" && x.TimeLeft.TotalSeconds > 6);
+            // One character with a pet: the character, on both sides (owner's wish of 2026-12-28). The pet in front of him cost Fan Ghost the first 5 seconds of four duels.
+            if (!Several(foes)) return Open(main) ? main : null;
+            // Last Stand of the main body with nothing to gain: one more hit takes what is left, and there are more than 2 seconds to go. Not 1 HP: the Diviner's bodies get 20 HP back every round,
+            // and with 21 HP the main body was the target again although it could not die (seen on 2026-12-28)
+            bool Wait(UnitEntityData u) => u.HPLeft <= 100 && u.Buffs.RawFacts.Any(x => x.Blueprint.name == "LastStandBuffEffect" && x.TimeLeft.TotalSeconds > 2);
             var open = foes.Where(Open).OrderBy(u => u.DistanceTo(owner)).ToList();
             return open.Contains(main) && !(Wait(main) && open.Any(u => u != main && !Animal(u) && !Guarded(u))) ? main : open.FirstOrDefault(u => !Animal(u) && !Guarded(u)) ?? open.FirstOrDefault(u => !Animal(u)) ?? open.FirstOrDefault();
         }
         public static void End() {
             if (recorder != null) { EventBus.Unsubscribe(recorder); recorder = null; }
-            Turns.Finish(); Active = Calm = false; Guests.Clear(); HostTeam.Clear(); Ruled.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
+            Gather.Clear(); Turns.Finish(); Active = Calm = false; Guests.Clear(); HostTeam.Clear(); Ruled.Clear(); Host = Guest = null; WrathTacticsBridge.Owner = null;
         }
 
         public static SaveInfo FindSave(string name) {
@@ -272,8 +306,12 @@ namespace DuelTest {
                 Log($"--- prepare {side.Name} from {side.Ready}");
                 foreach (var x in Load(FindSave(side.Ready), side.UnitId)) yield return "preparing " + side.Name + " - loading";
                 var me = Game.Instance.Player.MainCharacter.Value;
+                foreach (var u in Game.Instance.Player.Party.Where(x => !x.IsPet || side.First.Count > 0 && !Animal(x)).Distinct().ToList()) {
+                    foreach (var id in side.TestFacts) { var fact = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Facts.BlueprintUnitFact>(BlueprintGuid.Parse(id)); if (fact == null) Log("test feature not found: " + id); else if (!u.Descriptor.HasFact(fact)) { u.AddFact(fact); Log($"TEST ONLY, in this save: {u.CharacterName} has {fact.name}"); } }
+                    foreach (var id in side.First) { var toggle = u.ActivatableAbilities.RawFacts.FirstOrDefault(x => x.Blueprint.AssetGuid.ToString() == id); if (toggle == null) { Log(u.CharacterName + " has no switch " + id); continue; } toggle.IsOn = true; if (!toggle.IsStarted) toggle.TryStart(); Log("before the buffs: " + u.CharacterName + ", " + toggle.Name); }
+                }
                 SwitchOff(me); if (side.Hand >= 0) { me.Body.CurrentHandEquipmentSetIndex = side.Hand; Log("in hand: " + me.Body.PrimaryHand.MaybeItem?.Name); }
-                var steps = new List<(string, float)> { ("wait", 2f), ("Important", 19f), ("Long", 12f) }; if (side.Twice) steps.AddRange(new[] { ("Important", 8f), ("Long", 8f) }); steps.Add(("last", 4f));
+                var steps = new List<(string, float)> { ("wait", 2f), ("Important", 19f) }; for (int i = 0; i < side.MoreTries; i++) steps.Add(("Important", 7f)); steps.Add(("Long", 12f)); if (side.Twice) steps.AddRange(new[] { ("Important", 8f), ("Long", 8f) }); if (side.NoBuffs) steps = steps.Take(1).ToList(); steps.Add(("last", 4f));
                 foreach (var (what, seconds) in steps) {
                     if (what == "last") {
                         var ability = side.LastCast == null ? null : me.Descriptor.Abilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == side.LastCast);
@@ -284,7 +322,10 @@ namespace DuelTest {
                 }
                 if (side.Wear.Count > 0) Gear.Put(new GearList { Name = me.CharacterName, WeaponSet = me.Body.CurrentHandEquipmentSetIndex, Wear = side.Wear });
                 foreach (var id in side.Cast) {
-                    var ability = me.Descriptor.Abilities.RawFacts.SelectMany(a => new[] { a.Data }.Concat(a.Data.GetConversions())).Concat(me.Descriptor.Spellbooks.Where(b => b.Blueprint.Spontaneous).SelectMany(b => b.GetAllKnownSpells())).FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == id); var toggle = me.ActivatableAbilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == id);
+                    // "id", or "id@L7#72" for the version of a spell with these metamagic feats, written as in the rules
+                    var spec = id.Split((char)64, (char)35); int mask = spec.Length > 2 ? int.Parse(spec[2]) : 0;
+                    var ability = me.Descriptor.Abilities.RawFacts.SelectMany(a => new[] { a.Data }.Concat(a.Data.GetConversions())).Concat(me.Descriptor.Spellbooks.Where(b => b.Blueprint.Spontaneous).SelectMany(b => b.GetAllKnownSpells().Concat(Enumerable.Range(1, 10).SelectMany(l => b.GetCustomSpells(l)))))
+                        .FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == spec[0] && (mask == 0 || a.MetamagicData != null && (int)a.MetamagicData.MetamagicMask == mask)); var toggle = me.ActivatableAbilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == spec[0]);
                     if (ability == null && toggle == null) { Log("ability not found: " + id); continue; }
                     if (ability != null) me.Commands.Run(UnitUseAbility.CreateCastCommand(ability, new Kingmaker.Utility.TargetWrapper(me))); else { toggle.IsOn = true; if (!toggle.IsStarted) toggle.TryStart(); }
                     Log("at the end: " + (ability?.Name ?? toggle.Name));
@@ -330,7 +371,7 @@ namespace DuelTest {
         }
         static Vector3? BestPlace;
 
-        static IEnumerable SaveAs(string name) {
+        public static IEnumerable SaveAs(string name) {
             var save = Game.Instance.SaveManager.CreateNewSave(name); bool done = false;
             Game.Instance.SaveGame(save, () => done = true);
             float began = Time.realtimeSinceStartup;
@@ -380,6 +421,21 @@ namespace DuelTest {
                 foreach (var step in Load(FindSave(c.AfterSeries), null)) yield return "series over, loading " + c.AfterSeries;
         }
 
+        // A piece of gear for this fight alone. A player can change his amulet or his weapon before a fight too.
+        static void PutOn(UnitEntityData u, string what) {
+            var p = what.Split(':'); var b = u.Body; var id = p.Length > 1 ? p[1] : "";
+            if (p[0] == "pack") {   // "pack:<item id>:<count>": scrolls and potions that a shop sells
+                var bought = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Items.BlueprintItem>(BlueprintGuid.Parse(id)); if (bought == null) { Log("no such item: " + what); return; }
+                int many = p.Length > 2 && int.TryParse(p[2], out var m) ? m : 1; u.Inventory.Add(bought, many); Log($"for this fight: {many} x {bought.Name} in the pack of {u.CharacterName}"); return;
+            }
+            var slots = new Dictionary<string, Kingmaker.Items.Slots.ItemSlot> { ["neck"] = b.Neck, ["head"] = b.Head, ["eyes"] = b.Glasses, ["armor"] = b.Armor, ["shirt"] = b.Shirt, ["cloak"] = b.Shoulders, ["wrists"] = b.Wrist, ["gloves"] = b.Gloves, ["belt"] = b.Belt, ["feet"] = b.Feet, ["ring1"] = b.Ring1, ["ring2"] = b.Ring2, ["main"] = b.PrimaryHand, ["off"] = b.SecondaryHand };
+            for (int i = 0; i < b.QuickSlots.Length; i++) slots["quick" + (i + 1)] = b.QuickSlots[i];
+            if (!slots.TryGetValue(p[0], out var slot)) { Log("no such slot: " + what); return; }
+            var before = slot.MaybeItem?.Name; if (id == "") { if (slot.HasItem) slot.RemoveItem(); Log($"for this fight: {u.CharacterName}, {p[0]} empty instead of {before}"); return; }
+            var thing = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Items.BlueprintItem>(BlueprintGuid.Parse(id)); if (thing == null) { Log("no such item: " + what); return; }
+            var item = thing.CreateEntity(); item.Identify(); u.Inventory.Add(item); if (slot.HasItem) slot.RemoveItem(); var done = slot.InsertItem(item);
+            Log($"for this fight: {u.CharacterName}, {p[0]}: {item.Name} instead of {before ?? "nothing"}: {(done ? "worn" : "REFUSED")}");
+        }
         static IEnumerable Fight(Config c, Side host, Side guest, int n, int total, Dictionary<string, int> score) {
             string title = $"fight {n}/{total}: {host.Name} (host) v {guest.Name}";
             bool hostPets = host.Pets ?? c.BringPets, guestPets = guest.Pets ?? c.BringPets, spread = host.HalfCircle || guest.HalfCircle;
@@ -398,7 +454,7 @@ namespace DuelTest {
                 var middle = new Vector3(c.Arena[0], c.Arena[1], c.Arena[2]);
                 var spot = ObstacleAnalyzer.GetNearestNode(middle + Vector3.forward * (c.DistanceMeters / 2f)).position; float looks = 180f;
                 if (spread) {                                          // the single fighter stands in the middle of the arena, whoever hosts: there is room for the half circle
-                    middle = ObstacleAnalyzer.GetNearestNode(middle).position; stance = HalfCircle(middle);
+                    middle = ObstacleAnalyzer.GetNearestNode(middle).position; stance = HalfCircle(middle, (host.HalfCircle ? host : guest).Step);
                     spot = host.HalfCircle ? stance[0] : middle; guestPlace = host.HalfCircle ? middle : stance[0]; looks = Towards(spot, guestPlace.Value);
                 }
                 Host.Translocate(spot, looks);
@@ -414,9 +470,27 @@ namespace DuelTest {
             Calm = true;
             Import(FindSave(guest.Save), guest.UnitId, c, guestPets, guestPlace, guest.HalfCircle ? stance : null);
             for (int i = 0; i < 60; i++) yield return title + " - settling";
+            Prepared.Return();
+            foreach (var (s, u, team) in new[] { (host, Host, HostTeam), (guest, Guest, Guests) }) foreach (var what in s.Put) {
+                var other = System.Text.RegularExpressions.Regex.Match(what, "^@(.+?)/(.*)$");               // "@Diviner Clone 5/quick1:<item id>": another body of a Swarm
+                var body = other.Success ? team.FirstOrDefault(x => x.CharacterName == other.Groups[1].Value) : u;
+                if (body == null) Log("no such body: " + what); else PutOn(body, other.Success ? other.Groups[2].Value : what);
+            }
             string rulesOf(Side s) { var file = s == c.A ? CurrentTrial?.RulesA : CurrentTrial?.RulesB; return file == null ? null : Path.Combine(Main.Entry.Path, file); }
             WrathTacticsBridge.AddRules(guest, rulesOf(guest));
             if (rulesOf(host) != null) WrathTacticsBridge.AddRules(host, rulesOf(host));
+            foreach (var (s, u) in new[] { (host, Host), (guest, Guest) }.SelectMany(x => x.Item1.TestSlots.Count == 0 ? new[] { x } : (x.Item2 == Host ? HostTeam : Guests).Where(b => !Animal(b)).Select(b => (x.Item1, b)).ToArray())) foreach (var id in s.TestFacts) {
+                var fact = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Facts.BlueprintUnitFact>(BlueprintGuid.Parse(id)); if (fact == null) { Log("test feature not found: " + id); continue; }
+                u.AddFact(fact); Log($"TEST ONLY, for this fight: {u.CharacterName} has {fact.name}; Persuasion {u.Stats.SkillPersuasion.ModifiedValue}, to intimidate {u.Stats.CheckIntimidate.ModifiedValue}");
+            }
+            foreach (var (s, u) in new[] { (host, Host), (guest, Guest) }) foreach (var id in s.TestOff)
+                foreach (var a in u.ActivatableAbilities.Enumerable.Where(x => x.Blueprint.AssetGuid.ToString() == id && x.IsOn).ToList()) { a.IsOn = false; Log($"TEST ONLY, for this fight: {u.CharacterName} has {a.Blueprint.name} off"); }
+            foreach (var (s, team) in new[] { (host, HostTeam), (guest, Guests) }) foreach (var u in team.Where(b => !Animal(b))) foreach (var what in s.TestSlots) Prepared.Fill(u, what);
+            foreach (var (s, u) in new[] { (host, Host), (guest, Guest) }) foreach (var what in s.Versions) Prepared.Version(u, what);
+            foreach (var (s, team) in new[] { (host, HostTeam), (guest, Guests) }) if (!string.IsNullOrEmpty(s.TestAlignment)) foreach (var u in team.Where(b => !Animal(b))) {
+                var was = u.Descriptor.Alignment.ValueRaw; u.Descriptor.Alignment.Set((Kingmaker.Enums.Alignment)Enum.Parse(typeof(Kingmaker.Enums.Alignment), s.TestAlignment));
+                Log($"TEST ONLY, for this fight: {u.CharacterName} is {u.Descriptor.Alignment.ValueRaw} instead of {was}");
+            }
             WrathTacticsBridge.FindRuled();
             foreach (var u in HostTeam.Concat(Guests)) LastStandAfterTheRest(u);
             // One second for the auras of both, still without a fight, and up to a round until the free spell of Razmir's Mask is ready for both.
@@ -453,6 +527,7 @@ namespace DuelTest {
                 if (!met && Host.IsInCombat != Guest.IsInCombat) Log($"UNFAIR START: in combat after {t - t0:F1} s: host {Host.IsInCombat}, guest {Guest.IsInCombat}");
                 met |= Host.IsInCombat || Guest.IsInCombat || t - t0 > 1.5f;
                 if (c.Watch) Recorder.Watch();
+                if (host.Gather) Gather.Tick(Host, Guests.Where(u => !Animal(u)), Guest, t - t0); if (guest.Gather) Gather.Tick(Guest, HostTeam.Where(u => !Animal(u)), Host, t - t0);
                 // Somebody who comes back from death more than 15 m away: the game has ended the fight by then, and both would stand still. The fight goes on.
                 if (t - t0 > 1.5f && t >= nextJoin && !Down(HostTeam) && !Down(Guests)) {
                     nextJoin = t + 1f; Host.Group.Memory.Add(Guest); Guest.Group.Memory.Add(Host);       // the game forgets an enemy out of sight and ends the fight
@@ -529,12 +604,12 @@ namespace DuelTest {
         // Everybody sees 11.7 m far (VisionRangeMeters). With all bodies farther away nobody opened the fight, and one side was hurt before it could act (2026-12-27): so one clone stands at 11 m.
         static readonly float[] Angles = { 90, 54, 18, -18, -54, -90, 0 };
         static bool Animal(UnitEntityData u) { var pet = u.Get<UnitPartPet>(); return pet != null && !pet.Type.ToString().Contains("Clone"); }
-        static List<Vector3> HalfCircle(Vector3 enemy) {
+        static List<Vector3> HalfCircle(Vector3 enemy, float step) {
             List<Vector3> best = null; float least = float.MaxValue; int at = 0;
             for (int turn = 0; turn < 360; turn += 5) {
                 var places = new List<Vector3>(); float missing = 0;
                 for (int i = 0; i < Angles.Length; i++) {
-                    float want = i == 2 ? 11f : 14.5f; var dir = Quaternion.Euler(0, turn + Angles[i], 0) * Vector3.forward;
+                    float want = i == 2 ? 11f : 14.5f; var dir = Quaternion.Euler(0, turn + Angles[i] * step / 36f, 0) * Vector3.forward;
                     var end = ObstacleAnalyzer.TraceAlongNavmesh(enemy, enemy + dir * want); float got = new Vector2(end.x - enemy.x, end.z - enemy.z).magnitude;
                     if (LineOfSightGeometry.Instance.HasObstacle(enemy + LineOfSightGeometry.EyeShift, end, 0f)) got = 0;
                     missing += Mathf.Max(0, want - got) * (i == 0 ? 5 : 1); places.Add(ObstacleAnalyzer.GetNearestNode(end).position);
@@ -595,6 +670,7 @@ namespace DuelTest {
                 foreach (var tired in Parts(u).OfType<UnitPartWeariness>()) tired.LastStackTime += shift;
                 AccessTools.Property(typeof(UnitDescriptor), "LastRestTime")?.SetValue(u.Descriptor, u.Descriptor.LastRestTime + shift);
                 AccessTools.Method(typeof(UnitBody), "CollectAllSlots").Invoke(u.Body, null);
+                Prepared.Remember(u);
                 state.AddEntityData(u);                            // also tells the game's lists of active units
                 // His own bag: what he wears and his usable items (potions, scrolls, wands), not the rest of the stash of the other save.
                 // A slot finds its item by id in the game's register, so the items have to be registered before the unit.
@@ -691,7 +767,7 @@ namespace DuelTest {
     // ---- what happened ----
 
     public class Recorder : IGlobalRulebookHandler<RuleDealDamage>, IGlobalRulebookHandler<RuleCastSpell>, IGlobalRulebookHandler<RuleHealDamage>,
-        IGlobalRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleAttackRoll>, IGlobalRulebookHandler<RuleSpellResistanceCheck>, IUnitBuffHandler, IUnitLifeStateChanged {
+        IGlobalRulebookHandler<RuleSavingThrow>, IGlobalRulebookHandler<RuleAttackRoll>, IGlobalRulebookHandler<RuleSpellResistanceCheck>, IGlobalRulebookHandler<RuleSkillCheck>, IUnitBuffHandler, IUnitLifeStateChanged {
         public static float T0;
         static bool Mine(UnitEntityData u) => Duel.IsDuelist(u) || Hunts.Known(u);
         static void Line(string s) => Duel.Log($"t={(Duel.Now - T0).ToString("F1", CultureInfo.InvariantCulture)} {s}");
@@ -725,10 +801,21 @@ namespace DuelTest {
 
         static float Apart(UnitEntityData u) { var other = Hunts.On ? (u == Hunts.Hero ? Hunts.Mobs.Where(m => m.Descriptor.State.IsConscious).OrderBy(m => m.DistanceTo(u)).FirstOrDefault() : Hunts.Hero) : Duel.Guests.Contains(u) ? Duel.Host : Duel.Guest; return other == null ? 0 : u.DistanceTo(other); }
 
-        public static void State(string tag, UnitEntityData u) =>
+        // What a skill of a fighter is made of, once at the start of a fight: the two sides must have the same.
+        static string Parts(UnitEntityData u, StatType s) => s + " " + Parts(u.Stats.GetStat(s));
+        static string Parts(ModifiableValue v)
+        {
+            return v == null ? "-" : $"{v.ModifiedValue} = {v.BaseValue}" + string.Concat(v.Modifiers.Select(m => $" {(m.ModValue < 0 ? "" : "+")}{m.ModValue} {m.ModDescriptor} {m.Source?.Blueprint?.name ?? m.ItemSource?.Blueprint?.name}"));
+        }
+
+        public static void State(string tag, UnitEntityData u)
+        {
             Line($"[{tag}] {N(u)} HP {u.HPLeft}/{u.MaxHP} temp {u.Stats.TemporaryHitPoints.ModifiedValue} AC {u.Stats.AC.ModifiedValue} init {u.Stats.Initiative.ModifiedValue} "
                 + $"dead={u.Descriptor.State.IsDead} combat={u.IsInCombat} at ({u.Position.x:F1}, {u.Position.z:F1}) apart {Apart(u):F1} m speed {u.CurrentSpeedMps:F1} buffs({u.Buffs.RawFacts.Count})"
                 + (tag == "start" ? ": " + string.Join(", ", u.Buffs.RawFacts.Select(b => b.Blueprint.name)) : ""));
+            if (tag != "start" || u != Duel.Host && u != Duel.Guest) return;
+            foreach (var s in new[] { StatType.SkillPersuasion, StatType.CheckIntimidate, StatType.SkillMobility, StatType.SkillAthletics }) Line("[skill] " + N(u) + " " + Parts(u, s));
+        }
 
         public void OnEventAboutToTrigger(RuleDealDamage e) { }
         public void OnEventDidTrigger(RuleDealDamage e) { if (Hunts.On) { if (e.Target == Hunts.Hero) Hunts.Taken += e.Result; else if (e.Initiator == Hunts.Hero) Hunts.Dealt += e.Result; } if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
@@ -738,6 +825,8 @@ namespace DuelTest {
         public void OnEventDidTrigger(RuleCastSpell e) { if (Hunts.On && e.Initiator == Hunts.Hero) { var k = B(e.Spell.Blueprint); Hunts.Casts[k] = Hunts.Casts.TryGetValue(k, out var n) ? n + 1 : 1; } if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
         public void OnEventAboutToTrigger(RuleSpellResistanceCheck e) { }
         public void OnEventDidTrigger(RuleSpellResistanceCheck e) { if (Mine(e.Initiator) && e.IsSpellResisted) Line($"{N(e.Target)} RESISTS {B(e.Ability)}: spell resistance {e.SpellResistance}, roll {e.Roll}"); }
+        public void OnEventAboutToTrigger(RuleSkillCheck e) { }
+        public void OnEventDidTrigger(RuleSkillCheck e) { if (e.StatType == Kingmaker.EntitySystem.Stats.StatType.CheckIntimidate && Mine(e.Initiator)) Line($"{N(e.Initiator)} demoralizes: {(int)e.D20} + {e.TotalBonus} v DC {e.DC}: {(e.Success ? "works" : "FAILED")}" + (Duel.Now - T0 < 0.5 ? $" [skill] {e.StatValue} = {Parts(e.Initiator, StatType.CheckIntimidate)}, {Parts(e.Initiator, StatType.SkillPersuasion)}, beside it {Parts(e.Bonus)}" : "")); }
         public void OnEventAboutToTrigger(RuleSavingThrow e) { }
         public void OnEventDidTrigger(RuleSavingThrow e) { if (Mine(e.Initiator)) Line($"{N(e.Initiator)} save {e.Type} {e.RollResult} v DC {e.DifficultyClass}: {(e.IsPassed ? "passed" : "FAILED")} ({B(e.Reason.Ability?.Blueprint)})"); }
         public void HandleBuffDidAdded(Buff b) { if (Mine(b.Owner)) Line($"{N(b.Owner)} +buff {b.Blueprint.name}"); }
@@ -746,6 +835,47 @@ namespace DuelTest {
     }
 
     // ---- Wrath Tactics for both sides ----
+
+    // A Trickster with Persuasion 3 stops everybody whom he demoralizes for a round, and the swift Dazzling Display demoralizes everybody within 30 feet, once a round. So at the start he makes one short
+    // walk, to where the display reaches their main body and as many others as possible. There he stands and fights the main body. He walks again only if the main body is out of reach, or dead: then
+    // everybody who could raise it counts.
+    public static class Gather {
+        const float Radius = 9.144f, Spare = 0.2f;
+        class Walk { public Vector3 To; public float Until, Next; public bool Started, Stands, Hold; }
+        static readonly Dictionary<UnitEntityData, Walk> walks = new Dictionary<UnitEntityData, Walk>();
+        static float Flat(Vector3 a, Vector3 b) => new Vector2(a.x - b.x, a.z - b.z).magnitude;
+        static float Room(UnitEntityData body, Vector3 at) => Radius + body.Corpulence - Spare - Flat(body.Position, at);
+        public static void Clear() => walks.Clear();
+        public static bool OnTheWay(UnitEntityData u) => u != null && walks.TryGetValue(u, out var w) && w.Started;
+
+        // the place to stand: the most bodies, but always the one that has to be reached; some room to spare; not far
+        static (Vector3 P, int N, float Spare) Best(UnitEntityData me, List<UnitEntityData> bodies, UnitEntityData must, float walk) {
+            var from = me.Position; (Vector3 P, int N, float Spare) best = (from, 0, 0); float top = float.MinValue;
+            void Look(Vector3 p) {
+                if (must != null && Room(must, p) < 0) return;
+                var rooms = bodies.Select(b => Room(b, p)).Where(r => r >= 0).ToList(); if (rooms.Count == 0) return;
+                float spare = rooms.Min(), score = 100f * rooms.Count + 10f * Mathf.Min(spare, 1f) - 1f * Flat(p, from); if (score > top) { top = score; best = (p, rooms.Count, spare); }
+            }
+            Look(from); for (int a = 0; a < 360; a += 15) for (float far = 1.5f; far <= walk; far += 1.5f) Look(ObstacleAnalyzer.TraceAlongNavmesh(from, from + Quaternion.Euler(0, a, 0) * Vector3.forward * far));
+            return best;
+        }
+
+        public static void Tick(UnitEntityData me, IEnumerable<UnitEntityData> foes, UnitEntityData main, float t) {
+            if (!walks.TryGetValue(me, out var w)) walks[me] = w = new Walk();
+            var state = me.Descriptor.State; float now = Duel.Now;
+            if (!state.IsConscious || !state.CanAct || !state.CanMove || me.CombatState.IsWaitingInitiative) { w.Started = false; return; }
+            if (w.Started) { if (Flat(me.Position, w.To) < 0.7f || now > w.Until) { w.Started = false; w.Next = now + 0.1f; } return; }
+            if (now < w.Next) return; w.Next = now + 0.1f;
+            var living = foes.Where(u => u.IsInGame && !u.Descriptor.State.IsDead).ToList(); if (living.Count == 0) return;
+            bool dead = !living.Contains(main), lost = !dead && Room(main, me.Position) < 0; int here = living.Count(b => Room(b, me.Position) >= 0);
+            if (w.Stands && !lost && dead == w.Hold) return;
+            w.Stands = true; w.Hold = dead; if (here == living.Count) return;
+            var best = Best(me, living, dead ? null : main, dead ? 21f : 10.5f); if (best.N == 0 || best.N <= here && !lost) return;
+            float far = Flat(best.P, me.Position); w.To = best.P; w.Started = true; w.Until = now + far / Mathf.Max(4f, me.CombatSpeedMps) * 1.4f + 0.6f;
+            me.Commands.Run(new UnitMoveTo(best.P, 0.3f));
+            Duel.Log($"t={t:F1} {me.CharacterName} walks {far:F1} m to ({best.P.x:F1}, {best.P.z:F1}): there the display reaches {best.N} of {living.Count}, {best.Spare:F1} m to spare" + (dead ? "; their main body is dead, nobody may raise it" : ""));
+        }
+    }
 
     public static class WrathTacticsBridge {
         public static UnitEntityData Owner;                            // the unit whose rules are being evaluated
@@ -763,8 +893,8 @@ namespace DuelTest {
         }
         public static bool IsFoe(UnitEntityData u) => GuestSide ? u.Group.IsPlayerParty : u.IsPlayersEnemy;
 
-        // The potions and scrolls of a guest are in the bag of the main character. In the game the whole party uses one pack, so a clone or a pet without usable items of its own reaches into it.
-        public static ItemsCollection Bag(Player p) => !GuestSide ? p.Inventory : (Owner != Duel.Guest && !Owner.Inventory.Items.Any(i => i is ItemEntityUsable) ? Duel.Guest : Owner).Inventory;
+        // The potions and scrolls of a guest are in the bag of the main character. In the game the whole party uses one pack, so a clone or a pet without usable items of its own reaches into it. A rod or potion in its own quick slots does not count: until 0.11.21 it did, and the clones of a guest with rods could not read his scrolls.
+        public static ItemsCollection Bag(Player p) => !GuestSide ? p.Inventory : (Owner != Duel.Guest && !Owner.Inventory.Items.Any(i => i is ItemEntityUsable && i.HoldingSlot == null) ? Duel.Guest : Owner).Inventory;
 
         // Wrath Tactics takes nobody below 1 HP for a target, and stops the rules of such a character. Monsters die at 0 HP, but a duelist lies unconscious until
         // his Constitution below 0 is reached, and with Ferocity he even fights on for a round. So in a duel: whoever is not dead is still a target, and whoever is awake still follows his rules.
@@ -791,6 +921,7 @@ namespace DuelTest {
                 }
             h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "EvaluateUnit"),
                 prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Enter)), finalizer: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(Leave)));
+            h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "EvaluateUnit"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(NotOnTheWay)));
             h.Patch(AccessTools.Method(T("Engine.CommandDiagnostics"), "Relevant"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(GuestToo)));
             h.Patch(AccessTools.Method(T("Engine.TacticsEvaluator"), "Tick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(RealTimeOnly)));
             findSpell = AccessTools.Method(T("Engine.ActionValidator"), "FindAbility");
@@ -801,6 +932,8 @@ namespace DuelTest {
             h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateEnemyPick"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusPicked)));
             h.Patch(AccessTools.Method(T("Engine.ConditionEvaluator"), "EvaluateUnitProperty"), prefix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(FocusOnly)));
             h.Patch(AccessTools.Method(T("Engine.MetamagicRodResolver"), "TryResolve"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(SixChargesToo)));
+            h.Patch(AccessTools.Method(T("Engine.CommandExecutor"), "ConsumeInventoryItem"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(ScrollCosts)));
+            h.Patch(AccessTools.Method(T("Engine.ActionValidator"), "CanExecute"), postfix: new HarmonyMethod(typeof(WrathTacticsBridge), nameof(OneReader)));
             installed = true;
             Duel.Log($"bridge: {n} methods of Wrath Tactics patched");
         }
@@ -871,6 +1004,24 @@ namespace DuelTest {
         }
         static void Enter(UnitEntityData unit) => Owner = unit;
         static void Leave() => Owner = null;
+        // Wrath Tactics takes scrolls and potions out of the pack with a direct cast, not with an order that the game could refuse. So a body that cannot act went on reading scrolls: two clones, both stopped by a
+        // Trickster, healed their main body (seen on 2026-12-28). In the game nobody can use an item in that state. So no rule is looked at while its owner cannot act.
+        static bool Able(UnitEntityData u) => u == null || !Duel.Active || !Duel.IsDuelist(u) || !(u.Descriptor.State is var state && (state.IsHelpless || state.Prone.Active || state.HasCondition(UnitCondition.CantAct) || state.HasCondition(UnitCondition.Dazed) || state.HasCondition(UnitCondition.Stunned)));
+        static bool NotOnTheWay(UnitEntityData unit) => Able(unit) && !Gather.OnTheWay(unit);   // an attack ordered by a rule would stop the walk
+        // The direct cast also charges nothing. So a body without another order read a new Scroll of Heal, Mass at every look at its rules, up to 13 in 6 seconds (seen on 2026-12-28). In the game a scroll is a
+        // standard action. So in a duel it takes the standard action of the round, as an order would. And one body reads at a time: a player who leads six bodies does not let four of them read the same scroll at once.
+        static readonly Dictionary<string, float> read = new Dictionary<string, float>();
+        static string ReadBy(UnitEntityData reader, string ability) => (Duel.Guests.Contains(reader) ? "guest " : "host ") + ability;
+        static void ScrollCosts(Kingmaker.Blueprints.Items.Equipment.BlueprintItemEquipmentUsable __1, UnitEntityData __2) {
+            if (!Duel.Active || __1 == null || __2 == null || !Duel.IsDuelist(__2) || __1.Type != Kingmaker.Blueprints.Items.Equipment.UsableItemType.Scroll) return;
+            var rest = __2.CombatState.Cooldown; rest.StandardAction = Mathf.Max(rest.StandardAction, 6f); rest.MoveAction = Mathf.Max(rest.MoveAction, 3f);
+            read[ReadBy(__2, __1.Ability.AssetGuid.ToString())] = Duel.Now;
+        }
+        static void OneReader(object __0, UnitEntityData __1, ref bool __result) {
+            if (!__result || !Duel.Active || __1 == null || !Duel.IsDuelist(__1)) return;
+            var id = Traverse.Create(__0).Property("AbilityId").GetValue()?.ToString(); if (id == null || id.Length < 32) return;
+            if (read.TryGetValue(ReadBy(__1, id.Substring(0, 32)), out var at) && Duel.Now >= at && Duel.Now - at < 1f) __result = false;
+        }
         static bool NoSave() => !Duel.Active && !Hunts.On;
         static bool RealTimeOnly() => !Turns.On;
 

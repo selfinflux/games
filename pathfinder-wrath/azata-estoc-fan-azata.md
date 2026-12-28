@@ -2,11 +2,11 @@
 
 An Azata with one estoc in both hands, who fights on far below 0 HP as long as he sings. Built in the game on 2026-12-26 (Inevitable Excess, Unfair, crusade automode on, real time with pause), because the owner asked for an Azata who can cope with all the others, and not for one more axe thrower without looking at melee weapons and spells first.
 
-**Place 4 of 9 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 5.7 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27. The calculation had given him 2.5, and it was wrong: he beats the Gold Dragon with the bow (8 of 10), Fan Axe (6 of 10), the Angel, the Devil and the Demon. Fan Lich stops him with spells, Fan Aeon with a lawful crossbow (7 of 8).
+**Place 9 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 3.5 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) on 2026-12-27 and 2026-12-28. He wins most duels against Fan Angel, Fan Devil, Fan Demon and Fan Axe. Even with Fan Bow Dragon. He loses most against Fan Swarm Five, Fan Lich, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 
 ## Which save to load
 
-**"Fan Azata READY 4"** (`Manual_231`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
+**"Fan Azata READY"** (`Manual_357`): level 20, MR10, rested, robe on, spells memorized, rods, Perfect Strike and Perfect Critical off, the game's own AI off, no buffs running, the Azata portrait. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP).
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
@@ -95,6 +95,8 @@ Fan Angel lost the first 2 duels against him. The owner asked at once why the An
 | Fan Bow Dragon | She lost both | She won 2 of 10. She is mostly dead before she can shoot |
 
 **A crossbow is no sure win.** Taking it in hand costs a move action and the shot a standard action. Whoever brings the Azata below 0 HP with his last action has to live another 3 to 6 seconds. Fan Angel lost both duels with the full buffs for that reason, although her rules worked.
+
+**A potion is better than the crossbow** (found on 2026-12-27, after Fan Dragon Saint had lost a duel during the 6 seconds of the change). A [Potion of Align Weapon (Lawful)](duel-buffs.md#the-set) makes the weapons in hand lawful for 3 minutes. Fan Aeon, Fan Demon, Fan Bow Dragon, Fan Dragon Saint and Fan Legend Five have it on the Normal button now, and a rule on top of the list drinks another one as a free cast of Razmir's Mask while the song runs ([add-lawful-potion.js](mods/duel-test/add-lawful-potion.js)). The crossbow stays as a reserve.
 
 **So the strength of this build is a trap for whoever does not know it.** One bolt with 1 point of damage is enough, and the crossbow is a simple weapon that everybody can use.
 
@@ -219,23 +221,28 @@ These come by themselves with the path: Field of Flowers, Ode to Miraculous Magi
 | Armor and shirt | Haramaki of Divine Guidance + Cloth of Heavy Fortification; in the pack Indomitable Life, Living Fortress and Calming Warden |
 | Quick slots | 3 Greater Quicken Metamagic Rods, Potion of Heal |
 | Pack | 5 Potions of Heal, 6 Potions of Greater Heroism, the ring Bane of Spirit (against swarms), 6 scrolls each of Death Ward and True Seeing |
+| Neck, against a Swarm | [Swarmbane Clasp](item-availability.md#weapons-tried-against-the-swarm-2026-12-28) instead of the usual amulet. Without it no weapon hurts the body of a Swarm; worn in the duels since 2026-12-28 |
 
 Destroyer of Planes is sold once by the exotic vendor of Act 5, Night Flash once by the Virlong vendor of Act 4. All counts are within [one normal playthrough](item-availability.md); [gear-azata.json](mods/duel-test/gear-azata.json) lists them for the order `equip`, and [gear-azata-night-flash.json](mods/duel-test/gear-azata-night-flash.json) puts Night Flash into set 2.
 
 ## Duels with the full buffs
 
-Fought on 2026-12-27 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 4 of 9 with 5.7 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought on 2026-12-27 and 2026-12-28 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 9 of 13 with 3.5 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
-| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 19 to 21 s |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 0 | 2 | 0 | 21 to 22 s |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 0 | 2 | 0 | 25 s |
+| [Fan Swarm Five](swarm-five-classes.md) | 0 | 2 | 0 | 17 to 18 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 1 | 7 | 0 | 23 to 37 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 8 | 2 | 0 | 34 to 47 s |
-| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 52 to 57 s |
-| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 21 to 26 s |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 4 | 0 | 18 to 24 s |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 31 to 35 s |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 50 to 51 s |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 2 | 0 | 23 to 39 s |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 25 to 35 s |
 | [Fan Axe](legend-axe-thrower-fan-axe.md) | 6 | 4 | 0 | 24 to 43 s |
-| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 to 17 s |
-| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 to 17 s |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 s |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
 
 ## Duels in the round arena
 

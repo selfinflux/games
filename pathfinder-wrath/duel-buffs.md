@@ -20,6 +20,7 @@ Before a duel every character here puts on the same set of scrolls and potions, 
 | **Barkskin** | Potion: 99 at Gesmerha | +2 to natural armor, if no Amulet of Natural Armor is worn | |
 | **Prayer** | Scroll: 99 | +1 luck to attack, damage and saves for 30 seconds | Anybody with Divine Power, which gives more luck |
 | **Vampiric Shadow Shield** | Scroll: 2 | Each melee hit you take costs the attacker 1d6+9 and heals you a little. Only the Swarm hits in melee here | |
+| **Align Weapon (Lawful)** | Potion: 99 at Gesmerha, 6 in the main campaign | Every weapon is lawful for 3 minutes. It ends the [Song of Defiance](azata-estoc-fan-azata.md#the-song-holds-only-until-somebody-takes-a-lawful-weapon) of an Azata without a change of weapons | Fan Devil (MR9), Fan Axe (Devoted Blade) and Fan Angel, whose weapons are lawful anyway; casters |
 
 ## In the story: let companions cast them
 
@@ -81,7 +82,8 @@ Since 2026-12-27 the five companions and the Skeletal Marksman get the set as we
 | Fan Lich | Skeletal Marksman |
 | Fan Azata | Aivu the dragon, Smilodon |
 | Fan Devil, Fan Aeon, Fan Axe | Smilodon |
-| Fan Angel, Fan Demon, Fan Bow Dragon | None |
+| Fan Legend Five | Wolf, level 2: only 2 levels of Inquisitor count |
+| Fan Angel, Fan Demon, Fan Bow Dragon, Fan Dragon Saint | None |
 
 **A pet does not level up by itself.** Until 2026-12-27 the Smilodons and horses of all these characters stood at level 0 without gear, because nobody had opened their level-up window. The duel mod now does it without the screen ([`LevelPets`](mods/duel-test/README.md)), with the game's own automatic level-up. Toughness and Light Barding Proficiency come first.
 
@@ -103,6 +105,8 @@ The Skeletal Marksman and the Smilodon of Fan Axe have one rule: attack, the ene
 
 Two size changes do not add up: **the last one decides the size, and the ability points of both stay.** So an axe thrower first reads Legendary Proportions and then takes Reduce Person. He ends up Small, with the attack and AC of a Small creature, and keeps the 6 STR, 4 CON, 6 natural armor and DR of Legendary Proportions. The other way round he would be Huge: 3 less to attack and AC. The buff files do it in this order: Legendary Proportions is in Important Buffs, Reduce Person in Normal Buffs, so **press Important first**.
 
+**[Fan Ghost](trickster-bloodrager-fan-ghost.md) does it the other way round** and reads Legendary Proportions last. He holds one estoc in both hands, and at that size it does 3d6 instead of 1d6: about 7 points more a hit for 3 points less on attack and AC. While Trick Fate runs he hits anyway.
+
 ## What it brought
 
 Read in the game with all buffs up, before and after. One number means that nothing changed, or that the new sheet was not read yet. Without bonus dice of the weapon.
@@ -118,6 +122,9 @@ Read in the game with all buffs up, before and after. One number means that noth
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 434 → **474** | 11 → **29** | 35 → **67** | 45/43/34 → **52/50/39** | +47 → **+48** | 1d4+17 → **1d4+25** |
 | [Fan Azata](azata-estoc-fan-azata.md) | 332 → **352** | 40 → **50** | 32 → **61** | 46/42/39 → **50/46/41** | +54 → **+53** | 1d6+47 → **1d6+50** |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 452 | 78 → **97** | 63 → **70** | 38/38/38 | — | — |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md), light suit | 817 | 23 | 74 | 71/71/58 | +72 | 1d4+30 |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md), light suit | 460 | 81 | 71 | 53/64/48 | +66 | 1d4+36 |
+| [Fan Ghost](trickster-bloodrager-fan-ghost.md) | 390 | 54 | 62 | 41/43/29 | +46 | 3d6+27 |
 
 ## Looked at and left out
 

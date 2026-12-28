@@ -32,7 +32,7 @@ namespace DuelTest {
             }
             foreach (var x in u.Descriptor.Abilities.RawFacts.Where(f => f.Blueprint.name.Contains("Breath"))) Duel.Log($"sheet: {x.Name} DC {x.Data.CalculateParams().DC}");
             foreach (var b in u.Spellbooks)
-                Duel.Log($"sheet: {b.Blueprint.name}, caster level {b.CasterLevel}, concentration {b.GetConcentration()}: " + string.Join(", ", Enumerable.Range(6, 5).SelectMany(l => b.GetKnownSpells(l)).Select(k => $"{k.Name} {k.CalculateParams().DC}")));
+                Duel.Log($"sheet: {b.Blueprint.name}, caster level {b.CasterLevel}, concentration {b.GetConcentration()}{(b.Blueprint.Spontaneous ? ", slots left " + string.Join(" ", Enumerable.Range(1, 9).Select(l => $"{b.GetSpontaneousSlots(l)}/{b.GetSpellsPerDay(l)}")) : "")}: " + string.Join(", ", Enumerable.Range(6, 5).SelectMany(l => b.GetKnownSpells(l)).Select(k => $"{k.Name} {k.CalculateParams().DC}")));
             Duel.Log("sheet: buffs " + string.Join(", ", u.Buffs.Enumerable.Where(b => !b.Blueprint.IsHiddenInUI).Select(b => b.Name)));
         }
     }
