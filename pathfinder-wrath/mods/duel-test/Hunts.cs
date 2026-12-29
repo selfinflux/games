@@ -1,5 +1,5 @@
 // Fights against monsters, to test the rules a character uses in normal play: order.txt "hunts". Each hunt loads the save of side A, puts groups of monsters of the game
-// in front of the character, one group after the other without a rest, and writes into the log how it went.
+// in front of the character, one group after the other without a rest, and writes into the log how it went. Whoever is in the party of the save takes part, pets too.
 // Nothing of the duels' fair conditions applies: the monsters are played by the game's own AI, with the difficulty of the save.
 using System;
 using System.Collections;
@@ -24,27 +24,44 @@ namespace DuelTest {
     public class Hunt {
         public string Name;
         public string Save;                 // empty: the save of side A
-        public string Rules;                // a file in this mod's folder, in memory only; empty: the rules the game uses
+        public string Rules;                // a file in this mod's folder with the rules of everybody who takes part, in memory only; empty: the rules the game uses
+        public bool Alone;                  // leave the companions of the party out
         public List<List<string>> Waves = new List<List<string>>();   // the monsters of each group, by the id of their blueprint
         public float Distance = 12f;        // meters from the character to the monsters when they appear; she then walks up to them
         public float MaxSeconds = 180f;     // for one group
+        public List<string> Put = new List<string>();                 // other gear for this hunt alone, like Put of a duel: "neck:<item id>"
+        public int? WeaponSet;              // the weapon set in his hands, 0 to 3; empty: as in the save
     }
 
     public static class Hunts {
         public static bool On;
         public static UnitEntityData Hero;
+        public static readonly List<UnitEntityData> Team = new List<UnitEntityData>();       // the hero first, then the companions and all pets
+        // what each of the team did in this fight
+        public class Tally { public int Dealt, Taken, Kills, Deaths, Least = int.MaxValue; public bool Down; public readonly SortedDictionary<string, int> Casts = new SortedDictionary<string, int>(); }
+        public static readonly Dictionary<UnitEntityData, Tally> Tallies = new Dictionary<UnitEntityData, Tally>();
+        static int bySelf;                  // damage the monsters did to themselves: whoever is locked for a whole round strikes a coup de grace at himself
         public static readonly List<UnitEntityData> Mobs = new List<UnitEntityData>();
         public static readonly SortedDictionary<string, int> Casts = new SortedDictionary<string, int>();
         public static int Dealt, Taken; public static float GameOverAt = -1;
         static Recorder recorder;
 
-        public static bool Known(UnitEntityData u) => On && u != null && (u == Hero || Mobs.Contains(u));
+        public static bool Known(UnitEntityData u) => On && u != null && (Team.Contains(u) || Mobs.Contains(u));
+        public static void Damage(UnitEntityData from, UnitEntityData to, int n) {
+            if (to == Hero) Taken += n; else if (from == Hero) Dealt += n;
+            if (Tallies.TryGetValue(to, out var his)) his.Taken += n; else if (from == to) bySelf += n; else if (from != null && Tallies.TryGetValue(from, out var t)) { t.Dealt += n; if (to.HPLeft <= 0 && to.HPLeft + n > 0) t.Kills++; }
+        }
+        public static void Cast(UnitEntityData who, string what) {
+            if (who == Hero) Casts[what] = Casts.TryGetValue(what, out var n) ? n + 1 : 1;
+            if (who != null && Tallies.TryGetValue(who, out var t)) t.Casts[what] = t.Casts.TryGetValue(what, out var k) ? k + 1 : 1;
+        }
+        static bool Pet(UnitEntityData u) => u.Get<UnitPartPet>() != null;
         static string F(float x) => x.ToString("F1", CultureInfo.InvariantCulture);
         static bool Lives(UnitEntityData u) => u.Descriptor.State.IsConscious && u.IsInGame;
 
         public static void Finish() {
             if (recorder != null) { Kingmaker.PubSubSystem.EventBus.Unsubscribe(recorder); recorder = null; }
-            On = false; Hero = null; Mobs.Clear(); Duel.HostTeam.Clear(); Duel.Host = null;
+            On = false; Hero = null; Mobs.Clear(); Team.Clear(); Tallies.Clear(); Duel.HostTeam.Clear(); Duel.Host = null;
         }
 
         public static IEnumerator All(Config c) {
@@ -59,25 +76,32 @@ namespace DuelTest {
         static IEnumerable One(Config c, Hunt hunt) {
             Duel.Log($"=== hunt \"{hunt.Name}\": rules from {hunt.Rules ?? "the game"}");
             foreach (var x in Duel.Load(Duel.FindSave(hunt.Save ?? c.A.Save), c.A.UnitId)) yield return hunt.Name + " - loading";
-            On = true; Hero = Duel.Host = Game.Instance.Player.MainCharacter.Value; Duel.HostTeam.Add(Hero); Game.Instance.IsPaused = true;
+            On = true; Hero = Duel.Host = Game.Instance.Player.MainCharacter.Value; Game.Instance.IsPaused = true;
+            Team.Clear(); Team.Add(Hero); Team.AddRange(Game.Instance.Player.PartyAndPets.Where(u => u != Hero && u.IsInGame).OrderBy(u => Pet(u) ? 1 : 0));
+            if (hunt.Alone) foreach (var u in Team.Where(u => u != Hero && !(Pet(u) && u.Master == Hero)).ToList()) { u.IsInGame = false; Team.Remove(u); }
+            Duel.HostTeam.AddRange(Team);
             if (c.Arena != null) {
                 Hero.Translocate(ObstacleAnalyzer.GetNearestNode(new Vector3(c.Arena[0], c.Arena[1], c.Arena[2])).position, 0f);
                 Game.Instance.UI.GetCameraRig()?.ScrollTo(Hero.Position);
+                for (int i = 1; i < Team.Count; i++)      // the others behind him, three in a row
+                    Team[i].Translocate(ObstacleAnalyzer.GetNearestNode(Hero.Position + new Vector3(((i - 1) % 3 - 1) * 2.5f, 0, -3f - (i - 1) / 3 * 2.5f)).position, 0f);
             }
             Duel.ClearArena();
             if (hunt.Rules != null) WrathTacticsBridge.AddRules(c.A, Path.Combine(Main.Entry.Path, hunt.Rules));
+            foreach (var what in hunt.Put) Duel.PutOn(Hero, what);
+            if (hunt.WeaponSet is int set) Hero.Body.CurrentHandEquipmentSetIndex = set;
             for (int i = 0; i < 60; i++) yield return hunt.Name + " - settling";
             recorder = new Recorder(); Kingmaker.PubSubSystem.EventBus.Subscribe(recorder);
-            Recorder.T0 = Duel.Now; Recorder.State("start", Hero); Duel.Log($"the game's own AI is {(Hero.IsAIEnabled ? "ON" : "off")}; slots: " + Slots());
+            Recorder.T0 = Duel.Now; foreach (var u in Team) Recorder.State("start", u); Duel.Log($"the game's own AI is ON for: {string.Join(", ", Team.Where(u => u.IsAIEnabled).Select(u => u.CharacterName))}; slots: " + Slots());
 
             for (int w = 0; w < hunt.Waves.Count; w++) {
                 string title = $"{hunt.Name} {w + 1}/{hunt.Waves.Count}";
-                Mobs.Clear(); Casts.Clear(); Dealt = Taken = 0; GameOverAt = -1; Recorder.ClearSwings();
+                Mobs.Clear(); Casts.Clear(); Dealt = Taken = bySelf = 0; GameOverAt = -1; Recorder.ClearSwings(); Tallies.Clear(); foreach (var u in Team) Tallies[u] = new Tally();
                 Spawn(hunt.Waves[w], hunt.Distance);
                 Recorder.T0 = Duel.Now;
                 foreach (var m in Mobs) Duel.Log($"enemy {m.Blueprint.name} CR {m.Blueprint.CR}: HP {m.MaxHP}, AC {m.Stats.AC.ModifiedValue}, saves {m.Stats.SaveFortitude.ModifiedValue}/{m.Stats.SaveReflex.ModifiedValue}/{m.Stats.SaveWill.ModifiedValue}, "
                     + $"{(m.Get<UnitPartSpellResistance>() == null ? "no spell resistance" : "spell resistance")}, type {m.Descriptor.Blueprint.Type?.name}, {F(m.DistanceTo(Hero))} m, enemy={m.IsPlayersEnemy}");
-                float t0 = Duel.Now, next = t0 + 6, down = -1, won = -1, pausedAt = -1, contact = -1; int least = Hero.HPLeft, deaths = 0; bool wasDown = false;
+                float t0 = Duel.Now, next = t0 + 6, down = -1, out_ = -1, won = -1, pausedAt = -1, contact = -1; int least = Hero.HPLeft, deaths = 0; bool wasDown = false, party = Team.Any(u => u != Hero && !Pet(u));
                 Game.Instance.IsPaused = false;
                 string result = null;
                 while (result == null) {
@@ -93,14 +117,18 @@ namespace DuelTest {
                         if (near != null) Hero.Commands.Run(new UnitMoveTo(near.Position, 2f));
                     }
                     least = Mathf.Min(least, Hero.HPLeft);
+                    foreach (var k in Tallies) { k.Value.Least = Mathf.Min(k.Value.Least, k.Key.HPLeft); bool lies = !k.Key.Descriptor.State.IsConscious; if (lies && !k.Value.Down) k.Value.Deaths++; k.Value.Down = lies; }
                     if (isDown && !wasDown) { deaths++; down = t; } if (!isDown) down = -1; wasDown = isDown;
                     won = Mobs.Any(Lives) ? -1 : won < 0 ? t : won;
-                    if (t >= next) { next = t + 6; Recorder.State("round", Hero); foreach (var m in Mobs.Where(Lives)) Recorder.State("enemy", m); }
-                    if (won >= 0 && t - won > 1.5f && !isDown) result = $"won after {F(won - (contact < 0 ? t0 : contact))} s";
-                    else if (down >= 0 && t - down > c.DeadSeconds) result = $"LOST, dead after {F(down - (contact < 0 ? t0 : contact))} s";
+                    out_ = Team.Where(u => !Pet(u)).Any(Lives) ? -1 : out_ < 0 ? t : out_;       // nobody of the party stands
+                    if (t >= next) { next = t + 6; foreach (var u in Team) Recorder.State("round", u); foreach (var m in Mobs.Where(Lives)) Recorder.State("enemy", m); }
+                    if (won >= 0 && t - won > 1.5f && (!isDown || party)) result = $"won after {F(won - (contact < 0 ? t0 : contact))} s";
+                    else if (party ? out_ >= 0 && t - out_ > 6f : down >= 0 && t - down > c.DeadSeconds) result = $"LOST, dead after {F((party ? out_ : down) - (contact < 0 ? t0 : contact))} s";
                     else if (t - t0 > hunt.MaxSeconds) result = "TIME LIMIT";
                 }
-                Recorder.State("end", Hero); Recorder.WriteSwings();
+                foreach (var u in Team) Recorder.State("end", u); Recorder.WriteSwings();
+                foreach (var k in Tallies) Duel.Log($"member {k.Key.CharacterName}: dealt {k.Value.Dealt}, kills {k.Value.Kills}, taken {k.Value.Taken}, lowest {k.Value.Least}/{k.Key.MaxHP}, fell {k.Value.Deaths} times{(k.Value.Down ? ", DOWN at the end" : "")}; casts {string.Join(", ", k.Value.Casts.Select(x => x.Key + " " + x.Value))}");
+                Duel.Log($"the monsters did {bySelf} damage to themselves");
                 Duel.Log($"--- HUNT {title}: {result}; HP {Hero.HPLeft}/{Hero.MaxHP}, lowest {least}, deaths {deaths}{(GameOverAt >= 0 ? $" (without the mod the game would have been lost at {F(GameOverAt - t0)} s)" : "")}, dealt {Dealt}, taken {Taken}, "
                     + $"left {string.Join(", ", Mobs.Where(Lives).Select(m => m.Blueprint.name + " " + m.HPLeft))}; casts {string.Join(", ", Casts.Select(k => k.Key + " " + k.Value))}; slots {Slots()}");
                 if (!result.StartsWith("won")) break;

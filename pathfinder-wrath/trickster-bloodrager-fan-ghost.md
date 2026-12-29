@@ -2,6 +2,8 @@
 
 A Trickster with one estoc in both hands, and **the strongest duel build here: he won all 34 of his duels, against every other character of the ranking.** Whoever he demoralizes cannot act for 6 seconds, and there is no save against it. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page describes his second version. The first one lost 4 of 4 duels against [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md); [three picks and other gear](#what-changed-in-the-second-version) turned that around.
 
+**This page is about duels (PvP).** Against monsters and in the story he wears other gear, plays by other rules and has another save: [alone](fan-ghost-pve.md) and [with his party](fan-ghost-party.md). The build below is the same for both.
+
 **One thing his rules do not win alone: casters who never come nearer than 15 m.** Then somebody has to put him in the right place; in tests he won that way 2 : 0, and without it there was no winner or he lost ([tests](#if-the-casters-keep-their-distance)).
 
 **Place 1 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 10.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Legend Five.
@@ -19,8 +21,8 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 
 - **No check has to fail.** Skill Focus (Mythic) for Persuasion is a switch: while it is on, a die below 10 counts as 10. The smallest result of the swift display is 49 against Fan Swarm Caster (needed 44 to 48), 55 against Fan Swarm Five (46 to 50) and 60 against a Legend of level 40, 70 under Trick Fate (61 and 63).
 - **Counted in his 34 duels: 1,375 of 1,375 checks until the result, not one failed.**
-- **Who is immune:** 64 creatures of the game, all story bosses among them. Against them he is an ordinary fighter with good defenses.
-- **A lock that runs its full 6 seconds can kill:** the target then strikes a coup de grace at itself and needs a Fortitude save (DC 25 to 49 seen). The bodies of Fan Swarm Caster failed 46 of 150 such saves, those of Fan Swarm Five 8 of 72. Undead and whoever is immune to critical hits are safe.
+- **Nobody is immune to the lock.** It holds story bosses as well, as long as the check beats their number (50 to 93 on Unfair, [table](fan-ghost-pve.md#bosses)). An earlier version of this page said that 64 creatures are immune, all story bosses among them. That was wrong: their immunity only keeps them from the coup de grace in the next line.
+- **A lock that runs its full 6 seconds can kill:** the target then strikes a coup de grace at itself and needs a Fortitude save (DC 25 to 49 seen). The bodies of Fan Swarm Caster failed 46 of 150 such saves, those of Fan Swarm Five 8 of 72. Safe from it are those 64 creatures, whoever is immune to critical hits, and whoever holds a bow or another ranged weapon. Undead are not safe.
 - **It works against the text of the game.** The description of Persuasion 3 speaks of enemies "that fail their saving throw", but the lock comes before that save and without it. A patch could change that.
 
 ## Three defenses
@@ -166,7 +168,7 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 
 ## Gear for duels (PvP)
 
-**For duels only.** The story (PvE) needs other pieces; that part is not written yet, because it is not tested yet.
+**For duels only.** Against monsters [three pieces are different](fan-ghost-pve.md#gear).
 
 ### One set for everybody
 
@@ -216,6 +218,7 @@ These lines hold on Unfair with the Signet on Mobility. Without the Signet they 
 
 - **Mask of Nothing is not in the pack any more.** It gives +20 on all saves, but it is cursed: it locks the head slot until a Remove Curse beats DC 21. And without the 12 points of the Sturdy Snoot the parry fails: with the mask he lost 0 : 2 against Fan Swarm Five, after 30 and 22 seconds, and 48 attacks came through for 2,720 damage.
 - **Boots of Outbreak** (+20 feet, no knock-down) lie in the pack for the story. In a duel they cost 10 points of Mobility.
+- **Finnean as an estoc was looked at and left out.** He is +5 and brilliant energy like Destroyer of Planes, but adds STR to damage and not DEX, so each hit does a little less. What he has on top is that he ignores concealment, and that matters against two of the twelve only: about half of the blows miss Fan Azata and every fourth misses Fan Devil. Those duels are won in 24 to 28 seconds without losing one HP.
 - **After a change of armor or neck press nothing again:** the buffs stay.
 
 ### Tests of the one set

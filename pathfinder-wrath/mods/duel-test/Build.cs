@@ -23,6 +23,7 @@ using Kingmaker.UI.MVVM._VM.CharGen;
 using Kingmaker.UI.MVVM._VM.CharGen.Phases.Pregen;
 using Kingmaker.UI.MVVM._VM.NewGame.Difficulty;
 using Kingmaker.UI.MVVM._VM.NewGame.Story;
+using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Class.LevelUp;
 using Newtonsoft.Json;
 using UnityEngine;
@@ -61,7 +62,7 @@ namespace DuelTest {
             if (s.Stat != null && !c.SpendAttributePoint((StatType)Enum.Parse(typeof(StatType), s.Stat))) return "the game refuses the attribute point in " + s.Stat;
             if (c.State.AttributePoints > 0) return $"{c.State.AttributePoints} attribute points left over";
             var spent = Skills(c, s.Skills ?? skills);
-            var picks = new List<string>(s.Picks); var log = new List<string>();
+            var picks = new List<string>(s.Picks); var log = new List<string>(); var opened = new HashSet<string>();   // a feat with a page of its own (which weapon) is taken once, not on every page that offers it
             for (bool again = true; again;) {
                 again = false;
                 foreach (var sel in c.State.Selections.Where(x => !x.Selected).ToList()) {
@@ -69,10 +70,10 @@ namespace DuelTest {
                     foreach (var p in picks) {
                         var name = p.Split(':')[0]; var about = p.Contains(':') ? p.Split(':')[1] : null; bool open = false;
                         var item = about == null ? null : offers.FirstOrDefault(o => o.Feature?.name == name && About(o) == about);
-                        if (item == null) { item = offers.FirstOrDefault(o => o.Feature?.name == name && About(o) == null); open = item != null && about != null; }
+                        if (item == null) { item = offers.FirstOrDefault(o => o.Feature?.name == name && About(o) == null); open = item != null && about != null; if (open && opened.Contains(p)) continue; }
                         if (item == null || !sel.Selection.CanSelect(c.Preview.Descriptor, c.State, sel, item)) continue;
                         if (!c.SelectFeature(sel, item)) continue;
-                        if (!open) { picks.Remove(p); log.Add(p); }
+                        if (!open) { picks.Remove(p); log.Add(p); } else opened.Add(p);
                         again = true; break;
                     }
                     if (again) break;
@@ -138,8 +139,8 @@ namespace DuelTest {
 
         // "build": all the steps the main character has not taken yet, as far as the experience goes; "build 20" stops after character level 20
         public static IEnumerator Levels(int last) {
-            var plan = Read(); var me = Game.Instance.Player.MainCharacter.Value; var p = me.Descriptor.Progression;
-            if (me.CharacterName != plan.Name) { Duel.Log($"build: the plan is for {plan.Name}, not for {me.CharacterName}"); yield break; }
+            var plan = Read(); var me = Companion(plan.Name); var p = me?.Descriptor.Progression;
+            if (me == null) { Duel.Log($"build: nobody here is called {plan.Name}"); yield break; }
             // A new character of the DLC starts with the window that counts the levels up to 20 and the mythic ranks up to 10. The game saves nothing before it is complete.
             var window = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.CharGenContextVM?.RespecWindowVM; bool Counting() => window?.Value != null;
             if (Counting()) Duel.Log("build: the window of the start is open, saves only when it is complete");
@@ -162,9 +163,55 @@ namespace DuelTest {
             }
             if (Counting() && !LevelUpController.CanLevelUp(me.Descriptor, false) && !LevelUpController.CanLevelUpMythic(me.Descriptor, false)) {
                 window.Value.Complete(); foreach (var x in Wait(3, "build - closing the window")) yield return x;
-                if (Counting()) Duel.Log("build: the window of the start stays open"); else { foreach (var x in Duel.SaveAs($"{plan.Name} level {p.CharacterLevel}")) yield return "build - saving"; }
+                if (Counting()) Duel.Log("build: the window of the start stays open");
+                else if (me == Game.Instance.Player.MainCharacter.Value) { foreach (var x in Duel.SaveAs($"{plan.Name} level {p.CharacterLevel}")) yield return "build - saving"; }   // a companion is saved with the whole party, by hand
             }
             Duel.Log($"build: done, level {p.CharacterLevel}, mythic rank {p.MythicLevel}: " + Tell(me));
+        }
+
+        static UnitEntityData Companion(string name) => Game.Instance.Player.AllCharacters.FirstOrDefault(u => string.Equals(u.CharacterName, name, StringComparison.OrdinalIgnoreCase));
+
+        // "respec": the companion named in the plan is trained anew, the way Hilor does it: the game's own function, its price in gold, and the first levels that the game keeps.
+        // Then all steps of the plan, as in "build". Nothing is saved.
+        // A training that stopped half-way leaves the game in the state "window over the whole screen": it neither saves nor pauses then
+        public static IEnumerable<string> CloseWindow() {
+            for (int tries = 0; Game.Instance.CurrentMode == Kingmaker.GameModes.GameModeType.FullScreenUi && tries < 4; tries++) {
+                var context = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.CharGenContextVM; string what;
+                if (context?.CharGenVM?.Value != null) { HarmonyLib.AccessTools.Method(context.GetType(), "CloseCharGen").Invoke(context, null); what = "page of a level"; }
+                else if (context?.RespecWindowVM?.Value != null) { context.RespecWindowVM.Value.Complete(); what = "window that counts the levels"; }
+                else { Game.Instance.StopMode(Kingmaker.GameModes.GameModeType.FullScreenUi); what = "state without a window"; }
+                Duel.Log("closed: " + what); foreach (var x in Wait(2, "closing the window")) yield return x;
+            }
+        }
+
+        public static IEnumerator Retrain() {
+            var plan = Read(); var old = Companion(plan.Name); if (old == null) { Duel.Log("respec: nobody here is called " + plan.Name + "; here are " + string.Join(", ", Game.Instance.Player.AllCharacters.Select(u => u.CharacterName))); yield break; }
+            if (old == Game.Instance.Player.MainCharacter.Value) { Duel.Log("respec: only for companions"); yield break; }
+            int price = Game.Instance.Player.GetRespecCost(); if (Game.Instance.Player.Money < price) { Duel.Log($"respec: {price} gold needed, {Game.Instance.Player.Money} there"); yield break; }
+            Duel.Log($"respec: {plan.Name}, price {price}, before: {Tell(old)}"); bool done = false;
+            UnitHelper.Respec(old, () => done = true);
+            var context = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.CharGenContextVM;
+            for (float t = Time.realtimeSinceStartup; context?.CharGenVM?.Value == null || Game.Instance.LevelUpController == null;) { if (Time.realtimeSinceStartup - t > 60) { Duel.Log("respec: the page of the first level did not open"); yield break; } yield return "respec - first level"; }
+            foreach (var x in Wait(2, "respec - first level")) yield return x;
+            var c = Game.Instance.LevelUpController; int first = c.Unit.Descriptor.Progression.CharacterLevel + 1; var step = plan.Steps.FirstOrDefault(s => !s.Mythic && s.Level == first);
+            Duel.Log($"respec: the game keeps {first - 1} levels: {string.Join(", ", c.Unit.Descriptor.Progression.Classes.Select(k => k.CharacterClass.name + " " + k.Level))}; {Tell(c.Unit)}");
+            string why; try { why = step == null ? "no step for level " + first : Choose(c, step, plan.Skills, false); } catch (Exception ex) { why = ex.ToString(); }
+            if (why != null) { Duel.Log("respec: STOPPED, nothing accepted: " + why); yield break; }
+            context.CharGenVM.Value.Complete(); foreach (var x in Wait(3, "respec - accepted")) yield return x;
+            if (!done) { Duel.Log("respec: the game did not accept the first level"); yield break; }
+            Game.Instance.Player.SpendMoney(price); Game.Instance.Player.RespecsUsed++;
+            var levels = Levels(99); while (levels.MoveNext()) yield return levels.Current;
+        }
+
+        // "party <name>, <name> ...": who goes along with the main character, as the group window of the game sets it. Nothing is saved.
+        public static IEnumerator Group(string names) {
+            var p = Game.Instance.Player; var want = names.Split(',').Select(n => n.Trim()).Where(n => n != "").ToList(); var go = new List<UnitReference> { p.MainCharacter };
+            foreach (var n in want) { var u = Companion(n); if (u == null) { Duel.Log($"party: nobody here is called {n}; here are " + string.Join(", ", p.AllCharacters.Select(x => x.CharacterName))); yield break; } go.Add(u); }
+            if (go.Count > 6) { Duel.Log("party: more than five companions"); yield break; }
+            p.ReInitPartyCharacters(go); foreach (var x in Wait(2, "party")) yield return x;
+            foreach (var u in p.PartyAndPets.Where(u => u != p.MainCharacter.Value).Select((u, i) => (u, i))) u.u.Translocate(Kingmaker.View.ObstacleAnalyzer.GetNearestNode(p.MainCharacter.Value.Position + Quaternion.Euler(0, 60 * u.i, 0) * Vector3.forward * (u.i < 6 ? 2f : 4f)).position, 0f);
+            foreach (var x in Wait(1, "party")) yield return x;
+            Duel.Log("party: " + string.Join(", ", p.PartyAndPets.Select(u => $"{u.CharacterName} {(u.IsInGame ? "" : "(not in the game) ")}{u.UniqueId}")));
         }
 
         // the entries of that type in any list the object holds

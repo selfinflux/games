@@ -1,6 +1,6 @@
 # Project requirements and game settings
 
-What the owner of this repo asked for, and the settings of the test game. Read this page first; when another page disagrees with it, this page wins. Last updated 2026-12-24.
+What the owner of this repo asked for, and the settings of the test game. Read this page first; when another page disagrees with it, this page wins. Last updated 2026-12-29.
 
 ## Requirements
 
@@ -43,7 +43,8 @@ What the owner of this repo asked for, and the settings of the test game. Read t
 | **"Fan Demon READY 3"** | `Manual_356` | The Demon axe thrower ([page](demon-axe-thrower-fan-demon.md)) |
 | **"Fan Dragon Saint READY 3"** | `Manual_358` | The Gold Dragon axe thrower ([page](gold-dragon-axe-thrower-fan-dragon-saint.md)) |
 | **"Fan Legend Five READY"** | `Manual_368` | The Legend of five classes, axe thrower ([page](legend-axe-thrower-fan-legend-five.md)) |
-| **"Fan Ghost READY"** | `Manual_392` | The Trickster with one estoc, first place: whoever he demoralizes cannot act for 6 seconds ([page](trickster-bloodrager-fan-ghost.md)) |
+| **"Fan Ghost READY"** | `Manual_392` | The Trickster with one estoc, first place: whoever he demoralizes cannot act for 6 seconds. **For duels** ([page](trickster-bloodrager-fan-ghost.md)) |
+| **"Fan Ghost PvE READY"** | `Manual_404` | The same character **for the story and against monsters**, with five companions trained anew ([alone](fan-ghost-pve.md), [party](fan-ghost-party.md#which-save-to-load)) |
 | **"Fan Swarm Caster READY"** | `Manual_367` | The Swarm of six casters ([page](swarm-wizard-fan-swarm-caster.md)) |
 
 **Fan Devil stays,** although he is last in the ranking: the owner keeps the save to look things up.

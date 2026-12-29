@@ -1,0 +1,187 @@
+{
+ "Name": "Arueshalae",
+ "Skills": [
+  "SkillPerception",
+  "SkillThievery",
+  "SkillStealth",
+  "SkillLoreNature",
+  "SkillKnowledgeArcana",
+  "SkillKnowledgeWorld",
+  "SkillMobility",
+  "SkillPersuasion",
+  "SkillAthletics"
+ ],
+ "Steps": [
+  {
+   "Level": 9,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "WeaponFocus:Longbow"
+   ]
+  },
+  {
+   "Level": 10,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "FavoriteEnemyDemonOfSlaughter",
+    "FavoriteEnemyDemonOfMagic",
+    "RangerStyleArcherySelection10",
+    "ImprovedPreciseShot"
+   ]
+  },
+  {
+   "Level": 11,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "DazzlingDisplayFeature"
+   ]
+  },
+  {
+   "Level": 12,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 13,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "ShatterDefenses"
+   ]
+  },
+  {
+   "Level": 14,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "RangerStyleArcherySelection10",
+    "ImprovedCritical:Longbow"
+   ]
+  },
+  {
+   "Level": 15,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "FavoriteEnemyDemonOfStrength",
+    "FavoriteEnemyDemonOfMagic",
+    "HammerTheGap"
+   ]
+  },
+  {
+   "Level": 16,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 17,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "CriticalFocus"
+   ]
+  },
+  {
+   "Level": 18,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "RangerStyleArcherySelection10",
+    "PointBlankMaster:Longbow"
+   ]
+  },
+  {
+   "Level": 19,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "StaggeringCriticalFeature"
+   ]
+  },
+  {
+   "Level": 20,
+   "Class": "cda0615668a6df14eb36ba19ee881af6",
+   "Picks": [
+    "FavoriteEnemyUndead",
+    "FavoriteEnemyDemonOfMagic"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 1,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "RangedCleave"
+   ]
+  },
+  {
+   "Level": 2,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DeadlyAimMythicFeat"
+   ]
+  },
+  {
+   "Level": 3,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExposeVulnerability"
+   ]
+  },
+  {
+   "Level": 4,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ImprovedCriticalMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 5,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DistractingShots"
+   ]
+  },
+  {
+   "Level": 6,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "RapidShotMythicFeat"
+   ]
+  },
+  {
+   "Level": 7,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AlwaysAChance"
+   ]
+  },
+  {
+   "Level": 8,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "WeaponFocusMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 9,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "LastStand"
+   ]
+  },
+  {
+   "Level": 10,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "FlawlessAttacks"
+   ]
+  }
+ ]
+}

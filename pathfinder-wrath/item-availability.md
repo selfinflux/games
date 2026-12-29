@@ -362,6 +362,22 @@ Worn by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) or by [Fan Ghost](t
 - **Dead Man's Hat** makes its wearer undead, and Horrid Wilting does nothing to the undead. It would be the best answer to a caster Swarm, but it lies only in the fifth DLC's own campaign.
 - **Nothing gives a player resistance to unholy or force damage,** the two kinds that [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) deals, except Solar Winds against force.
 
+## Fan Ghost against monsters, and his party
+
+Worn by [Fan Ghost against monsters](fan-ghost-pve.md#gear) or by [the five companions of his party](fan-ghost-party.md#gear), and not in the other tables. How many of each the six use together is on the [party page](fan-ghost-party.md#gear).
+
+| Item | Copies | What it does | Where |
+|---|---:|---|---|
+| Overlord's Chainmail (+5, mithral) | 1 | +7 insight on checks to intimidate | Crusade event of Diplomacy rank 6, one of several rewards to choose from |
+| Astringent Pacifier (kukri) | 2 | +15 competence on checks to intimidate. Not needed | Savamelekh in his mythic form; Inevitable Excess blacksmith |
+| Watchman (+5 holy composite longbow) | 2 | Blindsense | Issili's shop; a goblin trader |
+| Darkness Caress (headband) | 1 | +8 INT, WIS and CHA; the CHA bonus on all damage of ranged weapons | Nocticula gives it in a talk in Threshold |
+| Goggles of Dreadful Judge | 1 | 2 more judgments a day, +5 competence on checks to intimidate | Inevitable Excess jeweler |
+| Merciless Shot (ring) | 2 | +1 attack with Point-Blank Shot | Locked chest in the caves of Act 1; Inevitable Excess jeweler |
+| Chaos Scourge (bracers of armor +8) | 1 | Confirms every critical threat against chaotic enemies, who then lose 2 AC and 2 on all saves | Inevitable Excess jeweler. A second one only on the path of the Devil |
+
+Lann's own Deadeye, Hasting Expanse, Chaos Scourge, Goggles of Ferocious Pact and Amulet of Quick Draw, Wenduag's own Merciless Shot and Surefire Gloves, and Arueshalae's own Sure Footing and Ring of Guiding Star come on top of the copies counted here.
+
 ## Buff scrolls and potions for every build (2026-12-27)
 
 Counted for the [full buff set](duel-buffs.md). Gesmerha is the scroll vendor of Inevitable Excess. The numbers are the stock of the vendors in the game files.

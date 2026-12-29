@@ -58,6 +58,7 @@ namespace DuelTest {
         public bool? Pets;                  // do the pets and clones of this side take part? Empty: as BringPets says
         public string Ready, LastCast;      // for the order "prepare": the save without buffs to start from, and an ability to cast after the two buff buttons (its id), such as Incorporeal Form
         public bool Twice;                  // for the order "prepare": press both buff buttons again at the end. Buff It 2 skips what is there and casts what failed
+        public int Again;                   // the same, so many more times: with companions more is left out at the first try
         public int MoreTries;               // for the order "prepare": press Important Buffs so many more times before the second group. A scroll of level 9 fails in more than half of the tries
         public bool NoBuffs;                // for the order "prepare": no buff button, only First, Wear, LastCast and Cast. For a caster with Magic Nullification, which dispels his own buffs again every round
         public List<string> First = new List<string>(); // for the order "prepare": switches (their ids) that go on before the buffs, in every body that has them. Magic Nullification dispels the buffs of its wearer when it goes on and again every round, also those he casts on himself. TestFacts are lent before
@@ -156,8 +157,8 @@ namespace DuelTest {
             nextLook = Time.realtimeSinceStartup + 2f;
             var file = Path.Combine(Entry.Path, "order.txt");
             if (!File.Exists(file)) return;
-            string order;
-            try { order = File.ReadAllText(file).Trim().ToLowerInvariant(); File.Delete(file); } catch (IOException) { return; }   // still being written
+            string order, written;   // in lower case, and as it was written (names)
+            try { written = File.ReadAllText(file).Trim(); order = written.ToLowerInvariant(); File.Delete(file); } catch (IOException) { return; }   // still being written
             Duel.Log($"order.txt: {order}, status {status}");
             if (order == "stop") { Stop("stopped by order.txt"); return; }
             if (order == "reload") { Stop("reloaded by order.txt"); AccessTools.Method(typeof(UnityModManager.ModEntry), "Reload").Invoke(Entry, null); return; }
@@ -174,12 +175,17 @@ namespace DuelTest {
             if (order == "accept") { var group = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.GroupChangerContextVM?.GroupChangerVM?.Value; Duel.Log("accept: " + (group == null ? "no group window is open" : "group window, possible " + group.AcceptEnabled.Value)); group?.Go(); return; }
             if (order == "menu") { Duel.Log("menu: back to the main menu, nothing is saved"); Game.Instance.ResetToMainMenu(); return; }
             if (order == "rest") { job = Walk.RestSoon(); return; }
-            if (order == "sheet") { Sheet.Write(Game.Instance.Player.MainCharacter.Value); return; }
+            if (order.StartsWith("sheet")) { var who = written.Substring(5).Trim(); foreach (var u in Game.Instance.Player.PartyAndPets.Where(u => who == "" ? u == Game.Instance.Player.MainCharacter.Value : who.ToLowerInvariant() == "party" || string.Equals(u.CharacterName, who, StringComparison.OrdinalIgnoreCase)).ToList()) Sheet.Write(u); return; }   // "sheet", "sheet party" or "sheet <name>"
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }
             if (order.StartsWith("walk")) { Application.runInBackground = true; Walk.Go(order); return; }
             if (order == "bodies") { Gear.Bodies(); return; }
             if (order.StartsWith("cast ")) { Application.runInBackground = true; Gear.Cast(order); return; }
+            if (order == "scan") { job = Scan.All(); return; }
+            if (order == "arms") { job = Scan.Arms(); return; }
+            if (order.StartsWith("save ")) { job = Duel.SaveNow(written.Substring(5).Trim()); return; }
             if (order == "equip") { Gear.Equip(Path.Combine(Entry.Path, "gear.json")); return; }
+            if (order == "respec") { job = Build.Retrain(); return; }
+            if (order.StartsWith("party")) { job = Build.Group(written.Substring(5)); return; }
             if (order.StartsWith("build")) { job = Build.Levels(int.TryParse(order.Substring(5), out var to) ? to : 99); return; }
             if (order == "ready") job = Duel.Ready(); else if (order == "regear") job = Duel.AiOff(ReadConfig(), true); else if (order == "look") job = Duel.Look(ReadConfig()); else if (order == "prepare") job = Duel.Prepare(ReadConfig()); else if (order == "aioff") job = Duel.AiOff(ReadConfig()); else if (order == "hunts") { WrathTacticsBridge.Install(harmony); job = Hunts.All(ReadConfig()); } else if (order == "trials") Start(0, 0); else if (order == "a") Start(1, 0); else if (order == "b") Start(0, 1);
             else if (order == "series") { var n = ReadConfig().Pairs; Start(n, n); } else Duel.Log("unknown order");
@@ -314,6 +320,16 @@ namespace DuelTest {
             foreach (var x in SaveAs(me.CharacterName + " READY")) yield return "ready - saving";
             Log("=== ready: " + me.CharacterName);
         }
+        // "save <name>": the group as it stands goes into a new save. Rods are off, and the game's own AI is off for everybody but the animals, so that only the rules play them.
+        public static IEnumerator SaveNow(string name) {
+            if (Game.Instance.Player.IsInCombat) { Log("save: not in combat"); yield break; }
+            foreach (var u in Game.Instance.Player.PartyAndPets.Where(u => !Animal(u))) u.IsAIEnabled = false;
+            foreach (var x in Build.CloseWindow()) yield return x;   // the game does not save while the window of the levels is open
+            Game.Instance.IsPaused = true; SwitchOff(Game.Instance.Player.MainCharacter.Value);
+            for (int i = 0; i < 10; i++) yield return "save - rods off";
+            foreach (var x in SaveAs(name)) yield return "save - saving";
+            Log("=== save: " + string.Join(", ", Game.Instance.Player.PartyAndPets.Select(u => u.CharacterName)));
+        }
         // The game switches a rod on when it goes into a quick slot, and a rod that is on loses its charges to the buffs. Perfect Strike and Perfect Critical are on
         // from the moment a Sword Saint learns them: they empty the arcane pool in the first round, and Arcane Accuracy needs it.
         static void SwitchOff(UnitEntityData me) {
@@ -332,7 +348,7 @@ namespace DuelTest {
                     foreach (var id in side.First) { var toggle = u.ActivatableAbilities.RawFacts.FirstOrDefault(x => x.Blueprint.AssetGuid.ToString() == id); if (toggle == null) { Log(u.CharacterName + " has no switch " + id); continue; } toggle.IsOn = true; if (!toggle.IsStarted) toggle.TryStart(); Log("before the buffs: " + u.CharacterName + ", " + toggle.Name); }
                 }
                 SwitchOff(me); if (side.Hand >= 0) { me.Body.CurrentHandEquipmentSetIndex = side.Hand; Log("in hand: " + me.Body.PrimaryHand.MaybeItem?.Name); }
-                var steps = new List<(string, float)> { ("wait", 2f), ("Important", 19f) }; for (int i = 0; i < side.MoreTries; i++) steps.Add(("Important", 7f)); steps.Add(("Long", 12f)); if (side.Twice) steps.AddRange(new[] { ("Important", 8f), ("Long", 8f) }); if (side.NoBuffs) steps = steps.Take(1).ToList(); steps.Add(("last", 4f));
+                var steps = new List<(string, float)> { ("wait", 2f), ("Important", 19f) }; for (int i = 0; i < side.MoreTries; i++) steps.Add(("Important", 7f)); steps.Add(("Long", 12f)); for (int i = side.Twice ? 0 : 1; i < 1 + side.Again; i++) steps.AddRange(new[] { ("Important", 8f), ("Long", 8f) }); if (side.NoBuffs) steps = steps.Take(1).ToList(); steps.Add(("last", 4f));
                 foreach (var (what, seconds) in steps) {
                     if (what == "last") {
                         var ability = side.LastCast == null ? null : me.Descriptor.Abilities.RawFacts.FirstOrDefault(a => a.Blueprint.AssetGuid.ToString() == side.LastCast);
@@ -443,7 +459,7 @@ namespace DuelTest {
         }
 
         // A piece of gear for this fight alone. A player can change his amulet or his weapon before a fight too.
-        static void PutOn(UnitEntityData u, string what) {
+        internal static void PutOn(UnitEntityData u, string what) {
             var p = what.Split(':'); var b = u.Body; var id = p.Length > 1 ? p[1] : "";
             if (p[0] == "pack") {   // "pack:<item id>:<count>": scrolls and potions that a shop sells
                 var bought = ResourcesLibrary.TryGetBlueprint<Kingmaker.Blueprints.Items.BlueprintItem>(BlueprintGuid.Parse(id)); if (bought == null) { Log("no such item: " + what); return; }
@@ -497,7 +513,11 @@ namespace DuelTest {
                 var body = other.Success ? team.FirstOrDefault(x => x.CharacterName == other.Groups[1].Value) : u;
                 if (body == null) Log("no such body: " + what); else PutOn(body, other.Success ? other.Groups[2].Value : what);
             }
-            string rulesOf(Side s) { var file = s == c.A ? CurrentTrial?.RulesA : CurrentTrial?.RulesB; return file == null ? null : Path.Combine(Main.Entry.Path, file); }
+            // A playthrough can hold two sets of rules: the installed ones for the story, and "duel-rules-<GameId>.json" in this mod's folder for duels.
+            string rulesOf(Side s) {
+                var file = s == c.A ? CurrentTrial?.RulesA : CurrentTrial?.RulesB; if (file != null) return Path.Combine(Main.Entry.Path, file);
+                var own = Path.Combine(Main.Entry.Path, "duel-rules-" + s.GameId + ".json"); return File.Exists(own) ? own : null;
+            }
             WrathTacticsBridge.AddRules(guest, rulesOf(guest));
             if (rulesOf(host) != null) WrathTacticsBridge.AddRules(host, rulesOf(host));
             foreach (var (s, u) in new[] { (host, Host), (guest, Guest) }.SelectMany(x => x.Item1.TestSlots.Count == 0 ? new[] { x } : (x.Item2 == Host ? HostTeam : Guests).Where(b => !Animal(b)).Select(b => (x.Item1, b)).ToArray())) foreach (var id in s.TestFacts) {
@@ -839,11 +859,11 @@ namespace DuelTest {
         }
 
         public void OnEventAboutToTrigger(RuleDealDamage e) { }
-        public void OnEventDidTrigger(RuleDealDamage e) { if (Hunts.On) { if (e.Target == Hunts.Hero) Hunts.Taken += e.Result; else if (e.Initiator == Hunts.Hero) Hunts.Dealt += e.Result; } if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
+        public void OnEventDidTrigger(RuleDealDamage e) { if (Hunts.On) Hunts.Damage(e.Initiator, e.Target, e.Result); if (Mine(e.Target) || Mine(e.Initiator)) Line($"{N(e.Initiator)} -> {N(e.Target)}: {e.Result} damage ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP left {e.Target.HPLeft}"); }
         public void OnEventAboutToTrigger(RuleHealDamage e) { }
         public void OnEventDidTrigger(RuleHealDamage e) { if (Mine(e.Target) && e.Value > 0) Line($"{N(e.Target)} healed {e.Value} ({B(e.Reason.Ability?.Blueprint ?? (BlueprintScriptableObject)e.Reason.Fact?.Blueprint)}), HP {e.Target.HPLeft}"); }
         public void OnEventAboutToTrigger(RuleCastSpell e) { }
-        public void OnEventDidTrigger(RuleCastSpell e) { if (Hunts.On && e.Initiator == Hunts.Hero) { var k = B(e.Spell.Blueprint); Hunts.Casts[k] = Hunts.Casts.TryGetValue(k, out var n) ? n + 1 : 1; } if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
+        public void OnEventDidTrigger(RuleCastSpell e) { if (Hunts.On) Hunts.Cast(e.Initiator, B(e.Spell.Blueprint)); if (Mine(e.Initiator)) Line($"{N(e.Initiator)} CASTS {B(e.Spell.Blueprint)} DC {e.Context?.Params?.DC} at {N(e.SpellTarget?.Unit)} success={e.Success} apart {(Duel.Host != null && Duel.Guest != null ? Duel.Host.DistanceTo(Duel.Guest) : 0):F1} m"); }
         public void OnEventAboutToTrigger(RuleSpellResistanceCheck e) { }
         public void OnEventDidTrigger(RuleSpellResistanceCheck e) { if (Mine(e.Initiator) && e.IsSpellResisted) Line($"{N(e.Target)} RESISTS {B(e.Ability)}: spell resistance {e.SpellResistance}, roll {e.Roll}"); }
         public void OnEventAboutToTrigger(RuleSkillCheck e) { }
@@ -1121,7 +1141,9 @@ namespace DuelTest {
             var team = side.UnitId == Duel.Host.UniqueId ? Duel.HostTeam : Duel.Guests;
             foreach (var u in team) { var id = u.UniqueId.Replace("duel_", ""); if (from.Contains(id)) to[u.UniqueId] = from[id]; else to.Remove(u.UniqueId); }
             // Both sides think equally often, whichever playthrough the host's settings belong to, and rules for everybody in that playthrough stay out.
-            AccessTools.Property(type, "TickIntervalSeconds").SetValue(mine, 0.5f);
+            // Against monsters the file with the rules decides: 0.5 seconds is the default of Wrath Tactics.
+            var tick = Hunts.On && AccessTools.Property(type, "TickIntervalSeconds").GetValue(his) is float wanted && wanted >= 0.1f ? wanted : 0.5f;
+            AccessTools.Property(type, "TickIntervalSeconds").SetValue(mine, tick); if (tick != 0.5f) Duel.Log($"Wrath Tactics thinks every {tick} s");
             (AccessTools.Property(type, "GlobalRules").GetValue(mine) as IList)?.Clear();
             // When the host falls, the mod takes the fight for over and thinks only every 2 seconds, for the guest too. In memory, until the next save is loaded:
             if (Duel.Active) AccessTools.Property(type, "OutOfCombatTickIntervalSeconds").SetValue(mine, AccessTools.Property(type, "TickIntervalSeconds").GetValue(mine));

@@ -227,6 +227,7 @@ namespace DuelTest {
         // A loaded save is paused, and the game refuses a rest in a pause: so the pause ends first.
         public static System.Collections.IEnumerator RestSoon() {
             Game.Instance.IsPaused = false; for (float t = Time.realtimeSinceStartup; Time.realtimeSinceStartup - t < 1.5f;) yield return "rest - end of the pause";
+            foreach (var x in Build.CloseWindow()) yield return x;   // the page of the last level is still open after "respec" or "build", and the game refuses a rest then
             Rest();
         }
         // "rest": the rest the game itself uses where a story gives one (an inn, for example): the time passes, spells and daily uses come back.

@@ -1,0 +1,398 @@
+name,blueprint,cr,level,mythic,hp,ac,flat_footed,touch,fortitude,reflex,will,spell_resistance,initiative,best_melee_attack,best_ranged_attack,attacks,number_to_demoralize,no_coup_de_grace_feature,sees_no_divination,id
+Nahyndri,DLC3_Nahyndri_FinalBoss,40,60,6,2910,86,69,43,66,50,56,52,23,99,,4,91,yes,,7beffb211ea84810876ab65014c1cee5
+Nahyndri's Soul,DLC3_ShadowBalorNahindry,40,60,4,2640,98,80,71,57,54,62,51,22,94,,12,93,yes,,f92a0607aa6b43eab1feb6acb17739a4
+Nahyndri's Soul,DLC3_ShadowBalorNahindry_MainGame,40,60,4,2340,74,58,64,51,50,59,51,20,90,,7,92,yes,,7c075a3b76484fa3b448f60cd067a7fc
+Balor,CR20_BalorStandard1,40,60,0,1650,58,37,42,45,57,53,51,25,92,,5,89,,,15e5919f02f647d39a2a334cda1f174e
+Balor,CR20_BalorStandard2,40,60,0,1650,58,37,42,45,57,53,51,25,92,,5,89,,,85271bb8fc62465eb7321db779893298
+Nahyndri,DLC3_Nahyndri_FinalBoss1,40,50,3,1610,68,66,18,39,19,33,51,2,67,,4,71,yes,,21c3684babaa484db71f22b3b9bd4a38
+Nahyndri,DLC3_Nahyndri_Golemlike,40,50,3,670,67,63,17,23,25,38,51,4,67,,4,72,yes,,1f2232b29ad24dcdb07478781943108c
+Nahyndrian Darkness,NahyndrianDarknessDeathsnatcher,35,49,10,2537,127,98,82,72,69,56,46,73,100,,4,81,yes,yes,f77027145d3b474c8317189b626c2345
+Inevitable Darkness,IneviatableDarknessDeathsnatcher,35,43,10,2015,119,93,79,69,63,50,46,53,106,,4,75,yes,yes,0938fe1091ef439db8a28179d643250a
+Early Sunset,Mephisto_AzataIsland,35,39,10,1979,85,66,49,46,50,47,46,32,89,,7,73,,,a0720bb1db4539f49acb490ff96b5760
+Sithhud,DLC5_SithhudThePowerful,35,47,10,1861,71,67,33,46,51,48,25,18,94,,7,77,,,60066a1b592d4e378793f8ac6824c7bc
+The Songbird,DLC3_FallenAngelBoss_Stage2,35,40,6,1730,79,75,28,51,41,40,46,18,92,,10,68,yes,,79995e3aac2842aa9c5a8083bde21120
+Ssila'meshnik,Ssilameshnik,35,30,10,1635,97,73,71,46,56,44,46,37,82,,4,62,yes,yes,6cd685a49efc463b9954f7e0afc90e5f
+Valmallos,Valmallos,35,30,10,1635,104,85,72,49,51,51,46,22,88,,4,65,yes,,95a2d7f5a2294c33b0d3b0fddbbe48a8
+Mephistopheles,DLC1_Mephistopheles_Advocate,35,39,10,1318,90,71,54,47,50,47,46,32,91,,7,73,yes,yes,2959c304067c453d999641e4fe6900ac
+The Songbird,DLC3_FallenAngelBoss_ShadowBalorEncounter,35,35,4,1283,77,62,37,42,31,33,46,18,76,,7,63,,,f99dcd91656e4e83b8a12d481230a89c
+The Songbird,DLC3_FallenAngelBoss_ShadowBalorEncounter_MainGame,35,35,4,1283,61,46,37,42,31,33,46,18,80,,7,63,,,a064edfbd6734d06a715c4ebc65507f4
+The Songbird,DLC3_FallenAngelBoss_Stage1,35,40,0,1200,73,69,22,47,37,40,46,17,85,,8,68,yes,,6cdcf73d35e54beeb3db2e4be148933f
+Mythic Monstrous Balor Torturer,DLC3_CR35_BalorMythicBloodragerAvancedGnarledAgileMythicGiant,35,20,6,1120,51,34,45,41,34,35,46,39,59,,7,51,,,955aac5fc6a44ff3aa8f9c84d3c2f2ae
+Deskari,AeonInThePast_DemonLordDeskar,34,36,10,1992,94,70,65,48,55,45,45,34,89,,7,71,yes,,f896dd504b3509b4abd42f01e26140da
+Deskari,DemonLordDeskari,34,36,10,1992,94,70,65,48,55,45,45,34,89,,7,71,yes,,5a75db49bf7aeaf4c9f0264cac3eed5c
+Mythic Balor Torturer,DLC3_CR34_BalorMythicBloodragerAvancedGnarledAgileMythic,34,20,6,1068,50,32,47,39,35,35,45,40,58,,7,51,,,9ad6eb5b212546e5b65640b6890263c9
+King-Blessed Ankou,DLC6_CR25_Fire-BlessedAnkou,34,30,0,617,65,37,49,28,50,32,,31,61,,2,58,,yes,d23fe33d4145437181c4004e57f48135
+Fierce Giant Gallu,DLC3_CR33_GalluAdvancedGiantAgileInvincibleGnarled,33,26,7,1492,65,44,45,40,39,31,44,43,71,,7,56,,,2a77d60819964474a4c6cdcb9f4abd8b
+Mythic Quickened Darkness Devastator,DLC3_CR33_DevastatorAgileAdvancedQuickened,33,30,6,711,77,56,47,17,35,30,25,38,70,,4,60,,,7447d5e9d2c748a4b43fafb96a73bd18
+Ssila'meshnik,Ssilameshnik_Copy,33,30,0,705,72,53,54,31,41,37,44,22,62,,2,60,,yes,a400e759a2ed4ea7976a2b5a7f559027
+Remorseless Giant Gallu,DLC3_CR32_GalluAdvancedGiantAgileInvincible,32,26,7,1284,54,41,37,33,31,29,43,35,65,,7,54,,,2e22b17d309c4430b527503bd6a19a2d
+Mythic Balor Punisher,DLC3_CR32_BalorMythicBloodragerAvancedGnarled,32,20,6,1044,48,32,45,39,35,35,43,20,58,,7,51,,,c47f1771862d4991af50ef08f48a803e
+Mythic Gnarled Vavakia Soul Crusher,DLC3_CR32_VavakiaMythicAdvancedGnarledInvincible,32,18,7,1016,58,55,30,36,29,34,43,11,55,,7,47,,,160e21fe0cee4ee893e1ba8a93093a35
+Terendelev,DLC1_Terendelev,32,33,0,974,82,70,34,34,35,40,43,15,79,,4,69,,yes,c4b7937db69944bcbf92298e40494b0f
+Mythic Darkness Devastator,DLC3_CR32_DevastatorAgileAdvanced,32,30,6,699,77,56,47,17,35,30,25,38,70,,4,60,,,336928439e6044908857a6d91639478a
+Baphomet,BaphometVision_IvoryLabyrinth,31,51,10,2328,74,73,33,56,57,56,42,47,88,,7,88,,,ad5f5ed401c1caf42a91ac8219ac60c2
+Baphomet,Baphomet,31,31,10,1698,85,59,60,44,53,42,42,37,80,,7,66,,,f8007503fe211da4eb027e070eeb3f8c
+Rotten Ravener Dragon,DLC3_CR36_Raveneer,31,33,1,1041,83,69,39,32,37,40,42,17,82,,6,69,,,7e5a6a829a674332bd26cc5a8471ff7e
+Balor Punisher,DLC3_CR31_BalorMythicBloodragerAvanced,31,20,6,1012,62,45,46,38,36,35,42,21,57,,7,51,,,19b333710ee94561a2421c6c1f760c28
+Mythic Devastator,DLC3_CR31_DevastatorAgile,31,30,6,687,67,48,43,17,33,28,25,36,68,,4,58,,,cb54db0a86544961825d96f6dd68466a
+Areelu Vorlesh,Areelu,30,30,10,1855,74,50,58,56,53,45,40,37,76,,7,64,yes,,92f29ae2c49edb74f8943d30ea788dd0
+Areelu Vorlesh,Areelu_MidnightFaneInThePast,30,30,10,1855,74,50,58,56,53,45,40,37,76,,7,64,yes,,c6e77c101ae5c7442838b4bff9f06c2b
+Areelu Vorlesh,AreeluDemonicForm,30,30,10,1855,68,44,58,56,53,45,30,27,76,,7,64,,,6eac4b763b6504546a580d4f01c63bfa
+Mysterious Woman,AreeluNoName,30,30,10,1855,74,50,58,56,53,45,40,37,76,,7,64,yes,,da61651090b428f4880c26898aace0fe
+Nocticula,Nocticula,30,36,10,1820,75,51,58,52,59,50,41,37,82,87,9,71,yes,,ce682067f7f81084fbd00d3e57f877af
+Nocticula,Nocticula,30,36,10,1820,75,51,58,52,59,50,41,37,82,87,9,71,yes,,0cca8c841d634d84fbec2609c8db3465
+Areelu Vorlesh,Areelu,30,32,10,1802,68,50,46,44,40,31,41,21,61,,7,59,,,293b18d391014c948f8815fbea19d81d
+Unbending Kolyarut,DLC1_InevitableKolyarutMiniboss,30,34,0,1604,76,67,32,47,43,47,41,45,82,,5,68,yes,,3b4b1b05783044f0b75f6f3afd9e6d7f
+Areshkagal,CR30_AreshkagalBoss,30,33,10,1446,64,42,48,54,65,62,41,36,69,,4,67,yes,,7a1b0862dd2443b49adaba36b194e5de
+Lord of Death,DLC6_ReaperBoss,30,37,6,1420,70,50,63,43,45,40,42,23,78,,7,70,,,e61e2325cacf45a9be8a5ff04f73ec3a
+Sin Guzzler,SW_GlabrezuBoss,30,49,0,1357,69,54,37,43,44,53,41,18,80,,2,81,,yes,2433f902e6d443e2a6010de9e4227e9e
+Sin Guzzler,SW_GlabrezuBoss_phase2,30,49,0,1357,69,54,37,43,44,53,41,18,80,,2,81,,yes,6249608286e547f98c548cf5747ac646
+Sithhud,DLC5_HeadOfSithhud,30,30,6,1281,77,57,42,39,41,37,41,23,,,2,62,yes,,47c9c1642c844b15b15b700c52df496c
+Greater Mask Golem,CR30_MaskGolemBoss,30,30,0,1280,76,60,32,10,26,18,41,16,66,,2,52,,,4a2ba992ed9143e6a2443d30dd733a9f
+Swift Giant Gallu,DLC3_CR30_GalluAdvancedGiantAgile,30,26,6,1191,57,44,36,33,31,29,41,35,64,,7,54,,,f383918496884d3eb9121de950e8683e
+Guard of the Abyss,DLC3_CR30_VavakiaMythic_Boss,30,23,6,1158,79,68,44,43,43,44,41,20,70,,9,56,yes,,0f0eeee35e014993b824659241f576fc
+Vavakia Vanguard,CR30_VavakiaMythic_Boss,30,23,6,1158,79,68,44,43,43,44,41,20,68,,9,56,yes,,09a02fa57e1844a4b6df546954bd1a75
+Echo of Deskari,EchoOfDeskari,30,23,8,1156,85,66,48,39,43,38,41,22,68,,7,52,,,e0cb4338cb6e72146a8a35794a0034be
+Guard,Alushynirra_BalorNocticulaGuard,30,38,0,1131,74,54,43,44,46,54,41,23,71,,5,71,,,1ab1ac8ceb6648f9b72090b0c36e9000
+Sithhud the Reborn,DLC5_TrueSithhud,30,30,6,1125,61,57,26,34,40,35,42,25,74,,7,60,,yes,35aff690c4834da09d24ca2ad54d312f
+Echo of Deskari,EchoOfDeskari,30,23,8,1087,70,53,46,35,39,36,41,20,66,,7,52,,,a40904b640d757a498f7d10b3e066f84
+Balor Ravager,CR30_BalorMythicBloodrager_DLC1,30,20,6,1060,67,48,46,41,38,37,41,23,58,,7,53,,,c33d66055f934b66b60e3a4d61757baa
+"Zherstril, the Ender of Journeys",DLC3_CR30_VavakiaMythic_18level_miniboss,30,23,6,1020,73,62,37,37,35,38,41,14,59,,9,50,yes,,780a3b2841dd4593bb17712419b2937a
+Prison Warden,DLC3_CR30_VavakiaMythic_Boss_PRISONGUARD,30,23,3,963,76,65,41,41,41,44,41,20,67,,9,56,yes,,6cc42559b4cb4f639b84e2650105c6d6
+Balor Annihilator,DLC3_CR30_BalorMythicBloodrager,30,20,6,960,58,43,42,36,34,33,41,19,55,,7,49,,,76e45c58a45b44319c863cd3c61e51be
+Raging Mummy,DLC3_CR30_MummyFighter,30,36,0,694,54,49,25,26,23,27,,12,62,,5,60,,,cd1c41b1ae5e46c4a306d95a193cefc3
+Denlean Blackmead,SoldierParty_Kayden,30,30,0,627,75,41,59,35,50,32,32,33,69,,5,56,,,77e801b1c4054af5aff3734d68ec2cf5
+Khorramzadeh,Khorramzadeh,29,33,7,1435,75,54,52,46,52,46,40,24,78,,7,64,yes,,c114bf22097668b459767f0b20c995cc
+Cramzuk the Walking Reef,DLC3_CR25M_Prebuff_GreaterKalavakusAdvanced_level18_MiniBoss,29,33,6,1300,74,63,43,41,45,34,40,17,71,,4,60,,yes,570def42d6584691932f489b6d53e37a
+Aslynn,DLC6_Aslynn,29,50,0,1225,83,63,44,48,58,51,41,21,83,,4,78,,yes,2f67de7f58314f0fad7c0994fa02416c
+The Other,DaeranAlienSwarm,29,40,0,1220,82,60,63,33,37,44,40,22,,,0,72,,yes,0264a9119a0737447a226cdd4ba1f79b
+Vrolikai Chief Assassin,CR29M_VrolikaiInquisitor_Miniboss,29,25,4,1085,67,46,48,39,35,38,40,44,60,,7,59,,,c35017033bd4491fb3fa880d49211c0b
+Vrolikai Chief Assassin,DLC3_CR29M_VrolikaiInquisitor,29,25,4,1085,67,46,48,39,35,38,40,44,60,,7,59,,,f2a44fa69bec44278c63a16f2a119754
+Ravener Dragon,DLC3_Raveneer,29,33,0,908,82,70,34,32,35,38,40,15,79,,4,67,,,fcad9e5535ae4c44af21564dcf97c7e7
+Shipbreaker,DLC3_CR26_SkeletalChampion_level16_MiniBoss,29,33,0,875,81,71,36,32,26,38,40,13,67,,4,67,,,ab81533eb16e485693ace0f0fc234c8f
+Terendelev,Terendelev_Undead,29,33,0,875,82,70,34,32,28,38,40,15,70,,4,67,,,59e7482d41d058a4bace7434c67a08be
+Zombie,DLC3_CR29_FastZombieGuardFighter,29,34,0,771,40,34,26,35,23,33,,15,60,,5,60,,,528d368ce5a540bcb3f8225b2d6ce9ce
+Vile Devastator,CR29_Devastator,29,30,6,663,71,54,41,17,33,28,25,16,68,,4,58,,,99c16c4360534129b45706841a7df3fe
+Vile Devastator,CR29_Devastator_RE,29,30,6,663,71,54,41,17,33,28,25,16,68,,4,58,,,94ebac8b10284a42a9fd6c72e2d6d720
+Nabasu Hierophant of Kabriri,DLC3_CR29_Nabasu,29,31,0,646,51,44,25,28,29,36,40,15,52,,2,59,,,4b6744c5c17348b49c19d5ed1936a4fc
+Shadow Monk,DLC6_ShadowMonk,29,29,0,635,74,57,69,30,31,26,30,20,51,,9,57,,,bde91d771aee46e59ef816e45edaada2
+Shadow Monk,DLC6_ShadowMonkClone,29,29,0,635,74,57,69,30,31,26,30,20,51,,9,57,,,f0ff46a75f814fbd9788e6446b21493e
+Vile Devastator,DLC3_CR29_Devastator,29,30,6,633,63,48,39,17,31,26,25,14,66,,4,56,,,9a786584a9624d939a59825620e319b9
+Mythic Carnivorous Crystal,MutasafenLair_CarnivorousCrystalMiniboss,28,36,6,1556,72,66,29,43,21,23,,6,64,,4,53,,,ee855a2e29b8cf54eb254652a09162eb
+Mythic Carnivorous Crystal,DLC3_CarnivorousCrystalMiniboss,28,36,6,1556,72,66,29,43,21,23,,6,64,,4,53,,,38a3f0f601c3441f9f7c1c87248f848e
+Vavakia,CR28_VavakiaMythic_DLC1,28,18,6,1531,72,68,38,42,38,38,39,14,54,,7,47,,yes,77b9659cd22740239449c2c5349d0ed9
+Asmazar the Sea Boiler,DLC3_CR28M_BalorMythicFighter_17level_Miniboss,28,24,7,1203,81,64,46,44,47,41,39,24,66,,7,55,,,12f29b869b7a456c9bd099b7e5b446f2
+Grim Giant Gallu,DLC3_CR28_GalluAdvancedGiant,28,26,6,1167,68,57,40,41,41,37,39,15,68,,7,54,,yes,9ad7ae21b98a43c5b7d75cf4e9521ad3
+Balor Marauder,CR28M_BalorMythicFighter,28,24,7,1155,72,55,47,42,42,41,39,21,66,,7,55,,,9cbdad39cf0e7614da9453c7bed90210
+Balor Marauder,CR28M_BalorMythicFighter_RE,28,24,7,1155,72,55,47,42,42,41,39,21,66,,7,55,,,4756ac51127e42f4796e30265b219f06
+Balor Marauder,DLC3_CR28M_BalorMythicFighter,28,24,7,1155,76,59,47,42,42,41,39,21,66,,7,55,,,9cacc296a2b14d33817abe54776c650a
+Vavakia Vanguard,CR28_VavakiaMythic6Fighter,28,30,6,1151,67,57,36,36,34,38,39,14,67,,7,57,,,d894a225df3c4936b4ee9d2bd965c81e
+Vavakia Vanguard,DLC3_CR28_VavakiaMythic6Fighter,28,30,6,1151,66,56,36,36,34,38,39,14,63,,7,57,,,0510832260f2410d907ed08813bcea2c
+Mythic Vrock Assassin,CR28M_MythicVrock_DLC1,28,21,6,1117,84,62,55,44,45,39,39,26,63,,4,58,,,40e09290eb324671aad88ec3a3924a85
+Mythic Vrock Eyepecker,DLC3_CR28M_MythicVrock,28,21,6,1012,75,57,51,39,41,35,39,22,60,,4,54,,,328c3ee23cfc4d2097a2e7d56584bd1b
+Vrolikai Assassin,CR28_VrolikaiMythicRogue6,28,28,4,1012,55,40,36,31,32,32,39,18,58,,7,56,,,6e53f793728c44459807cbab214f90db
+Vrolikai Soulstabber,DLC3_CR28_VrolikaiMythicRogue,28,28,4,1012,55,40,36,31,32,32,39,18,58,,7,56,,,ed694790421547829c48579a1dea5030
+Salty Feather,DLC3_CR24M_MythicVrock_level16_MiniBoss,28,25,6,934,62,52,35,35,34,28,39,14,61,,7,50,,,d7a5ca7492d746daa2d7ad2af64cc3a3
+Mythic Vavakia Ravager,DLC3_CR28_VavakiaMythic,28,18,6,881,67,63,33,36,34,36,39,12,54,,7,47,,,89cd7a55c3ff4acea4a484fb543cc8a6
+Ghoul Stalker,DLC3_CR28_GhoulCreeper_RogueAdvanced,28,35,0,779,43,24,41,23,37,29,33,22,54,,2,63,,,342aa4fc3882498abcc02ab132b1aba0
+Ignitiel,CR28_MonadicDevaFighter_Ignitiel,28,30,0,691,69,61,26,32,31,29,39,17,64,,7,57,,,72df016c03734521b2047ed4c69d3c2a
+Malignant Succubus Deadeye,DLC3_CR27_SuccubusRangedFighter1,28,28,0,678,52,41,31,33,34,32,39,24,51,67,7,56,,,152c52d5263645bbb153d263b6ca5033
+Shadow,DLC3_CR_28AeonMythicShadow,28,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,62a3f6117b594e798884640044b788c0
+Shadow,DLC3_CR_28AngelMythicShadow,28,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,0c473fd6f2b341a8b0c645a4284aa4ae
+Shadow,DLC3_CR_28AzataMythicShadow,28,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,ed2a77c95f2d4cfcb375c05db0ecd743
+Shadow,DLC3_CR_28DemonMythicShadow,28,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,0eab823dca4f46778c9fd4f889f658aa
+Shadow,DLC3_CR_28TricksterMythicShadow,28,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,16e40560d45a472fbfa94631bbe5b9ab
+Anemora,Anemora,27,27,0,1398,52,45,29,38,32,46,25,19,57,,7,64,,,de4180f17c9f0a64687707cd6af1865a
+Desolating Gallu Stormcaller,CR27_GalluAdvanced,27,26,6,1271,76,55,51,45,51,39,38,25,72,,7,56,,yes,898eee0409e1478cb77f6bb09f109e77
+Desolating Gallu Stormcaller,CR27_GalluAdvanced_RE_high,27,26,6,1271,89,68,51,45,51,39,38,25,72,,7,56,,yes,772c8deddec24205b16650430c84a6d9
+Desolating Gallu Stormcaller,DLC3_CR27_GalluAdvanced,27,26,6,1271,65,44,45,37,41,31,38,25,68,,7,56,,,cab86cbebdac43cba2e4d9902388eb62
+Khorramzadeh Reborn,Khorramzadeh_Undead,27,33,0,1106,68,45,45,43,45,42,38,26,70,,5,64,yes,,1aa49ee02b8643f1a9479a3dde54cdee
+Desolating Nightcrawler,CR27_Nightcrawler,27,30,6,1079,65,54,31,32,24,35,38,11,56,,4,60,,,600c0aadc5e44075b3b1e1a623de392c
+Desolating Nightcrawler,DLC3_CR27_Nightcrawler,27,30,6,1079,65,54,31,32,24,35,38,11,56,,4,60,,,35a2318f2ed2438ba9a35f54788bc3e0
+Nabasu Shadow Executor,DLC3_CR27M_NabasuRogueAssasin,27,30,4,1061,67,49,46,35,39,37,38,21,64,,4,61,,,a77fe4457c11407499419896690c1e9b
+Khorramzadeh,Khorramzadeh_Aeon,27,33,0,1040,68,47,45,45,49,46,38,24,72,,5,64,,,b1cb82e0dde84112a9792fe25e64087d
+Nabasu Shadow Executor,CR27M_NabasuRogueAssasin,27,34,4,1027,59,45,38,32,37,34,38,17,63,,4,61,,,01fd760aa7b2466a8a849499bc8eeb44
+Nabasu Shadow Executor,CR27M_NabasuRogueAssasin_RE_high,27,34,4,1027,59,45,38,32,37,34,38,17,63,,4,61,,,6428d5564e4d4820910071445b1a6a2d
+Lathimas,LatimasDragon,27,36,0,954,73,64,23,39,29,36,38,13,69,,2,66,,,36178c58519c5584b8cdab62b2be3bfa
+Memitim Guardian,CR27_MemitimMelee_DLC1,27,36,0,954,67,63,29,41,43,43,,42,66,,5,67,,,515606a05f3d44269ab94d6d10c8423b
+Memitim Guardian,CR27_MemitimRanged_DLC1,27,36,0,954,65,58,32,41,46,45,,45,62,71,7,67,,,141c32c194824b019080857ad484d3ae
+Mythic Coloxus Dominator,DLC3_CR27_ColoxusCaster,27,23,6,915,75,53,51,30,42,37,38,25,59,,4,58,,yes,4eaf137dfd6e4ad5ae83d734cf3d057a
+Hokugaul,HokugolDragon,27,35,0,893,69,61,22,37,27,37,38,12,68,,2,67,,,0e048b23aedfb144abc5ff9127b16560
+Scorcher of Souls,ColyphyrSalamanderMiniboss,27,33,0,855,72,54,42,38,41,48,38,17,60,,5,65,,yes,0b372fdd38a2bd24f8752daa6f2970bd
+Ecorche Torturer,DLC3_CR27_EcorcheTorturer,27,33,0,765,55,37,35,31,31,35,,21,61,,2,59,,,e37d1cd459fe4491889a0e3a47b95780
+Ecorche Torturer,CR27_EcorcheTorturer,27,33,0,765,55,37,35,31,31,35,,21,61,,2,59,,,316dc47406b6487ab86b3171e550b13c
+Malignant Succubus Deadeye,CR27_SuccubusRangedFighter_DLC1,27,28,0,734,66,55,33,39,42,35,38,31,63,81,7,57,,yes,d265322f58864bc48ce9f37f61fa28c0
+Alderpash,AlderpashLich25,27,20,5,725,69,53,44,33,32,32,,15,38,,5,45,,,72bc5adfe506b6f4ba419963b036a553
+Ghost Warrior,SarkorianWedding_FallenBoss,27,30,0,664,74,53,70,32,35,37,30,24,68,72,7,59,,,d2e3f09a6b7a4e50b01f5e9921f2d7db
+Coloxus Dominator,CR27_ColoxusCaster_DLC1,27,23,6,637,75,53,51,32,42,39,38,25,59,,4,60,,yes,79174e258d294235b2f6c0b2a5224f1c
+Ravenous Vescavor Swarm,DLC3_CR18_VescavorSwarm,27,27,0,635,64,42,42,30,40,28,38,25,,,0,50,,,7c9b83a6f0d740f395d64fe553005b74
+Servant of Iomedae,CR27_MovanicDevaInquisitor,27,28,0,630,53,49,22,30,25,32,38,28,56,,7,54,,,219a2565fb1f4b0ba3a5ee160e004e2a
+Servant of Iomedae,CR27_MovanicDevaSkald,27,28,0,630,53,49,22,30,25,32,38,16,56,,7,54,,,e001d9a0af66444da0067f30259d0ad1
+Malignant Succubus Deadeye,DLC3_CR27_SuccubusRangedFighter,27,28,0,622,50,39,29,33,34,32,38,22,49,66,7,54,,,20891f43613349a595785a1f444498bf
+Malignant Succubus Deadeye,CR27_SuccubusRangedFighter,27,28,0,622,50,39,29,31,33,31,38,23,49,66,7,55,,,702aa9154c1d4f34bbc6ec1e4a3e9672
+Ghoul Stalker,DLC3_CR27_GhoulCreeper_Rogue,27,31,0,599,39,22,37,22,33,26,32,20,49,,2,57,,,559af0d1235f40fd941d09ac95fb8b99
+Ghoul Stalker,DLC3_CR27_GhoulCreeper_Rogue1,27,31,0,599,39,22,37,22,33,26,32,20,49,,2,57,,,2c02a95325bc4583bfb548703527c9ee
+Lacedon Executor,DLC3_CR27_LacedonCreeper_Rogue,27,31,0,537,39,22,37,22,33,26,,20,49,,2,57,,,87b62af44ee045daa825c60d61b93b8b
+Desolating Gallu Stormcaller,CR26_GalluAdvanced_RE_low,26,26,6,1259,89,68,51,45,51,39,37,25,72,,7,56,,yes,d5db777bccf647ba86039cae8220f27c
+Cobblehoof,Cobblehoof,26,38,0,1083,63,62,19,43,46,32,37,21,67,,2,68,,,43fed636cbf213640a6953011b9e7cd7
+Alichino,Alichino,26,41,0,1046,69,45,47,44,55,50,37,27,67,81,7,71,,,d8fe12b59bb7e6b4cacb2045a36595a8
+Alichino,AlichinoEnemy,26,41,0,1046,78,54,47,44,55,50,37,27,67,81,7,71,,,9efc7a26dd194d8faf59e4718f6f5ed6
+Imezlen,Imezlen,26,35,0,1033,84,82,22,34,36,36,37,19,72,,5,64,,,e50783fbcff9a0a46b3ecd59e250b8af
+Father of Worms,MythicNightcrawlerBoss28,26,30,6,1007,81,66,35,30,28,35,37,15,59,,4,60,,,ba8eb63fc432bda4ebfae95f820de6f2
+Melazmera,Melazmera,26,33,0,974,88,74,34,46,40,44,37,17,75,,4,67,yes,,85c7a3fd80f93db43a3e588ba5f5f9bc
+Inger Maggor,CR26_Minotaur_IngerMaggor,26,26,4,943,69,64,32,43,34,39,37,19,57,,7,58,,,3042ec6d7d6d4308a26f74209771660c
+Soul Hunter,YouOnlyMortalsLeader,26,33,0,941,77,53,48,39,46,45,37,27,69,,2,64,,,c33ea06b234767e4483d546e16bf6fd3
+Balor Ravager,CR26_BalorMythicBloodrager,26,20,6,912,58,43,42,36,34,33,37,19,55,,7,49,,,138deed3343f207488cb85edc9e0c145
+Balor Ravager,CR26_BalorMythicBloodrager_RE,26,20,6,912,58,43,42,36,34,33,37,19,55,,7,49,,,85eba255013867c41a3990c8ef691ab4
+Balor Ravager,DLC3_CR26_BalorMythicBloodrager,26,20,6,912,58,43,42,36,34,33,37,19,55,,7,49,,,277bc2694607468eb209e682bffa1f09
+Axiomite Lead Guardian,Miniboss_AxiomiteMelee_DLC1,26,28,0,872,71,63,33,44,44,48,37,26,80,,5,63,,yes,5a41cb8867414039ba463a2f4c9e3549
+Mythic Marilith Executioner Leader,CR26_MythicMarilithSlayer,26,20,6,858,67,53,41,34,35,30,37,18,58,,7,46,,,156621d3502bffa4a93820afecca82b7
+Deep Shadow of Deception,DLC3_CR26_DeepShadowDemonToughCaster_DLC2,26,21,6,835,70,53,62,32,39,32,36,20,55,,4,49,,,8e199ac8dd754a328a8fb45bde7b9527
+Deep Shadow of Deception,DLC3_CR26_DeepShadowDemonToughCaster_DLC3,26,21,6,835,70,53,62,32,39,32,36,20,55,,4,49,,,de4c1168c4414b538186edd7752865c2
+Aponavicius,Aponavicius_IvoryLabyrinth26,26,16,6,792,73,52,48,35,35,32,37,20,55,,7,46,,,ddb9b76a660d58a428085a6661c34733
+Aponavicius,Aponavicius_IvoryLabyrinth26_Scimitar,26,16,6,792,73,52,48,35,35,32,37,20,57,,7,46,,,911f53ca85b7b444dac6ce1f893d3821
+Mythic Painajai Dreamslayer,DLC3_CR26_PainajaiAdvanced,26,16,6,754,58,44,42,29,28,28,37,17,49,,7,44,,,7cdc26acad7d40ca8240157d3fe30cd4
+Zombie,DLC3_CR26_FastZombieGuardFighter,26,29,0,691,40,34,26,33,22,31,,15,56,,5,55,,,658e0f90ea9d4d08a9009241ffa07f5d
+Mythic Painajai Dreamslayer,CR26_PainajaiAdvanced_DLC1,26,16,6,662,77,61,46,37,36,32,37,19,70,,7,44,,yes,b567054e585e453eaa81d74b081f0f0c
+Malignant Succubus Deadeye,CR26_SuccubusRangedFighter_RE_low,26,28,0,650,54,43,29,32,37,31,37,27,54,70,7,55,,,3cfbd87f33fa4a368d18f35b69c82a08
+Dead Warrior Maiden,SarcorianWedding_WightBoss,26,27,0,629,45,40,23,33,26,28,28,15,67,,7,53,,,e6ace72105be4a73bd262be313c21ffb
+Enraged Siabrae,DLC3_CR26_Siabrae,26,25,0,608,48,43,25,35,24,46,,14,43,,5,62,,,e26f69d53f5b476ea69e3e3fec26b25d
+Nabasu Priest of Kabriri,DLC3_CR26_Nabasu,26,29,0,605,47,40,25,27,29,34,37,15,50,,2,56,,,318a5405a7614b629ebc88cd646feded
+Deep Shadow of Blaze,CR26_DeepShadowDemonToughCaster_Fire_DLC1,26,21,6,565,72,55,64,34,39,34,36,20,55,,4,51,,yes,ccf18a6c6d6a48ccb46d3b0384893137
+Deep Shadow of Deception,CR26_DeepShadowDemonToughCaster_DLC1,26,21,6,565,72,55,64,34,39,34,36,20,55,,4,51,,yes,55e6df86fb0f4c2085a5005e1c9490e5
+Deep Shadow of Frost,CR26_DeepShadowDemonToughCaster_Cold_DLC1,26,21,6,565,72,55,64,34,39,34,36,20,55,,4,51,,yes,e5c39bd667054d3a9d0664b3c71d99b9
+Deep Shadow of Shock,CR26_DeepShadowDemonToughCaster_Electricity_DLC1,26,21,6,565,72,55,64,34,39,34,36,20,55,,4,51,,yes,2ab2f94d37714ec585553a7b6ccf86bc
+Redoubtable Kolyarut,CR26_InevitableKolyarut_DLC,26,23,0,553,71,62,34,35,37,37,37,22,64,,5,54,,,5390a91da97146fb8294f951812b923d
+Redoubtable Kolyarut,CR26_InevitableKolyarut,26,25,0,551,71,62,34,34,36,36,37,25,65,,5,54,,,04fa5fcad264414cbfd6af49f93aa565
+Storyteller,DLC1_Storyteller,26,20,0,370,59,44,41,29,32,39,34,24,34,,3,51,,yes,7df0cd624180441c83e08a93fb979fc3
+Devastator,CR26_Devastator,26,30,0,285,57,42,33,14,28,26,25,14,60,,2,56,,,515c094f4e757794fa12ce0d6d7ee3d4
+Devastator,CR26_Devastator_RE,26,30,0,285,57,42,33,14,28,26,25,14,60,,2,56,,,3f985fc7b4610d1428940a028dc6018f
+Devastator,DLC3_CR26_Devastator,26,30,0,285,57,42,33,14,28,26,25,14,60,,2,56,,,a8204f6792894d43be5a315aed995e16
+Vicious Devastator,LairDevastator,26,30,0,285,57,42,33,14,28,26,25,14,60,,2,56,,,8b9a89943f3c1d144b8ce038587d8d79
+Flaming Copy of Areelu Vorlesh,Areelu_ShadowCopy_1,25,30,10,1755,108,83,79,63,62,47,36,37,89,,9,64,yes,yes,e2e056c136c64f20a4098c1c06b5198b
+Flaming Copy of Areelu Vorlesh,Areelu_ShadowCopy_2,25,30,10,1755,86,61,61,62,66,51,36,37,85,,9,64,yes,yes,628e757870524c78b442c8c00184d0fc
+Flaming Copy of Areelu Vorlesh,Areelu_ShadowCopy_3,25,30,10,1755,86,61,61,62,66,51,36,37,85,,9,64,yes,yes,85f1eaf6e4a641f0af0a2574ab08ea12
+Hand of Sithhud,CR25_HandOfSithhud,25,40,0,1336,69,50,40,43,40,34,,22,67,,2,68,yes,,0a8bb42305f342bd8b10f53c0ec0856b
+Shamira the Ardent Dream,Shamira,25,28,4,1202,85,59,65,54,58,44,36,31,64,77,9,61,,,ae66d9252d56497e928808fa8c22effd
+Shamira the Ardent Dream,Shamira,25,28,4,1178,83,59,63,52,56,40,36,29,62,75,9,57,,yes,4b7429fa537c4c59a81aa490dc0f2fea
+Llamolaek the Ascended,DLC6_Llamolaek,25,31,6,1158,70,49,63,34,40,38,37,24,66,,4,64,,,c42b89194cc540dcbbe3b90179a78f59
+Master Disaster Kalavakus,DLC6_CR25M_Prebuff_GreaterKalavakusAdvanced,25,27,6,1093,71,59,44,39,40,32,36,15,67,,4,54,,yes,5581a03d1f4441b997474812e7547739
+Mythic Greater Kalavakus Marauder,CR25M_Prebuff_GreaterKalavakusAdvanced,25,27,6,1093,71,59,44,39,40,32,36,15,67,,4,54,,yes,4ae93e261f015374aae48c3ec495c676
+Mythic Greater Kalavakus Marauder,CR25M_Prebuff_GreaterKalavakusAdvanced_RE,25,27,6,1093,71,59,44,39,40,32,36,15,67,,4,54,,yes,cd3948db9fa55c94581eb574933fc6b3
+Playful Darkness,PlayfulDarknessDeathsnatcher,25,36,0,1064,93,76,59,50,48,43,36,36,77,,4,67,yes,yes,a1b06220efb4f0545a870ce52fadd678
+Elite Labyrinth Minotaur,IvoryLabyrinthMinotaur_SpecialBaphomet25,25,25,5,1058,64,58,28,34,33,34,,21,67,,7,59,,,31894935e6b3ed242a513336f092216b
+Filleted Man,FilletedMan,25,30,4,1035,55,51,30,41,45,36,25,21,70,,9,55,,,df09eefd7ede4f11a6426ea20e12e496
+Mysterious Stranger,KTC_Socothbenoth,25,38,0,969,68,44,42,35,48,45,36,27,70,,5,72,,,a18e11d68e527e54f85a1b3a3e3113ad
+Socothbenoth,KTC_SocothbenothDisguised,25,38,0,969,68,44,42,35,48,45,36,27,70,,5,72,,,2511fdec4d5788942b305a3f6ae22fcb
+Socothbenoth,Socothbenoth,25,38,0,969,68,44,42,35,48,45,36,27,70,,5,72,,,dcd200c627536c449bc8258eada65c9f
+Socothbenoth,SocothbenothEnemy,25,38,0,969,68,44,42,35,48,45,36,27,70,,5,72,,,d3da9ec08e08492fae63f04713b502ae
+Arvoz the First,DLC6_FirstDragon,25,35,0,963,69,56,32,61,41,44,36,16,66,,2,64,,,686520a04dd047408f751539b53bb6bf
+Hepzamirah,Hepzamirah,25,26,6,950,56,48,32,34,30,37,36,17,76,,9,61,yes,,bd2a925967b5f5f489f6da0b03236d03
+Hepzamirah,HepzamirahFleshmarket,25,26,6,950,56,48,32,34,30,37,36,17,76,,9,61,yes,,fb8b16ba0d7682f45892a6870a67ac7a
+Hepzamirah,HepzamirahGhost,25,26,6,950,54,46,32,34,30,37,36,17,76,,9,61,,,78549b805f0a63e41805cfe3e02e2ea8
+Hand of the Inheritor,CorruptedHerald_Phase2_CR25,25,22,6,911,68,51,45,37,43,42,25,21,75,,9,53,,,e17a94be7b3a1924c806e91e85b0d4e2
+Shamira the Ardent Dream,Shamira,25,28,0,902,79,55,59,50,54,42,36,29,58,71,7,59,,,ec9802dd51b566f4b85a2d871bf1d49e
+Shamira the Ardent Dream,Shamira,25,28,0,902,79,55,59,50,54,42,36,29,58,71,7,59,,,66e12264eaf6bf74196e20a9d7619cd2
+Shamira the Ardent Dream,Shamira,25,28,0,902,61,37,49,46,50,38,36,29,54,63,7,59,,,6b2da4c5fc0ced447a7a6ceec15b8b6b
+Hand of the Inheritor,CorruptedHerald_Phase1_CR25,25,22,6,891,74,59,46,33,35,34,25,19,68,,9,53,,,68f497a2006185c4ea8f6d11eba0ce63
+Mythic Kalavakus Souls Hoarder,DLC3_CR25M_Prebuff_GreaterKalavakusAdvanced,25,19,6,869,71,59,44,34,37,27,36,15,59,,4,46,,,5d2642afce204049ab232aae80370538
+"Nilkoth, the Archpriest of Nahyndri",DLC3_archpriestBoss,25,25,0,814,73,53,59,35,38,42,36,23,60,,7,51,,,3de1736e883243748f5593c6a4d4b5cd
+Xorges,Nexus_TieflingBoy,25,36,0,810,58,51,25,30,43,33,36,25,66,,5,61,,,5aaaa2529f88bd244a4ecf9153ea62a1
+Xorges,Xorges,25,36,0,810,58,51,25,30,43,33,36,25,66,,5,61,,,371dd87d609290c49b3feccb862c88be
+Ecorche Harrower,DLC3_CR25_EcorcheTorturer,25,31,0,778,75,55,42,30,31,32,,23,59,,2,57,,,36c466657a734b629e28ca40aed6bf66
+Axiomite Lead Arcanist,Miniboss_AxiomiteCaster_DLC1,25,30,0,745,73,52,43,39,48,53,36,24,58,,5,65,,yes,6a883cdabf8044bdb4c20ad4e3f0a0de
+Captain Mordimar the Golden Tooth,DLC3_CR25_MiniBossMortimer,25,26,0,715,53,47,24,44,36,26,,14,48,,5,50,,,e3705e0738944e008ab1f609933f949b
+Skeletal Champion Archer,CR25_SkeletalChampionArcher_DLC1,25,24,0,680,65,54,35,51,48,33,25,28,65,79,9,51,,yes,6dc58146bb3c4df7889445d2e760bda0
+Sarrug Withersoul,DLC4_Devourer_Miniboss,25,31,0,673,63,46,40,32,34,42,25,20,46,,2,57,,yes,9cd382b064714ea38e22520f43ed493e
+Muhazol the Swarm Carrier,DLC4_CR25_GreaterApocalypseLocustBoss,25,16,5,661,86,64,48,32,46,34,36,24,60,,6,43,,,be303b90b56c48069c5f4a6590cbea00
+Alushinyrra's Arrogant Aristocrat,CambionMinibossKineticist,25,26,0,637,55,48,27,40,45,35,36,25,55,,5,53,yes,,6c06f8b57f2c4924e9d4323acc007d9e
+Tortured Skeletal Sniper,DLC3_CR25_SkeletalChampionArcher,25,24,0,536,61,50,35,45,46,30,25,26,51,66,9,48,,,1109322e6ec542bc97946177d6a90bcb
+Thalencius the Eyeless Deadeye,DLC3_CR30_SkeletalChampionArcher_DLC1_18level_miniboss,25,24,0,512,52,46,29,30,37,28,,26,45,63,7,51,,,830cc806556b4c8f8aa49ca4157086b2
+Areshkagal's Master of Undead,CR25_Areshkagal_FullCasterBoss,25,27,0,500,56,42,38,26,28,31,,21,39,,4,50,,yes,95a3fd789c077c741955f8aad271686e
+Nightmare Lich,DLC3_CR25_Lich,25,25,0,463,44,34,31,27,24,34,,10,36,,4,50,,,2ecfe237aaac450188296467a31bbd02
+Areshkagal's Ancient Retriever,CR25_Areshkagal_RetrieverBoss,25,30,0,235,80,60,36,10,35,21,,32,61,,4,55,,,9876513c09509954bb3330dc650fb9ae
+Drimo,DLC6_Fafnheir,24,35,0,1068,94,59,58,42,43,43,35,25,,,2,67,,,7df0649a3e4f4f87b5a5b34716d16cb7
+"Drimo, Arena Champion",DLC6_FafnheirSmall,24,35,0,1068,100,65,64,42,45,43,35,25,70,,4,67,,,a64aaa062425494ea08432874bd0b5c5
+Vescavor Queen,LocustVescavorQueen,24,26,6,1033,68,49,41,33,38,33,35,22,58,,4,56,,,e3cbfef493c4a3f4fa2abb660ba6aad6
+Uffrandir,UffrandirLinnorm22,24,35,0,963,70,52,34,39,42,33,35,21,63,,2,63,,,4015eb0cbb361a04a968885d807ea820
+Nabasu Shadow Executor,CR24M_NabasuRogueAssasin_RE_low,24,34,4,935,55,43,34,30,35,32,35,15,61,,4,59,,,3a4a9124784a49d299fbc770b41b127a
+Nabasu Shadow Executor,DLC3_CR24M_NabasuRogueAssasin,24,34,4,935,55,43,34,30,35,32,35,15,61,,4,59,,,f3b463d5995546a89a2e08cb0ddcdcdd
+Demodand Enslaver,AlushynirraDemodandMiniboss,24,35,0,893,76,54,45,46,51,39,35,25,63,64,7,61,yes,,e67d5e358a59f7c4b8803ed6c54c36c0
+Chadali,ChadaliEnemy,24,35,0,823,72,49,45,33,46,46,35,26,73,,5,71,,,193c5f9b83594da48b9b4f6a5046382e
+Eritrice,EritriceEnemy,24,35,0,823,69,46,45,33,46,41,35,26,67,73,5,66,,,8e161cb38c4c4b68a0a6c39b6eefd021
+Tazgarodd,VavakiaAdvanced_Tazgarodd,24,18,6,797,57,54,29,32,28,32,35,10,52,,7,45,,,8fd6430d3a8c92142a4d9e5c65f86135
+Vavakia,CR24_VavakiaMythic6Magus,24,18,6,797,57,54,29,32,28,32,35,10,52,,7,45,,,c663ad4d5992fee43bb6c3f391fed681
+Vavakia,CR24_VavakiaMythic6Magus_RE_high,24,18,6,797,57,54,29,32,28,32,35,10,52,,7,45,,,6d5e89e666a22a344a1f621e4e799cf9
+Vavakia,DLC3_CR24_VavakiaMythic6Magus1,24,18,6,797,57,54,29,32,28,32,35,10,52,,7,45,,,71367e097a6d48e9a9458f29ab81c285
+Mythic Vrock Assassin,CR24M_MythicVrock,24,21,6,796,59,49,35,31,33,27,35,14,52,,4,46,,,58d05a2390d68724d94bd11c0719532f
+Mythic Vrock Assassin,CR24M_MythicVrock_RE,24,21,6,796,59,49,35,31,33,27,35,14,52,,4,46,,,5c6bed2d98460b74da26b54c5af85ee9
+Mythic Vrock Assassin,DLC3_CR24M_MythicVrock,24,21,6,796,59,49,35,31,33,27,35,14,52,,4,46,,,379b3de8347241c9b279834b928a3e60
+Steward of the Skein,StewardOfTheSkein,24,37,0,796,56,52,25,36,42,45,35,36,65,,5,66,,,11be6e16daa400e49a70590e91ded967
+Memitim Guardian,CR24_Memitim_SupportToHerald,24,34,0,765,73,53,47,36,39,40,,36,70,,5,61,,,6c88c7421c064ba4aa60db286026d4b0
+"Undead Marilith, Champion of Areshkagal",CR24_Areshkagal_MarilithBoss,24,30,0,711,65,59,29,37,38,42,36,21,60,,5,56,,yes,bda15fb31ee8cba45b4d838344cb1e58
+Bloodthirsty Zombie Mage,CR24_ZombieLordCaster_DLC1,24,24,0,640,54,40,37,41,35,47,25,17,43,,4,55,,yes,c7bad918de954ba9ba5e2ac4d25a6cf1
+Nosferatu Patrician,DLC6_Vampire,24,30,0,625,68,60,31,36,36,41,30,25,61,,2,55,,,9740189ec6d24b6e8c3041e27b1c0757
+Devastating Greater Apocalypse Locust,CR24_GreaterApocalypseLocust,24,16,5,619,71,52,41,21,34,25,35,22,54,,4,43,,,ddefcd41a40b4a6f9dc7b7f6e281f85b
+Devastating Greater Apocalypse Locust,CR24_GreaterApocalypseLocust_RE,24,16,5,619,71,52,41,21,34,25,35,22,54,,4,43,,,1f95154161e941deb54e32fbac5cf847
+Bloodthirsty Zombie Mage,DLC3_CR24_ZombieLordCaster,24,24,0,592,50,39,33,38,31,39,25,14,39,,4,48,,,aec16a28f5dd45729a60960041ddc6eb
+Lacedon Slayer,DLC3_CR24_LacedonCreeper_Rogue,24,27,0,523,38,20,37,20,32,24,,20,46,,4,53,,,00d316081a9c49439a5ab1fe919bc00c
+Spectre,Wintersun_SpectreDruid,24,25,0,505,54,39,49,26,24,33,,19,42,,2,56,,,e2a2fe9fd3d359345b56eb8c3be42790
+Bloodthirsty Greater Shadow,DLC3_CR24_ShadowGreaterAdvancedSlayer,24,24,0,498,51,33,51,26,29,22,,17,47,,2,49,,,c906fef5f69d47aa876dfcaf472b6c89
+Marhevok,DLC1_Marhevok,24,20,0,490,46,41,27,37,32,23,,24,,62,7,45,,yes,a0887998d4ca481e93dbda4aebf18e8e
+Marhevok,DLC1_MarhevokRanged,24,20,0,490,46,41,27,37,32,23,,24,,62,7,45,,yes,ddd51e0a11c24092a54f9940a897725e
+Marhevok,DLC1_Marhevok_Melee,24,20,0,490,47,41,28,37,27,23,,19,65,,5,45,,yes,8d3744e347954d309ec7fec1d4b89354
+Ghoul Stalker,DLC3_CR24_GhoulCreeper_Rogue,24,27,0,469,39,22,37,20,31,24,,20,45,,2,53,,,b1da205a89ad4e4891cf88a30fcc41f3
+Ghoul Stalker,DLC3_CR24_GhoulCreeper_Rogue1,24,27,0,469,37,20,36,20,31,24,,20,45,,2,53,,,0a764d6382f346e4a9d99eb2de831e77
+Ashen Lady,IvoryHardmod_WildhuntAsassin24,24,20,0,450,59,54,41,35,46,23,25,39,60,,7,43,,,d0d96afafffdaf6418cb9cb0090dc57b
+Mask Golem,CR24_MaskGolem,24,30,0,425,65,53,29,10,22,18,30,16,58,,2,52,,,f9e2f16eeeb046389e834d8244bf7975
+Mask Golem,CR24_MaskGolemBossFight,24,30,0,425,65,53,29,10,22,18,30,16,58,,2,52,,,1e969e0bac6540b9b57e1feaa90e0dc6
+Areshkagal Cultist Leader,CR24_Areshkagal_CultistLeaderMiniBoss,24,20,0,370,46,40,31,29,31,30,32,18,46,,4,47,,,ea7067d3f26bde048aac60f59520c321
+Statue of Baphomet,BaphometStatueAnimanted_Might,24,40,0,260,63,52,27,13,24,23,,11,73,,5,64,,,388588510423ef9489bd44637287a435
+Mithral Golem of Slaughter,CR24_Areshkagal_GolemMithralMiniBoss,24,31,0,201,69,53,33,10,25,18,,15,64,,4,53,,,42cdfa00fddc6f445a9ce4d20a621b42
+Beverach,DLC1_WintersunWhiteDragon,23,25,0,1173,90,77,39,36,36,35,34,16,72,,2,52,,yes,10a6ec63990a4a2f87207ce207a229d8
+Distorting Keketar,CR23_ProteanKeketarCaster,23,33,0,1101,75,55,42,37,41,44,34,23,77,,2,65,,,3b3cd89999834a66bca47a80a8ce1b64
+Mythic Nalfeshnee,CR23_MythicNalfeshneeShaman,23,17,6,798,66,53,39,31,30,32,34,17,50,,4,47,,,8a3d416ad55c4664e8b8b52dcd419ca8
+Mythic Lilitu Song Mistress,DLC3_CR23M_LilituAdvanced,23,17,5,760,70,52,51,35,39,32,34,21,53,,4,47,,,1b65173c4c8949d0b8fb1ce1a5fb4980
+Minagho,Minagho,23,28,0,759,67,49,46,38,45,41,34,21,57,,2,57,,,23e9e36701934fcbbf3e1472091d9321
+Mythic Lilitu Song Mistress,CR23M_LilituAdvanced,23,17,5,726,66,50,47,33,37,30,34,19,51,,4,45,,,a116308ac2930d94184d1aef46c6c256
+Mythic Lilitu Song Mistress,CR23M_LilituAdvanced_RE,23,17,5,726,66,50,47,33,37,30,34,19,51,,4,45,,,bc5be156860918640b61a748d9400aec
+Mythic Lilitu Song Mistress,CR23M_LilituAdvanced_RE_high,23,17,5,726,66,50,47,33,37,30,34,19,51,,4,45,,,8b6fb7129105437ba0f5c72eb6338907
+Mythic Marilith,CR23_MythicMarilithRogue,23,16,6,724,63,50,40,31,29,26,34,16,49,,7,42,,,60707e25dd9a013418febbfa6dd56670
+Mythic Marilith,DLC3_CR23_MythicMarilithRogue,23,16,6,724,63,50,40,31,29,26,34,16,49,,7,42,,,d9c11eb8026b4d0981f96c2eea1c967a
+Mythic Lilitu Song Mistress,DLC3_CR23M_LilituAdvanced1,23,17,5,709,67,48,50,29,36,28,34,21,52,,6,47,,,2921b3a2e6a44c74b83a104063b72063
+Minagho,Minagho,23,28,0,703,63,47,42,33,38,36,34,19,52,,2,55,,,495b15de02d7cc74f84b4342a829bfbc
+Adamantine Golem Vanguard,CR23_GolemAdamantine_DLC1,23,35,0,693,61,49,28,11,23,22,,12,67,,2,60,,,ebed5455b79e4977b8700fdb009315fa
+Skeletal Champion Executor,CR23_SkeletalChampion_Melee_DLC1,23,22,0,647,63,57,30,43,36,34,25,17,74,,7,49,,yes,c4dddee9f3c64f6faab89ac8b28b0d97
+Deskari High Priestess,MidnightFane_DeskariPriestess,23,26,0,631,52,37,40,25,23,26,,20,42,,5,48,,,958f59750bcbd314a860dcaf6ad37829
+Lavixia,Hag_Lavixia,23,30,0,615,62,50,33,26,28,26,34,11,56,,5,53,,,a6fbdb285e70aee4d9a536f8a85a70f6
+Letinda,Hag_Letinda,23,30,0,615,62,50,33,26,28,26,34,11,56,,5,53,,,82139a532ade3084aaea0ad513cbc017
+Loreda,Hag_Loreda,23,30,0,615,62,50,33,26,28,26,34,11,56,,5,53,,,4a1dd653acf974546a9993b9103d39af
+Baphomet's Forerunner,DLC3_CR19_MinotaurCaster_level13_MiniBoss,23,26,0,585,48,46,21,33,29,36,32,19,62,,5,56,,,c03ba1dde27048e3bee37412480bec60
+Axiomite Guardian,CR23_AxiomiteMelee,23,24,0,554,60,53,30,34,36,41,34,20,68,,5,55,,yes,501eab1691f040d8bd77d73bf9121dab
+Zombie,DLC3_CR23_FastZombieGuardFighter,23,26,0,541,40,34,26,30,21,28,,15,52,,5,51,,,3e4df48ccdf34ecd9f881687da7d629d
+Axiomite Guardian,CR23_AxiomiteMelee_DLC1,23,24,0,530,60,53,30,33,37,41,34,21,68,,5,55,,yes,3587896f0c564ef8bfe2ed7a5eff969c
+Axiomite Marksman,CR23_AxiomiteRanged,23,24,0,530,58,48,33,36,41,41,34,28,54,65,7,55,,yes,fe591ee12f2f45abaaa4b188a451ce7d
+Axiomite Arcane Blaster,CR23_AxiomiteCaster,23,28,0,528,62,45,40,28,39,41,34,20,51,,5,57,,yes,78c7b005a21e4a058e9dc082ac08be42
+Bosun Bonecracker,DLC3_CR23_SkeletalChampion_level14_MiniBoss,23,25,0,528,62,57,26,37,31,31,25,16,64,,5,48,,,0239d564ba5d4b7080641d0abddb0d5c
+Axiomite Marksman,CR23_AxiomiteRanged_DLC1,23,24,0,506,58,48,33,35,42,41,34,29,54,66,7,55,,yes,4ada353ade9d41ab81a1daf373714962
+Axiomite Arcane Blaster,CR23_AxiomiteCaster_DLC1,23,28,0,500,63,45,41,27,40,41,34,21,51,,5,57,,yes,33270772ef3b44cba196525454cc8e87
+Horrid Locust Swarm,DLC3_CR23_LocustSwarm,23,27,0,500,37,22,37,32,27,25,28,18,,,0,53,,,c9853767b8e6436eb2045965416beea5
+Horrid Locust Swarm,CR23_LocustSwarm,23,27,0,500,37,22,37,32,27,25,28,18,,,0,53,,,ac1fa7117065411fbd28daaea230e15d
+Horrid Locust Swarm,CR23_LocustSwarm_RE,23,27,0,500,37,22,37,32,27,25,28,18,,,0,53,,,851ab4d2ab41440c896aabbc5b64f2fa
+Backstabbin' Bixie,DLC3_CR21_IncubusAssassin_Alchemist_level13_MiniBossnoItem,23,19,2,492,70,47,45,31,39,21,34,41,,51,6,42,,,de25090845ed42808fe2f9b73a29e7f1
+Backstabbin' Bixie,DLC3_CR21_IncubusAssassin_Alchemist_level13_MiniBoss,23,19,2,492,70,47,45,31,39,21,34,41,,51,6,42,,,1330c261e0a04e01aa33fea07c3c726c
+Skeletal Champion Executor,DLC3_CR23_SkeletalChampion_Melee,23,22,0,405,49,43,26,28,27,24,,15,52,,5,44,,,b0c9e67aaeea46168242666e8906d74a
+Retriever Champion,CR23_AreshkagalRetriever,23,30,0,235,68,53,31,12,27,23,,19,60,,2,55,,,1e4cafbd06b16cb4c9ba27538203a42d
+Enchanted Animated Breastplate,DLC3_CR23_AnimatedArmor2,23,36,0,218,64,61,21,12,34,12,,22,59,,4,50,,,407da8f97d9f4ff5b4d05ffa7736ab5e
+Iz Adamantine Golem,DLC3_CR23_GolemAdamantine,23,30,0,205,58,49,25,10,19,18,,9,59,,2,52,,,714683d20a9f422c8c6d783b7d9516ca
+Iz Adamantine Golem,CR23_GolemAdamantine,23,30,0,205,58,49,25,10,19,18,,9,59,,2,52,,,afb75a3f377db55458f6298c0bc30704
+Ancient Blighted Treant,DLC1_BlightedTreantBoss,22,27,0,1237,72,56,39,38,40,40,33,19,67,,2,58,,yes,3d52f3e795484e9fb76f53777e6eb05e
+Calamitous Keketar,CR22_ProteanKeketarMelee,22,27,0,973,75,55,42,39,39,38,33,23,79,,2,59,,,520cbe63260f488ebf883b0f6c047b55
+Crag Linnorm Bloodtracker,CR22_IngerMaggor_CragLinnormhunting,22,29,0,827,69,52,36,37,34,30,,20,58,,2,57,,,32bf61cccaaf4bfc81b3096a8b308219
+Mythic Derakni Soldier,CR22_MythicDerakniFighter,22,19,6,786,56,37,46,27,34,28,33,22,55,,4,48,,,bd78f369ef376ad478061cd73555efc2
+Mythic Derakni Soldier,DLC3_CR22_MythicDerakniFighter,22,19,6,786,56,37,46,27,34,28,33,22,55,,4,48,,,fdcbee30b91f44bd94a49df60d619377
+Mythic Vavakia Revelator,DLC3_CR22_VavakiaMythic6Magus,22,18,6,773,57,54,29,32,28,32,33,10,52,,7,45,,,46d9ffbb8f894e90815cc3b91a281a6c
+Vavakia,CR22_VavakiaMythic6Magus_RE_low,22,18,6,773,57,54,29,32,28,32,33,10,52,,7,45,,,b2cb80fc3c0c4ce79c8a9cc654d6722d
+Mutasafen,MutasafenSecond,22,21,5,741,55,50,31,35,37,24,33,21,50,54,9,44,,,418a0a5e5884d344a844f9681003b93f
+Mutasafen,MutasafenThird,22,21,5,741,55,50,31,35,37,24,33,21,50,,7,44,,,2035e7e9ad02ef74685acaae890137dd
+Darrazand,Darrazand,22,24,0,732,70,53,41,39,39,37,25,21,60,,5,53,,,819a27486581bb64cbcc4b8437ecd228
+The Gnasher,DLC3_CR19_Vrolikai_level12_Miniboss,22,25,0,719,64,48,34,36,35,36,25,18,54,,7,53,,,7c90a5754eca4a0abd6448321d14985b
+Mythic Insane Vavakia,CR22_CrazyMythicVavakia,22,18,4,675,55,52,27,31,27,32,33,10,50,,7,45,,,2b11643c2671ed04f8860d0dd63212a2
+Mythic Insane Vavakia,CR22_CrazyMythicVavakia_RE_high,22,18,4,675,55,52,27,31,27,32,33,10,50,,7,45,,,c60f8da142f484741a0a6f942f210d02
+Mythic Insane Vavakia,DLC3_CR22_CrazyMythicVavakia,22,18,4,675,55,52,27,31,27,32,33,10,50,,7,45,,,19b41f9b1eee407881febefc8bb87b32
+The Gouger,Gouger_CrazyMythicVavakia,22,18,4,675,55,52,27,31,27,32,33,10,50,,7,45,,,dced828e9e6b4febaf0c630264413c3b
+The-Last-Sound-You-Hear,DLC3_CR22_MythicDerakniFighter_level14_MiniBoss,22,19,3,672,65,46,44,33,38,34,25,22,54,,4,48,,,d561af65d1a747b5bf6e5bc1d2948b5e
+Mythic Glabrezu Wrecker,CR22M_MythicGlabrezu,22,14,6,670,54,42,34,29,25,24,33,14,49,,6,41,,,947c90850e25a094fbdebdcb80ae6434
+Mythic Glabrezu Wrecker,MutasafenLair_MythicGlabrezu,22,14,6,670,56,44,36,34,30,29,33,14,53,,6,41,,,78ac2a4a26b14157a384e4176965a953
+Mythic Glabrezu Wrecker,CR22M_MythicGlabrezu_RE,22,14,6,670,54,42,34,29,25,24,33,14,49,,6,41,,,ba8ef01180fc2654380bee2766f9e505
+Ancient Blighted Treant,BlightedTreantBoss,22,27,0,662,64,51,31,38,30,32,33,17,60,,2,58,,,1f71b4ecb229d2d4aa654c5efee8e576
+Zealous Follower of Baphomet,DLC3_CR22_MinotaurPriest,22,24,0,636,56,54,25,36,32,35,27,21,52,,5,55,,,1473699353d54b4286db987d17bb5323
+Zealous Follower of Baphomet,CR22_MinotaurPriest,22,24,0,636,55,53,24,36,32,35,27,21,52,,5,55,,,6a1d60639a1336441a4b9e3db3e250ee
+Mutasafen,Mutasafen_MidnightFaneInThePast,22,19,4,609,54,49,30,30,33,21,33,20,45,49,8,42,,,a17a7fbf4dc5ce846b4e325587a29a09
+Mutasafen,Mutasafen,22,19,4,609,54,49,30,30,33,21,33,20,45,49,8,42,,,3e42b70cc8c924845967ea6592247eff
+Pathetic Quasit,AlushinyrraCasterMiniboss3,22,23,0,590,73,53,43,37,39,39,33,22,48,,4,52,yes,yes,91cd42858e372f845ae2c82554412101
+Minotaur Guard Commander,CR22_Areshkagal_MinotaurMiniBoss,22,26,0,585,72,68,24,36,38,39,32,19,60,,5,56,,,49b8dace28746904abbbdf375188c408
+Sinful Sinew,EcorcheLairBoss,22,27,0,569,54,38,33,26,25,26,,19,50,,2,51,,,0ac1ef59854f2c641bded5e36c1e79ac
+Shadow,DLC3_CR_22MythicShadow_Aeon,22,25,0,563,73,57,49,24,29,31,33,15,52,54,5,56,,,d2ebef6bba134602b5704696e82afc8e
+Shadow,DLC3_CR_22MythicShadow_Angel,22,25,0,563,72,70,35,24,29,31,33,19,58,,5,56,,,172fd6f3af9a45718baf27db5aa87f27
+Shadow,DLC3_CR_22MythicShadow_Azata,22,25,0,563,65,58,40,24,29,31,33,19,52,54,7,56,,,0308fddb7d3c43fda7005efa5152b34f
+Shadow,DLC3_CR_22MythicShadow_Demon,22,25,0,563,64,60,37,24,29,31,33,19,58,,2,56,,,2000b93edab84d7cb5e5ad47ed8a9b3b
+Shadow,DLC3_CR_22MythicShadow_Lich,22,25,0,563,73,57,49,24,29,31,33,19,52,53,5,56,,,3456eeb0395b4495a264e74c9ba570b6
+Shadow,DLC3_CR_22MythicShadow_Trickster,22,25,0,563,62,55,40,24,31,31,33,21,53,,5,56,,,7fbfd11dd5bc49c299e21b0a87824867
+Shadow,CR_22MythicShadow_Aeon,22,25,0,563,73,57,49,24,29,31,33,15,52,54,5,56,,,efc83925a7ea451d93e15af17f933a55
+Shadow,CR_22MythicShadow_Angel,22,25,0,563,72,70,35,24,29,31,33,19,58,,5,56,,,221d5a7dade6407ba119e62ccfc6a791
+Shadow,CR_22MythicShadow_Azata,22,25,0,563,65,58,40,24,29,31,33,19,52,54,7,56,,,4c567f2b28374b34a4f10588e278fe09
+Shadow,CR_22MythicShadow_Demon,22,25,0,563,64,60,37,24,29,31,33,19,58,,2,56,,,e31ec23f6a6e4c028e01fb2f7bd0d523
+Shadow,CR_22MythicShadow_Lich,22,25,0,563,73,57,49,24,29,31,33,19,52,53,5,56,,,17683919e84f4b18b04f62a1be2669a9
+Shadow,CR_22MythicShadow_Trickster,22,25,0,563,62,55,40,24,31,31,33,21,53,,5,56,,,8af1393713fe41f0a48eefcb63b928a4
+Ghoul Stalker,DLC3_CR22_GhoulCreeper_Rogue_Agile,22,25,0,534,42,24,41,20,29,28,,21,45,,2,55,,,b94a6a2776a74552a2b7d5711a883b40
+Hell Guard Erinyes,CR22_ErinyesDevilStandard_DLC1,22,22,0,530,65,44,44,34,38,33,33,24,67,80,9,50,,yes,dbcdf55102db4148846e14e1871d179c
+Pathetic Quasit,AlushinyrraCasterMiniboss,22,23,0,498,68,49,46,33,38,39,33,22,45,,2,52,yes,yes,28966687fe3ceec43857d87a08303854
+Pathetic Quasit,AlushinyrraCasterMiniboss1,22,23,0,498,68,49,46,33,38,39,33,22,45,,2,52,yes,yes,4595304a7627fcf40895746e197fde15
+Pathetic Quasit,AlushinyrraCasterMiniboss2,22,23,0,498,69,49,47,33,39,39,33,22,46,,4,52,yes,yes,9dfed67e29a1cdc45900bdde24d66a4e
+Demon-May-Care Joestantin,DLC3_CR19_WizardSinmage20_level12_MiniBoss,22,24,0,492,50,40,34,25,22,27,,10,28,,4,46,,yes,2ad235fd688e458a8dab888202bbdc0f
+Hell Guard Erinyes,CR22_ErinyesDevilStandard,22,22,0,486,61,41,40,32,37,34,33,23,57,69,9,51,,,b576f3eb0aa94af44a985f51eda9db7b
+Svendack,Svendack,22,20,0,467,52,46,31,38,34,42,25,16,45,,6,55,,,ff209ea8efdcd6b4f861cabf5c87ad4f
+Svendack,Svendack_WithTiara,22,20,0,467,52,46,31,38,34,41,25,16,45,,6,54,,,67ff020f1aa54a668063b60ae391bd2e
+Kestoglyr,Kestoglyr,22,20,0,450,53,45,31,27,24,17,33,16,56,,5,43,,,fce8aab8dcac059448f3ba5a6c5360f5
+Babau Warrior,CR22M_BabauAdvanced,22,19,0,410,47,31,34,26,27,19,33,20,44,,5,44,,,ac2695a574b443546847a449e5db0685
+Tyrant's Minion,NamedEliteDemonCaster,22,20,0,353,48,33,37,23,26,30,33,18,37,,2,47,,yes,28c13829acc5b5b41b8c296b3ca78ce4
+Enchanted Animated Breastplate,DLC3_CR23_AnimatedArmor,22,36,0,218,57,56,19,12,23,20,,11,56,,4,58,,,55b9608791934a50a42f72a2a37093b5
+Shadow,DLC3_CR_22MythicShadow,22,9,0,149,46,30,46,15,18,17,,15,30,,2,34,,,92c19aa34c7645e488b7ee48b698d78f
+Greater Zombie Lord,CR21_ZombieLordFighter_DLC1,21,21,0,1018,80,73,36,52,44,37,25,15,59,,7,50,,yes,a356271a621747158164fcb22c5f7935
+Mythic Greater Kalavakus Marauder,CR21M_Prebuff_GreaterKalavakusAdvanced,21,18,6,779,60,48,37,33,32,24,32,15,56,,4,45,,,16b354c1cdc5635489307c0584652764
+Mythic Greater Kalavakus Marauder,CR21M_Prebuff_GreaterKalavakusAdvanced_RE,21,18,6,779,60,48,37,33,32,24,32,15,56,,4,45,,,4c8c7bf49c648ca4b941083b164354aa
+Devarra,DLC1_WoundWormsLair_BlackDragon,21,25,0,738,80,68,30,44,32,40,32,16,71,,4,57,,,1b7f42d9cfbd424fb31a8186520c29d0
+Coloxus Dominator,CR21_ColoxusCaster,21,21,4,702,69,47,47,29,38,34,32,25,55,,4,54,,,5e0ec427990647f6bfe5345669315ed8
+Coloxus Dominator,CR21_ColoxusCaster_RE_high,21,21,4,702,69,47,47,29,38,34,32,25,55,,4,54,,,47c032c3ca2b42d5bedf3c36a4158dfe
+Ecorche Torturer,DLC3_CR21_EcorcheTorturer,21,27,0,672,75,55,42,28,29,28,,23,55,,2,53,,,d765a69cbf8b454f861a0b0b9cfac071
+Ecorche Torturer,CR21_EcorcheTorturer,21,27,0,672,75,55,42,28,29,28,,23,55,,2,53,,,938fff1c489c464485517960f650dead
+Mythic Greater Kalavakus Marauder,DLC3_CR21M_Prebuff_GreaterKalavakusAdvanced,21,14,6,669,64,52,37,29,31,23,32,15,52,,4,41,,,fcd10a1adee547eb994a8fc985176ab4
+Mythic Painajai Dreamslayer,CR21M_PainajaiAdvanced,21,14,6,645,61,48,40,26,25,25,32,17,50,,6,42,,,c003809da6847894c82221fef88c5896
+Mythic Painajai Dreamslayer,CR21M_PainajaiAdvanced_RE,21,14,6,645,61,48,40,26,25,25,32,17,50,,6,42,,,09225182d6abc924f87afbd84666b75b
+Mythic Painajai Dreamslayer,CR21M_PainajaiAdvanced_RE_high,21,14,6,645,61,48,40,26,25,25,32,17,50,,6,42,,,9019afd32c7c4c5cbf1ad5a08189f122
+Mythic Painajai Dreamslayer,CR21M_PainajaiAdvanced_RE_ranged,21,14,6,645,61,48,40,26,25,25,32,17,50,,6,42,,,f180a034323f44efb99aafba9e8b40d4
+Mythic Painajai Dreamslayer,DLC3_CR21M_PainajaiAdvanced,21,14,6,645,61,48,40,26,25,25,32,17,50,,6,42,,,5d6b5e47f7894effb34a79978685c243
+Marilith,CR21_MarilithMythic4_Slayer,21,16,4,606,52,40,37,30,28,26,32,16,44,,7,42,,,a4738fdde19441b45873ca290e7bf14b
+Marilith,CR21_MarilithMythic4_Slayer_RE,21,16,4,606,52,40,37,30,28,26,32,16,44,,7,42,,,691fe8386ad009246b4d92cb9c63a8e8
+Mythic Marilith Conqueror,DLC3_CR21_MarilithMythic4_Slayer,21,16,4,606,52,40,37,30,28,26,32,16,44,,7,42,,,77d87d9f3b5249c48e66d55e12912cac
+Deadly Duelist,WorthyOpponentLeader,21,20,0,570,61,47,38,36,38,36,32,18,55,,5,50,,yes,d863c26aaeafaa541837d281f53b73e4
+Gallu Warmonger,CR21_GalluAdvanced,21,20,0,570,61,47,38,36,38,36,32,18,55,,5,50,,yes,6c786c202513e8a458ad0e3b8324291c
+Tough Balor,Berengar_Balor,21,20,0,570,56,39,38,33,33,35,32,21,55,,5,51,,,80318a4117554ddeac0a8c1bceacec45
+Tough Balor,CR21_BalorAdvanced,21,20,0,570,56,39,38,33,33,35,32,21,51,,5,51,,,d20e0c1c96cf5134496dc7d77ee24dac
+Tough Balor,CR21_BalorAdvanced_RE,21,20,0,570,56,39,38,33,33,35,32,21,51,,5,51,,,cf71b2fe0c9957f4ca080face95b38d4
+Tough Balor,DLC3_CR21_BalorAdvanced,21,20,0,570,56,39,38,33,33,35,32,21,51,,5,51,,,b00e57a457874e429d6a516cda68c92e
+Bloody Freak,BloodyUrod,21,28,0,530,47,33,31,25,22,23,,17,50,,2,50,,,a047c124f7c4d564692c0efcfdeb0d77
+Bloody Freak,Colyphyr_BloodyUrod,21,28,0,530,50,36,32,25,22,23,,17,51,,5,50,,,e7ab479823970d84caebbcdb10df103a
+Unbending Abrogail Erinyes Guard,Summoned_CR20_ErinyesDevilAbrogailGuardRanged,21,22,0,486,62,54,33,33,38,36,32,22,58,70,9,50,,,1a9d35e6232143a4bb809a87de10cd5e
+Burnt Root Warden,DLC3_CR19_Siabrae_level12_MiniBoss,21,22,0,471,57,52,27,36,27,45,25,12,39,,5,55,,,c87b753a4c314516ba24ce2b7af79ae7
+Siabrae,WintersunSiabrae,21,20,0,470,50,45,27,31,24,39,,16,37,,4,57,,,91e65b4320ecd7a4eb4d06e63bfb846a
+Incubus Assassin,DLC3_CR21_IncubusAssassin_Slayer,21,23,0,464,44,37,28,26,29,23,32,10,51,,5,47,,,592488f24b604ff8b443400ef08a81b7
+Incubus Assassin,DLC3_CR21_IncubusAssassin_Slayer1,21,23,0,464,44,37,28,28,29,25,32,10,51,,5,47,,,2f4951491ba74f29b3cd07775c00ae1f
+Incubus Assassin,CR21_IncubusAssassin_Slayer,21,23,0,464,44,37,28,26,29,23,32,10,51,,5,47,,,33d039c5eec49ec4fb19b0f87b106b95
+Unbending Abrogail Erinyes Guard,Summoned_CR20_ErinyesDevilAbrogailGuard,21,21,0,464,71,63,33,33,39,35,32,23,66,,7,50,,,76ed98adcf7d4867b784eaa352d4fd0b
+Ghoul Stalker,DLC3_CR18_GhoulCreeper_Rogue,21,24,0,441,48,32,39,21,29,24,,18,44,,4,49,,,515cc3abb2fd498eb23025d2e3b2321f
+Ghoul Stalker,DLC3_CR21_GhoulCreeper_Rogue,21,24,0,417,37,20,36,20,30,23,,20,43,,2,50,,,0bc50402f12e4970ba08f2b2c7177ea0
+Ghoul Stalker,DLC3_CR21_GhoulCreeper_Rogue1,21,24,0,417,37,20,36,20,30,23,,20,43,,2,50,,,4b3f4015e9234ce0b6b48d3f066a884a
+Lacedon Raider,DLC3_CR21_LacedonCreeper_Rogue,21,24,0,417,37,20,36,20,30,23,,20,43,,2,50,,,9787abc1961a4185b0baa0324098656b
+Controlled Bodak,DLC3_CR21_Bodak,21,20,0,410,46,42,24,19,26,24,,22,41,,2,46,,,787ec7044ab74cc0933b1a91eea231df
+Controlled Bodak,CR21_Bodak,21,20,0,410,77,58,37,19,26,24,,22,41,,2,46,,,83fd76b118c54928b8657e05bc4e58fe
+Protected Zombie Lord,DLC3_CR21_ZombieLordFighter,21,21,0,408,45,38,26,29,26,21,,11,45,,5,44,,,fb17a9c26d53408b83835879947f9c5c
+All-Consuming Bhoga Swarm,CR21_GluttonousBhogaSwarm,20,34,0,799,60,40,42,32,42,35,31,23,,,0,60,,,2152447a21f548869f273502658ce294
+Areshkagal Sphinx Illusionist,CR22_AreshkagalSphinxIllusionist,20,30,0,795,61,48,30,37,30,26,31,17,65,,2,56,,,54545a3a330b2d445b9c25c18ea8aac5
+Malignant Succubus Deadeye,CR27_SuccubusRangedFighter_RE_high1,20,28,0,650,54,43,29,32,37,31,31,27,54,70,7,55,,,2a530bb3405f425b98a4b5e87503da72
+Malignant Succubus Deadeye,CR27_SuccubusRangedFighter_RE_high2,20,28,0,650,54,43,29,32,37,31,31,27,54,70,7,55,,,85632855772846f182a4fc087286b077
+Ameliorated Gold Golem,CR20_GolemGold_DLC1,20,29,0,590,53,39,31,9,23,19,,14,60,,2,53,,,f869ca1ce3b44f4c96400b3677c4e96a
+Backstabbin' Bixie,DLC3_CR21_IncubusAssassin_Slayer_level13_MiniBoss,20,25,0,578,45,37,31,28,31,24,31,12,54,,7,51,,,64623dc301394b6694bba8fb4bf34554
+Enchanted Animated Full Plate,CR23_AnimatedArmor_1,20,36,0,218,63,62,19,12,35,12,,23,59,,4,50,,,7ec00d09d76ebfa4b831854fdc442703
+Siege Golem,ArchpriestGolemCR23,19,37,0,284,59,42,33,12,29,20,,17,64,,2,59,,,fe60facdf4574f599fb5eea50bfffb69
+Vrock Pillager,CR18_VrockElite_DLC1,18,15,0,379,43,31,32,26,20,21,29,12,57,,2,42,,yes,ebdd3bd9dbee467e8ea4704970985441
+Kalavakus Marauder,CR17_Prebuff_KalavakusAdvanced_DLC1,17,16,0,816,85,69,56,36,32,28,28,28,51,,2,43,,yes,de443ea2951f463a995c6c3d5262a7bd
+Orso,DLC1_WintersunBear,17,17,0,740,53,37,38,26,28,27,22,20,43,,2,44,,yes,5dbca9bd38f641f0b1548e1a5ef08a62
+Babau Infiltrator,CR16_BabauElite_DLC1,16,17,0,421,56,41,34,37,29,24,27,17,63,,7,42,,yes,da3472bcd4534f119be97a0982636bd6
+Skeletal Champion Archer,CR21_SkeletalChampionArcher,7,22,0,293,32,25,22,18,20,16,,18,33,46,7,41,,,cdb4198abac140dbbe2e49dc171c233d
+Tortured Skeletal Archer,DLC3_CR21_SkeletalChampionArcher,7,22,0,293,32,25,22,18,20,16,,18,33,45,7,41,,,908f5fcfb32144e0b5cf28971c0b38fb
+Wild Hunt Monarch,DLC6_CR25_Horned_Hunter,0,35,0,634,50,38,36,33,33,27,,15,37,46,7,59,,,d5953d774c1543e68ef6c4e3aaae927e
+Lava Salamander,DLC6_CR23_SalamanderLava,0,28,0,498,37,29,24,28,29,38,25,11,36,,5,52,,yes,7dd493ddfe114c18a09db81feb3aca00
+King-Blessed Wild Hunt Scout,DLC6_CR22_Fire-Blessed_WildHunt_Scout,0,24,0,420,45,30,39,31,36,36,25,18,28,,4,52,,yes,3873c2c311534a788db8f2717f995bcc
+King-Blessed Redcap,DLC6_CR23_Fire-Blessed_RedcapProvocateur,0,28,0,390,37,31,22,30,32,31,25,22,36,,5,47,,yes,b8eb6e50872e4a918a2298a66a28ef18

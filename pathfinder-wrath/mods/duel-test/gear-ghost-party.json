@@ -1,0 +1,222 @@
+[
+ {
+  "Name": "Wenduag",
+  "WeaponSet": 1,
+  "EmptyHands": true,
+  "Give": {
+   "719bf58b857ee7f4882eb6b03d2c6fc7": 1,
+   "6a864050531602b40b53f1b8ae46cae8": 1
+  },
+  "Wear": [
+   "6a864050531602b40b53f1b8ae46cae8"
+  ]
+ },
+ {
+  "Name": "Wenduag",
+  "WeaponSet": 0,
+  "Give": {
+   "76d219c4b02f2d64bbf15363565647c3": 2,
+   "c8f949c03b92f714b83edd610f3e9348": 2,
+   "eb22f2919c30a9e4fa4e8cc3160b2432": 2,
+   "1b0f96cbe0ed45a291af406b3478e5e2": 3,
+   "2e367ed3db88c714cb35612a7d82f713": 2
+  },
+  "Wear": [
+   "089412f4051a9a3448b4b153732cc091",
+   "719bf58b857ee7f4882eb6b03d2c6fc7",
+   "76d219c4b02f2d64bbf15363565647c3"
+  ],
+  "Swap": {
+   "29176558cc2f97e44a812ce5d599f256": "c8f949c03b92f714b83edd610f3e9348",
+   "b27f99aae1efc5e47b5741b6b94ac539": "eb22f2919c30a9e4fa4e8cc3160b2432",
+   "2d576daea5f62ae489028bce40469285": "1b0f96cbe0ed45a291af406b3478e5e2",
+   "35f1391907ebb3948bbac3ccb9ccd4c5": "2e367ed3db88c714cb35612a7d82f713"
+  },
+  "Study": [],
+  "SwitchOn": []
+ },
+ {
+  "Name": "Arueshalae",
+  "WeaponSet": 0,
+  "EmptyHands": true,
+  "Give": {
+   "6a864050531602b40b53f1b8ae46cae8": 2,
+   "d7ac91cca37741c4bc743ad658498bb0": 2,
+   "eb22f2919c30a9e4fa4e8cc3160b2432": 3,
+   "50a96500ad8974c48873a690a0414a25": 2
+  },
+  "Wear": [
+   "596b1dea473749819ad81b1e60e4a193",
+   "6a864050531602b40b53f1b8ae46cae8"
+  ],
+  "Swap": {
+   "11f435140501db84e8e787bf8792fac2": "eb22f2919c30a9e4fa4e8cc3160b2432",
+   "2d576daea5f62ae489028bce40469285": "50a96500ad8974c48873a690a0414a25",
+   "0e7a0b96f67660c4ca74786c187a02d2": "d7ac91cca37741c4bc743ad658498bb0"
+  },
+  "Study": [
+   {
+    "Name": "Arueshalae",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 1,
+    "Fill": [
+     "3e9d1119d43d07c4c8ba9ebfd1671952#0 x2",
+     "7bdb6a9fb6b37614e96f155748ae50c6#0 x6"
+    ]
+   },
+   {
+    "Name": "Arueshalae",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 2,
+    "Fill": [
+     "82962a820ebc0e7408b8582fdc3f4c0c#0 x2",
+     "5b77d7cc65b8ab74688e74a37fc2f553#0 x6"
+    ]
+   },
+   {
+    "Name": "Arueshalae",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 3,
+    "Fill": [
+     "42c78009dd5cb8e429b27c13d92152b7#0 x8"
+    ]
+   },
+   {
+    "Name": "Arueshalae",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 4,
+    "Fill": [
+     "0087fc2d64b6095478bc7b8d7d512caf#0 x8"
+    ]
+   }
+  ],
+  "SwitchOn": []
+ },
+ {
+  "Name": "Lann",
+  "WeaponSet": 0,
+  "Give": {
+   "f60c4386186224f4f8c4e4f823729516": 1,
+   "1c851e5a5b25428fa4eed948f982a44a": 2,
+   "b1d2843bfc4edd44cb26e4c45375a406": 2,
+   "0b7a066e7a8f40aa9f58f0da1c65547e": 2,
+   "7ef04f0d8467e454b9b9dbb7c15ce408": 1,
+   "2e367ed3db88c714cb35612a7d82f713": 3
+  },
+  "Wear": [
+   "d406f32b37f24c246a1227f23626560a",
+   "7ef04f0d8467e454b9b9dbb7c15ce408",
+   "2e367ed3db88c714cb35612a7d82f713"
+  ],
+  "Swap": {
+   "76d219c4b02f2d64bbf15363565647c3": "f60c4386186224f4f8c4e4f823729516",
+   "05915da42bbfc384b830b14d7116cbc7": "1c851e5a5b25428fa4eed948f982a44a",
+   "2d576daea5f62ae489028bce40469285": "b1d2843bfc4edd44cb26e4c45375a406",
+   "a34cd0f80d04ec647af741d924a3e2a3": "0b7a066e7a8f40aa9f58f0da1c65547e"
+  },
+  "Study": [],
+  "SwitchOn": []
+ },
+ {
+  "Name": "Seelah",
+  "WeaponSet": 0,
+  "EmptyHands": true,
+  "Give": {
+   "d406f32b37f24c246a1227f23626560a": 2,
+   "39755fa97553462ca91a6109e5e1e393": 1,
+   "3c3a3a043b99422480b04940bc1edc73": 3,
+   "eb22f2919c30a9e4fa4e8cc3160b2432": 4,
+   "50a96500ad8974c48873a690a0414a25": 3
+  },
+  "Wear": [
+   "23f961f0890248c78dbad2051cb86bc8",
+   "d406f32b37f24c246a1227f23626560a",
+   "76d219c4b02f2d64bbf15363565647c3"
+  ],
+  "Swap": {
+   "66fa9c56ef410104a9a3d7fb3c78d140": "39755fa97553462ca91a6109e5e1e393",
+   "87c5f3e1b5a01d0448d550b727f45cb4": "3c3a3a043b99422480b04940bc1edc73",
+   "c8f949c03b92f714b83edd610f3e9348": "29176558cc2f97e44a812ce5d599f256",
+   "77f4808ddc364929a739d44424ccf0a5": "eb22f2919c30a9e4fa4e8cc3160b2432",
+   "2d576daea5f62ae489028bce40469285": "50a96500ad8974c48873a690a0414a25"
+  },
+  "Study": [
+   {
+    "Name": "Seelah",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 1,
+    "Fill": [
+     "9d5d2d3ffdd73c648af3eb3e585b1113#0 x8"
+    ]
+   },
+   {
+    "Name": "Seelah",
+    "Forget": [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ],
+    "Level": 4,
+    "Fill": [
+     "e9cc9378fd6841f48ad59384e79e9953#0 x8"
+    ]
+   }
+  ],
+  "SwitchOn": [
+   "ce0ece459ebed9941bb096f559f36fa8",
+   "3af19bdbd6215434f8421a860cc98363",
+   "7902941ef70a0dc44bcfc174d6193386"
+  ]
+ },
+ {
+  "Name": "Ember",
+  "WeaponSet": 0,
+  "Give": {
+   "1c851e5a5b25428fa4eed948f982a44a": 3,
+   "b1d2843bfc4edd44cb26e4c45375a406": 3,
+   "f1bb19cd55a5d6a47ae9661c55614f2e": 1
+  },
+  "Wear": [
+   "6d86e6cb7f9e40538f3d6dc434f19fba",
+   "f1bb19cd55a5d6a47ae9661c55614f2e"
+  ],
+  "Swap": {
+   "c4ebdd7c0465d0441baa785d8ef9cb76": "1c851e5a5b25428fa4eed948f982a44a",
+   "2d576daea5f62ae489028bce40469285": "b1d2843bfc4edd44cb26e4c45375a406"
+  },
+  "Study": [],
+  "SwitchOn": []
+ }
+]

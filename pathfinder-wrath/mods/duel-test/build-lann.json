@@ -1,0 +1,285 @@
+{
+ "Name": "Lann",
+ "Skills": [
+  "SkillPerception",
+  "SkillLoreReligion",
+  "SkillKnowledgeWorld",
+  "SkillPersuasion",
+  "SkillStealth",
+  "SkillKnowledgeArcana",
+  "SkillLoreNature",
+  "SkillMobility"
+ ],
+ "Steps": [
+  {
+   "Level": 2,
+   "Class": "e8f21e5b58e0569468e420ebea456124",
+   "Picks": [
+    "PreciseShot",
+    "ZenArcherWayOfTheBowLongbowFocus"
+   ]
+  },
+  {
+   "Level": 3,
+   "Class": "e8f21e5b58e0569468e420ebea456124",
+   "Picks": [
+    "PointBlankMaster:Longbow",
+    "DeadlyAimFeature"
+   ]
+  },
+  {
+   "Level": 4,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "WarDomainProgression"
+   ],
+   "Archetype": "0e5e91c17f114d358910e0da4ae29b50",
+   "Spells": [
+    "CureLightWoundsCast",
+    "DivineFavor"
+   ],
+   "Stat": "Wisdom"
+  },
+  {
+   "Level": 5,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "DazzlingDisplayFeature"
+   ],
+   "Spells": [
+    "ShieldOfFaith"
+   ]
+  },
+  {
+   "Level": 6,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "RemoveFear"
+   ]
+  },
+  {
+   "Level": 7,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "ShatterDefenses"
+   ],
+   "Spells": [
+    "BlessingOfLuckAndResolveCast",
+    "EffortlessArmor"
+   ]
+  },
+  {
+   "Level": 8,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "CureModerateWoundsCast"
+   ],
+   "Stat": "Wisdom"
+  },
+  {
+   "Level": 9,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "Improved Initiative"
+   ],
+   "Spells": [
+    "RestorationLesser"
+   ]
+  },
+  {
+   "Level": 10,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "TrueStrike",
+    "DispelMagic",
+    "Prayer"
+   ]
+  },
+  {
+   "Level": 11,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "CriticalFocus",
+    "ImprovedCritical:Longbow"
+   ],
+   "Spells": [
+    "Heroism"
+   ]
+  },
+  {
+   "Level": 12,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "ProtectionFromEnergy"
+   ],
+   "Stat": "Wisdom"
+  },
+  {
+   "Level": 13,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "HammerTheGap"
+   ],
+   "Spells": [
+    "RemoveParalysis",
+    "DivinePower",
+    "DeathWardCast"
+   ]
+  },
+  {
+   "Level": 14,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "Bless",
+    "FreedomOfMovementCast"
+   ]
+  },
+  {
+   "Level": 15,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "ImprovedPreciseShot"
+   ],
+   "Spells": [
+    "BurstOfGlory"
+   ]
+  },
+  {
+   "Level": 16,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "CureSeriousWoundsCast",
+    "TrueSeeingCast",
+    "StoneskinCommunal"
+   ],
+   "Stat": "Wisdom"
+  },
+  {
+   "Level": 17,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "Toughness"
+   ],
+   "Spells": [
+    "SeeInvisibility",
+    "BreakEnchantment"
+   ]
+  },
+  {
+   "Level": 18,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "SacredNimbus"
+   ]
+  },
+  {
+   "Level": 19,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [
+    "StaggeringCriticalFeature"
+   ],
+   "Spells": [
+    "Restoration",
+    "HealCast",
+    "DispelMagicGreater"
+   ]
+  },
+  {
+   "Level": 20,
+   "Class": "f1a70d9e1b0b41e49874e1fa9052a1ce",
+   "Picks": [],
+   "Spells": [
+    "RemoveCurse",
+    "BlessingOfLuckAndResolveMass"
+   ],
+   "Stat": "Wisdom"
+  },
+  {
+   "Level": 1,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "EverlastingJudgement"
+   ]
+  },
+  {
+   "Level": 2,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DeadlyAimMythicFeat"
+   ]
+  },
+  {
+   "Level": 3,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DistractingShots"
+   ]
+  },
+  {
+   "Level": 4,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ImprovedCriticalMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 5,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExposeVulnerability"
+   ]
+  },
+  {
+   "Level": 6,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "WeaponFocusMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 7,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AlwaysAChance"
+   ]
+  },
+  {
+   "Level": 8,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "FlawlessAttacks"
+   ]
+  },
+  {
+   "Level": 9,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "LastStand"
+   ]
+  },
+  {
+   "Level": 10,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "PointBlankShotMythicFeat"
+   ]
+  }
+ ]
+}

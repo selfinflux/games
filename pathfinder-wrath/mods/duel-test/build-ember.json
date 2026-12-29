@@ -1,0 +1,271 @@
+{
+ "Name": "Ember",
+ "Skills": [
+  "SkillUseMagicDevice",
+  "SkillPersuasion",
+  "SkillKnowledgeArcana",
+  "SkillLoreReligion",
+  "SkillLoreNature",
+  "SkillKnowledgeWorld",
+  "SkillPerception"
+ ],
+ "Steps": [
+  {
+   "Level": 4,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "CureLightWoundsCast",
+    "UnbreakableHeart"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 5,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "CombatTrick",
+    "RapidShotFeature",
+    "Improved Initiative"
+   ],
+   "Spells": [
+    "RemoveFear"
+   ]
+  },
+  {
+   "Level": 6,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "Grease"
+   ]
+  },
+  {
+   "Level": 7,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "DiscordantVoice"
+   ],
+   "Spells": [
+    "Heroism",
+    "MirrorImage"
+   ]
+  },
+  {
+   "Level": 8,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "CureModerateWoundsCast"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 9,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "LingeringPerformance",
+    "WeaponFocus:LightCrossbow"
+   ],
+   "Spells": [
+    "EaglesSplendor"
+   ]
+  },
+  {
+   "Level": 10,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "Vanish",
+    "Haste",
+    "GoodHope"
+   ]
+  },
+  {
+   "Level": 11,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "ExtraPerformance"
+   ],
+   "Spells": [
+    "DispelMagic"
+   ]
+  },
+  {
+   "Level": 12,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "Displacement"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 13,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "IronGuts",
+    "Toughness"
+   ],
+   "Spells": [
+    "CatsGrace",
+    "FreedomOfMovementCast",
+    "Echolocation"
+   ]
+  },
+  {
+   "Level": 14,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "FeatherStep",
+    "CureCriticalWoundsCast"
+   ]
+  },
+  {
+   "Level": 15,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "IronWill"
+   ],
+   "Spells": [
+    "InvisibilityGreater"
+   ]
+  },
+  {
+   "Level": 16,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "CureSeriousWoundsCast",
+    "HeroismGreater",
+    "DispelMagicGreater"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 17,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "UncannyDodgeTalent",
+    "GreatFortitude"
+   ],
+   "Spells": [
+    "Glitterdust",
+    "JoyfulRapture"
+   ]
+  },
+  {
+   "Level": 18,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "CureLightWoundsMass"
+   ]
+  },
+  {
+   "Level": 19,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [
+    "LightningReflexes"
+   ],
+   "Spells": [
+    "BreakEnchantment",
+    "BrilliantInspiration",
+    "CureModerateWoundsMass"
+   ]
+  },
+  {
+   "Level": 20,
+   "Class": "772c83a25e2268e448e841dcd548235f",
+   "Picks": [],
+   "Spells": [
+    "RemoveCurse",
+    "CatsGraceMass"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 1,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "MythicInspire"
+   ]
+  },
+  {
+   "Level": 2,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ImprovedInitiativeMythicFeat"
+   ]
+  },
+  {
+   "Level": 3,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "EnduringSpells"
+   ]
+  },
+  {
+   "Level": 4,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExtraMythicAbilityMythicFeat",
+    "AbundantCasting"
+   ]
+  },
+  {
+   "Level": 5,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "EnduringSpellsGreater"
+   ]
+  },
+  {
+   "Level": 6,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ToughnessMythicFeat"
+   ]
+  },
+  {
+   "Level": 7,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AbundantCastingImproved"
+   ]
+  },
+  {
+   "Level": 8,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExtraMythicAbilityMythicFeat",
+    "BreakControl"
+   ]
+  },
+  {
+   "Level": 9,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "LastStand"
+   ]
+  },
+  {
+   "Level": 10,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "MythicResolveMythicFeat"
+   ]
+  }
+ ]
+}

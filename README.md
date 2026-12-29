@@ -44,7 +44,10 @@ Endgame build guides for *Pathfinder: Wrath of the Righteous – Enhanced Editio
 
 **Built the same day:** [Fan Trickster](pathfinder-wrath/trickster-sword-saint-fan-trickster.md), the Trickster Sword Saint, built and played in the game on 2026-12-26. Against Fan Dragon he won 1 of 20 duels, against Fan Angel and Fan Lich none of 22 trials. What he lacked was control: [Fan Ghost](pathfinder-wrath/trickster-bloodrager-fan-ghost.md), the Trickster of 2026-12-28, locks the enemy with every hit and beat both in every duel that counts.
 
-For the campaign, [the party of the Lich](pathfinder-wrath/lich-party.md) lists the five companions with gear, spells, buffs, how to play them and one won test fight.
+**For the campaign and against monsters (PvE)** there are two parties:
+
+- **[Fan Ghost](pathfinder-wrath/fan-ghost-pve.md),** tested on 2026-12-29. Alone he won all 28 set-ups on Unfair, 26 of them without losing one HP, among them 14 bosses up to Nahyndri. [His party](pathfinder-wrath/fan-ghost-party.md) of five companions trained anew kills the strongest of them in half to three quarters of the time. The first page has his gear, his rules and what every boss needs, the second one all gear, levels, feats, spells, buffs and rules of the companions.
+- [The party of the Lich](pathfinder-wrath/lich-party.md): five companions with gear, spells, buffs, how to play them and one won test fight.
 
 **The Swarm characters in the test game:** [Swarm Sword Saint — how to play it](pathfinder-wrath/swarm-sword-saint-how-to-play.md) has the checklists for after a rest, before a fight and in a fight; [current setup](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) lists the gear, numbers and prepared spells of all six bodies, and [buff groups](pathfinder-wrath/swarm-sword-saint-ie-character-plan.md#buff-groups-in-buff-it-2-the-limit) what each buff button casts.
 

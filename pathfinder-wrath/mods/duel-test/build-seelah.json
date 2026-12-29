@@ -1,0 +1,218 @@
+{
+ "Name": "Seelah",
+ "Skills": [
+  "SkillLoreReligion",
+  "SkillPersuasion",
+  "SkillKnowledgeWorld"
+ ],
+ "Steps": [
+  {
+   "Level": 2,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": []
+  },
+  {
+   "Level": 3,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyShaken",
+    "PointBlankShot"
+   ]
+  },
+  {
+   "Level": 4,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 5,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "WeaponBondProgression",
+    "PreciseShot"
+   ]
+  },
+  {
+   "Level": 6,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyStaggered"
+   ]
+  },
+  {
+   "Level": 7,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "RapidShotFeature"
+   ]
+  },
+  {
+   "Level": 8,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 9,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyConfused",
+    "DeadlyAimFeature"
+   ]
+  },
+  {
+   "Level": 10,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": []
+  },
+  {
+   "Level": 11,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "WeaponFocus:Longbow"
+   ]
+  },
+  {
+   "Level": 12,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyStunned"
+   ],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 13,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "DazzlingDisplayFeature"
+   ]
+  },
+  {
+   "Level": 14,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": []
+  },
+  {
+   "Level": 15,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyParalyzed",
+    "ShatterDefenses"
+   ]
+  },
+  {
+   "Level": 16,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 17,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "Manyshot"
+   ]
+  },
+  {
+   "Level": 18,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "MercyBlinded"
+   ]
+  },
+  {
+   "Level": 19,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [
+    "ImprovedCritical:Longbow"
+   ]
+  },
+  {
+   "Level": 20,
+   "Class": "bfa11238e7ae3544bbeb4d0b92e897ec",
+   "Picks": [],
+   "Stat": "Charisma"
+  },
+  {
+   "Level": 1,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AbundantSmite"
+   ]
+  },
+  {
+   "Level": 2,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DeadlyAimMythicFeat"
+   ]
+  },
+  {
+   "Level": 3,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "LastStand"
+   ]
+  },
+  {
+   "Level": 4,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "RapidShotMythicFeat"
+   ]
+  },
+  {
+   "Level": 5,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExposeVulnerability"
+   ]
+  },
+  {
+   "Level": 6,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ImprovedCriticalMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 7,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DistractingShots"
+   ]
+  },
+  {
+   "Level": 8,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "WeaponFocusMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 9,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AlwaysAChance"
+   ]
+  },
+  {
+   "Level": 10,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "FlawlessAttacks"
+   ]
+  }
+ ]
+}

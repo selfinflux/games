@@ -1,0 +1,238 @@
+{
+ "Name": "Wenduag",
+ "Skills": [
+  "SkillAthletics",
+  "SkillPerception",
+  "SkillLoreNature",
+  "SkillMobility",
+  "SkillPersuasion"
+ ],
+ "Steps": [
+  {
+   "Level": 2,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "RapidShotFeature"
+   ]
+  },
+  {
+   "Level": 3,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "DeadlyAimFeature"
+   ]
+  },
+  {
+   "Level": 4,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "WeaponFocus:Longbow"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 5,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "WeaponTrainingBows",
+    "DazzlingDisplayFeature"
+   ]
+  },
+  {
+   "Level": 6,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "Manyshot"
+   ]
+  },
+  {
+   "Level": 7,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "ShatterDefenses"
+   ]
+  },
+  {
+   "Level": 8,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "WeaponFocusGreater:Longbow"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 9,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "TrainedInitiative",
+    "WeaponTrainingBows",
+    "WeaponSpecialization:Longbow"
+   ]
+  },
+  {
+   "Level": 10,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "ImprovedCritical:Longbow"
+   ]
+  },
+  {
+   "Level": 11,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "ImprovedPreciseShot"
+   ]
+  },
+  {
+   "Level": 12,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "WeaponSpecializationGreater:Longbow"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 13,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "FightersReflexes",
+    "WeaponTrainingBows",
+    "CriticalFocus"
+   ]
+  },
+  {
+   "Level": 14,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "HammerTheGap"
+   ]
+  },
+  {
+   "Level": 15,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "GreatFortitude"
+   ]
+  },
+  {
+   "Level": 16,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "PointBlankMaster:Longbow"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 17,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "ArmedBravery",
+    "WeaponTrainingBows",
+    "Toughness"
+   ]
+  },
+  {
+   "Level": 18,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "StaggeringCriticalFeature"
+   ]
+  },
+  {
+   "Level": 19,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "IronWill"
+   ]
+  },
+  {
+   "Level": 20,
+   "Class": "48ac8db94d5de7645906c7d0ad3bcfbd",
+   "Picks": [
+    "WeaponMasteryParametrized:Longbow",
+    "Improved Initiative"
+   ],
+   "Stat": "Dexterity"
+  },
+  {
+   "Level": 1,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "RangedCleave"
+   ]
+  },
+  {
+   "Level": 2,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DeadlyAimMythicFeat"
+   ]
+  },
+  {
+   "Level": 3,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "LastStand"
+   ]
+  },
+  {
+   "Level": 4,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ImprovedCriticalMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 5,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "ExposeVulnerability"
+   ]
+  },
+  {
+   "Level": 6,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "WeaponSpecializationMythicFeat:Longbow"
+   ]
+  },
+  {
+   "Level": 7,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "DistractingShots"
+   ]
+  },
+  {
+   "Level": 8,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "RapidShotMythicFeat"
+   ]
+  },
+  {
+   "Level": 9,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "AlwaysAChance"
+   ]
+  },
+  {
+   "Level": 10,
+   "Mythic": true,
+   "Class": "530b6a79cb691c24ba99e1577b4beb6d",
+   "Picks": [
+    "WeaponFocusMythicFeat:Longbow"
+   ]
+  }
+ ]
+}
