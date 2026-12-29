@@ -50,7 +50,18 @@ const pair=[c("EnemyCount","HasBuff","Equal",BODY,2),c("EnemyCount","WithinRange
 const mainDead=c("EnemyCount","HasBuff","Equal",MAIN,1,"LessThan"),empty=[no(5),no(6),no(7)],COUNTS=3.4;
 const two=several(2);
 const RAINS=[[6,832],[5,320]],rain=(l,m,rod,at=P)=>spell(RAIN+"@L"+l+"#"+m,rod,at),HERE="PointAtSelf";
+// Another Trickster who demoralizes: Take 10 on Persuasion is on. The first moment locks both of them for 6 seconds, and both are free again in the same moment, whatever their initiative is: whoever displays first then keeps the other one locked.
+// So nothing may come before the display that needs the same action: Trick Fate takes the free cast, the ghost form the swift action, a full attack the next 6 seconds (and every blow is parried). In one moment he can do one thing of each kind:
+// the Rain as the free cast, the display as the swift action, and a step towards the enemy or a scroll. The move action version of the display would take the next free cast away.
+const RIVALB=TEN["Take 10 on Persuasion"][1],rival=his(RIVALB,true),nobody=his(RIVALB,false),also=(x,...groups)=>(Array.isArray(groups[0][0])?groups[0]:groups).map(C=>[...C,x]);
+const against=[
+ ...[[6,832,GM],[5,320,GM],[7,768,MAX]].map(([l,m,rod])=>R("Another Trickster: Rain of Halberds "+l+" as the free cast",[inC,rival,free,voice,mortal,near("Medium"),slots(l,1)],spell(RAIN+"@L"+l+"#"+m,rod,P))),
+ R("Another Trickster: Dazzling Display (Swift) at once",[inC,rival,near("Short")],abil(SWIFT,"Self")),
+ R("Another Trickster: walk up to him",[inC,rival,far("Short")],walk("Melee")),
+ R("Another Trickster: Scroll of Heal in the moment both are free",[inC,rival,loose,hp(65)],heal("Scroll")),
+];
 const ghost=[
+ ...against,
  ...Object.entries(TEN).map(([n,[a,b]])=>R(n+" on",[inC,buff(b,false)],toggle(a,"On"),{CooldownRounds:3})),
  // The first free cast falls at 5.3 seconds, the second right after the tick at 6.0. The first Horrid Wilting lands at 8.2.
  R("Magic Nullification on: a Swarm of casters",[[inC,plain,swarm,wizard,spent,from(1.05)],[inC,plain,swarm,wizard,from(1.25)],[inC,plain,swarm,wizard,hp(85)]],toggle(NULL,"On")),
@@ -72,8 +83,8 @@ const ghost=[
  ...RAINS.map(([l,m])=>R("Free cast: Rain of Halberds "+l+" + Grandmaster's Rod, another caster",[...(l===5?[[inC,free,voice,nul,swarm,other,mortal,open,hisHp("GreaterThan",130),near("Short"),to(3.3),slots(5,1)]]:[]),[inC,free,voice,nul,swarm,other,mortal,open,near("Medium"),from(COUNTS),slots(l,1)]],rain(l,m,GM))),
  R("Free cast: Rain of Halberds 7 + Greater Maximize Metamagic Rod, another caster",[inC,free,voice,nul,swarm,other,mortal,open,near("Medium"),from(COUNTS),slots(7,1),no(5),no(6)],rain(7,768,MAX)),
  // Trick Fate, extended and completely normal: 6 rounds in which every d20 of his is a 20. Against everybody else it comes first of all, and again after 5 rounds, so that no round is left without it.
- R("Free cast: Trick Fate",[inC,free,voice,plain,fighter,slots(7,1),near("Medium")],spell(FATE+"@L7#72",null,"Self"),{CooldownRounds:5}),
- R("Free cast: Trick Fate, when it was taken away",[inC,free,voice,plain,fighter,slots(7,1),noFate,near("Medium")],spell(FATE+"@L7#72",null,"Self")),
+ R("Free cast: Trick Fate",[inC,free,voice,plain,fighter,slots(7,1),near("Medium"),nobody],spell(FATE+"@L7#72",null,"Self"),{CooldownRounds:5}),
+ R("Free cast: Trick Fate, when it was taken away",[inC,free,voice,plain,fighter,slots(7,1),noFate,near("Medium"),nobody],spell(FATE+"@L7#72",null,"Self")),
  // The rage costs nothing (Limitless Rage), and the ghost form ends with it. The form can be taken once a day and only while he rages, and the rage starts in a fight only.
  R("Free cast: Scroll of Heal, nobody is there for a Rain",[[inC,free,nul,hp(75),from(2),to(2.13)],[inC,free,nul,hp(75),from(COUNTS)]],heal("Scroll")),
  // Nobody is left who could raise the main body, as long as all of them stay locked for 12 seconds: both displays as often as he can, and nothing else.
@@ -81,7 +92,7 @@ const ghost=[
  R("Dazzling Display (Move): the main body is dead",[inC,nul,from(3),mainDead],abil(MOVE,"Self")),
  R("Dazzling Display (Swift): a Swarm of casters, before the lock of the first moment runs out",[inC,main,wizard,spent,from(0.8),to(1.2),near("Short")],abil(SWIFT,"Self")),
  R("Bloodrage on",first(inC,buff(RAGEB,false)),toggle(RAGE,"On"),{CooldownRounds:1}),
- R("Incorporeal Bloodrager",[[inC,buff(RAGEB,true),buff(FORMB,false),swarm,wizard,from(1.8)],...[nul,fate,spent,no(7),buff(G.SILENCE,true),far("Medium")].flatMap(x=>[[inC,buff(RAGEB,true),buff(FORMB,false),main,fighter,x],[inC,buff(RAGEB,true),buff(FORMB,false),other,x]])],abil(FORM,"Self"),{OncePerCombat:true}),
+ R("Incorporeal Bloodrager",also(nobody,[[inC,buff(RAGEB,true),buff(FORMB,false),swarm,wizard,from(1.8)],...[nul,fate,spent,no(7),buff(G.SILENCE,true),far("Medium")].flatMap(x=>[[inC,buff(RAGEB,true),buff(FORMB,false),main,fighter,x],[inC,buff(RAGEB,true),buff(FORMB,false),other,x]])]),abil(FORM,"Self"),{OncePerCombat:true}),
  ...Object.entries(ON).map(([n,[a,b]])=>R(n+" on",first(inC,buff(b,false)),toggle(a,"On"),{CooldownRounds:3})),
  // Whoever is not locked acts. The display takes the free cast of the mask away, so it stands below the free casts that count.
  // Nobody else can be aimed at (in his Last Stand with HP left, or raised a moment ago): better so than not at all.
@@ -98,21 +109,21 @@ const ghost=[
   [inC,nul,spent,from(1.02),to(1.36),...around],[inC,nul,from(1.8),to(1.97),...around],[inC,nul,spent,from(2.02),to(2.2),...around],
   [inC,nul,spent,from(3.1),to(3.38),...several(3)],...clock(4,0.1,0.38,inC,nul,spent,...two),...clock(4,0.17,0.38,inC,nul,...two)],abil(MOVE,"Self")),
  R("Dazzling Display (Swift): a body is free",first(inC,plain,fighter,body,near("Short"),loose),abil(SWIFT,"Self")),
- R("Dazzling Display (Swift): the enemy is free",first(inC,...single,near("Short"),loose),abil(SWIFT,"Self")),
+ R("Dazzling Display (Swift): the enemy is free",also(nobody,first(inC,...single,near("Short"),loose)),abil(SWIFT,"Self")),
  R("Free cast: Scroll of Heal",[inC,free,plain,hp(70)],heal("Scroll")),
  R("Free cast: Potion of Heal",[inC,free,plain,hp(65)],heal("Potion")),
  // Against everybody else the free casts between two Trick Fates do damage: a Swarm loses more by it, so its main body comes first.
  ...RAINS.map(([l,m])=>R("Free cast: Rain of Halberds "+l+" + Grandmaster's Rod, the main body",[[inC,free,voice,plain,fighter,fate,main,mortal,open,near("Medium"),slots(l,1)],[inC,free,voice,plain,fighter,no(7),main,mortal,open,near("Medium"),slots(l,1)]],rain(l,m,GM))),
  ...RAINS.map(([l,m])=>R("Free cast: Rain of Halberds "+l+" + Grandmaster's Rod, another body",[[inC,free,voice,plain,fighter,fate,body,mortal,open,near("Medium"),slots(l,1)],[inC,free,voice,plain,fighter,no(7),body,mortal,open,near("Medium"),slots(l,1)]],rain(l,m,GM))),
  ...RAINS.map(([l,m])=>R("Free cast: Rain of Halberds "+l+" + Grandmaster's Rod, one enemy",[[inC,free,voice,plain,fate,...single,mortal,near("Medium"),slots(l,1)],[inC,free,voice,plain,no(7),...single,mortal,near("Medium"),slots(l,1)]],rain(l,m,GM))),
- R("Dazzling Display (Swift) after the free cast",[inC,plain,near("Short"),spent],abil(SWIFT,"Self")),
+ R("Dazzling Display (Swift) after the free cast",[inC,plain,near("Short"),spent,nobody],abil(SWIFT,"Self")),
  R("Potion of Heal instead of an attack",[inC,plain,hp(25),buff(G.STAND,false),held],heal("Potion"),{CooldownRounds:1}),
  // Whoever is in his Last Stand cannot die for 12 seconds, so another body or character comes first, if there is one. A Swarm has lost when its main body stays down.
  R("Full attack: the main body",strike(inC,main,mortal),hit),
  R("Full attack: another body",strike(inC,body,mortal),hit),
- R("Full attack: the nearest character",strike(inC,...single,mortal),hit),
- R("Full attack: in his Last Stand, but nobody else is there",[...strike(inC,body),...strike(inC,...single)],hit),
- R("Full attack: only animals are left",strike(inC),attack),
+ R("Full attack: the nearest character",also(nobody,strike(inC,...single,mortal)),hit),
+ R("Full attack: in his Last Stand, but nobody else is there",also(nobody,[...strike(inC,body),...strike(inC,...single)]),hit),
+ R("Full attack: only animals are left",also(nobody,strike(inC)),attack),
 ];
 module.exports={GHOST,ghost};
 if(require.main===module){

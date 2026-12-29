@@ -271,6 +271,415 @@
         "Uninterruptible": false
       },
       {
+        "Id": "3db49474-c57d-43c3-0888-50fa4fe3fa70",
+        "Name": "Another Trickster: Rain of Halberds 6 as the free cast",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "6",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "a759d339d98572a42a0c6e1dcc33453d@L6#832",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "ba3d4c0f-81d7-bc54-51cb-9c4716f5db13",
+        "Name": "Another Trickster: Rain of Halberds 5 as the free cast",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "5",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "a759d339d98572a42a0c6e1dcc33453d@L5#320",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 3
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "f2ed87d9-a787-d2da-562b-8d77606702a8",
+        "Name": "Another Trickster: Rain of Halberds 7 as the free cast",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "f419534f15255be49a4f0117bc727cad",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "SpellSlotsAtLevel",
+                "Operator": "GreaterOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "7",
+                "Value2": "1"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "a759d339d98572a42a0c6e1dcc33453d@L7#768",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell",
+          "MetamagicRod": 2
+        },
+        "Target": {
+          "Type": "PointAtConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "37ac0b8c-c0d0-38f7-2664-5ce7b4e5fb22",
+        "Name": "Another Trickster: Dazzling Display (Swift) at once",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "3de922e9946e9804a95500ad97ba2cb2",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "0fcf0855-0849-4a22-f21b-f49fe64ed63d",
+        "Name": "Another Trickster: walk up to him",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "WithinRange",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "MoveToTarget",
+          "AbilityId": "",
+          "FallbackAbilityIds": [],
+          "MetamagicRod": null,
+          "MoveWithin": "Melee"
+        },
+        "Target": {
+          "Type": "ConditionTarget",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "852d78b5-5db7-fec6-a9fb-37acec3f57b8",
+        "Name": "Another Trickster: Scroll of Heal in the moment both are free",
+        "Enabled": true,
+        "CooldownRounds": 0,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "59d5b088ca25459d9a19a94b3d5fdc68",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "65",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastSpell",
+          "AbilityId": "5da172c4c89f9eb4cbb614f3a67357d3",
+          "FallbackAbilityIds": [],
+          "Sources": "Scroll",
+          "MetamagicRod": null
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "27840fb6-97de-536f-9e08-a04564cae5bd",
         "Name": "Take 10 on Persuasion on",
         "Enabled": true,
@@ -3089,6 +3498,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           }
@@ -3179,6 +3596,14 @@
                 "Operator": "LessOrEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -3797,6 +4222,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "1.8",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -3849,6 +4282,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "0106ce9e9e79dd447b638d1c0afdb62b",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -3892,6 +4333,14 @@
                 "Operator": "Equal",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "0106ce9e9e79dd447b638d1c0afdb62b",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -3945,6 +4394,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -3989,6 +4446,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4041,6 +4506,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4084,6 +4557,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -4137,6 +4618,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4181,6 +4670,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4233,6 +4730,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4276,6 +4781,14 @@
                 "Operator": "Equal",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -4329,6 +4842,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -4372,6 +4893,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -21062,6 +21591,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "0106ce9e9e79dd447b638d1c0afdb62b",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -21122,6 +21659,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "class:Wizard",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -21173,6 +21718,14 @@
                 "Operator": "Equal",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -21226,6 +21779,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -21278,6 +21839,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -21330,6 +21899,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -21381,6 +21958,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -22768,6 +23353,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           }
@@ -23475,6 +24068,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23534,6 +24135,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -23595,6 +24204,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23655,6 +24272,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23714,6 +24339,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -23778,6 +24411,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23821,6 +24462,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -23866,6 +24515,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23910,6 +24567,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -23953,6 +24618,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -24006,6 +24679,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24057,6 +24738,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -24110,6 +24799,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24162,6 +24859,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24213,6 +24918,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -24269,6 +24982,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "29d646e16e2539e45964f708f4c4f000",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24304,6 +25025,14 @@
                 "Operator": "NotEqual",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "40d4548a8b1f42ba92f70fcc1c50b491",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]
@@ -24341,6 +25070,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "7",
                 "Value2": "1"
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24377,6 +25114,14 @@
                 "CountOperator": "GreaterOrEqual",
                 "Value": "f23c2a086af9ccd45b8d1903601b9a99",
                 "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
+                "Value2": ""
               }
             ]
           },
@@ -24412,6 +25157,14 @@
                 "Operator": "GreaterThan",
                 "CountOperator": "GreaterOrEqual",
                 "Value": "Medium",
+                "Value2": ""
+              },
+              {
+                "Subject": "EnemyNearest",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "139c49a357e16654bb31f5f63ed32d10",
                 "Value2": ""
               }
             ]

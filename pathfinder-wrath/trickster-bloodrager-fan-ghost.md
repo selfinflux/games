@@ -6,6 +6,8 @@ A Trickster with one estoc in both hands, and **the strongest duel build here: h
 
 **One thing his rules do not win alone: casters who never come nearer than 15 m.** Then somebody has to put him in the right place; in tests he won that way 2 : 0, and without it there was no winner or he lost ([tests](#if-the-casters-keep-their-distance)).
 
+**And nobody beats a copy of himself:** a second Trickster with the same lock and the same opening reached a draw, both died in the same second ([trials](#against-another-trickster)). Everything else that looked possible was [tried on 2026-12-29](#what-was-tried-against-him), and he won.
+
 **Place 1 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 10.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Legend Five.
 
 ## The lock
@@ -45,7 +47,7 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
 3. **The save wears the [set for everybody](#one-set-for-everybody), so change nothing.** Only against undead press weapon set 2 (Night Flash): Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs. A little more can be had with [one other piece](#the-best-set-for-each-opponent) for some opponents.
 4. **Use the Signet of House Vespertilio** right before a hard fight: +5 on Mobility for 1 hour, against somebody of level 40 on Persuasion instead. Once a day.
-5. **Against somebody of level 40 cast Trick Fate just before contact,** the version of level 7 in the bar of the mythic spellbook. The shout of the first moment is then a 20 as well.
+5. **Against somebody of level 40 put the Amulet of Imposing Physique on.** With it the shout of the first moment makes 80, and nobody can need more than 76: that is a Legend of level 40 with a Wisdom of 54, the highest that exists ([tested](#what-was-tried-against-him)).
 6. Start within 9 m (30 feet) of the enemy. The rules do the rest.
 7. **If a character of the player's kind lies on the ground and is not dead, order the attack again** ([why](duel-rules-and-mechanics.md#when-a-unit-dies)). Monsters die at 0 HP.
 
@@ -59,28 +61,49 @@ The rules know when to cast, but they cannot count and walk. A person can, and t
 4. **Whoever is raised stands up beside the reader,** locked for 6 seconds. So the Swarm gathers by itself, and in the end one display holds all of it.
 5. **When all others are locked, kill the main body.** After 12 seconds without a scroll the duel is won.
 
+### Against another Trickster
+
+Asked by the owner on 2026-12-29: what if somebody has the same lock and a higher initiative? **Fan Mirror** was made for it, a second character with the same levels, picks and buffs. In the trials he wore every piece that raises initiative (Amulet of Quick Draw, Wind Master Helmet, two Rings of Guiding Star, Night Flash) and had +58 against +37.
+
+- **Initiative does not decide it.** The shout of the first moment locks both for 6 seconds, and both are free again in the same moment.
+- **The first Dazzling Display after that decides it.** The display is ready again after 6 seconds, just as the lock runs out, so whoever was locked first gets no turn any more.
+- **By the rules for everybody else nobody is first.** Both cast Trick Fate and took the ghost form. That is a swift action like the display, so the displays came 7 seconds later, once more in the same moment, and from then on each locked the other in every round. Weapons do nothing, because both parry everything, and every display took the free cast that a Rain needs. After 300 seconds both had all their HP.
+- **The opening that wins,** since then in his rules: at second 6 Rain of Halberds as the free cast and a step towards the enemy, and the swift display as soon as he is within 10 m, half a second later. No Trick Fate, no ghost form, no attack. After that a Rain whenever the free cast is back, and a display every 6 seconds.
+
+| Fan Ghost | Fan Mirror, initiative +21 | Won : lost | Length | His lowest HP |
+|---|---|---:|---|---:|
+| The rules until 2026-12-29 | The same rules | no winner | stopped after 300 s | 390 |
+| **The new opening** | The rules until 2026-12-29 | **2 : 0** | 31 and 28 s | 390 |
+| The rules until 2026-12-29 | The new opening | 0 : 2 | 43 s twice | below 0 |
+| **The new opening** | The new opening | 2 drawn | 33 s twice | below 0 |
+
+**With the same opening on both sides they did the same in the same moment:** Rain, display, Rain, display. Both fell below 0 HP at second 14, both used their Last Stand, and both died at second 33, in both duels. So a copy of him that plays as well as he does can reach a draw and no more. By the numbers the side with more HP would win such a duel, because its Last Stand starts later; that was not tried.
+
+These trials do not count for the ranking. No other character has the lock: only Persuasion 3 of the Trickster gives it.
+
 ## Automatic rules
 
-One file for every opponent, 58 rules. In short, from the top:
+One file for every opponent, 64 rules. In short, from the top:
 
 | # | Rule | Only if | Does |
 |---:|---|---|---|
 | 1 | Free cast: Potion of Align Weapon (Lawful); then the lawful crossbow, one shot, back to the estoc | The enemy sings the [Song of Defiance](azata-estoc-fan-azata.md) | Kills the singer below 0 HP |
-| 2 | Take 10 on Persuasion, Take 10 on Mobility on | One of them is off | No check below 10 on the die |
-| 3 | **Magic Nullification on** | A Swarm of casters, 6 to 8 seconds after the start, or below 85% HP | Before the first Horrid Wilting lands |
-| 4 | Walk up to the main body | The first 5 seconds against a Swarm, while nobody can act | Against casters to a place between main body and clone 1, so that one Rain hits both |
-| 5 | **Free cast: Rain of Halberds** with a Grandmaster's Rod, or level 7 with the Greater Maximize Rod. Below a third of his HP a Scroll of Heal instead | A Swarm of casters | 540, 450 or 360 to every body within 6 m, no attack roll, no spell resistance. The main body first |
-| 6 | **Free cast: Trick Fate,** extended and completely normal | Everybody else. Again after 5 rounds, or at once if it was taken away | Every d20 of his is a 20 for 36 seconds, up to 3 times a day |
-| 7 | Bloodrage, then Incorporeal Bloodrager | They are off | The ghost form, once a day. It is a swift action |
-| 8 | Power Attack, Powerful Stance, Close to the Abyss on | One of them is off | Without Power Attack a hit does not lock |
-| 9 | **Swift: Dazzling Display** | An enemy within 10 m can act; against casters by the clock | Locks everybody around him |
-| 10 | Potion of Heal, then Scroll of Heal | A Swarm of casters, below 75% to 50%, once a round while the others are locked | About 110 HP |
-| 11 | **Move: Dazzling Display** | A Swarm of casters, by the clock | Closes the gap between two swift ones |
-| 12 | Free cast: Scroll or Potion of Heal below 70%, else Rain of Halberds with the slots of level 5 and 6 | Everybody else, while Trick Fate runs | |
-| 13 | Full attack: the main body, then another body, then the nearest character | Not on a target in its Last Stand; animals come last | Against casters only when all Rains are used; then he also walks up to the main body |
+| 2 | **Another Trickster:** Rain of Halberds as the free cast, swift display, a step towards him, a Scroll of Heal below 65% | The enemy has Take 10 on Persuasion on | [The opening](#against-another-trickster) that locks him first. Trick Fate, the ghost form and all attacks are left out |
+| 3 | Take 10 on Persuasion, Take 10 on Mobility on | One of them is off | No check below 10 on the die |
+| 4 | **Magic Nullification on** | A Swarm of casters, 6 to 8 seconds after the start, or below 85% HP | Before the first Horrid Wilting lands |
+| 5 | Walk up to the main body | The first 5 seconds against a Swarm, while nobody can act | Against casters to a place between main body and clone 1, so that one Rain hits both |
+| 6 | **Free cast: Rain of Halberds** with a Grandmaster's Rod, or level 7 with the Greater Maximize Rod. Below a third of his HP a Scroll of Heal instead | A Swarm of casters | 540, 450 or 360 to every body within 6 m, no attack roll, no spell resistance. The main body first |
+| 7 | **Free cast: Trick Fate,** extended and completely normal | Everybody else. Again after 5 rounds, or at once if it was taken away | Every d20 of his is a 20 for 36 seconds, up to 3 times a day |
+| 8 | Bloodrage, then Incorporeal Bloodrager | They are off | The ghost form, once a day. It is a swift action |
+| 9 | Power Attack, Powerful Stance, Close to the Abyss on | One of them is off | Without Power Attack a hit does not lock |
+| 10 | **Swift: Dazzling Display** | An enemy within 10 m can act; against casters by the clock | Locks everybody around him |
+| 11 | Potion of Heal, then Scroll of Heal | A Swarm of casters, below 75% to 50%, once a round while the others are locked | About 110 HP |
+| 12 | **Move: Dazzling Display** | A Swarm of casters, by the clock | Closes the gap between two swift ones |
+| 13 | Free cast: Scroll or Potion of Heal below 70%, else Rain of Halberds with the slots of level 5 and 6 | Everybody else, while Trick Fate runs | |
+| 14 | Full attack: the main body, then another body, then the nearest character | Not on a target in its Last Stand; animals come last | Against casters only when all Rains are used; then he also walks up to the main body |
 
 - **The free cast of [Razmir's Mask](duel-rules-and-mechanics.md#razmirs-mask-and-spell-turning) sets the pace.** It comes back on every sixth second of the fight, and any ability that is not a spell takes it away until then. So against casters the Rain comes first, right after the tick, then the swift display, then the one as a move action. A display ordered 0.1 seconds before the tick takes the free cast of the whole next round: he then locks for minutes and does no damage at all (seen in two trials).
-- **Trick Fate stands before every ability that is not a spell,** and rules 7, 8, 9 and 13 wait until it runs, for the same reason.
+- **Trick Fate stands before every ability that is not a spell,** and rules 8, 9, 10 and 14 wait until it runs, for the same reason.
 - **He has 12 Rains a day against casters:** five slots of level 5, four of level 6, three of level 7. Nine of them go with the 9 charges of the two Grandmaster's Rods. Against everybody else level 7 is for Trick Fate.
 - **The word "Cone" of Wrath Tactics means 5 m,** not 30 feet. The display reaches about 10 m, so its rules say "Short".
 - The rules are [mods/wrath-tactics-fan-ghost.json](mods/wrath-tactics-fan-ghost.json), written by [make-ghost-rules.js](mods/duel-test/make-ghost-rules.js). How Wrath Tactics counts bodies, and why some rules ask for no condition on "the enemy", is in [the page of the duel mod](mods/duel-test/README.md).
@@ -305,3 +328,21 @@ Against Magic Nullification the rules of the casters make everybody walk up to 1
 - **Not tried: casters who walk apart again.** Whoever is raised beside a reader is locked for 6 seconds, and after that he could go away. A person who plays the casters would do it, and then Fan Ghost has to follow them.
 
 What was tried with the first version is in [the score sheet](duel-score-sheet.md#what-could-still-beat-the-first-places).
+
+## What was tried against him
+
+After his 34 duels the owner asked twice whether anything can still beat him. These trials of 2026-12-29 are the answer. Each idea got two duels, one with each side as the host; none of them counts for the ranking.
+
+| Idea | Why it looked possible | Won : lost | Length | His lowest HP |
+|---|---|---:|---|---:|
+| [Another Trickster](#against-another-trickster) with a higher initiative | He has the same lock | 2 : 0 with the new opening, 0 : 2 without it | 31 and 28 s | 390 |
+| A Legend of level 40 with a Wisdom of 54 | Wisdom and level raise the number that a demoralize has to beat, here to 76 | 2 : 0 with the Amulet of Imposing Physique; 2 : 0 without it | 26 and 27 s; 26 s twice | 390; 390 |
+| A Demon whose rage is out of control | The only state in the game in which the lock does not hold | 2 : 0 | 22 and 19 s | 143 |
+| The same with 10 more on the attack, lent too: up to +79 | No Demon here comes near it | 2 : 0 | 22 and 20 s | below 0, his Last Stand carried him in both |
+| Damage to whoever hits: Stormlord's Resolve on Fan Legend Five | He hits about once a second | 2 : 0 | 27 and 26 s | 390 |
+
+- **The Wisdom of 54 was lent to [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) for the test,** because it is the most that classes, race, items and a Grand Cognatogen give together. The shout of the first moment makes 75 in the set for everybody and 80 with the amulet. Without the amulet it failed in one of the two duels. The Legend was then free for 5 seconds and threw 9 axes; all of them were parried, and the first hit locked him. His hits make 85 under Trick Fate, 90 with the amulet, so from the first blow on nothing can slip away.
+- **Only one state in the game ignores the lock:** the Demon Rage out of control. All 252 blueprints that give immunity to a condition were read; two of them name the condition of the lock (`CantAct`), this rage and a second version of it that no class, item, spell or creature uses.
+- **A Demon cannot choose that rage.** From mythic rank 8 on he falls into it when something paralyzes, stuns or frightens him, but not if he is immune to it, and the [full buffs](duel-buffs.md) make everybody immune to all three. In the duels that count it never happened. For the test it was lent to [Fan Demon](demon-axe-thrower-fan-demon.md): he could act all the time, attacked with up to +72 and hit 13 times in the two duels, for 51 to 92 damage each. With 10 more on the attack he hit 14 times in each duel, and Fan Ghost needed his Last Stand in both. So a Demon of that strength whom somebody drives into this rage would be the one weapon user who could beat him.
+- **Damage to the attacker does nothing to him.** Fiery Body makes him immune to fire and electricity, and the acid of the bracelets stays below his resistance of 30. The Avenging Ring answers attacks of opportunity only.
+- **What is left are casters who never come near,** [the only opponents his rules alone do not beat](#if-the-casters-keep-their-distance).

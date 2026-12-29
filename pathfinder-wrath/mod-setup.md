@@ -40,8 +40,9 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 - **Living enemy:** the nearest enemy within Medium range (20 m) that is neither undead nor a construct; a nearer skeleton or golem is passed over.
 - **Undead caster:** an undead enemy with a spellbook within 20 m, such as another Lich.
 - **Close:** within Short range (10 m).
-- **The range words of Wrath Tactics,** measured from center to center: Melee 2 m, Cone 5 m (not the 30 feet of a cone in the game), Short 10 m, Medium 20 m, Far 30 m, Long 40 m.
+- **The range words of Wrath Tactics,** measured from center to center: Melee 2 m, Cone 5 m (not the 30 feet of a cone in the game), Short 10 m (two characters who stand 10.0 m apart at the start of a duel are not yet in it), Medium 20 m, Far 30 m, Long 40 m.
 - **A condition that counts enemies leaves out whoever lies below 0 HP,** also the main body of a Swarm in its Last Stand. The condition for the nearest enemy still finds him in the duels (since version 0.7.0 of the duel mod).
+- **In one look it starts at most one action of each kind:** free, swift, move and standard. So a free cast and a swift ability begin in the same moment. Besides the two looks a second there is one right after an ability of its own has ended (seen in its log on 2026-12-29).
 - **The action "Do nothing" ends the list for that look:** no rule below it runs. A rule waits half a second at most for the next look.
 - **Alone / party:** without or with at least one companion. The skeleton does not count.
 - **Free / used:** the free spell of Razmir's Mask is ready, or was used less than 6 seconds ago.

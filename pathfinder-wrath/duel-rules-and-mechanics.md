@@ -191,8 +191,10 @@ Found on 2026-12-28 and used by [Fan Ghost](trickster-bloodrager-fan-ghost.md). 
   | Swift display against Fan Swarm Caster (Magic Nullification takes Greater Heroism and Prayer away) | 59 − 20 | 49 | 44 to 48 |
   | Swift display against Fan Swarm Five, with the Gloves of the Ambassador | 65 − 20 | 55 | 46 to 50 |
   | Swift display against a Legend of level 40, with the gloves and the Amulet of Imposing Physique | 70 − 20 | 60, under Trick Fate 70 | 61 and 63 |
-  | A hit (Cornugon Smash) and the first moment (Persuasion 1), against anybody else | 60 | 70 | 37 to 50 |
+  | The first moment (Persuasion 1) and a hit (Cornugon Smash), with the gloves | 65 | 75, a hit under Trick Fate 85 | 37 to 56 |
+  | The same with the gloves and the amulet | 70 | 80, a hit under Trick Fate 90 | 61 and 63; 76 is the highest that a character can have |
 
+- **Two Tricksters with this lock:** the first moment locks both, both are free again in the same moment, and the first display after that wins, whatever the initiative is ([trials](trickster-bloodrager-fan-ghost.md#against-another-trickster)).
 - **One display alone leaves a gap.** The lock lasts 6 seconds and the swift action is back after 6 seconds, so with one of them somebody has up to half a second in every round, enough to read a scroll. The display as a move action, started 2 to 4 seconds after the swift one, closes it.
 - **Persuasion 1** demoralizes everybody who joins the fight, at any distance, before the first action. Whoever returns from death or is raised joins anew.
 - **To renew it:** Dazzling Display (30 feet around him; with the mythic version as a swift action), Cornugon Smash (every melee hit with Power Attack on, no thrown weapon), or the shield Impassable Guard (the first attacker of a round, 1 copy).
