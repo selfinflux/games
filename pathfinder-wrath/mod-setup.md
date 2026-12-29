@@ -89,7 +89,8 @@ Checked from top to bottom twice a second of game time. Every rule but the last 
 - **One slot of level 7 is always kept** for the heal.
 - **A rod with no charges left is skipped.** The spell is then cast without it.
 - **When the slots of levels 6 to 9 are used up he stands still.** So he does with only level 9 left and the last living enemy more than 10 m away. Take over by hand then.
-- General settings: tick 0.5 seconds in combat and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
+- General settings: tick 0.5 seconds in combat (0.2 seconds in the file of [Fan Ghost against monsters](fan-ghost-pve.md), so that he locks the next enemy sooner) and 2 seconds outside, portrait toggles on, debug logging off, no global rules. The presets and packs that the mod brings along are not used.
+- **Its log needs no care.** The mod always writes every look into a file in its folder `Logs`, up to 80 MB an hour in tests that fought almost without a pause. It keeps the last 10 sessions and deletes older ones when the game starts. The switch "debug logging" does not change that, it only adds a few lines (read in its code on 2026-12-29).
 
 **Against a living caster who hits as hard as [Fan Angel](angel-oracle-fan-angel.md)** rules 1 and 2 are not the best: they heal him while Last Stand still protects him, and her next spell takes the HP away again. The [better rules](mods/duel-test/README.md#the-better-rules) of the duels wait for the end of Last Stand. They were made for that one opponent and are not in use in the game.
 
