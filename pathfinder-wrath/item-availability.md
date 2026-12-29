@@ -173,7 +173,7 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 - **Bracers of Slaughter:** +10 armor bonus, all damage reduction ignored, +3d10 force damage on every weapon attack. That makes them better than Bracers of Armor +8 or the Engraved Lucky Bracers for any weapon build: 1 body of the Swarm and the Trickster should wear them too. The kill clock counts them there.
 - **Tome of Ancient Perfection** (1, Razmir's dungeon in A Dance of Masks): +4 inherent to all six ability scores. It helps every main character equally, so it is in none of the numbers.
 - **Lawful weapons:** every duel kit holds one (Fan Aeon, Fan Bow Dragon and Fan Demon only since 17:50 on 2026-12-27), because only lawful damage stops the Azata's regeneration ([why](duel-score-sheet.md#lawful-weapons)). One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
-- **Boots of Outbreak:** immunity to prone and +20 feet speed. The Lich, the Angel, the Azata and the Gold Dragon wear them ([why](duel-rules-and-mechanics.md#knock-downs)); one pair per build is enough. [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear) puts them on against a Swarm of casters: the 20 feet stay under Magic Nullification, those of Haste do not.
+- **Boots of Outbreak:** immunity to prone and +20 feet speed. The Lich, the Angel, the Azata and the Gold Dragon wear them ([why](duel-rules-and-mechanics.md#knock-downs)); one pair per build is enough. [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear-for-duels-pvp) has them in the pack for the story; in duels he keeps Ronneck's Sacrifice on.
 - **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little ([matchups](swarm-sword-saint.md#matchups)).
 
 ## Items of the Lich's party (2026-12-22)
@@ -338,7 +338,7 @@ No other build used them before 2026-12-27. They cost the head slot (Wind Master
 
 ## The Swarm of six casters and the melee Trickster (2026-12-28)
 
-Worn by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) or by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear). Everything else they use is counted in the other tables.
+Worn by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) or by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear-for-duels-pvp). Everything else they use is counted in the other tables.
 
 | Item | Copies | What it does | Where |
 |---|---:|---|---|
@@ -351,11 +351,12 @@ Worn by [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) or by [Fan Ghost](t
 | Signet of House Vespertilio | 1 | Once a day +5 on one skill for 1 hour | Act 3 |
 | Amulet of Imposing Physique | 1 | +5 Persuasion | Vendor in Act 2 |
 | Gloves of the Ambassador | 1 | +5 Persuasion, +2 CHA | Tailor, Act 3 |
+| Happy Traveler's Shirt | 1 | +10 feet, stacks with Haste. In combat Greater Invisibility for a round after 50 feet of walking | End of JoCat's quest, Act 4 |
 | Scroll of Heal | 99 at Gesmerha, about 115 in the main campaign | About 110 to 150 HP for one character. Fan Ghost has 20 in the pack since the evening of 2026-12-28 | Scroll vendors |
 
 **Looked at and of no use:**
 
-- **Living Fortress** needs the proficiency with heavy armor, so a Wizard cannot wear it. Fan Ghost can, and wears it against the casters.
+- **Living Fortress** needs the proficiency with heavy armor, so a Wizard cannot wear it. Fan Ghost can, and wears it in his set for everybody.
 - **Sarzaksys Payza,** an amulet: its text promises immunity to necromancy, but the buff it gives is empty, and it lies only in random chests of the Midnight Isles.
 - **No source in a normal playthrough:** Ambrosial Attire of Arcane Annihilation, Dark Master's Robe, Envy of the Master, Prankster's Robe, Dark Acolyte's Robe, Hellfire Bracers, Great Dreamer's Smile, Mad Scientist's Gloves.
 - **Dead Man's Hat** makes its wearer undead, and Horrid Wilting does nothing to the undead. It would be the best answer to a caster Swarm, but it lies only in the fifth DLC's own campaign.
@@ -405,7 +406,7 @@ Counted for the [full buff set](duel-buffs.md). Gesmerha is the scroll vendor of
 
 **Not obtainable in a normal playthrough,** because they lie only in random chests of the Midnight Isles: Twin Crystals and the force quarterstaffs, Steelwind, Hasty Eradicator, Corpse Piler, Martyr's Blade. Bane of the Living has no source at all.
 
-**Worn by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear):** Destroyer of Planes, Night Flash, Swarmbane Clasp, Sturdy Snoot, Cape of Morta, Bracers of Slaughter, Embroidered Gloves, Ronneck's Sacrifice, Ring of Evasion, Hasting Expanse and Signet of House Vespertilio, 1 each; both Grandmaster's Rods and the Greater Maximize Metamagic Rod; in the pack Living Fortress, Mask of Nothing, Boots of Outbreak, Gloves of the Ambassador and Amulet of Imposing Physique, 1 each.
+**Worn by [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear-for-duels-pvp):** Destroyer of Planes, Night Flash, Swarmbane Clasp, Living Fortress, Happy Traveler's Shirt, Sturdy Snoot, Cape of Morta, Bracers of Slaughter, Gloves of the Ambassador, Ronneck's Sacrifice, Ring of Evasion, Hasting Expanse and Signet of House Vespertilio, 1 each; both Grandmaster's Rods and the Greater Maximize Metamagic Rod; in the pack Haramaki of Divine Guidance, Boots of Outbreak and Amulet of Imposing Physique, 1 each.
 
 ## Weapons with Disruption
 

@@ -1,6 +1,6 @@
 # Mutation Warrior 4 / Bloodrider 16, Trickster — the character "Fan Ghost"
 
-A Trickster with one estoc in both hands, and **the strongest duel build here: he won all 34 of his duels, against every other character of the ranking.** Whoever he demoralizes cannot act for 6 seconds, and there is no save against it. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page describes his second version. The first one lost 4 of 4 duels against [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md); [three picks and five items](#what-changed-in-the-second-version) turned that around.
+A Trickster with one estoc in both hands, and **the strongest duel build here: he won all 34 of his duels, against every other character of the ranking.** Whoever he demoralizes cannot act for 6 seconds, and there is no save against it. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). This page describes his second version. The first one lost 4 of 4 duels against [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md); [three picks and other gear](#what-changed-in-the-second-version) turned that around.
 
 **One thing his rules do not win alone: casters who never come nearer than 15 m.** Then somebody has to put him in the right place; in tests he won that way 2 : 0, and without it there was no winner or he lost ([tests](#if-the-casters-keep-their-distance)).
 
@@ -25,7 +25,7 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 
 ## Three defenses
 
-- **Mobility 3** parries every weapon attack whose total is not higher than his Mobility check with a penalty of 10. Skill Focus (Mythic) takes 10 on every die, Trick Fate 20, and Knowledge (World) 1 adds 5, so the check is 83 to 93 with the Signet. The six bodies of [Fan Swarm Five](swarm-five-classes.md) seldom have more than +67. In his 34 duels no weapon attack has hit him.
+- **Mobility 3** parries every weapon attack whose total is not higher than his Mobility check with a penalty of 10. Skill Focus (Mythic) takes 10 on every die, Trick Fate 20, and Knowledge (World) 1 adds 5, so the check is 83 with the Signet and 93 under Trick Fate, in Living Fortress 78 and 88. **Unfair adds 4 to what he has to beat,** so attacks with a total of up to 79 (74) are stopped. The six bodies of [Fan Swarm Five](swarm-five-classes.md) seldom have more than +67 on the attack. In his 34 duels 1 weapon attack came through, for 58 damage.
 - **Incorporeal Bloodrager,** the ghost form: half damage from weapons without Ghost Touch, no critical hits, and the Feast of a Swarm does nothing to him. It can be taken once a day, only while he rages, and lasts as long as the rage. The rage starts in a fight only, and Limitless Rage has no end there. **After the fight step away from a dead Swarm at once:** rage and ghost form end about 3 seconds after the combat, and the Feast of the bodies on the ground goes on (305 damage in 3 seconds seen).
 - **Magic Nullification,** a switch, only against a Swarm of casters. Spells of others do not reach him. Two kinds get through: those under a Grandmaster's Rod (9 charges in the whole game) and those that a caster places on himself. It takes his own spell buffs away while it is on.
 
@@ -33,19 +33,15 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 
 ## Which save to load
 
-**"Fan Ghost READY 3"** (`Manual_391`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running, tidy pack. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
+**"Fan Ghost READY"** (`Manual_392`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running, tidy pack. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
-## How to play him
+## How to play him in a duel (PvP)
 
 1. Load the save and save to a new slot.
 2. Out of combat click **Important Buffs** (the star), wait, then **Normal Buffs**. If one is missing, press both once more.
-3. **Take the gear for the opponent** from the pack ([gear](#gear)):
-   - **A Swarm with weapons:** Swarmbane Clasp and Gloves of the Ambassador. Without the clasp weapons do nothing to the body of a Swarm.
-   - **A Swarm of casters:** also Living Fortress, Mask of Nothing and Boots of Outbreak. **The mask is cursed:** it locks the head slot until a Remove Curse beats DC 21. So save before you put it on, and load that save after the fight.
-   - **Undead:** weapon set 2, Night Flash. Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs.
-   - **Somebody of level 40:** Amulet of Imposing Physique and Gloves of the Ambassador.
+3. **The save wears the [set for everybody](#one-set-for-everybody), so change nothing.** Only against undead press weapon set 2 (Night Flash): Destroyer of Planes is a brilliant energy weapon and never hits undead or constructs. A little more can be had with [one other piece](#the-best-set-for-each-opponent) for some opponents.
 4. **Use the Signet of House Vespertilio** right before a hard fight: +5 on Mobility for 1 hour, against somebody of level 40 on Persuasion instead. Once a day.
 5. **Against somebody of level 40 cast Trick Fate just before contact,** the version of level 7 in the bar of the mythic spellbook. The shout of the first moment is then a 20 as well.
 6. Start within 9 m (30 feet) of the enemy. The rules do the rest.
@@ -101,17 +97,18 @@ Press Important first. **Here Legendary Proportions comes last,** the other way 
 | | With gear | All buffs | Under Magic Nullification |
 |---|---:|---:|---:|
 | HP | 350 | 390 + 60 to 120 temporary | 350 |
-| AC | 40 | 62 | 34 |
-| Fortitude, Reflex, Will | 35, 32, 26 | 41, 43, 29 | |
+| AC | 27 | 46 | 34 |
+| Fortitude, Reflex, Will | 28, 25, 19 | 35, 37, 23 | |
 | Initiative | +34 | +37 | +36 |
 | STR, DEX, CON, INT, WIS, CHA | 23, 34, 24, 22, 19, 25 | 27, 40, 28, 22, 17, 25 | |
-| Mobility, Persuasion | 65, 42 | 78 with the Signet, 47 | |
+| Mobility, Persuasion | 60, 47 | 73 with the Signet, 52 | |
 | First attack, Power Attack on | +38, 2d4 + 17 | +46, 3d6 + 25 | |
-| Speed | 30 feet | 60 feet | 20 feet in Living Fortress, 40 with Boots of Outbreak |
+| Speed | 30 feet | 60 feet | 30 feet |
 
 - **A full attack is 6 blows,** critical on 17 to 20. With the Bracers of Slaughter every hit adds 3d10 force.
 - **Caster level 16 for the Bloodrager spells, 20 for those of the Trickster.** Trickster slots of levels 5, 6 and 7: 5, 4 and 3.
-- Persuasion 47 becomes 55 on a check to intimidate (Intimidating Prowess), 60 with the Gloves of the Ambassador, and Persuasion 1 as well as hits have no penalty.
+- **With the Haramaki and the Legacy of the Last Azlanti,** which he wore before, he had AC 62, 6 more on every save and 5 more on Mobility. No duel was lost without them: weapons are parried, and whoever is locked casts nothing.
+- Persuasion 52 becomes 60 on a check to intimidate (Intimidating Prowess), 65 with the Amulet of Imposing Physique instead of the clasp. Persuasion 1 and hits have no penalty.
 
 ## Picks
 
@@ -163,35 +160,90 @@ Aasimar (Musetouched), male, Pickpocket, Pharasma, True Neutral. STR 13, DEX 17,
 | MR2 | Weapon Finesse (Mythic) | Skill Focus (Mythic): Persuasion | No lock can fail. Destroyer of Planes is agile and adds DEX to damage without the feat |
 | MR7 | Unrelenting Assault | Magic Nullification | Stops the spells of a Swarm of casters |
 | Quick slots | Three Greater Quicken Metamagic Rods | Both Grandmaster's Rods, Greater Maximize Metamagic Rod | The Rain does 450 to 540 to every body of a Swarm |
-| Pack | | Living Fortress, Mask of Nothing, Boots of Outbreak, 20 Scrolls of Heal | Against a Swarm of casters |
+| Gear | Changed for every opponent | [One set for everybody](#one-set-for-everybody); 20 Scrolls of Heal in the pack | Living Fortress takes a quarter off every Horrid Wilting |
 
-**What it costs:** 4 points of Mobility, so the parry is 83 to 93 instead of 87 to 97, and Night Flash no longer adds DEX to damage. No duel was lost by it.
+**What it costs:** 4 points of Mobility, so the check of the parry is 83 to 93 instead of 87 to 97, and Night Flash no longer adds DEX to damage. No duel was lost by it.
 
-## Gear
+## Gear for duels (PvP)
 
-| Slot | Item |
-|---|---|
-| Hands | Set 1: Destroyer of Planes (+5 agile brilliant energy estoc). Set 2: Night Flash (+5 speed shock estoc). Set 4: Axiomatic Bleed Heavy Crossbow +5 |
-| Head, glasses | Sturdy Snoot, Razmir's Mask |
-| Belt, neck, cloak | Flawless Belt of Physical Perfection +8, Legacy of the Last Azlanti, Cape of Morta |
-| Wrists, gloves, boots | Bracers of Slaughter, Embroidered Gloves, Ronneck's Sacrifice |
-| Rings | Ring of Evasion, Hasting Expanse |
-| Armor and shirt | Haramaki of Divine Guidance, Cloth of Heavy Fortification |
-| Quick slots | Two Grandmaster's Rods (6 and 3 charges), Greater Maximize Metamagic Rod, Potion of Heal, Signet of House Vespertilio |
-| Pack | Swarmbane Clasp, Amulet of Imposing Physique, Gloves of the Ambassador, Living Fortress, Mask of Nothing, Boots of Outbreak, 5 Potions of Heal, 20 Scrolls of Heal, the scrolls and potions of the buffs, 3 Potions of Align Weapon (Lawful) |
+**For duels only.** The story (PvE) needs other pieces; that part is not written yet, because it is not tested yet.
 
-| Opponent | Changes |
-|---|---|
-| A Swarm with weapons | Swarmbane Clasp, Gloves of the Ambassador (+5 on Persuasion) |
-| A Swarm of casters | The same, and Living Fortress (a quarter less damage of every kind), Mask of Nothing (+20 on all saves; cursed, it cannot be taken off without Remove Curse), Boots of Outbreak (+20 feet, which stay under Magic Nullification) |
-| Level 40 | Amulet of Imposing Physique, Gloves of the Ambassador |
-| Undead | Night Flash |
+### One set for everybody
 
-All counts are within [one normal playthrough](item-availability.md). The list is [gear-ghost.json](mods/duel-test/gear-ghost.json). The horse wears a spare belt, cloak and headband, an Amulet of Mighty Fists +5 and the Barding of Life.
+**The save wears it. Tested on 2026-12-29 against all 12 opponents: 34 of 34 duels won** ([table](#tests-of-the-one-set)). Nothing is changed between two duels; only against undead he takes weapon set 2.
+
+| Slot | Item | What it does for him |
+|---|---|---|
+| Weapon set 1 | Destroyer of Planes | +5 estoc, DEX to damage, ignores armor and shield. Never hits undead or constructs |
+| Weapon set 2 | Night Flash | +5 estoc with electricity damage and +5 on initiative. For undead |
+| Weapon set 4 | Axiomatic Bleed Heavy Crossbow +5 | Lawful: one shot kills a singer of the [Song of Defiance](azata-estoc-fan-azata.md) below 0 HP |
+| Head | Sturdy Snoot | +12 on Mobility, for the parry |
+| Glasses | Razmir's Mask | +8 on INT, WIS and CHA; the first spell of a round is a free action; spells aimed at him turn back |
+| Neck | **Swarmbane Clasp** | Without it weapons do nothing to the body of a Swarm |
+| Cloak | Cape of Morta | +6 on all saves, damage reduction 5/—; no blindness, no paralysis, nothing slows him |
+| Armor | **Living Fortress** | A quarter less damage of every kind, damage reduction 10/—, heavy fortification. It costs 5 points of Mobility |
+| Shirt | **Happy Traveler's Shirt** | +10 feet, as much as the heavy armor takes away. The Cloth of Heavy Fortification would only repeat what Living Fortress does |
+| Wrists | Bracers of Slaughter | 3d10 force on every hit, ignores all damage reduction |
+| Gloves | **Gloves of the Ambassador** | +5 on Persuasion, for the lock |
+| Belt | Flawless Belt of Physical Perfection +8 | +8 on STR, DEX and CON, critical range +1 |
+| Boots | Ronneck's Sacrifice | +10 on Mobility, for the parry; doubles what Haste gives on AC, attack and Reflex |
+| Rings | Ring of Evasion, Hasting Expanse | No damage after a passed Reflex save; one more attack in a full attack |
+| Quick slots | Two Grandmaster's Rods (6 and 3 charges), Greater Maximize Metamagic Rod, Potion of Heal, Signet of House Vespertilio | The rods for the Rain of Halberds; about 110 HP; +5 on one skill for 1 hour, once a day |
+
+The four pieces in bold are the difference to what he wore before.
+
+### The best set for each opponent
+
+Only what differs from the set above. All of it is in the pack.
+
+| Opponent | Change | Why |
+|---|---|---|
+| A Swarm with weapons ([Fan Swarm Five](swarm-five-classes.md)) | Armor: Haramaki of Divine Guidance | 5 points more Mobility. With it 2 attacks came through in 4 duels, for 164 damage; with Living Fortress 19 in 6 duels, for 995. He won all of them |
+| A Swarm of casters ([Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md)) | None | Living Fortress takes a quarter off every Horrid Wilting: his lowest HP were 43 to 141. In the Haramaki they were −91 to 27, and his Last Stand was used in 3 of 4 duels. He won all of them |
+| Somebody of level 40 ([Fan Legend Five](legend-axe-thrower-fan-legend-five.md), [Fan Axe](legend-axe-thrower-fan-axe.md)) | Neck: Amulet of Imposing Physique | Another +5 on the lock: the swift display then has 70 under Trick Fate instead of 65, and 61 and 63 are needed |
+| Undead ([Fan Lich](undead-sorcerer-fan-lich.md)) | Weapon set 2, Night Flash | Destroyer of Planes cannot hit them |
+| All others | None | They are locked almost from the first second to the last, so gear decides nothing there |
+
+**Somebody who is not in this table: look at his attack bonus,** the whole number in the combat log and not only the base attack.
+
+| His highest attack bonus | Armor | Why |
+|---|---|---|
+| Up to +54 | Living Fortress | Every attack is parried in both armors, and everything else does a quarter less |
+| +55 to about +68 | Haramaki of Divine Guidance | 5 points of Mobility stop another quarter of the attacks |
+| About +69 and more | Living Fortress | Most attacks come through in both, so smaller damage is worth more |
+
+These lines hold on Unfair with the Signet on Mobility. Without the Signet they are 5 lower, under Trick Fate 10 higher. They follow from the [rule of the parry](duel-rules-and-mechanics.md#other-tricks-used-by-a-melee-trickster) and are a calculation, not a test of each line.
+
+- **Mask of Nothing is not in the pack any more.** It gives +20 on all saves, but it is cursed: it locks the head slot until a Remove Curse beats DC 21. And without the 12 points of the Sturdy Snoot the parry fails: with the mask he lost 0 : 2 against Fan Swarm Five, after 30 and 22 seconds, and 48 attacks came through for 2,720 damage.
+- **Boots of Outbreak** (+20 feet, no knock-down) lie in the pack for the story. In a duel they cost 10 points of Mobility.
+- **After a change of armor or neck press nothing again:** the buffs stay.
+
+### Tests of the one set
+
+Trial duels of 2026-12-29 with the final rules; each side was the host in half of them. They do not count for the ranking. The duels against the first two were fought partly, those against the other ten entirely with the Cloth of Heavy Fortification as the shirt.
+
+| Opponent | Won | Lost | Drawn | Length | His lowest HP of 390 |
+|---|---:|---:|---:|---|---:|
+| [Fan Swarm Five](swarm-five-classes.md) | 6 | 0 | 0 | 81 to 145 s | 100 to 390 |
+| [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 8 | 0 | 0 | 21 s | 43 to 141 |
+| [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 27 s | 390 |
+| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 25 s | 390 |
+| [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 24 s | 390 |
+| [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 37 s | 390 |
+| [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 24 s | 390 |
+| [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 27 to 30 s | 390 |
+| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 49 to 51 s | 390 |
+| [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 24 to 25 s | 390 |
+| [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 24 to 28 s | 390 |
+| [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 26 to 28 s | 390 |
+
+### What else is in the pack
+
+Haramaki of Divine Guidance, Amulet of Imposing Physique, Boots of Outbreak, 5 Potions of Heal, 20 Scrolls of Heal, the scrolls and potions of the buffs, 3 Potions of Align Weapon (Lawful). All counts are within [one normal playthrough](item-availability.md). The list is [gear-ghost.json](mods/duel-test/gear-ghost.json). The horse wears a spare belt, cloak and headband, an Amulet of Mighty Fists +5 and the Barding of Life.
 
 ## Duels with the full buffs
 
-Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. **Place 1 of 13 with 10.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
+Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pets on both sides and the best rules known. In these duels he still changed his gear: Legacy of the Last Azlanti, Embroidered Gloves, the Haramaki and the Cloth of Heavy Fortification against most; the clasp and the Gloves of the Ambassador against Fan Swarm Five; also Living Fortress, Mask of Nothing and Boots of Outbreak against Fan Swarm Caster; the Amulet of Imposing Physique and the gloves against level 40. **Place 1 of 13 with 10.0 of 10** ([ranking](duel-score-sheet.md#ranking-of-all-builds)).
 
 | Opponent | Won | Lost | Drawn | Length |
 |---|---:|---:|---:|---|
