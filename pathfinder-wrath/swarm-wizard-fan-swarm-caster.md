@@ -1,6 +1,6 @@
 # Divination Wizard 20 / Swarm MR10 — the character "Fan Swarm Caster"
 
-A Swarm of six Wizards. All six cast the same two spells: **Horrid Wilting** at everything that lives, **Explosive Runes** at everything else. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). He takes the place of the older Swarm of casters, [Fan Diviner](swarm-diviner.md).
+A Swarm of six Wizards. All six cast the same two spells: **Horrid Wilting** at everything that lives, **Explosive Runes** at everything else. Built in the game on 2026-12-28 (Inevitable Excess, Unfair, crusade automode on, real time with pause). He takes the place of the older Swarm of casters, Fan Diviner.
 
 **Place 2 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 9.1 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Aeon, Fan Demon, Fan Axe, Fan Azata, Fan Dragon Saint and Fan Legend Five. He loses most against Fan Ghost.
 
@@ -84,7 +84,7 @@ Every body has its own list, 24 to 59 rules long, because rods and spell levels 
 
 **Why CON and not INT:** the enemies who are hard to beat pass the Fortitude save anyway, so 5 more INT would add nothing against them. HP decide how long six bodies cast.
 
-**Why no Dhampir:** a living body is healed by scrolls and potions. [Fan Diviner](swarm-diviner.md) was one, and Heal, Mass did nothing for him.
+**Why no Dhampir:** a living body is healed by scrolls and potions. Fan Diviner was one, and Heal, Mass did nothing for him.
 
 | Level | Feats |
 |---:|---|
@@ -215,10 +215,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 22 to 23 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 19 to 20 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 9 | 1 | 0 | 42 to 93 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 56 to 57 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 56 to 57 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 21 to 22 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 4 | 0 | 0 | 42 to 74 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 23 to 24 s |
+| Fan Axe | 2 | 0 | 0 | 23 to 24 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 21 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 16 to 18 s |
 

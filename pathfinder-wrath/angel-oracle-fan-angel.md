@@ -4,7 +4,7 @@ The [Angel Oracle](angel-oracle.md) of the [duel score sheet](duel-score-sheet.m
 
 - **Checked in game:** the natural way from level 1 to 20 and MR1 to MR10, the merged spellbook, initiative, Storm of Justice, the words that kill, Phoenix Gift, Last Stand, the Robe of Runes, all buffs, and whole fights played by rules.
 - **Phoenix Gift needs one trick.** Cast before the fight it goes off during Last Stand and is wasted. Put the buffs up, save, **load that save**, then fight: now it goes off first and Last Stand after it, 2 full lives ([seen in game](#phoenix-gift-before-last-stand)).
-- **With the full buffs and both rods she won both duels against [Fan Lich](undead-sorcerer-fan-lich.md).** Before that, both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
+- **With the full buffs and both rods she won both duels against [Fan Lich](undead-sorcerer-fan-lich.md).** Before that, both played by automatic rules made for this duel: he won 19 of 20, she won 1. In turn-based mode he won 35 of 40, she won 5.
 - **Place 7 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 4.0 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. She wins most duels against Fan Lich, Fan Demon, Fan Axe and Fan Legend Five. Even with Fan Bow Dragon. She loses most against Fan Swarm Five, Fan Devil, Fan Aeon, Fan Azata, Fan Swarm Caster, Fan Dragon Saint and Fan Ghost.
 - **Not checked:** a duel against a player who pauses and chooses, and the rods against a Swarm with Magic Nullification.
 
@@ -147,10 +147,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 4 | 6 | 0 | 18 to 51 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 40 to 41 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 8 | 2 | 0 | 18 to 52 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 2 | 0 | 218 to 412 s |
+| Fan Bow Dragon | 2 | 2 | 0 | 218 to 412 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 50 to 51 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 20 to 38 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 41 to 63 s |
+| Fan Axe | 2 | 0 | 0 | 41 to 63 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 4 | 6 | 0 | 21 to 57 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 6 | 4 | 0 | 13 to 64 s |
 
@@ -193,7 +193,7 @@ All fights on 2026-12-24 on Unfair, solo, in real time with pause, with both buf
 
 - **Why it works (by the code).** Phoenix Gift and the guard of Last Stand answer to the same hit, in the order in which they were switched on. Last Stand is switched on by a rest, so a Phoenix Gift cast later always comes second. Loading a save sorts all effects of a character anew, with a sorting that does not keep the order of equal entries, and with her full set of buffs Phoenix Gift comes out before Last Stand.
 - **It depends on the number of effects on her.** With both buff buttons she has 258. By calculation it works from 245 to 277 and fails outside of that, so use both buttons and do not add a dozen other buffs.
-- **It is worth** 7 of 100 runs against the Undead Sorcerer and 4 against the Wizard Lich ([calculation](duel-score-sheet.md#other-checks)). Without it her score is the same.
+- **It is worth** 7 of 100 runs against the Undead Sorcerer and 4 against the Wizard Lich. Without it her score is the same.
 - **In the fight itself** the best moment to renew Phoenix Gift is while Last Stand runs, or after it (key `9` and a click on her portrait). Rule 2 does exactly that. She has 2 renewals. Silenced she cannot renew.
 - **Last Stand does not wait for a deadly hit.** It starts as soon as a hit leaves her with less than 5% of her HP, that is 19 or fewer. If that comes first, the Phoenix Gift from before the fight still goes off during Last Stand, and nothing can prevent it. The enemies of the test hit for about 60, and it happened in 4 of the 5 fights below; the harder the hits, the rarer it is. The [calculation](duel-score-sheet.md) of the duels includes it.
 

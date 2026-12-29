@@ -80,33 +80,13 @@ The first 20 points of the main body's saves are the **Mask of Nothing**.
 
 ### Mythic Rank 9: no Magic Nullification
 
-Decided on 2026-12-27 after [the test in the game](swarm-sword-saint.md#magic-nullification-tested-in-the-game): spells under the Grandmaster's Rod go straight through Magic Nullification, and both the Lich and the Angel keep that rod on for their main spells. It also removes his own spell buffs. It stays off in every duel, so the pick is wasted. Against the six casters of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) it was switched on in 6 test duels on 2026-12-28 and changed nothing: he lost 6 of 6 with it (106 seconds on average) and 6 of 6 without it (97 seconds).
+Decided on 2026-12-27 after the test in the game: spells under the Grandmaster's Rod go straight through Magic Nullification, and both the Lich and the Angel keep that rod on for their main spells. It also removes his own spell buffs. It stays off in every duel, so the pick is wasted. Against the six casters of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) it was switched on in 6 test duels on 2026-12-28 and changed nothing: he lost 6 of 6 with it (106 seconds on average) and 6 of 6 without it (97 seconds).
 
-**Always a Chance** (a 1 on the attack roll is no automatic miss) is the best of the other mythic abilities for him: his touch attacks miss on a 1 only. Calculated, 1500 runs a pair:
+**Always a Chance** (a 1 on the attack roll is no automatic miss) is the best of the other mythic abilities for him: his touch attacks miss on a 1 only.
 
-| He is ahead of | Now | With Always a Chance |
-|---|---:|---:|
-| Undead Sorcerer / Lich | 84% | 88% |
-| Divination Wizard / Lich | 91% | 93% |
-| Angel | 38% | no change |
-
-The Angel's number was corrected on 2026-12-28 (76% before: the calculator had dressed her in a robe she does not own). In the game he won every duel against her.
-
-**Looked at again on 2026-12-28: he is not rebuilt for it.** The pick is made at Mythic Rank 9, so it needs a new character: 20 levels, ten mythic ranks, five clones and all their gear, for at most 4 points in 100 against one opponent whom he beats anyway.
-
-Even against a caster with four spells a round, the calculated Demon Oracle, it changes nothing: she carries both Grandmaster's Rods as well, 9 charges ([one of the two has 6](item-availability.md#unique-and-rare-items)). She is ahead in 40% of the runs without Magic Nullification and in 37% with it.
+**Looked at again on 2026-12-28: he is not rebuilt for it.** The pick is made at Mythic Rank 9, so it needs a new character: 20 levels, ten mythic ranks, five clones and all their gear, and by calculation it brings at most 4 won duels in 100 against one opponent whom he beats anyway.
 
 **The one opponent where it helps is [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) (2026-12-28).** Six casters have only 9 charges of the Grandmaster's Rod between them. With Magic Nullification on from the start the duels lasted 80 to 159 seconds instead of 72 to 151 seconds, and at the end most of the winner's bodies were dead or in their Last Stand, instead of 5 of 6 on their feet. He still lost all 8: Horrid Wilting [passes when its caster places it on himself](duel-rules-and-mechanics.md#untested-interactions). His rules for this case are [rules-swarm5-null.json](mods/duel-test/rules-swarm5-null.json).
-
-**The calculated Demon Oracle against him.** She was never built. Her Stormbolts and Abyssal Storm are bursts of 30 and 40 feet **around herself**, and his bodies stand about 48 feet away, so she has to walk to each new target (calculated with 1.2 seconds; an earlier calculation left the walk out and gave her 79%). A Stormbolts under the rod deals 360, and a Swarm takes 1.5 times the damage of an area: 540 against bodies of 455 HP.
-
-| | She is ahead in |
-|---|---:|
-| Half circle, no preparation | 40% |
-| Protection from Electricity (108 absorbed) and Resist Electricity 20 on every body | 25% |
-| Whole circle around her | 13% |
-| Both | 8% |
-| Without her second life, the Final Revelation of an Enlightened Philosopher | 1% |
 
 ## Why quarterstaffs, also for the clones
 
@@ -135,7 +115,7 @@ Everything comes from [the copies one normal playthrough gives](item-availabilit
 
 | Slot | Clone 3 | Clone 4 | Clone 5 |
 |---|---|---|---|
-| Quarterstaff | **Elder Caustic Necrotic Quarterstaff +5** | **Anarchic Construct Bane Quarterstaff +5** | **Spirit Thrasher** (lawful, against [Song of Defiance](duel-score-sheet.md#lawful-weapons)) |
+| Quarterstaff | **Elder Caustic Necrotic Quarterstaff +5** | **Anarchic Construct Bane Quarterstaff +5** | **Spirit Thrasher** (lawful, against Song of Defiance) |
 | Head | Headband of Mental Perfection +8 | Headband of Mental Perfection +6 | Headband of Mental Perfection +6 |
 | Glasses | Eyes of the Dragon | Goggles of Ferocious Pact | Goggles of Piercing Gaze |
 | Neck | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 | Amulet of Natural Armor +5 |
@@ -154,7 +134,7 @@ Everything comes from [the copies one normal playthrough gives](item-availabilit
 
 ### The plate suit against casters
 
-Made on 2026-12-27 for the duel against [Fan Diviner](swarm-diviner.md), who had won 8 of the first 10. Only the main body changes; the clones keep their gear. The rules file is [`rules-swarm5-heal.json`](mods/duel-test/rules-swarm5-heal.json).
+Made on 2026-12-27 for the duel against Fan Diviner, who had won 8 of the first 10. Only the main body changes; the clones keep their gear. The rules file is [`rules-swarm5-heal.json`](mods/duel-test/rules-swarm5-heal.json).
 
 | Slot | Before | Plate suit |
 |---|---|---|
@@ -205,10 +185,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 17 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 16 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 35 to 36 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 31 to 32 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 31 to 32 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 17 to 18 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 19 to 23 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 16 to 17 s |
+| Fan Axe | 2 | 0 | 0 | 16 to 17 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 16 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 16 s |
 
@@ -222,12 +202,12 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 |---|---:|---:|---|---:|---:|
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 1 | 0 | 17 s | 0 of 1 | 0 |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 34 to 40 s | 2 of 2 | 2 |
-| [Fan Dragon](gold-dragon-oracle-fan-dragon.md) | 2 | 0 | 31 to 33 s | 0 of 2 | 0 |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 31 s | 0 of 2 | 0 |
-| [Fan Legend](legend-archer-fan-legend.md) | 2 | 0 | 31 to 32 s | 0 of 2 | 0 |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 16 to 17 s | 0 of 2 | 0 |
+| Fan Dragon | 2 | 0 | 31 to 33 s | 0 of 2 | 0 |
+| Fan Bow Dragon | 2 | 0 | 31 s | 0 of 2 | 0 |
+| Fan Legend | 2 | 0 | 31 to 32 s | 0 of 2 | 0 |
+| Fan Axe | 2 | 0 | 16 to 17 s | 0 of 2 | 0 |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 15 to 16 s | 0 of 2 | 0 |
-| [Fan Swarm](swarm-sword-saint.md) | 2 | 0 | 24 s | 2 of 2 | 2 |
+| Fan Swarm | 2 | 0 | 24 s | 2 of 2 | 2 |
 
 **Six against six,** Fan Lich with his [five companions](undead-sorcerer-fan-lich.md) (Staunton Vhane, Queen Galfrey, Delamere, Arueshalae, Kestoglyr) and the skeleton: Fan Swarm Five won 4 and lost 0, in 15 to 18 seconds. The companions die within 12 to 24 seconds: they stand in the damage aura and have a third of the main characters' HP. What they change is the first seconds, because more spells hit the main body.
 
@@ -240,29 +220,6 @@ Real time, round arena, both sides with their automatic rules, everybody with a 
 - With Razmir's Mask on the main body: Fan Lich 3 won, 1 lost; six against six 1 won, 1 lost. The mask sent the clones' scrolls back.
 - Without the mask, but without the rule for Swarm Feast: Fan Angel 1 won, 1 lost. After his return he stood without reach, and at his second death all clones had just used their action.
 - The very first series counted a Swarm as beaten only when everybody was down: Fan Lich, Fan Dragon and Fan Bow Dragon 4 of 4 each, Fan Angel 3 of 4.
-
-## What the calculation says
-
-200 runs a pair with the numbers measured in the game (7 attacks a body, 88 to 92 damage a hit, initiative 70 and 68), bodies in a half circle, by the [rule for several bodies](duel-rules-and-mechanics.md#duel-rules): the enemy aims at the main body, his death loses the fight, and a clone may raise him with a scroll. The number is how often the **Swarm** is ahead.
-
-| Enemy | Fan Swarm (Sword Saint 20) | **Fan Swarm Five** | Fan Swarm Five without a scroll |
-|---|---:|---:|---:|
-| Undead Sorcerer / Lich | 0% | **83%** | 58% |
-| Divination Wizard / Lich | 7% | **89%** | 46% |
-| Angel | 0% | **38%** (won 2 of 2 in the game) | 10% |
-| Gold Dragon Oracle (breath) | 12% | **100%** | |
-| Divination Wizard Swarm (with clasps) | | **75%** | |
-| Aeon, Azata, Trickster | 100% | **100%** | |
-| Demon Oracle (caster) | | 60% | |
-| Demon Wizard (caster) | | 84% | |
-| Legend Mutation Warrior / Oracle, archer | | 68% | |
-| Legend Ranger / Oracle, archer | | 87% | |
-| Legend Flamewarden / Mutation Warrior, archer | | 90% | |
-| Fan Bow Dragon, Fan Devil, Fan Demon, Fan Aeon, Fan Azata, other Legends | | 97 to 100% | |
-
-Against the two Liches Magic Nullification makes it worse (48% and 84%): it takes his own buffs away and Feast of Blood still gets through.
-
-Until the evening of 2026-12-27 a Swarm counted as beaten only when all six bodies were down. By that rule he would be ahead of the Liches in 96 to 97% and of the Angel in 85%.
 
 ## Other mixes that were calculated
 

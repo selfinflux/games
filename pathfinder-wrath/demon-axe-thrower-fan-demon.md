@@ -152,10 +152,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 17 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 4 | 6 | 0 | 13 to 64 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 4 | 6 | 0 | 19 to 70 s |
+| Fan Bow Dragon | 4 | 6 | 0 | 19 to 70 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 4 | 0 | 18 to 21 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 19 to 23 s |
+| Fan Axe | 0 | 2 | 0 | 19 to 23 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 21 s |
 
 ## Duels in the round arena
@@ -169,12 +169,12 @@ Real time, round arena, both sides with their automatic rules. All fights are li
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Haramaki of Divine Guidance | 0 | 4 | 0 | 18 to 45 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Living Fortress | 1 | 3 | 0 | 19 to 40 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | Living Fortress | 1 | 1 | 0 | 48 to 49 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | Living Fortress | 1 | 1 | 0 | 23 to 55 s |
+| Fan Bow Dragon | Living Fortress | 1 | 1 | 0 | 23 to 55 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | — | 0 | 1 | 1 | 16 to 23 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | — | 0 | 2 | 0 | 19 to 21 s |
 
 - **Fan Lich is the hard one:** the axe silences on a natural 1 only, and until then every Feast of Blood hits him in full. The [Devil](devil-axe-thrower-fan-devil.md) has the same axes and survives that time.
-- **The heavier suit is better:** all his wins came in the [Living Fortress](duel-score-sheet.md#living-fortress).
+- **The heavier suit is better:** all his wins came in the Living Fortress.
 - Twenty-four of these duels, played before 01:08 on 2026-12-27, had a fault of the test mod: a guest from another save lost the Accord of Balance (20 HP and up to 3 initiative). It hit Fan Aeon in 6, Fan Devil in 14 and Fan Azata in 4 of them.
 
 ## No melee weapon instead
@@ -191,7 +191,7 @@ The owner asked on 2026-12-26 whether really none of the many melee weapons work
 
 For a **Demon** that is the end of it: with a two-handed or a vorpal melee weapon he is ahead of either Lich or the Angel in 0% to 3% of the calculated runs, against 51% to 62% with the axes. He hits harder, but nothing stops the caster, and he takes every spell.
 
-Calculated again with the full buffs on 2026-12-27, with two melee weapons and touch attacks: 0% to 4% against either Lich and the Angel, 52% to 72% with the axes. Only the Gold Dragon can [do without the axe](gold-dragon-axe-thrower.md#melee-instead-of-the-axes).
+Calculated again with the full buffs on 2026-12-27, with two melee weapons and touch attacks: 0% to 4% against either Lich and the Angel, 52% to 72% with the axes. Only the Gold Dragon can do without the axe.
 
 **One melee build does work: [Fan Azata](azata-estoc-fan-azata.md) with an estoc in both hands.** She does not stop the caster either, but her Song of Defiance keeps her fighting below 0 HP. So the answer to the question is: the weapon alone, no; a melee weapon together with that song, yes.
 

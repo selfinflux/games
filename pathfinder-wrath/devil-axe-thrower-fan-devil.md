@@ -158,10 +158,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 17 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 18 to 19 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 21 to 57 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 8 | 0 | 19 to 56 s |
+| Fan Bow Dragon | 2 | 8 | 0 | 19 to 56 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 0 | 2 | 0 | 17 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 0 | 2 | 0 | 17 to 24 s |
+| Fan Axe | 0 | 2 | 0 | 17 to 24 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 0 | 2 | 0 | 21 s |
 
 ## Duels in the round arena
@@ -176,21 +176,21 @@ Real time, round arena, both sides with their automatic rules. All fights are li
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Living Fortress | 8 | 0 | 0 | 17 to 23 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | Indomitable Life | 1 | 0 | 1 | 45 to 67 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | Living Fortress | 9 | 5 | 0 | 15 to 52 s |
-| [Fan Dragon](gold-dragon-oracle-fan-dragon.md) | Living Fortress | 2 | 0 | 0 | 46 to 52 s |
-| [Fan Dragon](gold-dragon-oracle-fan-dragon.md) | Living Fortress, Ring of Evasion | 2 | 0 | 0 | 47 to 48 s |
-| [Fan Dragon](gold-dragon-oracle-fan-dragon.md) | Robe of Magma | 2 | 0 | 0 | 51 to 52 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | Indomitable Life | 1 | 1 | 0 | 38 to 46 s |
-| [Fan Legend](legend-archer-fan-legend.md) | Indomitable Life | 0 | 2 | 0 | 19 to 22 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | Indomitable Life | 1 | 1 | 0 | 18 to 20 s |
+| Fan Dragon | Living Fortress | 2 | 0 | 0 | 46 to 52 s |
+| Fan Dragon | Living Fortress, Ring of Evasion | 2 | 0 | 0 | 47 to 48 s |
+| Fan Dragon | Robe of Magma | 2 | 0 | 0 | 51 to 52 s |
+| Fan Bow Dragon | Indomitable Life | 1 | 1 | 0 | 38 to 46 s |
+| Fan Legend | Indomitable Life | 0 | 2 | 0 | 19 to 22 s |
+| Fan Axe | Indomitable Life | 1 | 1 | 0 | 18 to 20 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | Indomitable Life | 1 | 0 | 1 | 16 to 23 s |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | Indomitable Life | 0 | 2 | 0 | 32 to 38 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | — | 2 | 0 | 0 | 20 to 26 s |
-| [Fan Swarm](swarm-sword-saint.md) | Robe of Magma, Swarmbane Clasp | 0 | 2 | 0 | 16 to 17 s |
-| [Fan Swarm](swarm-sword-saint.md) | Indomitable Life, Swarmbane Clasp | 0 | 7 | 1 | 20 to 52 s |
+| Fan Swarm | Robe of Magma, Swarmbane Clasp | 0 | 2 | 0 | 16 to 17 s |
+| Fan Swarm | Indomitable Life, Swarmbane Clasp | 0 | 7 | 1 | 20 to 52 s |
 | [Fan Swarm Five](swarm-five-classes.md) | — | 0 | 2 | 0 | 15 to 16 s |
 
 - **Fan Lich: 10 of 10, in both suits.** The song keeps him throwing far below 0 HP, and the silence comes in that time.
 - **Fan Dragon: 6 of 6, with 3 different sets.** The calculation gave him 16%; it counted her breath at full strength, but in the game he passes nearly every Reflex save.
 - **Fan Angel is close.** The lawful weapon she got on 2026-12-27 (morningstar *Righteous Dawn*) breaks the song. In the Living Fortress he does better than in the light suit.
-- **The old [Fan Swarm](swarm-sword-saint.md) beat him 9 times and drew once.** A swarm of any size is immune to weapon damage without the [Swarmbane Clasp](item-availability.md); even with it, one lawful crossbow among six bodies ends the song after about 21 seconds, and the axes silence only one body at a time.
+- **The old Fan Swarm beat him 9 times and drew once.** A swarm of any size is immune to weapon damage without the [Swarmbane Clasp](item-availability.md); even with it, one lawful crossbow among six bodies ends the song after about 21 seconds, and the axes silence only one body at a time.
 - Twenty-four of these duels, played before 01:08 on 2026-12-27, had a fault of the test mod: a guest from another save lost the Accord of Balance (20 HP and up to 3 initiative). It hit Fan Aeon in 6, Fan Devil in 14 and Fan Azata in 4 of them.

@@ -1,12 +1,12 @@
 # Undead Sorcerer 20 / Lich MR10 — the character "Fan Lich"
 
-The caster of the Lich path, built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The build itself and its match-ups are in the [guide](undead-sorcerer-lich.md); the five companions for party play are on the [party page](lich-party.md).
+The caster of the Lich path, built and tested in game on 2026-12-22 (Inevitable Excess, Unfair, real time with pause). This page holds everything about the character: the save, how to play it, the test results, every pick, all gear, spells and buffs. The five companions for party play are on the [party page](lich-party.md).
 
 - **Place 10 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 2.6 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Demon, Fan Axe and Fan Azata. He loses most against Fan Swarm Five, Fan Angel, Fan Devil, Fan Bow Dragon, Fan Aeon, Fan Swarm Caster, Fan Dragon Saint, Fan Legend Five and Fan Ghost.
 - **Checked in game:** the level-ups, the merged spellbook, the damage and the temporary HP of Feast of Blood, Restore Undead, Deadly Magic, Spell Turning, the buffs, one opening against four Unfair demons, and on 2026-12-24 whole fights played by the [rules of Wrath Tactics](#automatic-play).
-- **Duels against [Fan Angel](angel-oracle-fan-angel.md) before the full buffs,** both played by automatic rules made for this duel: he won 19 of 20, she won 1 ([what was seen](duel-score-sheet.md#the-duel-in-the-game)). [In turn-based mode](duel-score-sheet.md#the-same-duel-in-turns) he won 35 of 40, she won 5.
-- **Duels against [Fan Dragon](gold-dragon-oracle-fan-dragon.md):** he lost 20 of 20. Her first breath, 3 seconds into the fight, takes his HP, Your Phylactery and Last Stand ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)).
-- **Not checked:** a duel against a player who pauses and chooses, and Tsunami against Incorporeal Form. The rest of the ranking is still a calculation.
+- **Duels against [Fan Angel](angel-oracle-fan-angel.md) before the full buffs,** both played by automatic rules made for this duel: he won 19 of 20, she won 1. In turn-based mode he won 35 of 40, she won 5.
+- **Duels against Fan Dragon:** he lost 20 of 20. Her first breath, 3 seconds into the fight, takes his HP, Your Phylactery and Last Stand.
+- **Not checked:** a duel against a player who pauses and chooses, and Tsunami against Incorporeal Form.
 
 ## Which save to load
 
@@ -178,9 +178,9 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 2 | 0 | 15 to 30 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 1 | 3 | 0 | 20 to 36 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 0 | 2 | 0 | 20 to 38 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 0 | 2 | 0 | 15 s |
+| Fan Bow Dragon | 0 | 2 | 0 | 15 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 25 to 35 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 7 | 1 | 2 | 22 to 34 s |
+| Fan Axe | 7 | 1 | 2 | 22 to 34 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 0 | 2 | 0 | 22 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 4 | 0 | 0 | 18 to 21 s |
 
@@ -223,7 +223,7 @@ The Vavakia's Frightful Presence (Will DC 50 to 55) first made him Shaken and th
 
 **Heroism, Greater** is the answer: immunity to fear, +4 on attacks, saves and skills, and 35 temporary HP for about 35 minutes. In this game it is not mind-affecting, so it works on undead from any caster, from a scroll and from a potion. His saves went from 30 to **34 each**.
 
-**Restore Undead works while Last Stand runs:** in the first [duels against Fan Angel](mods/duel-test/README.md#dropped-duels) it filled him from 1 to 452 HP. Against her it is better to wait until Last Stand is over: he cannot die before that, and her next Storm would take the HP away again. Your Phylactery was seen there too: the first hit that would have killed him filled him up, and Last Stand came only after that.
+**Restore Undead works while Last Stand runs:** in the first duels against Fan Angel it filled him from 1 to 452 HP. Against her it is better to wait until Last Stand is over: he cannot die before that, and her next Storm would take the HP away again. Your Phylactery was seen there too: the first hit that would have killed him filled him up, and Last Stand came only after that.
 
 ### Still open
 
@@ -320,7 +320,7 @@ Added with ToyBox, within the [cap](item-availability.md). Nothing was bought.
 
 The scroll is used up by the Important button, one for each press after the old one has run out ([why](#buffs)). The party save holds 6, and one spare Greater Quicken rod.
 
-**Why a haramaki on a Sorcerer:** it has no spell failure and no limit on DEX. Its own armor bonus does not add to Mage Armor, but its enhancement of +4 does, and it gives +4 (sacred) on all saves. Archmage Armor asks for no empty armor slot. Until 2026-12-25 the slot was empty, because the guide said "no armor"; it was empty in the [duels against Fan Angel](duel-score-sheet.md#the-duel-in-the-game) too.
+**Why a haramaki on a Sorcerer:** it has no spell failure and no limit on DEX. Its own armor bonus does not add to Mage Armor, but its enhancement of +4 does, and it gives +4 (sacred) on all saves. Archmage Armor asks for no empty armor slot. Until 2026-12-25 the slot was empty, because the guide said "no armor"; it was empty in the duels against Fan Angel too.
 
 ### The skeleton's gear
 
@@ -344,7 +344,6 @@ Every slot is filled, in the solo and in the party save. "Copies" counts the mai
 - **Until 2026-12-25 it wore only the headband and the belt** and shot with its own Composite Longbow +3. The Deadeye, which this page listed as in use, lay in the pack: a bow dragged onto its filled weapon slot does not go there.
 - The pieces were put on with a temporary button in the [duel mod](mods/duel-test/README.md), by the game's own functions, and nothing was bought. The button is not in the published version.
 - **Checked against the saves of the day before:** picks, spells, action bars, rules and all other gear are the same.
-- The [duels](duel-score-sheet.md#the-duel-in-the-game) were played without the skeleton, and the ranking was calculated with a weaker one. More gear on him changes no place.
 
 ## Level picks
 

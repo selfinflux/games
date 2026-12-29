@@ -1,14 +1,14 @@
 # Classes and archetypes — what each one is worth in a solo duel
 
-All 26 base classes with their **197 archetypes**, and the 13 prestige classes, read on 2026-12-25 for one question: which of them can carry a level 20 / MR10 character in a [solo duel](duel-rules-and-mechanics.md)? The scores of the finished builds are in the [duel score sheet](duel-score-sheet.md).
+All 26 base classes with their **197 archetypes**, and the 13 prestige classes, read on 2026-12-25 for one question: which of them can carry a level 20 / MR10 character in a [solo duel](duel-rules-and-mechanics.md)? Who won against whom in the game is in the [duel score sheet](duel-score-sheet.md). Percentages and points on this page come from the calculation that was used until 2026-12-27; it named the wrong winner in a third of the pairs that were fought later, so read them as a rough order.
 
 **Short answer:** the class matters less than the mythic path, and only a few archetypes change a duel.
 
 | Archetype | Why it matters |
 |---|---|
 | **Enlightened Philosopher** (Oracle) | The only one who returns from death with full HP. Best class for the [Angel](angel-oracle.md) and for the [Gold Dragon](#the-best-class-for-a-gold-dragon) |
-| No archetype, Undead bloodline (Sorcerer) | The [best Lich](undead-sorcerer-lich.md): Incorporeal Form and the Lich's merged spellbook. **Geomancer** (DLC) is about level with him |
-| No archetype, Divination (Wizard) | Acts early in every fight: [Wizard Lich](lich-divination-wizard.md), [Aeon](aeon-divination-wizard.md), [Swarm Diviner](swarm-diviner.md) |
+| No archetype, Undead bloodline (Sorcerer) | The [best Lich](undead-sorcerer-fan-lich.md): Incorporeal Form and the Lich's merged spellbook. **Geomancer** (DLC) is about level with him |
+| No archetype, Divination (Wizard) | Acts early in every fight. The class of [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) |
 | **Sword Saint** (Magus) | The best weapon class: [Swarm of five classes](swarm-five-classes.md), and 9 levels of him in nearly every axe thrower since 2026-12-26 |
 | **Mutation Warrior** (Fighter) | Mutagen, feats and a full base attack for few levels: in every axe thrower beside the Sword Saint, and 4 levels in [Fan Ghost](trickster-bloodrager-fan-ghost.md) |
 | **Bloodrider** (Bloodrager) with the Undead bloodline | 16 levels make the melee Trickster [Fan Ghost](trickster-bloodrager-fan-ghost.md): the ghost form, a second bloodline with rage powers, and a horse |
@@ -17,7 +17,7 @@ All 26 base classes with their **197 archetypes**, and the 13 prestige classes, 
 
 ## The DLC classes
 
-The DLCs add 1 class and 28 archetypes: the Shifter (The Last Sarkorians), 15 archetypes in The Lord of Nothing, 2 free ones that came with it, and 11 in A Dance of Masks. **None of them beats the best base-game classes in a solo duel.** Three are worth a look: Magic Deceiver, Bloodseeker and Geomancer. Most of the others make a better weapon fighter or help a party, and the [weapon builds at the top](duel-score-sheet.md#can-a-weapon-build-reach-the-top) use classes of the base game only.
+The DLCs add 1 class and 28 archetypes: the Shifter (The Last Sarkorians), 15 archetypes in The Lord of Nothing, 2 free ones that came with it, and 11 in A Dance of Masks. **None of them beats the best base-game classes in a solo duel.** Three are worth a look: Magic Deceiver, Bloodseeker and Geomancer. Most of the others make a better weapon fighter or help a party, and the weapon builds at the top use classes of the base game only.
 
 ### Magic Deceiver
 
@@ -27,7 +27,7 @@ A Dance of Masks, Arcanist. Two of its ways matter; a character takes only one.
 - **Way of the Time Manipulator, level 20: Split Timeline.** A standard action, once per combat: all spells and uses come back, and so does a used-up Last Stand. On **Unfair** it gives back only 20 HP, because resting does not heal there. It is a spell, so a silence stops it. By the code its cooldown is never set, so it could perhaps be repeated without limit; that is untested, and it is counted once here.
 - **Magic Fusion** casts two spells of up to level 6 as one. It adds little next to Dragon Storm.
 
-As a Gold Dragon (1,500 runs a pair, the share in which the Dragon is ahead; `dragon=deceiver-mask`, `bait` and `dragon=deceiver-time` in the [kill clock](kill-clock.js)):
+As a Gold Dragon (1,500 runs a pair, the share in which the Dragon is ahead):
 
 | Version | Undead Sorcerer Lich | Wizard Lich | Angel | Swarm |
 |---|---:|---:|---:|---:|
@@ -36,7 +36,7 @@ As a Gold Dragon (1,500 runs a pair, the share in which the Dragon is ahead; `dr
 | Time Manipulator | 78% | 28% | 1% | 23% |
 | Any class without a special power, for comparison | 81% | 30% | 1% | 1% |
 
-As a Lich with a spellbook of its own it stays far behind: the Undead Sorcerer is ahead in 93% of the runs or more, the Angel in 85 to 90%, and the Gold Dragon in every run (`deceiver-lich`).
+As a Lich with a spellbook of its own it stays far behind: the Undead Sorcerer is ahead in 93% of the runs or more, the Angel in 85 to 90%, and the Gold Dragon in every run.
 
 ### Shadowcaster
 
@@ -44,42 +44,28 @@ The Lord of Nothing, Wizard. **Shadowform** (level 20, once a day, 20 minutes) m
 
 ## The best class for a Gold Dragon
 
-**The Enlightened Philosopher.** Until this comparison the [Gold Dragon page](gold-dragon-wizard.md) used a Divination Wizard; it was rewritten on the same day. The path itself brings the damage, the saves and the spells, so the class only has to add what the path lacks: a second life. Share of the runs in which the Dragon is ahead (1,500 runs a pair, the first line 4,000; the names after `dragon=` in the [kill clock](kill-clock.js) are in brackets):
+**The Enlightened Philosopher.** The path itself brings the damage, the saves and the spells, so the class only has to add what the path lacks: a second life. Share of the runs in which the Dragon is ahead (1,500 runs a pair, the first line 4,000):
 
 | Class 20 / Gold Dragon MR10 | Undead Sorcerer Lich | Wizard Lich | Angel | Swarm | Azata, Aeon, Trickster |
 |---|---:|---:|---:|---:|---:|
-| **Oracle, Enlightened Philosopher, Battle mystery, CON as main ability** (`oracle`) | **98%** | **93%** | **92%** | **85%** | 100% |
-| The same Oracle with CHA as main ability (`oracle-cha`) | 95% | 81% | 77% | 53% | 100% |
-| Flamewarden Ranger, returns with half HP (`flamewarden`) | 94% | 83% | 2% | 43% | 100% |
-| Cleric (`cleric`) | 78% | 29% | 23% | 5% | 100% |
-| Paladin (`paladin`) | 81% | 37% | 21% | 2% | 100% |
-| Sorcerer (`sorcerer`) | 82% | 29% | 1% | 1% | 100% |
-| Kineticist (`kineticist`) | 78% | 29% | 0% | 2% | 100% |
-| Wizard, Divination, with items that raise the DC (`wizard-dc`) | 69% | 85% | 1% | 0% | 100% |
-| Wizard, Divination, with the gear of the old page (`wizard`) | 63% | 71% | 2% | 3% | 100% |
+| **Oracle, Enlightened Philosopher, Battle mystery, CON as main ability** | **98%** | **93%** | **92%** | **85%** | 100% |
+| The same Oracle with CHA as main ability | 95% | 81% | 77% | 53% | 100% |
+| Flamewarden Ranger, returns with half HP | 94% | 83% | 2% | 43% | 100% |
+| Cleric | 78% | 29% | 23% | 5% | 100% |
+| Paladin | 81% | 37% | 21% | 2% | 100% |
+| Sorcerer | 82% | 29% | 1% | 1% | 100% |
+| Kineticist | 78% | 29% | 0% | 2% | 100% |
+| Wizard, Divination, with items that raise the DC | 69% | 85% | 1% | 0% | 100% |
+| Wizard, Divination, with the gear of the old page | 63% | 71% | 2% | 3% | 100% |
 
-- **The first line was measured, the others are sums on paper.** Built in the game, the Oracle with CON has 41 HP, 4 to 7 points on every save and 6 on the DC of the breath more than her sums had ([Fan Dragon](gold-dragon-oracle-fan-dragon.md)). The other lines would gain a part of that too. With her old sums, on the same terms as the others, she had 94%, 82%, 67% and 62% and was already the best.
+- **The first line was measured, the others are sums on paper.** Built in the game, the Oracle with CON has 41 HP, 4 to 7 points on every save and 6 on the DC of the breath more than her sums had. The other lines would gain a part of that too. With her old sums, on the same terms as the others, she had 94%, 82%, 67% and 62% and was already the best.
 - **Why the Oracle:** War Sight rolls three times for initiative, and Final Revelation brings her back with full HP 1 round after the first death, with a new Dragon Pride. Without that return she is ahead of the Wizard Lich in 33% of the runs only, and of the Swarm in 10%.
 - **Why CON:** the path adds up to 8 to the ability with the highest base value. With CON she has 576 HP; the sums for CHA give 395. No ability score raises the DC of the Dragon's own spells, and none falls below 18.
 - **What could turn it:** without Dragon Pride she falls to 75% against the Sorcerer, 44% against the Wizard Lich and 24% against the Angel.
 
-**Verdicts by the [scoring rule](duel-score-sheet.md#how-a-score-is-made):** Clear against Azata and Aeon, Likely against both Liches, the Angel, the Swarm and, since he was measured on 2026-12-26, the Trickster. That is 5.75 points of 7, **8.2 of 10** and the first place. Until that day it was 8.6, as in the table. What she changed in the [score sheet](duel-score-sheet.md#results) when she took the Wizard's seat on 2026-12-25, first with the sums on paper, then with the numbers measured in game:
+**With a bow, against archers:** five classes were calculated on 2026-12-26, and the Oracle is the only one that beats the Liches, the Angel and the archer and the axe thrower that were built. She was built as Fan Bow Dragon, reached 3.7 of 10 and was retired on 2026-12-29.
 
-| Place | Build | Score with the measured Oracle | With the Oracle on paper | Before, with the Wizard |
-|---:|---|---:|---:|---:|
-| 1 | **Enlightened Philosopher Oracle / Gold Dragon** | **8.6** | 7.9 | – (Wizard: 6.4) |
-| 2 | Undead Sorcerer / Lich | **8.2** | 8.2 | 8.6 |
-| 3 | Angel Oracle | 6.8 | 7.1 | 7.5 |
-| 4 | Divination Wizard / Lich | 6.4 | 6.4 | 6.8 |
-| 5 | Swarm Sword Saint | 5.7 | 6.1 | 6.4 |
-| 6 | Swarm Diviner, for comparison | 4.6 | 5.0 | 5.7 |
-| 7 | Trickster, Aeon, Azata | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 | 1.8, 1.4, 1.1 |
-
-**With a bow, against archers:** five classes were calculated on 2026-12-26, and the Oracle is the only one that beats the Liches, the Angel and the archer and the axe thrower that were built ([table](gold-dragon-wizard.md#who-carries-the-bow)). She exists: [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md).
-
-**Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer ([what was seen](duel-score-sheet.md#the-gold-dragon-against-the-lich-in-the-game)). With the measured Trickster of 2026-12-26 the last column is 98 to 100% for every class. None of the other classes was built, and of her duels with the other builds only those with the Trickster were played: she won 19 of 20, he won 1.
-
-The comparison also found three mistakes in the numbers of the Wizard; they are corrected and listed on [the page of the build](gold-dragon-wizard.md#the-wizard-version).
+**Tested in game:** she was built on 2026-12-25 and won 20 of 20 duels against the Undead Sorcerer. With the measured Trickster of 2026-12-26 the last column is 98 to 100% for every class. None of the other classes was built, and of her duels with the other builds only those with the Trickster were played: she won 19 of 20, he won 1.
 
 ## How the archetypes were read
 
@@ -87,7 +73,7 @@ The names, levels and descriptions come from the game files of version 2.7.0 (bl
 
 | Verdict | Meaning |
 |---|---|
-| Weapon | Fights with weapons, bombs or claws. See [why that does not reach the top](duel-score-sheet.md#can-a-weapon-build-reach-the-top) |
+| Weapon | Fights with weapons, bombs or claws. |
 | Caster | A full or strong caster without a power that changes a duel; no better than the class without an archetype |
 | Party | Its strength needs allies, a pet or summoned creatures, and they are not allowed in a solo duel |
 | Small defense | A minor protection or healing on top of a caster |
@@ -266,7 +252,7 @@ Base class, d8: Caster without spells: silence does not stop the blasts.
 | Blood Kineticist | Base game | Wrack (1), Bleeding Infusion (5), Blood Blast (7), Gut-Wrenching Infusion (9), Vampiric Infusion (11), Blood Mastery (20) | Caster |
 | Overwhelming Soul | Base game | Mental Prowess (1), Mind Over Matter (1), Overwhelming Power (3) | Caster |
 | Elemental Engine | Base game | Burnout (3), Elemental Burnout (7), Greater Elemental Burnout (13) | Caster |
-| Kinetic Sharpshooter | A Dance of Masks | Kinetic Sharpshooter Proficiencies (1), Charged Ammunition (1), Kinetic Quiver (3), Critical Overdrive (20) | Calculated before. 2.2 points of 10 on the Aeon path ([calculation](duel-score-sheet.md#legends-and-the-kinetic-sharpshooter)). |
+| Kinetic Sharpshooter | A Dance of Masks | Kinetic Sharpshooter Proficiencies (1), Charged Ammunition (1), Kinetic Quiver (3), Critical Overdrive (20) | Calculated before. 2.2 points of 10 on the Aeon path. |
 
 ### Magus
 
@@ -320,7 +306,7 @@ Base class, d10: Weapon. CHA on saves, Lay on Hands as a swift action.
 | Archetype | From | What it brings (level) | In a solo duel |
 |---|---|---|---|
 | Divine Hunter | Base game | Divine Hunter Proficiencies (1), Precise Shot (1), Shared Precision (3), Divine Hunter Bond (5), Distant Mercy (6), Aura of Clear Sight (8), Hunter's Blessing (11), Righteous Hunter (14) | Weapon |
-| Hospitaler | Base game | Channel Positive Energy (4), Aura of Life (11) | Calculated before. The class of the [Undying Azata](azata-paladin.md), 1.1 points of 10. |
+| Hospitaler | Base game | Channel Positive Energy (4), Aura of Life (11) | Calculated before. 1.1 points of 10 as an Azata. |
 | Divine Guardian | Base game | Guarding Hands (2), Divine Troth (2), Courageous Defense (3), Divine Guardian Bonus Feat (7) | Party |
 | Warrior of the Holy Light | Base game | Power of Faith (4), Shining Light (14) | Party |
 | Martyr | Base game | Stigmata (1), Bardic Performance (1), Inspire Courage (1), See No Evil, Hear No Evil (2), Aura of Health (3), Martyr's Mercy (3), Aura Mastery (3), Aura of Courage (3), 6 more | Party |
@@ -414,7 +400,7 @@ Base class, d10: Weapon.
 | Stygian Slayer | Base game | Stygian Slayer Proficiencies (1), Invisibility (4), Shadowy Mist Form (10) | Weapon |
 | Arcane Enforcer | Base game | Arcane Reservoir (1), Arcanist Exploits (1), Greater Exploits (13) | Weapon |
 | Imitator | Base game | Imitation (1), Master Slayer (20) | Weapon |
-| Bloodseeker | A Dance of Masks | Bloodseeker's Cursed Lineage (1), Keen Senses (1), Bloodlust (2), Sharp Teeth (2), Blood Pool (2), Nocturnal Abilities (2), Growing Thirst (4), Vampire Bite (9), 2 more | Calculated before. With 10 levels Carrion Form makes him truly undead, so Feast of Blood does nothing. Apart from a Lich nobody else gets the undead type ([undead Angel](angel-oracle.md#the-undead-angel), [undead Gold Dragon](duel-score-sheet.md#the-undead-gold-dragon)). |
+| Bloodseeker | A Dance of Masks | Bloodseeker's Cursed Lineage (1), Keen Senses (1), Bloodlust (2), Sharp Teeth (2), Blood Pool (2), Nocturnal Abilities (2), Growing Thirst (4), Vampire Bite (9), 2 more | Calculated before. With 10 levels Carrion Form makes him truly undead, so Feast of Blood does nothing. Apart from a Lich nobody else gets the undead type. |
 
 ### Sorcerer
 
@@ -425,11 +411,11 @@ Base class, d6: Caster. **Best Lich** (Undead bloodline).
 | Empyreal Sorcerer | Base game | Empyreal Bloodline (1) | Caster |
 | Sylvan Sorcerer | Base game | Sylvan Bloodline (1), Animal Companion (1) | Party |
 | Sage Sorcerer | Base game | Sage Sorcerer (1) | Caster |
-| Crossblooded | Base game | Secondary Bloodline (1), Reduced Spellbook (1) | Compared before. Behind the Sorcerer without an archetype ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)). |
+| Crossblooded | Base game | Secondary Bloodline (1), Reduced Spellbook (1) | Compared before. Behind the Sorcerer without an archetype. |
 | Seeker | Base game | Seeker's Trapfinding (1), Bloodline (1), Seeker Bonus Feat (5) | Caster |
 | Nine-Tailed Heir | Base game | Bloodline (Nine-Tailed Heir) (1), Magical Tail (3) | Caster |
 | Overwhelming Mage | Base game | Overwhelming Penetration (1), Overwhelming Spell (6) | Caster |
-| Geomancer | The Lord of Nothing | Geomancy (1), Favored Terrain (7) | Compared before. The only archetype about level with the plain Sorcerer Lich; ahead only in a terrain that adds damage ([comparison](undead-sorcerer-lich.md#geomancer-or-no-archetype)). |
+| Geomancer | The Lord of Nothing | Geomancy (1), Favored Terrain (7) | Compared before. The only archetype about level with the plain Sorcerer Lich; ahead only in a terrain that adds damage. |
 
 ### Warpriest
 

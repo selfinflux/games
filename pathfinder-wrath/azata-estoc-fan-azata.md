@@ -238,9 +238,9 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 0 | 4 | 0 | 18 to 24 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 0 | 2 | 0 | 31 to 35 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 50 to 51 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 2 | 0 | 23 to 39 s |
+| Fan Bow Dragon | 2 | 2 | 0 | 23 to 39 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 0 | 2 | 0 | 25 to 35 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 6 | 4 | 0 | 24 to 43 s |
+| Fan Axe | 6 | 4 | 0 | 24 to 43 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
 
@@ -255,7 +255,7 @@ Real time, round arena, both sides with their automatic rules. All fights are li
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Indomitable Life | 0 | 7 | 0 | 23 to 51 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Indomitable Life, Greatclub (Disruption) | 0 | 9 | 0 | 24 to 74 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | Living Fortress | 3 | 1 | 0 | 32 to 59 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | Living Fortress | 1 | 0 | 1 | 37 to 45 s |
+| Fan Bow Dragon | Living Fortress | 1 | 0 | 1 | 37 to 45 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | Living Fortress | 2 | 0 | 0 | 19 to 21 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | Living Fortress | 0 | 2 | 0 | 20 to 26 s |
 

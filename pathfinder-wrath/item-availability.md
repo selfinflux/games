@@ -85,7 +85,7 @@ Counted when the test character was equipped. "At least" means that only the cle
 
 Other real fear immunity (a condition immunity, not "immune to mind-affecting"): Scroll and Potion of Remove Fear, Scroll of Heroism, Greater and Scroll of Heroic Invocation. Ring of Law works only for lawful characters and the Greater Ring of Balance only for true neutral ones, so Fan cannot use them. Their copies were not counted; count them before adding any.
 
-Everything else in the [current setup](swarm-sword-saint-ie-character-plan.md#current-setup-2026-12-22) stays inside the tables above: Flawless Headband, Belt and Cloak 3 each (with drops), Belt of Physical Perfection +6 3, Bracers of Armor +8 6 (with drops), Headband of Vast Intelligence +6 2, Goggles of Pure Sight 2, Ring of Protection +6 5, Ring of Evasion 2, Cloak +5 1, Amulet +5 3, and one of each unique item. Two Gloves of Enduring Wizard were also added and are not used.
+Everything else in the current setup stays inside the tables above: Flawless Headband, Belt and Cloak 3 each (with drops), Belt of Physical Perfection +6 3, Bracers of Armor +8 6 (with drops), Headband of Vast Intelligence +6 2, Goggles of Pure Sight 2, Ring of Protection +6 5, Ring of Evasion 2, Cloak +5 1, Amulet +5 3, and one of each unique item. Two Gloves of Enduring Wizard were also added and are not used.
 
 ### Items that filled the last slots
 
@@ -121,7 +121,7 @@ Added by mistake and removed again: Ring of Imminent Demise 1 and Fencer's Gift 
 
 ### Items for Fan Diviner
 
-Added on 2026-12-22 for the [Divination Wizard Swarm](swarm-diviner.md#gear). The character is a campaign of its own, so its items are counted from zero. "Copies" is what the clear sources of one playthrough give, Inevitable Excess and named drops included.
+Added on 2026-12-22 for the Divination Wizard Swarm. The character is a campaign of its own, so its items are counted from zero. "Copies" is what the clear sources of one playthrough give, Inevitable Excess and named drops included.
 
 | Item | Copies | Where | Added |
 |---|---:|---|---:|
@@ -140,7 +140,7 @@ Counted but not used: Wrath of the Creator 2 (not usable by a Wizard), Fiery Spe
 
 ## Items of the Lich, Angel, Azata and Gold Dragon builds (2026-12-22)
 
-Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](lich-divination-wizard.md), the [Angel](angel-oracle.md), the [Undying Azata](azata-paladin.md) and the [Gold Dragon](gold-dragon-wizard.md) from the same blueprints, by the same rules. What Fan Lich wears was added to the test game later ([his gear](undead-sorcerer-fan-lich.md#gear)), and on 2026-12-24 what Fan Angel wears ([her gear](angel-oracle-fan-angel.md#gear)), and on 2026-12-25 what Fan Dragon wears ([her gear](gold-dragon-oracle-fan-dragon.md#gear)), all within the counts below.
+Counted for the Undead Sorcerer, the Wizard Lich, the [Angel](angel-oracle.md), the Undying Azata and the Gold Dragon from the same blueprints, by the same rules. What Fan Lich wears was added to the test game later ([his gear](undead-sorcerer-fan-lich.md#gear)), and on 2026-12-24 what Fan Angel wears ([her gear](angel-oracle-fan-angel.md#gear)), and on 2026-12-25 what Fan Dragon wears, all within the counts below.
 
 | Item | Main campaign | + Inevitable Excess | Where |
 |---|---:|---:|---|
@@ -156,7 +156,7 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 | **Axiomatic Holy Glaive +5** (lawful) | 0 | 1 | Inevitable Excess weapon vendor |
 | Light of Valor, Lawbringer, Ring of Circumstances | **0** | **0** | Not counted. Their only entries are in vendor lists that nothing in the game uses (corrected on 2026-12-22; Light of Valor was listed with 1 before) |
 | **Grand Festival Cloak** (+7 on saves, +2 circumstance bonus to CHA) | 1 | 1 | A Dance of Masks, carnival vendor, the same stock as the Dagger of the Betrayer and the Robe of Magma |
-| **Living Fortress** (+5 full plate: 25% less damage, DR 10/—) | 1 | 1 | A Dance of Masks, carnival vendor (`DLC6_CarnivalVendorTable`), the same stock. Added on 2026-12-23 for the [Gold Dragon](gold-dragon-wizard.md#living-fortress) and the Angel; needs Heavy Armor Proficiency |
+| **Living Fortress** (+5 full plate: 25% less damage, DR 10/—) | 1 | 1 | A Dance of Masks, carnival vendor (`DLC6_CarnivalVendorTable`), the same stock. Added on 2026-12-23 for the Gold Dragon and the Angel; needs Heavy Armor Proficiency |
 | **Robe of Runes** (gives back 1 spent slot of any level, twice a day; each time +2 on spell DCs for 2 rounds) | 1 | 1 | A Dance of Masks: the elf mage merchant with the petrified guard in festive Kenabres gives it once the guard is sent away (Intimidate DC 25, Diplomacy DC 37, 1,000 gold, or the bribe accusation). Added on 2026-12-24 for the [Angel](angel-oracle.md) |
 | **Wind Master Helmet** (+4 initiative) | 1 | 1 | Arueshalae's Redoubt, Act 3 (container `PF2_OldCrusaders_Loot#1`) |
 | **Night Flash** (estoc, +5 initiative while in hand) | 1 | 1 | Virlong's stock (Act 4). Needs Exotic Weapon Proficiency (Estoc) |
@@ -172,9 +172,9 @@ Counted for the [Undead Sorcerer](undead-sorcerer-lich.md), the [Wizard Lich](li
 
 - **Bracers of Slaughter:** +10 armor bonus, all damage reduction ignored, +3d10 force damage on every weapon attack. That makes them better than Bracers of Armor +8 or the Engraved Lucky Bracers for any weapon build: 1 body of the Swarm and the Trickster should wear them too. The kill clock counts them there.
 - **Tome of Ancient Perfection** (1, Razmir's dungeon in A Dance of Masks): +4 inherent to all six ability scores. It helps every main character equally, so it is in none of the numbers.
-- **Lawful weapons:** every duel kit holds one (Fan Aeon, Fan Bow Dragon and Fan Demon only since 17:50 on 2026-12-27), because only lawful damage stops the Azata's regeneration ([why](duel-score-sheet.md#lawful-weapons)). One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
+- **Lawful weapons:** every duel kit holds one (Fan Aeon, Fan Bow Dragon and Fan Demon only since 17:50 on 2026-12-27), because only lawful damage stops the Azata's regeneration. One of the crossbow, Deadeye, Tidebringer or the glaive is enough for a build.
 - **Boots of Outbreak:** immunity to prone and +20 feet speed. The Lich, the Angel, the Azata and the Gold Dragon wear them ([why](duel-rules-and-mechanics.md#knock-downs)); one pair per build is enough. [Fan Ghost](trickster-bloodrager-fan-ghost.md#gear-for-duels-pvp) has them in the pack for the story; in duels he keeps Ronneck's Sacrifice on.
-- **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little ([matchups](swarm-sword-saint.md#matchups)).
+- **Scrolls of Death Ward:** 6 cover the Swarm. They stop negative energy only, not the Lich's Feast of Blood, so they change little.
 
 ## Items of the Lich's party (2026-12-22)
 
@@ -220,7 +220,7 @@ Counted when the armor slot of Fan Lich and ten slots of [his skeleton](undead-s
 
 ## The Legend archer (2026-12-25)
 
-Counted for [Fan Legend](legend-archer-fan-legend.md#gear). "Copies" is what the clear sources of one playthrough give, Inevitable Excess included.
+Counted for Fan Legend. "Copies" is what the clear sources of one playthrough give, Inevitable Excess included.
 
 | Item | Copies | Where | Used |
 |---|---:|---|---:|
@@ -229,12 +229,12 @@ Counted for [Fan Legend](legend-archer-fan-legend.md#gear). "Copies" is what the
 | Killing Pace, Hasting Expanse, Calming Warden | 2 each | Counted above | 1 each |
 | Bracers of Slaughter, Legacy of the Last Azlanti, Flawless Headband of Mental Perfection +8, Flawless Cloak of Resistance +7 | 1 each | Counted above | 1 each |
 | Greater Quicken Metamagic Rod | 4 | Counted above | 3 |
-| Horns of Naraga (head, permanent True Seeing) | 1 | Loot in the Place of Calling, Inevitable Excess | 0, better than the headband beside Razmir's Mask ([why](legend-archer-fan-legend.md#an-archer-who-hits-better)) |
+| Horns of Naraga (head, permanent True Seeing) | 1 | Loot in the Place of Calling, Inevitable Excess | 0, better than the headband beside Razmir's Mask |
 | Belt of the Last of the First Humans (5 to hit, 10 damage) | 1 | Relic event in the fourth DLC | 0, costs 8 STR, DEX and CON |
 
 ## The Trickster Sword Saint (2026-12-26)
 
-Worn by [Fan Trickster](trickster-sword-saint-fan-trickster.md#gear); everything was counted above.
+Worn by Fan Trickster; everything was counted above.
 
 | Item | Copies | Used |
 |---|---:|---:|
@@ -243,27 +243,14 @@ Worn by [Fan Trickster](trickster-sword-saint-fan-trickster.md#gear); everything
 | Hasting Expanse | 2 | 1, in the pack |
 | Potion of Heal | at least 6 | 6 |
 | Dinosaur Bone | more than 200 | 10 |
-| One scroll of every spell in his Wizard book ([list](trickster-sword-saint-fan-trickster.md#spells)) | Scroll vendors | 1 each, copied into the book |
+| One scroll of every spell in his Wizard book | Scroll vendors | 1 each, copied into the book |
 | Axiomatic Bleed Heavy Crossbow +5 | 1 | 0. The only lawful weapon he could use, for the duel with the Azata |
 
 **A Sword Saint knows simple weapons and his chosen one.** Tidebringer and Night Flash are no choice for him.
 
-## The Gold Dragon with a bow (2026-12-26)
-
-Worn by [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md#gear). The armor and jewelry are those of Fan Dragon; every item was counted above.
-
-| Item | Copies | Used |
-|---|---:|---:|
-| Killing Pace | 2 | 1 |
-| Hasting Expanse | 2 | 1 |
-| Greater Quicken Rod | At least 3 | 2 |
-| Grandmaster's Rod | 2: one with 3 charges, one with 6 | 2 |
-| Potion of Heal | At least 6 | 6 |
-| Potion of Heroism, Greater; Scroll of Echolocation; Scroll of Shield | Vendors | 6 each |
-
 ## The Legend axe thrower (2026-12-26)
 
-Worn by [Fan Axe](legend-axe-thrower-fan-axe.md#gear). Everything except Nordic Welcome was counted above.
+First worn by Fan Axe, a Legend who was retired on 2026-12-29; the axe throwers further down wear the same. Everything except Nordic Welcome was counted above.
 
 | Item | Copies | Used |
 |---|---:|---:|
@@ -280,7 +267,7 @@ Worn by [Fan Axe](legend-axe-thrower-fan-axe.md#gear). Everything except Nordic 
 
 ## The four axe and estoc builds of the other paths (2026-12-26)
 
-Worn by [Fan Demon](demon-axe-thrower-fan-demon.md#gear), [Fan Aeon](aeon-axe-thrower-fan-aeon.md#gear), [Fan Devil](devil-axe-thrower-fan-devil.md#gear) and [Fan Azata](azata-estoc-fan-azata.md#gear), each in a playthrough of his own. The three axe throwers wear what [Fan Axe](#the-legend-axe-thrower-2026-12-26) wears, so only the new pieces are listed.
+Worn by [Fan Demon](demon-axe-thrower-fan-demon.md#gear), [Fan Aeon](aeon-axe-thrower-fan-aeon.md#gear), [Fan Devil](devil-axe-thrower-fan-devil.md#gear) and [Fan Azata](azata-estoc-fan-azata.md#gear), each in a playthrough of his own. The three axe throwers wear the pieces of the [table above](#the-legend-axe-thrower-2026-12-26), so only the new ones are listed.
 
 | Item | Copies | Used by |
 |---|---:|---|

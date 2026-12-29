@@ -639,7 +639,7 @@ namespace DuelTest {
         static Vector3 Beside(Vector3 spot, int i) => ObstacleAnalyzer.GetNearestNode(spot + Quaternion.Euler(0, 90 + 60 * i, 0) * Vector3.forward * (i < 6 ? 2f : 4.5f)).position;
         static float Towards(Vector3 from, Vector3 to) => Quaternion.LookRotation(new Vector3(to.x - from.x, 0, to.z - from.z)).eulerAngles.y;
 
-        // Where the six bodies of a Swarm stand (swarm-sword-saint.md, "Where the bodies stand"): all 14.5 m from the enemy, the main body at one end of the half circle,
+        // Where the six bodies of a Swarm stand (swarm-five-classes.md): all 14.5 m from the enemy, the main body at one end of the half circle,
         // which Swarm Feast's reach of 50 feet still covers, about 9 m between neighbors, all on their own side of the enemy. The half circle is turned to where the arena has most room.
         // A 7th place in the middle is for an animal companion, so that no two bodies share a spot.
         // Everybody sees 11.7 m far (VisionRangeMeters). With all bodies farther away nobody opened the fight, and one side was hurt before it could act (2026-12-27): so one clone stands at 11 m.

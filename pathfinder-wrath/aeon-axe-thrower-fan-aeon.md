@@ -175,10 +175,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 4 | 0 | 0 | 16 to 19 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 4 | 0 | 0 | 19 to 22 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 6 | 4 | 0 | 18 to 51 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 37 to 38 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 37 to 38 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 7 | 1 | 0 | 23 to 37 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 9 | 1 | 0 | 19 to 26 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 19 to 20 s |
+| Fan Axe | 2 | 0 | 0 | 19 to 20 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
 
@@ -194,9 +194,9 @@ Real time, round arena, both sides with their automatic rules. All fights are li
 |---|---|---:|---:|---:|---|
 | [Fan Lich](undead-sorcerer-fan-lich.md) | Living Fortress | 3 | 3 | 0 | 20 to 21 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | Living Fortress | 2 | 0 | 0 | 44 to 46 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | Living Fortress | 2 | 0 | 0 | 35 to 35 s |
+| Fan Bow Dragon | Living Fortress | 2 | 0 | 0 | 35 to 35 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | — | 2 | 0 | 0 | 32 to 38 s |
 
 - **Even against Fan Lich, ahead of everybody else he met.** What decides the Lich duel is whether the silence comes before the second Feast of Blood.
-- **He beats Fan Bow Dragon,** the best build with a single body: the greater bane takes her buffs away hit by hit.
+- **He beats Fan Bow Dragon:** the greater bane takes her buffs away hit by hit.
 - Twenty-four of these duels, played before 01:08 on 2026-12-27, had a fault of the test mod: a guest from another save lost the Accord of Balance (20 HP and up to 3 initiative). It hit Fan Aeon in 6, Fan Devil in 14 and Fan Azata in 4 of them.

@@ -1,6 +1,6 @@
 # Mutation Warrior 7 / Paladin 2 / Sword Saint 9 / Scaled Fist 2 / Gold Dragon — the character "Fan Dragon Saint"
 
-A Gold Dragon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-27 (Inevitable Excess, Unfair, crusade automode on, real time with pause), from the [calculated plan](gold-dragon-axe-thrower.md).
+A Gold Dragon who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-27 (Inevitable Excess, Unfair, crusade automode on, real time with pause).
 
 **Place 5 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 6.3 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Angel, Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe and Fan Azata. Even with Fan Legend Five. He loses most against Fan Swarm Five, Fan Aeon, Fan Swarm Caster and Fan Ghost.
 
@@ -24,7 +24,7 @@ He changes before the fight; armor cannot be changed in combat.
 
 | | Light | Plate |
 |---|---|---|
-| Pieces | Haramaki of Divine Guidance, Cloth of Heavy Fortification | [Living Fortress](duel-score-sheet.md#living-fortress), Calming Warden |
+| Pieces | Haramaki of Divine Guidance, Cloth of Heavy Fortification | Living Fortress, Calming Warden |
 | AC with all buffs | **71** | 45 |
 | Fortitude, Reflex, Will | 53, 64, 48 | 49, 60, 44 |
 | Worn against | Fan Axe | Everybody else: a quarter less damage, damage reduction 10 |
@@ -155,10 +155,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 4 | 0 | 16 to 19 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 3 | 3 | 0 | 18 to 24 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 40 to 41 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 38 to 40 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 38 to 40 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 4 | 0 | 0 | 18 to 24 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 15 to 30 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 17 to 24 s |
+| Fan Axe | 2 | 0 | 0 | 17 to 24 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 17 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
 

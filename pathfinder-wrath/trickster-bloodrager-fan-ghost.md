@@ -225,7 +225,7 @@ Only what differs from the set above. All of it is in the pack.
 |---|---|---|
 | A Swarm with weapons ([Fan Swarm Five](swarm-five-classes.md)) | Armor: Haramaki of Divine Guidance | 5 points more Mobility. With it 2 attacks came through in 4 duels, for 164 damage; with Living Fortress 19 in 6 duels, for 995. He won all of them |
 | A Swarm of casters ([Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md)) | None | Living Fortress takes a quarter off every Horrid Wilting: his lowest HP were 43 to 141. In the Haramaki they were −91 to 27, and his Last Stand was used in 3 of 4 duels. He won all of them |
-| Somebody of level 40 ([Fan Legend Five](legend-axe-thrower-fan-legend-five.md), [Fan Axe](legend-axe-thrower-fan-axe.md)) | Neck: Amulet of Imposing Physique | Another +5 on the lock: the swift display then has 70 under Trick Fate instead of 65, and 61 and 63 are needed |
+| Somebody of level 40 ([Fan Legend Five](legend-axe-thrower-fan-legend-five.md)) | Neck: Amulet of Imposing Physique | Another +5 on the lock: the swift display then has 70 under Trick Fate instead of 65, and 61 and 63 are needed |
 | Undead ([Fan Lich](undead-sorcerer-fan-lich.md)) | Weapon set 2, Night Flash | Destroyer of Planes cannot hit them |
 | All others | None | They are locked almost from the first second to the last, so gear decides nothing there |
 
@@ -253,12 +253,12 @@ Trial duels of 2026-12-29 with the final rules; each side was the host in half o
 | [Fan Swarm Five](swarm-five-classes.md) | 6 | 0 | 0 | 81 to 145 s | 100 to 390 |
 | [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) | 8 | 0 | 0 | 21 s | 43 to 141 |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 27 s | 390 |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 25 s | 390 |
+| Fan Axe | 2 | 0 | 0 | 25 s | 390 |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 24 s | 390 |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 37 s | 390 |
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 2 | 0 | 0 | 24 s | 390 |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 27 to 30 s | 390 |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 49 to 51 s | 390 |
+| Fan Bow Dragon | 2 | 0 | 0 | 49 to 51 s | 390 |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 24 to 25 s | 390 |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 24 to 28 s | 390 |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 26 to 28 s | 390 |
@@ -279,10 +279,10 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 2 | 0 | 0 | 27 to 29 s |
 | [Fan Legend Five](legend-axe-thrower-fan-legend-five.md) | 2 | 0 | 0 | 26 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 0 | 0 | 39 to 43 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 46 to 51 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 46 to 51 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 23 to 27 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 2 | 0 | 0 | 22 to 23 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 24 s |
+| Fan Axe | 2 | 0 | 0 | 24 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 23 to 25 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 24 to 25 s |
 

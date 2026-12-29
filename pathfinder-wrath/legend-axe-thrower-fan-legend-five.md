@@ -1,6 +1,6 @@
 # Mutation Warrior 15 / Sword Saint 19 / Sacred Huntsmaster 2 / Paladin 2 / Scaled Fist 2, Legend — the character "Fan Legend Five"
 
-A Legend of level 40 who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-27 (Inevitable Excess, Unfair, crusade automode on, real time with pause), from the [calculated plan](legend-axe-thrower-five-classes.md). No Oracle.
+A Legend of level 40 who throws two axes, one of them the Throwing Axe of Silence. Built in the game on 2026-12-27 (Inevitable Excess, Unfair, crusade automode on, real time with pause). No Oracle.
 
 **Place 6 of 13 in the [ranking](duel-score-sheet.md#ranking-of-all-builds) with 5.4 of 10,** from [duels with the full buffs](#duels-with-the-full-buffs) from 2026-12-27 to 2026-12-29. He wins most duels against Fan Devil, Fan Bow Dragon, Fan Lich, Fan Demon, Fan Axe and Fan Azata. Even with Fan Dragon Saint. He loses most against Fan Swarm Five, Fan Angel, Fan Aeon, Fan Swarm Caster and Fan Ghost.
 
@@ -24,7 +24,7 @@ He changes before the fight; armor cannot be changed in combat.
 
 | | Light | Plate |
 |---|---|---|
-| Pieces | Haramaki of Divine Guidance, Cloth of Heavy Fortification | [Living Fortress](duel-score-sheet.md#living-fortress), Calming Warden |
+| Pieces | Haramaki of Divine Guidance, Cloth of Heavy Fortification | Living Fortress, Calming Warden |
 | AC with all buffs, while he throws | **74, 83** | 47, 54 |
 | Fortitude, Reflex, Will | 71, 71, 58 | 67, 67, 54 |
 | Worn against | Fan Axe, Fan Bow Dragon, Fan Azata, Fan Swarm Five, Fan Dragon Saint | Everybody else: a quarter less damage, damage reduction 10 |
@@ -145,9 +145,9 @@ Fought from 2026-12-27 to 2026-12-29 with the [full buff set](duel-buffs.md), pe
 | [Fan Aeon](aeon-axe-thrower-fan-aeon.md) | 0 | 4 | 0 | 19 to 22 s |
 | [Fan Dragon Saint](gold-dragon-axe-thrower-fan-dragon-saint.md) | 3 | 3 | 0 | 18 to 24 s |
 | [Fan Angel](angel-oracle-fan-angel.md) | 2 | 8 | 0 | 18 to 52 s |
-| [Fan Bow Dragon](gold-dragon-oracle-fan-bow-dragon.md) | 2 | 0 | 0 | 45 to 46 s |
+| Fan Bow Dragon | 2 | 0 | 0 | 45 to 46 s |
 | [Fan Azata](azata-estoc-fan-azata.md) | 2 | 0 | 0 | 31 to 35 s |
 | [Fan Lich](undead-sorcerer-fan-lich.md) | 3 | 1 | 0 | 20 to 36 s |
-| [Fan Axe](legend-axe-thrower-fan-axe.md) | 2 | 0 | 0 | 21 to 23 s |
+| Fan Axe | 2 | 0 | 0 | 21 to 23 s |
 | [Fan Devil](devil-axe-thrower-fan-devil.md) | 2 | 0 | 0 | 18 to 19 s |
 | [Fan Demon](demon-axe-thrower-fan-demon.md) | 2 | 0 | 0 | 17 s |
