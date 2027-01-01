@@ -24,7 +24,7 @@ Everything here was tried in the game on 2026-12-29: Unfair, real time, full buf
 
 ## Which save to load
 
-**"Fan Ghost PvE READY"** (`Manual_404_Fan_Ghost_PvE_READY`): Fan Ghost in the gear of the next table, with his five companions. To play him alone, leave them in the camp. The save for duels stays as it is.
+**"Fan Ghost PvE READY"** (`Manual_404_Fan_Ghost_PvE_READY`): Fan Ghost in the gear of the next table, with his five companions. To play him alone, leave them in the camp. The save for duels stays as it is. He fights on foot, [not on his horse](trickster-bloodrager-fan-ghost.md#which-save-to-load).
 
 ## Gear
 

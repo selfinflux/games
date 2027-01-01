@@ -67,6 +67,34 @@ Calculated before the training: damage a round with all bonuses, average over th
 - **Everybody shoots,** because the lock and Rain of Halberds need room around Fan Ghost, and an archer needs no second to walk to the next target.
 - **There is no healer.** In the ten fights above nobody needed one. The potions and scrolls in the pack are there for a bad moment. If you want one, take [Daeran](#other-choices).
 
+### Is Wenduag the right one? All 13 compared
+
+Anybody can carry Finnean, so what Finnean does says nothing about her. Here each of the 13 companions stands in her place, with the same Finnean, the same gear and the same buffs. Only the person differs, and the best training he or she can still get at Hilor. Calculated on 2027-01-01 against 379 monsters of CR 21 and up, and set to the real shots of the fights above: Wenduag's first attack has +59 with the song, and a hit deals about 76.
+
+| Companion | Keeps for good | STR / DEX / CON / INT / WIS / CHA | Best archer | Damage | 42 bosses | AC 80 and up |
+|---|---|---|---|---:|---:|---:|
+| **Wenduag** | Fighter 1 | 16 / 20 / 14 / 10 / 12 / 5 | **Fighter 20** | **100%** | **100%** | **100%** |
+| Lann | Monk (Zen Archer) 1 | 17 / 17 / 12 / 11 / 17 / 9 | + Mutation Warrior 19 | 99% | 98% | 93% |
+| Seelah | Paladin 1 | 18 / 13 / 14 / 10 / 13 / 15 | + Mutation Warrior 19 | 97% | 94% | 88% |
+| Woljif | Rogue (Eldritch Scoundrel) 3 | 10 / 20 / 13 / 18 / 10 / 10 | + Mutation Warrior 17 | 95% | 97% | 94% |
+| Greybor | Slayer 9 | 16 / 16 / 14 / 13 / 12 / 10 | + Mutation Warrior 11 | 93% | 89% | 83% |
+| Ulbrig | Shifter (Griffonheart) 4 | 16 / 16 / 14 / 11 / 14 / 9 | + Mutation Warrior 16 | 92% | 88% | 81% |
+| Arueshalae | Ranger (Espionage Expert) 8 | 13 / 20 / 16 / 18 / 14 / 21 | + Mutation Warrior 12 | 92% | 91% | 87% |
+| Camellia | Shaman (Spirit Hunter) 1 | 11 / 19 / 14 / 10 / 16 / 13 | + Mutation Warrior 19 | 92% | 92% | 89% |
+| Regill | Fighter (Armiger) 5, Hellknight 1 | 13 / 17 / 16 / 10 / 13 / 14 | + Slayer 14 | 92% | 86% | 78% |
+| Ember | Witch (Stigmatized Witch) 3 | 9 / 16 / 12 / 12 / 13 / 17 | + Mutation Warrior 17 | 86% | 83% | 77% |
+| Daeran | Oracle 3 | 7 / 16 / 13 / 11 / 14 / 20 | + Mutation Warrior 17 | 86% | 84% | 79% |
+| Nenio | Wizard (Scroll Savant) 3 | 5 / 15 / 12 / 20 / 12 / 10 | + Mutation Warrior 17 | 82% | 78% | 72% |
+| Sosiel | Cleric 6 | 16 / 10 / 14 / 10 / 18 / 14 | + Mutation Warrior 14 | 79% | 69% | 57% |
+
+The scores are those at level 1 with the race, without the five raises. "Keeps for good" is what Hilor does not train anew.
+
+- **She stays.** No other companion comes out ahead of her, with the same weapon in hand. Nobody has more DEX (Woljif and Arueshalae have as much), and she is the only one of the 13 who can still have 20 levels of Fighter: Weapon Mastery confirms every critical hit and makes it ×5. The others drink a mutagen instead, up to +8 DEX; that brings them close, not past her.
+- **The two who come closest, Lann and Seelah, are needed elsewhere:** for the judgments, and for the Mark of Justice that only a Paladin has. Of the eight in the camp Woljif is the best one, with 95%. If Wenduag is not with you in your game, take him.
+- **Finnean is in the right hands.** The four archers together deal 1,416 a round with the song if she has it, 1,406 if Seelah has it, 1,402 with Lann, 1,384 with Arueshalae. Against AC 80 and up it is 527 with her and 464 to 498 with the others.
+- **Finnean itself is the smaller part.** With Watchman instead she would still deal 85% of her damage on average, 72% against the 42 bosses and 62% against AC 80 and up: 117 of the 379 monsters wear neither armor nor shield, and 119 are undead or constructs.
+- **Melee looks stronger on paper.** With Finnean as an Elven Curve Blade Wenduag would deal about a third more in a full round, and she is first there too, 12% ahead of the next. That is at most 8% more for the whole party, only while she stands next to her target, and it was not tried in a fight.
+
 ## Training at Hilor
 
 The companions of the game have fixed picks up to level 20, and Hilor in the camp of Threshold trains them anew. That is a rule of the game, no mod is needed. What a companion had when he or she joined stays: Seelah, Lann and Wenduag keep level 1, Ember levels 1 to 3, Arueshalae levels 1 to 8.
@@ -302,7 +330,7 @@ One file for all: [mods/wrath-tactics-fan-ghost-pve.json](mods/wrath-tactics-fan
 
 - **Daeran as the healer,** instead of Arueshalae: 2,993 instead of 3,824 damage a round, and nobody left with Trickery 20. His rules are in the file. He keeps the build the game gives him.
 - **The companions without any training:** against the two Memitims all six fell within 36.5 seconds. The other three fights of the table they won, but almost all the damage was Fan Ghost's own. Calculated, they bring 1,446 damage a round instead of 3,824.
-- **Nenio, Regill, Greybor, Sosiel, Camellia, Woljif and Ulbrig** were looked at by class and not calculated one by one. Fan Ghost needs archers who bring bonuses for all, and room around himself. They stay as the game gives them, in the camp.
+- **Woljif, Greybor, Ulbrig, Camellia, Regill, Daeran, Nenio and Sosiel in Wenduag's place:** [calculated one by one](#is-wenduag-the-right-one-all-13-compared), 79 to 95% of her damage with the same weapon. They stay as the game gives them, in the camp.
 
 ## Sources
 

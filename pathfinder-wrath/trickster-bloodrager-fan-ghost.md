@@ -37,7 +37,7 @@ With **Persuasion 3** of the Trickster everybody he demoralizes cannot act for 6
 
 ## Which save to load
 
-**"Fan Ghost READY"** (`Manual_392`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running, tidy pack. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. The portrait can be changed at the character sheet.
+**"Fan Ghost READY"** (`Manual_392`): level 20, MR10, rested, all gear on, spells memorized, the game's own AI off, no buffs running, tidy pack. He stands in the camp of Threshold with the Accord of Balance (+2 on all six scores, +20 HP). The horse is levelled and wears spare gear. **He does not ride it:** Legendary Proportions makes him bigger than the horse, and the game puts a rider off at once if his mount is not bigger than he is. Without that buff he could ride, but when the horse falls, he falls with it. Every fight on these pages was fought on foot. The portrait can be changed at the character sheet.
 
 **Do not rest there without need.** Every rest outdoors at Threshold adds 30 Abyssal Corruption.
 
