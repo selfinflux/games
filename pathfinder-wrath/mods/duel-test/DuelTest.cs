@@ -150,7 +150,7 @@ namespace DuelTest {
         }
 
         // A series can be started without touching the game, so that the computer stays free for something else: write one word into order.txt in the
-        // mod's folder (prepare, trials, series, a, b, hunts, aioff, regear, equip, walk, enter, talk, rest, ready, stop, or reload after a new build of the mod). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
+        // mod's folder (prepare, trials, series, a, b, hunts, aioff, regear, equip, walk, enter, talk, rest, ready, pause, stop, or reload after a new build of the mod). The mod looks every 2 seconds, deletes the file and reads duel.json anew. A save has to be loaded before the first one.
         static float nextLook;
         static void LookForOrder() {
             if (Time.realtimeSinceStartup < nextLook) return;
@@ -174,6 +174,7 @@ namespace DuelTest {
             if (order.StartsWith("enter")) { Application.runInBackground = true; Walk.Enter(order); return; }
             if (order == "accept") { var group = Kingmaker.UI.MVVM.RootUIContext.Instance.InGameVM?.StaticPartVM?.GroupChangerContextVM?.GroupChangerVM?.Value; Duel.Log("accept: " + (group == null ? "no group window is open" : "group window, possible " + group.AcceptEnabled.Value)); group?.Go(); return; }
             if (order == "menu") { Duel.Log("menu: back to the main menu, nothing is saved"); Game.Instance.ResetToMainMenu(); return; }
+            if (order == "pause") { Game.Instance.IsPaused = true; Duel.Log("pause: asked for; the game stands still from its next frame on, but not in a dialog or a cutscene"); return; }   // after tests, so that the game waits for its player
             if (order == "rest") { job = Walk.RestSoon(); return; }
             if (order.StartsWith("sheet")) { var who = written.Substring(5).Trim(); foreach (var u in Game.Instance.Player.PartyAndPets.Where(u => who == "" ? u == Game.Instance.Player.MainCharacter.Value : who.ToLowerInvariant() == "party" || string.Equals(u.CharacterName, who, StringComparison.OrdinalIgnoreCase)).ToList()) Sheet.Write(u); return; }   // "sheet", "sheet party" or "sheet <name>"
             if (order.StartsWith("talk")) { Walk.Talk(order); return; }

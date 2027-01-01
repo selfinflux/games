@@ -2,7 +2,7 @@
 
 For the story and for monsters only. Duels are fought [alone](trickster-bloodrager-fan-ghost.md), and nothing on this page changes that. What Fan Ghost himself wears and does against monsters is on [his PvE page](fan-ghost-pve.md).
 
-**The answer: Wenduag, Arueshalae, Lann, Seelah and Ember, all five trained anew.** Fan Ghost locks the enemies, the other five shoot. Tried in the game on 2026-12-29, on Unfair, in real time and with full buffs.
+**The answer: Wenduag, Arueshalae, Lann, Seelah and Ember, all five trained anew.** Fan Ghost locks the enemies, the other five shoot. Tried in the game on 2026-12-29 and, with Ranger's Bond, on 2027-01-01, on Unfair, in real time and with full buffs.
 
 ## Which save to load
 
@@ -24,21 +24,21 @@ For the story and for monsters only. Duels are fought [alone](trickster-bloodrag
 
 The same enemies, all with full buffs:
 
-| Enemies | Fan Ghost alone | With the companions as the game gives them | **With the five of this page** |
-|---|---|---|---|
-| 2 × Memitim Guardian (CR 27) | won 3 of 3, 32.3 to 34.4 s, no damage | **lost** after 36.5 s | won in 17.1 s, he took none, the horse was hurt |
-| 2 × Malignant Succubus Deadeye (CR 27), 2 × Hell Guard Erinyes (CR 22) | won 3 of 3, 14.3 to 21.6 s, up to 370 damage | won in 20.7 s, he took 268 damage, the horse was hurt | won in 12.1 s, nobody lost one HP; won in 12.2 s, nobody lost one HP |
-| Nahyndrian Darkness | won 3 of 3, 49.5 to 61.6 s, no damage | won in 51.1 s, nobody lost one HP | won in 41.2 s, nobody lost one HP; won in 33.9 s, nobody lost one HP |
-| Nahyndri's Soul (2,640 HP) | won in 29.1 s, he took no damage | won in 27.9 s, nobody lost one HP | won in 21.8 s, nobody lost one HP |
-| 2 × Skeletal Champion Archer (CR 25), 2 × Bloodthirsty Zombie Mage (CR 24) | won in 5.3 s, he took no damage | not fought | won in 7.2 s, nobody lost one HP; won in 7.8 s, nobody lost one HP |
-| Vavakia (CR 28), 2 × Coloxus Dominator (CR 27), Kalavakus Marauder (CR 17) | won in 9.5 s, he took no damage | not fought | won in 11.3 s, nobody lost one HP |
-| 2 × Adamantine Golem Vanguard (CR 23) | won in 20.3 s, he took no damage | not fought | won in 12 s, nobody lost one HP |
+| Enemies | Fan Ghost alone | With the companions as the game gives them | **With the five of this page** | **The same with [Ranger's Bond](#rangers-bond)** |
+|---|---|---|---|---|
+| 2 × Memitim Guardian (CR 27) | won 3 of 3, 32.3 to 34.4 s, no damage | **lost** after 36.5 s | won in 17.1 s, he took none, the horse was hurt | won 2 of 2, 16.6 s each, nobody lost one HP |
+| 2 × Malignant Succubus Deadeye (CR 27), 2 × Hell Guard Erinyes (CR 22) | won 3 of 3, 14.3 to 21.6 s, up to 370 damage | won in 20.7 s, he took 268 damage, the horse was hurt | won in 12.1 s, nobody lost one HP; won in 12.2 s, nobody lost one HP | not fought |
+| Nahyndrian Darkness | won 3 of 3, 49.5 to 61.6 s, no damage | won in 51.1 s, nobody lost one HP | won in 41.2 s, nobody lost one HP; won in 33.9 s, nobody lost one HP | won 3 of 3, 30.6 to 39.2 s, he took none, the horse was hurt once |
+| Nahyndri's Soul (2,640 HP) | won in 29.1 s, he took no damage | won in 27.9 s, nobody lost one HP | won in 21.8 s, nobody lost one HP | won 2 of 2, 20.2 and 20.4 s, nobody lost one HP |
+| 2 × Skeletal Champion Archer (CR 25), 2 × Bloodthirsty Zombie Mage (CR 24) | won in 5.3 s, he took no damage | not fought | won in 7.2 s, nobody lost one HP; won in 7.8 s, nobody lost one HP | not fought |
+| Vavakia (CR 28), 2 × Coloxus Dominator (CR 27), Kalavakus Marauder (CR 17) | won in 9.5 s, he took no damage | not fought | won in 11.3 s, nobody lost one HP | won in 6 s, nobody lost one HP |
+| 2 × Adamantine Golem Vanguard (CR 23) | won in 20.3 s, he took no damage | not fought | won in 12 s, nobody lost one HP | not fought |
 
 The companions of the third column are Wenduag, Lann, Seelah, Ember and Daeran with the gear, feats and spells the game gives them, the same two buff buttons, and rules of the same kind. Fan Ghost had 350 instead of 390 HP there, because one of them had read his Scroll of Legendary Proportions; the buff buttons do not allow that any more.
 
 The five of this page were tried before with seven earlier versions of the rules. Fan Ghost fell once to the Memitims and twice to the Nahyndrian Darkness, twice he beat it with 1 HP left, and once a Wail of the Banshee killed Wenduag and Arueshalae. What was wrong then is on [his own page](fan-ghost-pve.md#what-the-lost-fights-taught).
 
-**Damage of each one in the fights of the last column:**
+**Damage of each one in the fights of the fourth column:**
 
 | Enemies | Fan Ghost | Wenduag | Arueshalae | Lann | Seelah | Ember |
 |---|---:|---:|---:|---:|---:|---:|
@@ -50,7 +50,9 @@ The five of this page were tried before with seven earlier versions of the rules
 | Vavakia, 2 × Coloxus Dominator, Kalavakus Marauder | 629 | 504 | 161 | 0 | 239 | 0 |
 | 2 × Adamantine Golem Vanguard | 679 | 331 | 315 | 70 | 152 | 47 |
 
-In these ten fights nobody lost a single HP, except the horse: a Memitim took 34 of its 162. **Last Stand** is there for a gap between two locks. With the version of the rules before this one a Memitim used such a third of a second and hit Arueshalae for 338 damage, and she stayed on her feet with 1 HP. That is why all five have it.
+In these ten fights nobody lost a single HP, except the horse: a Memitim took 34 of its 162. In the eight fights with Ranger's Bond it was the horse again, once, down to 105. **Last Stand** is there for a gap between two locks. With the version of the rules before this one a Memitim used such a third of a second and hit Arueshalae for 338 damage, and she stayed on her feet with 1 HP. That is why all five have it.
+
+**The two buff buttons decide.** Without them the same six lost to the Nahyndrian Darkness: after a minute only Seelah and Ember stood, and it had 1,608 of its 2,537 HP left (one fight, 2027-01-01).
 
 ### Why these five
 
@@ -87,43 +89,44 @@ Anybody can carry Finnean, so what Finnean does says nothing about her. Here eac
 | Nenio | Wizard (Scroll Savant) 3 | 5 / 15 / 12 / 20 / 12 / 10 | 82% | Mutation Warrior 9 / Rogue 4 / Scroll Savant 3 / Eldritch Archer 3 / Ranger 1 | 113% | 110% |
 | Sosiel | Cleric 6 | 16 / 10 / 14 / 10 / 18 / 14 | 79% | Cleric 6 / Mutation Warrior 5 / Rogue 4 / Eldritch Archer 4 / Ranger 1 | 111% | 110% |
 
-"Own damage" is in % of Wenduag as Fighter 20. "Whole party" is the damage of all six together; 100% is the party of this page, and it is 111% with her as Fighter 20 as soon as Ember has the [four Barbarian levels](#what-makes-this-party-stronger) that all rows of these two columns count with. The mixes of the last column leave out the Archaeologist's Luck and the spell that an Eldritch Archer shoots along every round. The scores are those at level 1 with the race, without the five raises. "Keeps for good" is what Hilor does not train anew. Ember's row is for the comparison only: nobody else would sing then.
+"Own damage" is in % of Wenduag as Fighter 20. "Whole party" is the damage of all six together; 100% is the party of this page, and it is 111% with her as Fighter 20 as soon as Ember has the [four Barbarian levels](#what-makes-this-party-stronger) that all rows of these two columns count with. The mixes of the last column leave out the Archaeologist's Luck and the spell that an Eldritch Archer shoots along every round. The scores are those at level 1 with the race, without the five raises. "Keeps for good" is what Hilor does not train anew. Ember's row is for the comparison only: nobody else would sing then. All of this is calculated; in the fights a bonus for everybody gave [less than calculated](#what-makes-this-party-stronger).
 
 - **She stays, but hardly because of who she is.** With one more class she is first, because only she can still have 20 levels of Fighter, and with any mix she is first again in five of six ways to count. But mixing closes the gap: the best four, Wenduag, Woljif, Lann and Seelah, are within 1% of each other. Nobody is worth a swap. If Wenduag is not with you in your game, take Woljif; Lann and Seelah are needed for the judgments and for the Mark of Justice.
 - **A mix beats Fighter 20, by 4 to 6% for the whole party.** The one with nothing extra to press is Sanctified Slayer 7 / Fighter 5 / Rogue 4 / Vivisectionist 3 / Instinctual Warrior 1. Next to Fighter 20 she deals 5% less in an ordinary fight and a fifth more against a boss, and the Debilitating Injury of a Rogue takes 2 AC from her target for everybody. It costs her Weapon Mastery, the ×5 on every critical hit.
-- **More comes from the others.** One bonus that reaches all six is worth about twice as much as the best change of her classes: see the next section.
+- **The others can add as much.** One bonus that reaches all six is worth at least as much as the best change of her classes: see the next section.
 - **Finnean is in the right hands.** The four archers together deal 1,416 a round with the song if she has it, 1,406 if Seelah has it, 1,402 with Lann, 1,384 with Arueshalae. Against AC 80 and up it is 527 with her and 464 to 498 with the others.
 - **Finnean itself is the smaller part.** With Watchman instead she would still deal 85% of her damage on average, 72% against the 42 bosses that the lock does not hold and 62% against AC 80 and up: 117 of the 379 monsters wear neither armor nor shield, and 119 are undead or constructs.
 - **Melee looks stronger on paper.** With Finnean as an Elven Curve Blade Wenduag would deal about a third more in a full round, and she is first there too. That is at most 8% more for the whole party, only while she stands next to her target, and it was not tried in a fight.
 
 ### What makes this party stronger
 
-Two bonuses for everybody, both found in the rules of the game on 2027-01-01. The numbers are calculated, not yet tried in a fight. **Ranger's Bond is in the automatic rules since that day.** Inspire Ferocity is **not in the save, the buff buttons or the automatic rules**.
+Two bonuses for everybody, both found in the rules of the game on 2027-01-01. **Ranger's Bond is in the automatic rules since that day and was tried in eight fights.** Inspire Ferocity is **not in the save, the buff buttons or the automatic rules**.
 
-| What | Ordinary fights | Boss fights | What it takes |
-|---|---:|---:|---|
-| **Ranger's Bond** (Arueshalae) | +4 to 7% | **+13%** | Nothing: she has it already, and her rules cast it |
-| **Inspire Ferocity** (Ember with four Barbarian levels) | **+12 to 22%** | +12% | One training at Hilor for Ember |
-| Both | +16 to 29% | **+25%** | |
+| Extra damage of the whole party | Calculated, ordinary fights | Calculated, 68 bosses | **In the eight fights** | What it takes |
+|---|---:|---:|---:|---|
+| **Ranger's Bond** (Arueshalae) | +4 to 7% | +13% | **+5%** | Nothing: she has it already, and her rules cast it |
+| Inspire Ferocity (Ember with four Barbarian levels) | +12 to 22% | +12% | about +5%, worked out from the same attack rolls | One training at Hilor for Ember |
+| Both | +16 to 29% | +25% | about +10% | |
 
-The higher number is against enemies with 10 AC more.
+The higher number of the calculation is against enemies with 10 AC more. **The fights gave less, for two reasons.** Instant Enemy lands 2 to 6 seconds after contact, and a fight is short. And the two bosses, Nahyndri's Soul and the Nahyndrian Darkness, have 98 and 127 AC even before their own buffs, where the middle one of the 68 has 81: almost only Fan Ghost hits them. For these two the calculation says +5 to 6% as well. Against a boss with less AC it should be more, but that was not tried.
 
 #### Ranger's Bond
 
-A move action without a daily limit. Everybody within 9 m of Arueshalae gets half of her favored enemy bonus, **+5 on attack and +5 on damage**, for 6 rounds, and keeps it when he walks away. It counts against Demons of Magic at once, and against anything that she has cast **Instant Enemy** on. She has two rules for it:
+A move action without a daily limit. Everybody within 9 m of Arueshalae gets half of her favored enemy bonus, **+5 on attack and +5 on damage**, for **60 seconds** (10 rounds, her CHA bonus), and keeps it when he walks away. It counts against Demons of Magic at once, and against anything that she has cast **Instant Enemy** on; against her other favored enemies it is +1. She has two rules for it:
 
-- **Before a fight, every 12 seconds from the Normal button on.** The button gives her Sense Vitals, and as long as that runs, 17 rounds or about 100 seconds, she repeats the bond until the fight begins. It then has 24 to 36 seconds left and has cost nothing, and Fan Ghost has it too, if he stood beside her at the last cast. In the fight itself he is usually too far away.
-- **In a fight, once more for a boss:** an enemy with more than 2,000 HP at full health who still has more than 1,000, while three of the others within 10 m of her are without the bond, and at most every 18 seconds. There it takes her move action, so she shoots once instead of a full attack. By calculation that is paid back after 4 to 7 seconds, which is why she does not do it for smaller enemies.
+- **Before a fight, every 12 seconds from the Normal button on.** The button gives her Sense Vitals, and as long as that runs, 17 rounds or about 100 seconds, she repeats the bond until the fight begins. It then has 45 to 60 seconds left, longer than any fight of this party so far, and has cost nothing. Fan Ghost has it too, if he stood beside her at the last cast: Razmir's Mask does not send it back. In the fight itself he is usually too far away.
+- **In a fight, once more for a boss:** an enemy with more than 2,000 HP at full health who still has more than 1,000, while three of the others within 10 m of her are without the bond, and at most every 18 seconds. There it takes her move action, so she shoots once instead of a full attack. Against a boss that is next to nothing, because she deals 0 to 7% of the damage there. For smaller enemies she does not do it. Seen once, in the fight without the buff buttons: it was the first thing she cast.
 - **She casts nothing while she carries out an order.** Let her stand still for a moment before the last steps to the enemy.
-- **The ten fights above were played without it.** So far only the rule file has been checked, with the reader of Wrath Tactics itself.
+- **What the log of the eight fights shows:** she had cast it before every contact, and everybody, Fan Ghost and the horse included, attacked with "Favored enemy: +5 [Ranger's Bond]" from the moment Instant Enemy had landed. With the luck of the dice taken out it gave +2.5% in the six seconds against the Vavakia and its friends, +3.5 to 4% against the Nahyndrian Darkness, +5.5 to 6% against Nahyndri's Soul and +6.5 to 7.5% against the Memitims.
+- **Why not more:** against the two bosses Fan Ghost deals 82 to 96% of the damage. He hits anyway and gets 5 more damage a blow, and the others hit mostly with a 20 only, with the bond as without it.
 
 #### Inspire Ferocity
 
-- **What it does:** a Barbarian in Reckless Stance gives the bonus of the stance to all allies within 9 m. With four levels it is +2 on attack and damage, and Ember's **Mythic Inspiration** adds another +4 on attack: **+6 on attack, +2 on damage, and 6 AC less** for everybody it reaches. In the ten fights above none of the six lost a single HP, so the AC is a small price; switch it off against enemies that the lock does not hold.
+- **What it does:** a Barbarian in Reckless Stance gives the bonus of the stance to all allies within 9 m. With four levels it is +2 on attack and damage, and Ember's **Mythic Inspiration** adds another +4 on attack: **+6 on attack, +2 on damage, and 6 AC less** for everybody it reaches. With the buffs up none of the six lost a single HP in the fights above, so the AC is a small price; switch it off against enemies that the lock does not hold.
 - **Ember's new training:** Witch 3 / **Bard 13 / Barbarian 4** instead of Bard 17. Levels 17 to 20 Barbarian, Reckless Stance at Barbarian 2, Inspire Ferocity at Barbarian 4, and at MR8 **Limitless Rage** instead of Rupture Restraints. The song falls from +8 to +7. All spells of her buff button stay. In a rage she cannot cast spells, so the rage comes after the buffs. Rage and song run side by side.
-- **What she gives up with Bard 14 to 17 is small:** one point of the song, which alone would be 3 to 4% less damage for the party and is already taken off in the table. Inspire Heroics and Frightening Tune would only replace Inspire Courage, because only one song runs at a time. The spells of level 6 are in no button and no rule. Of level 5 she has 7 a day instead of 10, and the buttons need 5. She sings 44 rounds a day instead of 52. So within 9 m of her the bonus for everybody goes from +8 on attack and damage to **+13 on attack and +9 on damage**; the song alone reaches 15 m. What she will miss is healing or dispelling by hand in the middle of a fight, which means leaving the rage first, and the Rupture Restraints.
-- **Wenduag instead of Ember** could take the four Barbarian levels and Mythic Inspiration, and Ember would stay Bard 17. That is worth about 8 to 10% instead of 11 to 12%, and Wenduag's own damage falls by about a tenth.
-- Every character has a switch **Inspire Rage — Accept Effect**. It is on for the five and off for Fan Ghost; turn it on for him too. The table counts him in. He is often more than 9 m away from Ember, and without him Inspire Ferocity is worth 9 to 15%.
+- **What she gives up with Bard 14 to 17 is small:** one point of the song, already taken off in the table. Inspire Heroics and Frightening Tune would only replace Inspire Courage, because only one song runs at a time. The spells of level 6 are in no button and no rule. Of level 5 she has 7 a day instead of 10, and the buttons need 5. She sings 44 rounds a day instead of 52. So within 9 m of her the bonus for everybody goes from +8 on attack and damage to **+13 on attack and +9 on damage**; the song alone reaches 15 m. What she will miss is healing or dispelling by hand in the middle of a fight, which means leaving the rage first, and the Rupture Restraints.
+- **Wenduag instead of Ember** could take the four Barbarian levels and Mythic Inspiration, and Ember would stay Bard 17. On the attack rolls of the eight fights that is worth about as much, but her own damage falls by about a tenth, so a fight that she decides, like the one against the Vavakia, takes longer.
+- Every character has a switch **Inspire Rage — Accept Effect**. It is on for the five and off for Fan Ghost; turn it on for him too. The table counts him in. He is often more than 9 m away from Ember, but without him it is worth hardly less, because he hits anyway.
 - **Freebooter's Bane** would give up to +5 on attack and damage against one target, but it costs a move action for each new target, and two Freebooters do not add up. Nobody of the five has levels to spare for it.
 
 ## Training at Hilor

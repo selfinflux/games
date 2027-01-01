@@ -25,8 +25,8 @@ const shoot=[
  R("Shoot: an archer, the lock does not kill him",[inC,any("WieldsRangedWeapon","Equal","true"),any(...by("Far"))],attack("ConditionTarget")),
  R("Shoot: the nearest",[inC],attack("EnemyNearest"))];
 const archer=[sw("Deadly Aim",S.deadly),sw("Rapid Shot",S.rapid)];
-// Ranger's Bond: everybody within 9 m gets half of her favored enemy bonus for 6 rounds, against Demons of Magic and against the target of her Instant Enemy. No daily limit, but a move action.
-// Before a fight it is free, so she repeats it every 12 seconds from the Normal button on (Sense Vitals is hers alone and comes only from there) until the fight begins: it then still has 24 to 36 seconds to run.
+// Ranger's Bond: everybody within 9 m gets half of her favored enemy bonus for 60 seconds (10 rounds, her CHA bonus), against Demons of Magic and against the target of her Instant Enemy. No daily limit, but a move action.
+// Before a fight it is free, so she repeats it every 12 seconds from the Normal button on (Sense Vitals is hers alone and comes only from there) until the fight begins: it then still has 45 to 60 seconds to run.
 // In a fight it costs her most of one full attack and pays for itself after 4 to 7 seconds: only for an enemy with more than 2000 HP at full health who still has 1000, and when three of us within 10 m are without it (she herself never has it)
 const TIE=["cd80ea8a7a07a9d4cb1a54e67a9390a5","2f93cad6b132aac4e80728d7fa03a8aa"],VITALS="dea0dba1f7bff064987e03f1307bfa84",lack=[["HasBuff","NotEqual",TIE[1]],["WithinRange","LessOrEqual","Short"],["IsPet","Equal","false"]].map(x=>c("AllyCount",...x,3));
 const huge=[[["HpFlat","GreaterThan",1000],["HpPercent","LessThan",50]],[["HpFlat","GreaterThan",1500],["HpPercent","LessThan",75]],[["HpFlat","GreaterThan",2000]]];
