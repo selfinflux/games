@@ -329,6 +329,29 @@ Against Magic Nullification the rules of the casters make everybody walk up to 1
 
 What was tried with the first version is in [the score sheet](duel-score-sheet.md#what-could-still-beat-the-first-places).
 
+## A ranged version: calculated, not built
+
+Asked by the owner on 2027-01-01: would he still beat both Swarms with a bow, another ranged weapon, rays or spells instead of the estoc? **Against the casters nothing changes. Against [Fan Swarm Five](swarm-five-classes.md) probably yes, but in about 3.5 minutes instead of 2. So the estoc stays.** This is a calculation from the logs of 12 duels, not a test.
+
+- **The lock, the parry and the ghost form ask for no weapon.** But a display reaches only about 10 m, so an archer has to stand among the bodies as well.
+- **Swarm Feast makes half of all ranged attacks miss,** rays included.
+- **Three things work in melee only:** the 3d10 of the Bracers of Slaughter, DEX to damage (Destroyer of Planes), and the lock by hits (Cornugon Smash). In the 12 duels a living body was locked for 58% of the time, without those hits it would have been 48%.
+
+| Way | Damage against Fan Swarm Five | Where the number comes from |
+|---|---|---|
+| **Estoc, as he is** | 397 in 6 seconds under Trick Fate, 140 after the last one | Measured: 12 duels |
+| Finnean as a composite longbow | About 180 in 6 seconds | 8 arrows of about 50, half of them lost |
+| Two throwing axes | About 190 | 10 throws of 40 to 44, half of them lost; 3 more feats |
+| Heavy crossbow | About 135 | 7 bolts of about 43, half of them lost |
+| Ray of Halberds, level 7 | About 125 a cast, 230 with a Grandmaster's Rod | 20 halberds, half of them lost. Trick Fate needs the same slots |
+| **Rain of Halberds** | 503 for each body, 2.6 bodies a cast | Measured: 92 casts. No attack roll, so nothing is lost; he casts it already. 9 strong ones a day |
+| Deadly Earth (Kineticist) | About 75 for each body, each round | No attack roll, but only one area at a time. A Kineticist has no ghost form, so Swarm Feast does about 330 to him every 6 seconds |
+
+- **The Rain does 59% of his damage, the estoc 41%:** 9,938 in 7.7 casts and 6,827 in 77 hits for each duel. Spells alone are not enough: six bodies and 20 raised ones have about 12,500 HP.
+- **How long it would take,** from a small model that gives 112 seconds for the estoc (real average 117): the longbow 147 to 296 seconds, the axes about the same, the crossbow 190 to 420. Without any weapon he would win 1 duel in 5.
+- **Five more Rains from slots of level 4** are possible: Completely Normal without Selective. They do 165 to each body, 300 with the Greater Maximize rod, and hit him and the horse too. They would save an archer about 50 seconds. With the estoc they come too late to matter.
+- **Against [Fan Swarm Caster](swarm-wizard-fan-swarm-caster.md) the weapon is not used at all.** In 18 duels won in 21 seconds it did not hit once: [three Rains](#how-he-beats-fan-swarm-caster) decide them.
+
 ## What was tried against him
 
 After his 34 duels the owner asked twice whether anything can still beat him. These trials of 2026-12-29 are the answer. Each idea got two duels, one with each side as the host; none of them counts for the ranking.
