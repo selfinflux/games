@@ -13,7 +13,7 @@ For the story and for monsters only. Duels are fought [alone](trickster-bloodrag
 | Companion | Class | What he or she brings |
 |---|---|---|
 | **Wenduag** | Fighter 20, archer | The most weapon damage of the five. Finnean as a longbow ignores armor, shield and concealment. Watchman in weapon set 2 for undead and constructs, which Finnean cannot hurt |
-| **Arueshalae** | Ranger (Espionage Expert) 20, archer | Instant Enemy makes any boss her favored enemy, and Ranger's Bond shares half of that bonus with everybody ([not in the rules yet](#what-makes-this-party-stronger)). Barkskin for the companions. The only one who can open every lock and trap |
+| **Arueshalae** | Ranger (Espionage Expert) 20, archer | Instant Enemy makes any boss her favored enemy, and [Ranger's Bond](#rangers-bond) shares half of that bonus with everybody; her rules cast both. Barkskin for the companions. The only one who can open every lock and trap |
 | **Lann** | Monk (Zen Archer) 3 / Inquisitor (Judge) 17, archer | Judgment Aura gives his judgments to everybody within 9 m, Sentence makes every hit on one target stronger. True Seeing, Death Ward, Blessing of Luck and Resolve |
 | **Seelah** | Paladin 20, archer | **Mark of Justice:** for a minute everybody adds her CHA bonus on attack and 20 on damage against one evil target and ignores its damage reduction. Death Ward |
 | **Ember** | Witch (Stigmatized Witch) 3 / Bard 17 | Inspire Courage with Mythic Inspiration, Good Hope, Heroism, Greater, Freedom of Movement |
@@ -98,18 +98,28 @@ Anybody can carry Finnean, so what Finnean does says nothing about her. Here eac
 
 ### What makes this party stronger
 
-Two bonuses for everybody that the party does not use yet. Both were found in the rules of the game on 2027-01-01 and are calculated, not yet tried in a fight, and they are **not in the save, the buff buttons or the automatic rules**.
+Two bonuses for everybody, both found in the rules of the game on 2027-01-01. The numbers are calculated, not yet tried in a fight. **Ranger's Bond is in the automatic rules since that day.** Inspire Ferocity is **not in the save, the buff buttons or the automatic rules**.
 
 | What | Ordinary fights | Boss fights | What it takes |
 |---|---:|---:|---|
-| **Ranger's Bond** (Arueshalae) | +4 to 7% | **+13%** | Nothing: she has it already |
+| **Ranger's Bond** (Arueshalae) | +4 to 7% | **+13%** | Nothing: she has it already, and her rules cast it |
 | **Inspire Ferocity** (Ember with four Barbarian levels) | **+12 to 22%** | +12% | One training at Hilor for Ember |
 | Both | +16 to 29% | **+25%** | |
 
 The higher number is against enemies with 10 AC more.
 
-- **Ranger's Bond:** a move action without a daily limit. Everybody within 9 m gets half of her favored enemy bonus, **+5 on attack and +5 on damage**, for 6 rounds. It counts against Demons of Magic at once, and against anything that she has cast **Instant Enemy** on. So for a boss: Ranger's Bond just before the fight, Instant Enemy as the first thing in it.
-- **Inspire Ferocity:** a Barbarian in Reckless Stance gives the bonus of the stance to all allies within 9 m. With four levels it is +2 on attack and damage, and Ember's **Mythic Inspiration** adds another +4 on attack: **+6 on attack, +2 on damage, and 6 AC less** for everybody it reaches. In the ten fights above none of the six lost a single HP, so the AC is a small price; switch it off against enemies that the lock does not hold.
+#### Ranger's Bond
+
+A move action without a daily limit. Everybody within 9 m of Arueshalae gets half of her favored enemy bonus, **+5 on attack and +5 on damage**, for 6 rounds, and keeps it when he walks away. It counts against Demons of Magic at once, and against anything that she has cast **Instant Enemy** on. She has two rules for it:
+
+- **Before a fight, every 12 seconds from the Normal button on.** The button gives her Sense Vitals, and as long as that runs, 17 rounds or about 100 seconds, she repeats the bond until the fight begins. It then has 24 to 36 seconds left and has cost nothing, and Fan Ghost has it too, if he stood beside her at the last cast. In the fight itself he is usually too far away.
+- **In a fight, once more for a boss:** an enemy with more than 2,000 HP at full health who still has more than 1,000, while three of the others within 10 m of her are without the bond, and at most every 18 seconds. There it takes her move action, so she shoots once instead of a full attack. By calculation that is paid back after 4 to 7 seconds, which is why she does not do it for smaller enemies.
+- **She casts nothing while she carries out an order.** Let her stand still for a moment before the last steps to the enemy.
+- **The ten fights above were played without it.** So far only the rule file has been checked, with the reader of Wrath Tactics itself.
+
+#### Inspire Ferocity
+
+- **What it does:** a Barbarian in Reckless Stance gives the bonus of the stance to all allies within 9 m. With four levels it is +2 on attack and damage, and Ember's **Mythic Inspiration** adds another +4 on attack: **+6 on attack, +2 on damage, and 6 AC less** for everybody it reaches. In the ten fights above none of the six lost a single HP, so the AC is a small price; switch it off against enemies that the lock does not hold.
 - **Ember's new training:** Witch 3 / **Bard 13 / Barbarian 4** instead of Bard 17. Levels 17 to 20 Barbarian, Reckless Stance at Barbarian 2, Inspire Ferocity at Barbarian 4, and at MR8 **Limitless Rage** instead of Rupture Restraints. The song falls from +8 to +7. All spells of her buff button stay. In a rage she cannot cast spells, so the rage comes after the buffs. Rage and song run side by side.
 - **What she gives up with Bard 14 to 17 is small:** one point of the song, which alone would be 3 to 4% less damage for the party and is already taken off in the table. Inspire Heroics and Frightening Tune would only replace Inspire Courage, because only one song runs at a time. The spells of level 6 are in no button and no rule. Of level 5 she has 7 a day instead of 10, and the buttons need 5. She sings 44 rounds a day instead of 52. So within 9 m of her the bonus for everybody goes from +8 on attack and damage to **+13 on attack and +9 on damage**; the song alone reaches 15 m. What she will miss is healing or dispelling by hand in the middle of a fight, which means leaving the rage first, and the Rupture Restraints.
 - **Wenduag instead of Ember** could take the four Barbarian levels and Mythic Inspiration, and Ember would stay Bard 17. That is worth about 8 to 10% instead of 11 to 12%, and Wenduag's own damage falls by about a tenth.
@@ -319,7 +329,7 @@ This is what the save has. With four Barbarian levels at the end she would give 
 | Normal | Fan Ghost | Haste for all, a scroll of Prayer for all, and [his own](trickster-bloodrager-fan-ghost.md#buffs) |
 | Normal | Lann | Divine Power for himself |
 | Normal | Seelah | Divine Favor and **Divine Weapon Bond** (Holy, Flaming Burst) for herself |
-| Normal | Arueshalae | Sense Vitals for herself |
+| Normal | Arueshalae | Sense Vitals for herself. While it runs her rule repeats [Ranger's Bond](#rangers-bond) for everybody beside her until the fight begins |
 
 - **Press Important after a rest and before a hard fight, Normal right before a hard fight:** Prayer, Haste, Divine Power and Divine Favor last one or two minutes.
 - **Razmir's Mask sends every single spell of a friend back.** So Fan Ghost gets nothing but Good Hope from the companions. Prayer looks like a spell for the whole party, but it casts one at each friend: when Lann cast it, everybody had it except Fan Ghost. That is why he reads it himself.
@@ -333,7 +343,7 @@ One file for all: [mods/wrath-tactics-fan-ghost-pve.json](mods/wrath-tactics-fan
 | Companion | In this order |
 |---|---|
 | Wenduag | Deadly Aim and Rapid Shot on; the right weapon set; shoot at a big one, the most wounded first, then at an archer, then at the nearest |
-| Arueshalae | Deadly Aim and Rapid Shot on; Instant Enemy on a big one; shoot in the same order |
+| Arueshalae | Deadly Aim and Rapid Shot on; [Ranger's Bond](#rangers-bond) before a fight, every 12 seconds from the Normal button on, and once more in the fight against a boss; Instant Enemy on a big one; shoot in the same order |
 | Lann | Judgments of Destruction and Justice and Deadly Aim on; once a fight, against a big one, Judgment Aura and Sentence; shoot in the same order |
 | Seelah | Mark of Justice on a big evil one; Deadly Aim and Rapid Shot on; shoot in the same order |
 | Ember | Inspire Courage on; shoot in the same order |
@@ -344,7 +354,7 @@ One file for all: [mods/wrath-tactics-fan-ghost-pve.json](mods/wrath-tactics-fan
 ## How to play the party
 
 1. Load the save and save to a new slot. After every rest press **Important**. Before a hard fight press both buttons.
-2. Before a boss: **Ranger's Bond** with Arueshalae while all stand within 9 m of her, then start the fight and let her cast Instant Enemy on him. By hand, it is not in the rules yet.
+2. Before a boss: press **Normal** while all stand within 9 m of Arueshalae, wait until she has cast **Ranger's Bond**, and begin the fight within a minute and a half. Until then she repeats it by herself every 12 seconds; Instant Enemy on the boss is her first cast in the fight.
 3. **Fan Ghost goes first.** The shout that locks everybody comes with the first moment of the fight, but after that he has to stand next to the biggest one. Start within 12 m of him.
 4. Let the rules play. **Pause only if Fan Ghost falls below half:** a Potion of Heal or a Scroll of Heal, and the next Dazzling Display.
 5. **Seelah has six Marks of Justice a day,** Lann three Judgment Auras and three Sentences, Fan Ghost three Trick Fates of 36 seconds. Rest before the next boss when he has none left.

@@ -10404,6 +10404,242 @@
         "Uninterruptible": false
       },
       {
+        "Id": "3f0ce23a-9542-3af1-4a93-7612c5736519",
+        "Name": "Ranger's Bond before a fight, every 12 seconds from the Normal button on",
+        "Enabled": true,
+        "CooldownRounds": 2,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": ""
+              },
+              {
+                "Subject": "Self",
+                "Property": "HasBuff",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "dea0dba1f7bff064987e03f1307bfa84",
+                "Value2": ""
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "cd80ea8a7a07a9d4cb1a54e67a9390a5",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
+        "Id": "1ddcfcf7-7308-24bd-aca9-bf09881882e4",
+        "Name": "Ranger's Bond in the fight: a boss, and three of us are without it",
+        "Enabled": true,
+        "CooldownRounds": 3,
+        "OncePerCombat": false,
+        "ConditionGroups": [
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "1000",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "50",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2f93cad6b132aac4e80728d7fa03a8aa",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": "3"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "1500",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "HpPercent",
+                "Operator": "LessThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "75",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2f93cad6b132aac4e80728d7fa03a8aa",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": "3"
+              }
+            ]
+          },
+          {
+            "Conditions": [
+              {
+                "Subject": "Combat",
+                "Property": "IsInCombat",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "true",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "HpFlat",
+                "Operator": "GreaterThan",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2000",
+                "Value2": ""
+              },
+              {
+                "Subject": "Enemy",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Far",
+                "Value2": ""
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "HasBuff",
+                "Operator": "NotEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "2f93cad6b132aac4e80728d7fa03a8aa",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "WithinRange",
+                "Operator": "LessOrEqual",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "Short",
+                "Value2": "3"
+              },
+              {
+                "Subject": "AllyCount",
+                "Property": "IsPet",
+                "Operator": "Equal",
+                "CountOperator": "GreaterOrEqual",
+                "Value": "false",
+                "Value2": "3"
+              }
+            ]
+          }
+        ],
+        "Action": {
+          "Type": "CastAbility",
+          "AbilityId": "cd80ea8a7a07a9d4cb1a54e67a9390a5",
+          "FallbackAbilityIds": [],
+          "Sources": "Spell"
+        },
+        "Target": {
+          "Type": "Self",
+          "Filter": ""
+        },
+        "PresetId": null,
+        "PackId": null,
+        "Uninterruptible": false
+      },
+      {
         "Id": "f8c1329b-1aec-77bc-75ef-43f9487105dd",
         "Name": "Instant Enemy: a big one",
         "Enabled": true,

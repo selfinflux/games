@@ -25,11 +25,18 @@ const shoot=[
  R("Shoot: an archer, the lock does not kill him",[inC,any("WieldsRangedWeapon","Equal","true"),any(...by("Far"))],attack("ConditionTarget")),
  R("Shoot: the nearest",[inC],attack("EnemyNearest"))];
 const archer=[sw("Deadly Aim",S.deadly),sw("Rapid Shot",S.rapid)];
+// Ranger's Bond: everybody within 9 m gets half of her favored enemy bonus for 6 rounds, against Demons of Magic and against the target of her Instant Enemy. No daily limit, but a move action.
+// Before a fight it is free, so she repeats it every 12 seconds from the Normal button on (Sense Vitals is hers alone and comes only from there) until the fight begins: it then still has 24 to 36 seconds to run.
+// In a fight it costs her most of one full attack and pays for itself after 4 to 7 seconds: only for an enemy with more than 2000 HP at full health who still has 1000, and when three of us within 10 m are without it (she herself never has it)
+const TIE=["cd80ea8a7a07a9d4cb1a54e67a9390a5","2f93cad6b132aac4e80728d7fa03a8aa"],VITALS="dea0dba1f7bff064987e03f1307bfa84",lack=[["HasBuff","NotEqual",TIE[1]],["WithinRange","LessOrEqual","Short"],["IsPet","Equal","false"]].map(x=>c("AllyCount",...x,3));
+const huge=[[["HpFlat","GreaterThan",1000],["HpPercent","LessThan",50]],[["HpFlat","GreaterThan",1500],["HpPercent","LessThan",75]],[["HpFlat","GreaterThan",2000]]];
+const tie=[R("Ranger's Bond before a fight, every 12 seconds from the Normal button on",[c("Combat","IsInCombat","Equal","false"),buff(VITALS,true)],abil(TIE[0],"Self"),{CooldownRounds:2}),
+ R("Ranger's Bond in the fight: a boss, and three of us are without it",huge.map(h=>[inC,...h.map(x=>any(...x)),any(...by("Far")),...lack]),abil(TIE[0],"Self"),{CooldownRounds:3})];
 const P={
  wenduag:[...archer,...(old?[]:[R("Weapon set 2: a big undead or construct",boss(b=>DEAD.map(t=>[inC,...b,any(...by("Far")),any("CreatureType","Equal",t)])),set(1),{CooldownRounds:1}),
    R("Weapon set 1: the living",[inC,...DEAD.map(t=>c("EnemyNearest","CreatureType","NotEqual",t))],set(0),{CooldownRounds:1}),
    R("Weapon set 2: undead and constructs",DEAD.map(t=>[inC,c("EnemyNearest","CreatureType","Equal",t),...none(...DEAD.map(x=>["CreatureType","NotEqual",x]),by("Far"))]),set(1),{CooldownRounds:1})]),...shoot],
- arueshalae:[...archer,R("Instant Enemy: a big one",boss(b=>[[inC,...b,any(...by("Far")),any("HasBuff","NotEqual",INSTANT[1])]]),cast(INSTANT[0],"ConditionTarget"),{CooldownRounds:1}),...shoot],
+ arueshalae:[...archer,...(old?[]:tie),R("Instant Enemy: a big one",boss(b=>[[inC,...b,any(...by("Far")),any("HasBuff","NotEqual",INSTANT[1])]]),cast(INSTANT[0],"ConditionTarget"),{CooldownRounds:1}),...shoot],
  lann:[...(old?[sw("Deadly Aim",S.deadly)]:[sw("Judgment of Destruction",S.destruction),sw("Judgment of Justice",S.justice),sw("Deadly Aim",S.deadly),
    R("Judgment Aura: a big one",[inC,any(...big),any(...by("Far"))],abil(AURA,"Self"),{OncePerCombat:true}),R("Sentence: a big one",[inC,any(...big),any(...by("Far"))],at(SENTENCE,"ConditionTarget"),{OncePerCombat:true})]),...shoot],
  seelah:[R("Mark of Justice: a big evil one",boss(b=>[[inC,...b,any(...by("Medium")),any(...evil),any("HasBuff","NotEqual",MARK[1])]]),at(MARK[0],"ConditionTarget"),{CooldownRounds:1}),...(old?[]:[...archer]),
