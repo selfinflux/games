@@ -13,7 +13,7 @@ For the story and for monsters only. Duels are fought [alone](trickster-bloodrag
 | Companion | Class | What he or she brings |
 |---|---|---|
 | **Wenduag** | Fighter 20, archer | The most weapon damage of the five. Finnean as a longbow ignores armor, shield and concealment. Watchman in weapon set 2 for undead and constructs, which Finnean cannot hurt |
-| **Arueshalae** | Ranger (Espionage Expert) 20, archer | Instant Enemy makes any boss her favored enemy. Barkskin for the companions. The only one who can open every lock and trap |
+| **Arueshalae** | Ranger (Espionage Expert) 20, archer | Instant Enemy makes any boss her favored enemy, and Ranger's Bond shares half of that bonus with everybody ([not in the rules yet](#what-makes-this-party-stronger)). Barkskin for the companions. The only one who can open every lock and trap |
 | **Lann** | Monk (Zen Archer) 3 / Inquisitor (Judge) 17, archer | Judgment Aura gives his judgments to everybody within 9 m, Sentence makes every hit on one target stronger. True Seeing, Death Ward, Blessing of Luck and Resolve |
 | **Seelah** | Paladin 20, archer | **Mark of Justice:** for a minute everybody adds her CHA bonus on attack and 20 on damage against one evil target and ignores its damage reduction. Death Ward |
 | **Ember** | Witch (Stigmatized Witch) 3 / Bard 17 | Inspire Courage with Mythic Inspiration, Good Hope, Heroism, Greater, Freedom of Movement |
@@ -69,31 +69,50 @@ Calculated before the training: damage a round with all bonuses, average over th
 
 ### Is Wenduag the right one? All 13 compared
 
-Anybody can carry Finnean, so what Finnean does says nothing about her. Here each of the 13 companions stands in her place, with the same Finnean, the same gear and the same buffs. Only the person differs, and the best training he or she can still get at Hilor. Calculated on 2027-01-01 against 379 monsters of CR 21 and up, and set to the real shots of the fights above: Wenduag's first attack has +59 with the song, and a hit deals about 76.
+Anybody can carry Finnean, so what Finnean does says nothing about her. Here each of the 13 companions stands in her place, with the same Finnean, the same gear and the same buffs. Only the person differs, and the best training he or she can still get at Hilor: once with one more class, once with **as many classes as wanted**. A program searched the ways to split the free levels over 26 classes and archetypes. Calculated on 2027-01-01 against 379 monsters of CR 21 and up, half ordinary fights, half the 68 strongest enemies with 15 AC more from their own buffs, and set to the real shots of the fights above.
 
-| Companion | Keeps for good | STR / DEX / CON / INT / WIS / CHA | Best archer | Damage | 42 bosses | AC 80 and up |
-|---|---|---|---|---:|---:|---:|
-| **Wenduag** | Fighter 1 | 16 / 20 / 14 / 10 / 12 / 5 | **Fighter 20** | **100%** | **100%** | **100%** |
-| Lann | Monk (Zen Archer) 1 | 17 / 17 / 12 / 11 / 17 / 9 | + Mutation Warrior 19 | 99% | 98% | 93% |
-| Seelah | Paladin 1 | 18 / 13 / 14 / 10 / 13 / 15 | + Mutation Warrior 19 | 97% | 94% | 88% |
-| Woljif | Rogue (Eldritch Scoundrel) 3 | 10 / 20 / 13 / 18 / 10 / 10 | + Mutation Warrior 17 | 95% | 97% | 94% |
-| Greybor | Slayer 9 | 16 / 16 / 14 / 13 / 12 / 10 | + Mutation Warrior 11 | 93% | 89% | 83% |
-| Ulbrig | Shifter (Griffonheart) 4 | 16 / 16 / 14 / 11 / 14 / 9 | + Mutation Warrior 16 | 92% | 88% | 81% |
-| Arueshalae | Ranger (Espionage Expert) 8 | 13 / 20 / 16 / 18 / 14 / 21 | + Mutation Warrior 12 | 92% | 91% | 87% |
-| Camellia | Shaman (Spirit Hunter) 1 | 11 / 19 / 14 / 10 / 16 / 13 | + Mutation Warrior 19 | 92% | 92% | 89% |
-| Regill | Fighter (Armiger) 5, Hellknight 1 | 13 / 17 / 16 / 10 / 13 / 14 | + Slayer 14 | 92% | 86% | 78% |
-| Ember | Witch (Stigmatized Witch) 3 | 9 / 16 / 12 / 12 / 13 / 17 | + Mutation Warrior 17 | 86% | 83% | 77% |
-| Daeran | Oracle 3 | 7 / 16 / 13 / 11 / 14 / 20 | + Mutation Warrior 17 | 86% | 84% | 79% |
-| Nenio | Wizard (Scroll Savant) 3 | 5 / 15 / 12 / 20 / 12 / 10 | + Mutation Warrior 17 | 82% | 78% | 72% |
-| Sosiel | Cleric 6 | 16 / 10 / 14 / 10 / 18 / 14 | + Mutation Warrior 14 | 79% | 69% | 57% |
+| Companion | Keeps for good | STR / DEX / CON / INT / WIS / CHA | One more class: own damage | Best mix of any number of classes | Whole party | Whole party, nothing extra to press |
+|---|---|---|---:|---|---:|---:|
+| **Wenduag** | Fighter 1 | 16 / 20 / 14 / 10 / 12 / 5 | 100% | Fighter 9 / Rogue 4 / Vivisectionist 3 / Eldritch Archer 3 / Archaeologist 1 | **118%** | 116% |
+| Woljif | Rogue (Eldritch Scoundrel) 3 | 10 / 20 / 13 / 18 / 10 / 10 | 95% | Sanctified Slayer 7 / Mutation Warrior 6 / Eldritch Scoundrel 4 / Eldritch Archer 3 | 118% | 115% |
+| Lann | Monk (Zen Archer) 1 | 17 / 17 / 12 / 11 / 17 / 9 | 99% | Mutation Warrior 9 / Rogue 4 / Zen Archer 3 / Eldritch Archer 2 / Hellknight 1 / Archaeologist 1 | 118% | 116% |
+| Seelah | Paladin 1 | 18 / 13 / 14 / 10 / 13 / 15 | 97% | Sohei 6 / Mutation Warrior 5 / Rogue 4 / Eldritch Archer 2 / Paladin 1 / Hellknight 1 / Archaeologist 1 | 117% | 115% |
+| Regill | Fighter (Armiger) 5, Hellknight 1 | 13 / 17 / 16 / 10 / 13 / 14 | 92% | Slayer 7 / Armiger 5 / Rogue 4 / Eldritch Archer 2 / Hellknight 1 / Archaeologist 1 | 116% | 114% |
+| Camellia | Shaman (Spirit Hunter) 1 | 11 / 19 / 14 / 10 / 16 / 13 | 92% | Mutation Warrior 10 / Rogue 4 / Eldritch Archer 3 / Spirit Hunter 1 / Ranger 1 / Archaeologist 1 | 115% | 113% |
+| Ulbrig | Shifter (Griffonheart) 4 | 16 / 16 / 14 / 11 / 14 / 9 | 92% | Fighter 5 / Griffonheart 4 / Rogue 4 / Vivisectionist 3 / Eldritch Archer 3 / Archaeologist 1 | 115% | 113% |
+| Arueshalae | Ranger (Espionage Expert) 8 | 13 / 20 / 16 / 18 / 14 / 21 | 92% | Espionage Expert 8 / Mutation Warrior 5 / Rogue 4 / Eldritch Archer 3 | 114% | 111% |
+| Daeran | Oracle 3 | 7 / 16 / 13 / 11 / 14 / 20 | 86% | Mutation Warrior 9 / Rogue 4 / Oracle 3 / Eldritch Archer 3 / Archaeologist 1 | 114% | 112% |
+| Greybor | Slayer 9 | 16 / 16 / 14 / 13 / 12 / 10 | 93% | Slayer 10 / Mutation Warrior 5 / Rogue 4 / Archaeologist 1 | 113% | 113% |
+| Ember | Witch (Stigmatized Witch) 3 | 9 / 16 / 12 / 12 / 13 / 17 | 86% | Mutation Warrior 9 / Rogue 4 / Stigmatized Witch 3 / Eldritch Archer 3 / Ranger 1 | 113% | 111% |
+| Nenio | Wizard (Scroll Savant) 3 | 5 / 15 / 12 / 20 / 12 / 10 | 82% | Mutation Warrior 9 / Rogue 4 / Scroll Savant 3 / Eldritch Archer 3 / Ranger 1 | 113% | 110% |
+| Sosiel | Cleric 6 | 16 / 10 / 14 / 10 / 18 / 14 | 79% | Cleric 6 / Mutation Warrior 5 / Rogue 4 / Eldritch Archer 4 / Ranger 1 | 111% | 110% |
 
-The scores are those at level 1 with the race, without the five raises. "Keeps for good" is what Hilor does not train anew.
+"Own damage" is in % of Wenduag as Fighter 20. "Whole party" is the damage of all six together; 100% is the party of this page, and it is 111% with her as Fighter 20 as soon as Ember has the [four Barbarian levels](#what-makes-this-party-stronger) that all rows of these two columns count with. The mixes of the last column leave out the Archaeologist's Luck and the spell that an Eldritch Archer shoots along every round. The scores are those at level 1 with the race, without the five raises. "Keeps for good" is what Hilor does not train anew. Ember's row is for the comparison only: nobody else would sing then.
 
-- **She stays.** No other companion comes out ahead of her, with the same weapon in hand. Nobody has more DEX (Woljif and Arueshalae have as much), and she is the only one of the 13 who can still have 20 levels of Fighter: Weapon Mastery confirms every critical hit and makes it ×5. The others drink a mutagen instead, up to +8 DEX; that brings them close, not past her.
-- **The two who come closest, Lann and Seelah, are needed elsewhere:** for the judgments, and for the Mark of Justice that only a Paladin has. Of the eight in the camp Woljif is the best one, with 95%. If Wenduag is not with you in your game, take him.
+- **She stays, but hardly because of who she is.** With one more class she is first, because only she can still have 20 levels of Fighter, and with any mix she is first again in five of six ways to count. But mixing closes the gap: the best four, Wenduag, Woljif, Lann and Seelah, are within 1% of each other. Nobody is worth a swap. If Wenduag is not with you in your game, take Woljif; Lann and Seelah are needed for the judgments and for the Mark of Justice.
+- **A mix beats Fighter 20, by 4 to 6% for the whole party.** The one with nothing extra to press is Sanctified Slayer 7 / Fighter 5 / Rogue 4 / Vivisectionist 3 / Instinctual Warrior 1. Next to Fighter 20 she deals 5% less in an ordinary fight and a fifth more against a boss, and the Debilitating Injury of a Rogue takes 2 AC from her target for everybody. It costs her Weapon Mastery, the ×5 on every critical hit.
+- **More comes from the others.** One bonus that reaches all six is worth about twice as much as the best change of her classes: see the next section.
 - **Finnean is in the right hands.** The four archers together deal 1,416 a round with the song if she has it, 1,406 if Seelah has it, 1,402 with Lann, 1,384 with Arueshalae. Against AC 80 and up it is 527 with her and 464 to 498 with the others.
-- **Finnean itself is the smaller part.** With Watchman instead she would still deal 85% of her damage on average, 72% against the 42 bosses and 62% against AC 80 and up: 117 of the 379 monsters wear neither armor nor shield, and 119 are undead or constructs.
-- **Melee looks stronger on paper.** With Finnean as an Elven Curve Blade Wenduag would deal about a third more in a full round, and she is first there too, 12% ahead of the next. That is at most 8% more for the whole party, only while she stands next to her target, and it was not tried in a fight.
+- **Finnean itself is the smaller part.** With Watchman instead she would still deal 85% of her damage on average, 72% against the 42 bosses that the lock does not hold and 62% against AC 80 and up: 117 of the 379 monsters wear neither armor nor shield, and 119 are undead or constructs.
+- **Melee looks stronger on paper.** With Finnean as an Elven Curve Blade Wenduag would deal about a third more in a full round, and she is first there too. That is at most 8% more for the whole party, only while she stands next to her target, and it was not tried in a fight.
+
+### What makes this party stronger
+
+Two bonuses for everybody that the party does not use yet. Both were found in the rules of the game on 2027-01-01 and are calculated, not yet tried in a fight, and they are **not in the save, the buff buttons or the automatic rules**.
+
+| What | Ordinary fights | Boss fights | What it takes |
+|---|---:|---:|---|
+| **Ranger's Bond** (Arueshalae) | +4 to 7% | **+13%** | Nothing: she has it already |
+| **Inspire Ferocity** (Ember with four Barbarian levels) | **+12 to 22%** | +12% | One training at Hilor for Ember |
+| Both | +16 to 29% | **+25%** | |
+
+The higher number is against enemies with 10 AC more.
+
+- **Ranger's Bond:** a move action without a daily limit. Everybody within 9 m gets half of her favored enemy bonus, **+5 on attack and +5 on damage**, for 6 rounds. It counts against Demons of Magic at once, and against anything that she has cast **Instant Enemy** on. So for a boss: Ranger's Bond just before the fight, Instant Enemy as the first thing in it.
+- **Inspire Ferocity:** a Barbarian in Reckless Stance gives the bonus of the stance to all allies within 9 m. With four levels it is +2 on attack and damage, and Ember's **Mythic Inspiration** adds another +4 on attack: **+6 on attack, +2 on damage, and 6 AC less** for everybody it reaches. In the ten fights above none of the six lost a single HP, so the AC is a small price; switch it off against enemies that the lock does not hold.
+- **Ember's new training:** Witch 3 / **Bard 13 / Barbarian 4** instead of Bard 17. Levels 17 to 20 Barbarian, Reckless Stance at Barbarian 2, Inspire Ferocity at Barbarian 4, and at MR8 **Limitless Rage** instead of Rupture Restraints. The song falls from +8 to +7. All spells of her buff button stay. In a rage she cannot cast spells, so the rage comes after the buffs. Rage and song run side by side.
+- Every character has a switch **Inspire Rage — Accept Effect**. It is on for the five and off for Fan Ghost; turn it on for him too. The table counts him in. He is often more than 9 m away from Ember, and without him Inspire Ferocity is worth 9 to 15%.
+- **Freebooter's Bane** would give up to +5 on attack and damage against one target, but it costs a move action for each new target, and two Freebooters do not add up. Nobody of the five has levels to spare for it.
 
 ## Training at Hilor
 
@@ -260,6 +279,8 @@ Keeps level 1: Dodge and Shield Focus.
 
 Keeps levels 1 to 3 of the Witch: Point-Blank Shot, Precise Shot, the hexes Slumber and Vulnerability Curse.
 
+This is what the save has. With four Barbarian levels at the end she would give everybody more: [what makes this party stronger](#what-makes-this-party-stronger).
+
 | Level | Class | Picks | Spells learned |
 |---:|---|---|---|
 | 4 | Bard | +1 CHA | Cure Light Wounds, Unbreakable Heart |
@@ -321,16 +342,17 @@ One file for all: [mods/wrath-tactics-fan-ghost-pve.json](mods/wrath-tactics-fan
 ## How to play the party
 
 1. Load the save and save to a new slot. After every rest press **Important**. Before a hard fight press both buttons.
-2. **Fan Ghost goes first.** The shout that locks everybody comes with the first moment of the fight, but after that he has to stand next to the biggest one. Start within 12 m of him.
-3. Let the rules play. **Pause only if Fan Ghost falls below half:** a Potion of Heal or a Scroll of Heal, and the next Dazzling Display.
-4. **Seelah has six Marks of Justice a day,** Lann three Judgment Auras and three Sentences, Fan Ghost three Trick Fates of 36 seconds. Rest before the next boss when he has none left.
-5. Alone he casts Trick Fate before contact with [Nahyndri](fan-ghost-pve.md#bosses). With the party not even that was needed against Nahyndri's Soul.
+2. Before a boss: **Ranger's Bond** with Arueshalae while all stand within 9 m of her, then start the fight and let her cast Instant Enemy on him. By hand, it is not in the rules yet.
+3. **Fan Ghost goes first.** The shout that locks everybody comes with the first moment of the fight, but after that he has to stand next to the biggest one. Start within 12 m of him.
+4. Let the rules play. **Pause only if Fan Ghost falls below half:** a Potion of Heal or a Scroll of Heal, and the next Dazzling Display.
+5. **Seelah has six Marks of Justice a day,** Lann three Judgment Auras and three Sentences, Fan Ghost three Trick Fates of 36 seconds. Rest before the next boss when he has none left.
+6. Alone he casts Trick Fate before contact with [Nahyndri](fan-ghost-pve.md#bosses). With the party not even that was needed against Nahyndri's Soul.
 
 ## Other choices
 
 - **Daeran as the healer,** instead of Arueshalae: 2,993 instead of 3,824 damage a round, and nobody left with Trickery 20. His rules are in the file. He keeps the build the game gives him.
 - **The companions without any training:** against the two Memitims all six fell within 36.5 seconds. The other three fights of the table they won, but almost all the damage was Fan Ghost's own. Calculated, they bring 1,446 damage a round instead of 3,824.
-- **Woljif, Greybor, Ulbrig, Camellia, Regill, Daeran, Nenio and Sosiel in Wenduag's place:** [calculated one by one](#is-wenduag-the-right-one-all-13-compared), 79 to 95% of her damage with the same weapon. They stay as the game gives them, in the camp.
+- **Woljif, Greybor, Ulbrig, Camellia, Regill, Daeran, Nenio and Sosiel in Wenduag's place:** [calculated one by one](#is-wenduag-the-right-one-all-13-compared): Woljif is as good as she is, with the others the party deals 2 to 6% less. They stay as the game gives them, in the camp.
 
 ## Sources
 
